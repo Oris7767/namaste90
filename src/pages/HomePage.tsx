@@ -7,7 +7,9 @@ import {
   BookText,
   Clock,
   Compass,
+  Globe2,
   Grid2X2,
+  History,
   Layers,
   MessageSquare,
   PenTool,
@@ -67,6 +69,60 @@ const DAILY_RHYTHM = [
     why: "Thuật toán lặp lại ngắt quãng giữ vững 927 từ cốt lõi với thời gian ôn tối thiểu.",
     to: "/flashcards",
     cta: "Ôn SM-2",
+  },
+];
+
+const HINDI_IMPORTANCE = [
+  {
+    stat: "600M+",
+    label: "Top 3 ngôn ngữ phổ biến nhất thế giới",
+    detail:
+      "Hơn 600 triệu người sử dụng tiếng Hindi như tiếng mẹ đẻ và ngôn ngữ thứ hai, giữ vai trò ngôn ngữ giao tiếp chung rộng khắp Bắc Ấn Độ và cộng đồng Nam Á toàn cầu.",
+  },
+  {
+    stat: "Kinh tế & Hợp tác",
+    label: "Cánh cửa vào nền kinh tế đông dân nhất hành tinh",
+    detail:
+      "Ấn Độ là đối tác chiến lược toàn diện của Việt Nam và trung tâm công nghệ thông tin, dược phẩm, sản xuất toàn cầu. Biết tiếng Hindi tạo lợi thế khác biệt trong thương mại, ngoại giao và nghiên cứu.",
+  },
+  {
+    stat: "Văn hóa & Tri thức",
+    label: "Tiếp cận trực tiếp văn hóa, điện ảnh & triết học",
+    detail:
+      "Mở khóa nguyên bản văn học Ấn Độ, điện ảnh Bollywood, âm nhạc, Yoga, triết học phương Đông và hành trình khám phá các vùng đất di sản từ Delhi, Agra, Jaipur đến Varanasi.",
+  },
+  {
+    stat: "Hindi – Urdu",
+    label: "Học một ngôn ngữ, giao tiếp cả vùng Nam Á",
+    detail:
+      "Ở tầng khẩu ngữ hằng ngày, tiếng Hindi và tiếng Urdu chia sẻ cùng khung ngữ pháp và vốn từ cốt lõi (Hindustani), giúp bạn dễ dàng hiểu và trò chuyện với hàng trăm triệu người ở khắp Nam Á.",
+  },
+];
+
+const HINDI_HISTORY = [
+  {
+    era: "~1500 – 500 TCN",
+    stage: "Cổ Ấn–Aryan",
+    name: "Tiếng Phạn (संस्कृत · Sanskrit)",
+    desc: "Khởi nguồn từ tiếng Phạn Vệ-đà và Phạn cổ điển được nhà ngữ pháp học Pāṇini chuẩn hóa. Đây là cội nguồn của hệ thống âm vị khoa học và lớp từ vựng học thuật (तत्सम) trong tiếng Hindi.",
+  },
+  {
+    era: "~500 TCN – 1000 CN",
+    stage: "Trung Ấn–Aryan",
+    name: "Prakrit & Apabhramsha",
+    desc: "Từ ngôn ngữ kinh điển, tiếng nói đại chúng phát triển qua các phương ngữ Prakrit (đặc biệt là Shauraseni ở Bắc Ấn) rồi Apabhramsha — dần tinh giản biến cách và hình thành cấu trúc trợ từ hiện đại.",
+  },
+  {
+    era: "Thế kỷ XI – XVIII",
+    stage: "Tiền hiện đại",
+    name: "Thơ ca Bhakti & Giao thoa Hindustani",
+    desc: "Các phương ngữ vùng sông Hằng như Braj Bhasha, Awadhi và Khari Boli nở rộ qua tác phẩm của Kabir, Tulsidas, Surdas; đồng thời giao thoa sâu sắc với tiếng Ba Tư – Ả Rập tạo nên ngôn ngữ chung Hindustani.",
+  },
+  {
+    era: "Thế kỷ XIX – Nay",
+    stage: "Hiện đại",
+    name: "Tiếng Hindi Chuẩn (मानक हिन्दी)",
+    desc: "Văn xuôi hiện đại phát triển trên nền phương ngữ Khari Boli (vùng Delhi) viết bằng chữ Devanagari. Ngày 14/09/1949, Hiến pháp Ấn Độ chính thức công nhận tiếng Hindi là ngôn ngữ chính thức của Liên bang.",
   },
 ];
 
@@ -311,12 +367,108 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION I: CURRICULUM ARCHITECTURE (2 VOLUMES · 12 PHASES) */}
+      {/* SECTION I: ABOUT THE HINDI LANGUAGE — IMPORTANCE & HISTORY */}
+      <section id="ve-tieng-hindi" className="space-y-8 scroll-mt-24">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-7 space-y-3">
+            <p className="font-mono-academic text-xs uppercase tracking-[0.16em] text-[#52525b]">
+              PHẦN I · TỔNG QUAN VỀ TIẾNG HINDI
+            </p>
+            <h2 className="font-serif-academic text-2xl sm:text-3xl font-bold leading-snug">
+              Vì Sao Nên Học Tiếng Hindi? Tầm Quan Trọng &amp; Dòng Chảy Hơn 3.000 Năm Lịch Sử
+            </h2>
+            <p className="text-sm sm:text-[15px] text-[#3f3f46] leading-relaxed">
+              Tiếng Hindi (<span className="font-devanagari text-base font-semibold text-[#111111]">हिन्दी</span>)
+              thuộc nhánh Ấn–Aryan của ngữ hệ Ấn–Âu, được viết bằng hệ chữ{" "}
+              <strong>Devanagari</strong> (<span className="font-devanagari text-base text-[#111111]">देवनागरी</span>{" "}
+              — &ldquo;chữ viết của thành phố chư thiên&rdquo;). Khác với cảm giác &ldquo;khó tiếp cận&rdquo; ban đầu,
+              Devanagari là một trong những hệ chữ ngữ âm khoa học và nhất quán nhất thế giới: nắm vững
+              quy luật 46 ký tự và dấu nguyên âm là bạn có thể đọc chính xác hầu hết mọi văn bản tiếng Hindi.
+            </p>
+          </div>
+
+          <div className="lg:col-span-5 border border-[#111111] bg-[#fafafa] p-5 space-y-2.5">
+            <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+              SỰ GẦN GŨI BẤT NGỜ VỚI NGƯỜI VIỆT
+            </p>
+            <p className="text-sm text-[#27272a] leading-relaxed">
+              Nhiều khái niệm văn hóa, triết học và Phật giáo quen thuộc trong đời sống Việt Nam chia
+              sẻ chung cội nguồn Phạn ngữ với tiếng Hindi như{" "}
+              <span className="font-devanagari font-semibold">नमस्ते</span> (namaste),{" "}
+              <span className="font-devanagari font-semibold">गुरु</span> (guru — bậc thầy),{" "}
+              <span className="font-devanagari font-semibold">योग</span> (yoga),{" "}
+              <span className="font-devanagari font-semibold">धर्म</span> (dharma — đạo/pháp) hay{" "}
+              <span className="font-devanagari font-semibold">कर्म</span> (karma — nghiệp).
+            </p>
+          </div>
+        </div>
+
+        {/* Importance Grid */}
+        <div className="space-y-3">
+          <div className="flex items-center gap-2 font-mono-academic text-xs uppercase tracking-widest text-[#111111] font-semibold">
+            <Globe2 className="w-4 h-4 stroke-[1.75]" />
+            <span>Tầm quan trọng của tiếng Hindi trong thế giới đương đại</span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#111111]">
+            {HINDI_IMPORTANCE.map((item) => (
+              <article
+                key={item.stat}
+                className="border-r border-b border-[#111111] bg-white p-5 space-y-2"
+              >
+                <p className="font-mono-academic text-xs uppercase tracking-wider bg-[#111111] text-white inline-block px-2 py-0.5 tabular-nums">
+                  {item.stat}
+                </p>
+                <h3 className="font-serif-academic text-base font-bold text-[#111111] leading-snug">
+                  {item.label}
+                </h3>
+                <p className="text-xs sm:text-[13px] text-[#3f3f46] leading-relaxed">
+                  {item.detail}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        {/* Historical Timeline */}
+        <div className="border-2 border-[#111111] bg-white">
+          <div className="px-5 py-3.5 border-b border-[#111111] bg-[#fafafa] flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 font-mono-academic text-xs uppercase tracking-widest font-semibold text-[#111111]">
+              <History className="w-4 h-4 stroke-[1.75]" />
+              <span>Lịch sử hình thành &amp; phát triển tiếng Hindi (4 giai đoạn)</span>
+            </div>
+            <span className="font-mono-academic text-[11px] text-[#52525b]">
+              SANSKRIT → PRAKRIT → HINDUSTANI → HIỆN ĐẠI
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-[#d4d4d8]">
+            {HINDI_HISTORY.map((step, idx) => (
+              <div key={step.stage} className="p-5 space-y-2">
+                <div className="flex items-center justify-between gap-2 font-mono-academic text-[11px]">
+                  <span className="font-bold text-[#111111]">0{idx + 1} · {step.stage}</span>
+                </div>
+                <p className="font-mono-academic text-[11px] text-[#52525b] tabular-nums">
+                  {step.era}
+                </p>
+                <h3 className="font-serif-academic text-base font-bold text-[#111111] leading-snug">
+                  {step.name}
+                </h3>
+                <p className="text-xs sm:text-[13px] text-[#3f3f46] leading-relaxed">
+                  {step.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION II: CURRICULUM ARCHITECTURE (2 VOLUMES · 12 PHASES) */}
       <section className="space-y-6">
+        <div className="academic-rule-double" />
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-1.5 max-w-2xl">
             <p className="font-mono-academic text-xs uppercase tracking-[0.16em] text-[#52525b]">
-              PHẦN I · KIẾN TRÚC CHƯƠNG TRÌNH HỌC
+              PHẦN II · KIẾN TRÚC CHƯƠNG TRÌNH HỌC
             </p>
             <h2 className="font-serif-academic text-2xl sm:text-3xl font-bold">
               Lộ Trình 2 Tập Học Thuật · 12 Chặng Liên Hoàn
@@ -332,22 +484,20 @@ export const HomePage: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveTrack(1)}
-              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] cursor-pointer transition-colors ${
-                activeTrack === 1
-                  ? "bg-[#111111] text-white"
-                  : "bg-white text-[#111111] hover:bg-[#fafafa]"
-              }`}
+              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] cursor-pointer transition-colors ${activeTrack === 1
+                ? "bg-[#111111] text-white"
+                : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                }`}
             >
               Tập I · A0→A2 (Ngày 1–90)
             </button>
             <button
               type="button"
               onClick={() => setActiveTrack(2)}
-              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] border-l border-[#111111] cursor-pointer transition-colors ${
-                activeTrack === 2
-                  ? "bg-[#111111] text-white"
-                  : "bg-white text-[#111111] hover:bg-[#fafafa]"
-              }`}
+              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] border-l border-[#111111] cursor-pointer transition-colors ${activeTrack === 2
+                ? "bg-[#111111] text-white"
+                : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                }`}
             >
               Tập II · A2→B1 (Ngày 91–180)
             </button>
@@ -420,12 +570,12 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION II: 6 INTEGRATED LEARNING MODULES */}
+      {/* SECTION III: 6 INTEGRATED LEARNING MODULES */}
       <section className="space-y-6">
         <div className="academic-rule-double" />
         <div className="space-y-1.5 max-w-2xl">
           <p className="font-mono-academic text-xs uppercase tracking-[0.16em] text-[#52525b]">
-            PHẦN II · HỆ SINH THÁI HỌC LIỆU
+            PHẦN III · HỆ SINH THÁI HỌC LIỆU
           </p>
           <h2 className="font-serif-academic text-2xl sm:text-3xl font-bold">
             6 Học Phần Liên Kết Chặt Chẽ Trong Một Nền Tảng
@@ -468,14 +618,14 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION III: HOW TO STUDY EFFECTIVELY */}
+      {/* SECTION IV: HOW TO STUDY EFFECTIVELY */}
       <section id="cach-hoc-hieu-qua" className="space-y-8 scroll-mt-24">
         <div className="academic-rule-double" />
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-1.5 max-w-2xl">
             <p className="font-mono-academic text-xs uppercase tracking-[0.16em] text-[#52525b]">
-              PHẦN III · PHƯƠNG PHÁP HỌC HIỆU QUẢ
+              PHẦN IV · PHƯƠNG PHÁP HỌC HIỆU QUẢ
             </p>
             <h2 className="font-serif-academic text-2xl sm:text-3xl font-bold">
               Công Thức 60 Phút Mỗi Ngày &amp; 5 Nguyên Tắc Vàng
@@ -512,9 +662,8 @@ export const HomePage: React.FC = () => {
             {DAILY_RHYTHM.map((b, idx) => (
               <div
                 key={b.numeral}
-                className={`${b.widthClass} px-4 py-2 flex items-center justify-between ${
-                  idx > 0 ? "border-l border-[#3f3f46]" : ""
-                }`}
+                className={`${b.widthClass} px-4 py-2 flex items-center justify-between ${idx > 0 ? "border-l border-[#3f3f46]" : ""
+                  }`}
               >
                 <span>KHUNG {b.numeral}</span>
                 <span className="tabular-nums font-semibold">{b.minutes}p</span>
