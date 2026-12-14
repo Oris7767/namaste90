@@ -332,20 +332,22 @@ export const HomePage: React.FC = () => {
             <button
               type="button"
               onClick={() => setActiveTrack(1)}
-              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] cursor-pointer transition-colors ${activeTrack === 1
+              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] cursor-pointer transition-colors ${
+                activeTrack === 1
                   ? "bg-[#111111] text-white"
                   : "bg-white text-[#111111] hover:bg-[#fafafa]"
-                }`}
+              }`}
             >
               Tập I · A0→A2 (Ngày 1–90)
             </button>
             <button
               type="button"
               onClick={() => setActiveTrack(2)}
-              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] border-l border-[#111111] cursor-pointer transition-colors ${activeTrack === 2
+              className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider min-h-[42px] border-l border-[#111111] cursor-pointer transition-colors ${
+                activeTrack === 2
                   ? "bg-[#111111] text-white"
                   : "bg-white text-[#111111] hover:bg-[#fafafa]"
-                }`}
+              }`}
             >
               Tập II · A2→B1 (Ngày 91–180)
             </button>
@@ -510,8 +512,9 @@ export const HomePage: React.FC = () => {
             {DAILY_RHYTHM.map((b, idx) => (
               <div
                 key={b.numeral}
-                className={`${b.widthClass} px-4 py-2 flex items-center justify-between ${idx > 0 ? "border-l border-[#3f3f46]" : ""
-                  }`}
+                className={`${b.widthClass} px-4 py-2 flex items-center justify-between ${
+                  idx > 0 ? "border-l border-[#3f3f46]" : ""
+                }`}
               >
                 <span>KHUNG {b.numeral}</span>
                 <span className="tabular-nums font-semibold">{b.minutes}p</span>

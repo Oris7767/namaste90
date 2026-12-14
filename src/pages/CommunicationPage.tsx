@@ -189,8 +189,8 @@ export const CommunicationPage: React.FC = () => {
                 type="button"
                 onClick={() => setTab(t.id)}
                 className={`px-3 py-3 text-xs font-mono-academic uppercase tracking-wider flex items-center justify-center gap-1.5 border-r last:border-r-0 border-b sm:border-b-0 border-[#111111] min-h-[46px] cursor-pointer ${tab === t.id
-                  ? "bg-[#111111] text-white font-semibold"
-                  : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                    ? "bg-[#111111] text-white font-semibold"
+                    : "bg-white text-[#111111] hover:bg-[#fafafa]"
                   }`}
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -326,8 +326,8 @@ export const CommunicationPage: React.FC = () => {
                   <div className="flex items-start gap-4 flex-1">
                     <span
                       className={`w-24 text-center shrink-0 font-mono-academic text-[11px] uppercase px-2 py-1 border mt-1 ${line.voice === "female"
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#111111] border-[#111111]"
+                          ? "bg-[#111111] text-white border-[#111111]"
+                          : "bg-white text-[#111111] border-[#111111]"
                         }`}
                     >
                       {line.speaker}
