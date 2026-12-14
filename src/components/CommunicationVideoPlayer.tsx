@@ -161,11 +161,10 @@ export const CommunicationVideoPlayer: React.FC<Props> = ({ scenario }) => {
           <button
             type="button"
             onClick={() => setMode("remotion")}
-            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-              mode === "remotion"
-                ? "bg-[#111111] text-white border-[#111111]"
-                : "bg-white text-[#111111] border-[#d4d4d8]"
-            }`}
+            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "remotion"
+              ? "bg-[#111111] text-white border-[#111111]"
+              : "bg-white text-[#111111] border-[#d4d4d8]"
+              }`}
           >
             <Film className="w-3.5 h-3.5" />
             <span>Video khẩu hình tương tác</span>
@@ -174,11 +173,10 @@ export const CommunicationVideoPlayer: React.FC<Props> = ({ scenario }) => {
             <button
               type="button"
               onClick={() => setMode("mp4")}
-              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-                mode === "mp4"
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#d4d4d8]"
-              }`}
+              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "mp4"
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#111111] border-[#d4d4d8]"
+                }`}
             >
               <Film className="w-3.5 h-3.5" />
               <span>MP4 1080p</span>
@@ -201,11 +199,10 @@ export const CommunicationVideoPlayer: React.FC<Props> = ({ scenario }) => {
               key={lbl}
               type="button"
               onClick={toggle}
-              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                on
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#52525b] border-[#d4d4d8]"
-              }`}
+              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${on
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#52525b] border-[#d4d4d8]"
+                }`}
             >
               {lbl}
             </button>
@@ -296,11 +293,10 @@ export const CommunicationVideoPlayer: React.FC<Props> = ({ scenario }) => {
               key={r}
               type="button"
               onClick={() => setPlaybackRate(r)}
-              className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                playbackRate === r
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#d4d4d8]"
-              }`}
+              className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${playbackRate === r
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#111111] border-[#d4d4d8]"
+                }`}
             >
               {r}x
             </button>
@@ -327,9 +323,8 @@ export const CommunicationVideoPlayer: React.FC<Props> = ({ scenario }) => {
                   key={row.id}
                   type="button"
                   onClick={() => seekToSec(row.startSec + 0.05)}
-                  className={`w-full text-left px-4 py-2.5 flex items-start gap-4 cursor-pointer ${
-                    active ? "bg-[#111111] text-white" : "hover:bg-[#fafafa] text-[#111111]"
-                  }`}
+                  className={`w-full text-left px-4 py-2.5 flex items-start gap-4 cursor-pointer ${active ? "bg-[#111111] text-white" : "hover:bg-[#fafafa] text-[#111111]"
+                    }`}
                 >
                   <span className="font-mono-academic text-xs shrink-0 pt-1 opacity-75">
                     {fmt(row.startSec)}
