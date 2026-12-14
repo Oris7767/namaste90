@@ -88,6 +88,21 @@ export interface Lesson {
     lines: DialogueLine[];
   };
   concepts: { heading: string; body: string }[];
+  culturalNote?: string;
+  vietnameseContrast?: string;
+  patternDrill?: {
+    title: string;
+    patternHi: string;
+    patternVi: string;
+    source: string;
+    slots: {
+      id: string;
+      hi: string;
+      ro: string;
+      vi: string;
+      audioUrl: string;
+    }[];
+  };
   examples: LessonExample[];
   exercises: ExerciseItem[];
 }
@@ -114,13 +129,13 @@ export interface DevanagariConsonant {
   roman: string;
   ipa: string;
   group:
-    | "velar"
-    | "palatal"
-    | "retroflex"
-    | "dental"
-    | "labial"
-    | "semivowel"
-    | "sibilant";
+  | "velar"
+  | "palatal"
+  | "retroflex"
+  | "dental"
+  | "labial"
+  | "semivowel"
+  | "sibilant";
   groupVi: string;
   aspirated: boolean;
   voiced: boolean;
@@ -182,7 +197,11 @@ export interface VocabCard {
   vi: string;
   partOfSpeech: string;
   gender: "m" | "f" | null;
-  takesNe?: boolean; // Rupert Snell glossary convention: N (always takes ने in perfective)
+  takesNe?: boolean; // Rupert Snell / UT Austin glossary convention: [N] (takes ने in perfective)
+  takesKo?: boolean; // UT Austin glossary convention: [K] (dative-subject को predicate)
+  isIntransitive?: boolean; // UT Austin glossary convention: [I] (intransitive verb, no ने)
+  urduVariant?: string; // Stylistic Perso-Arabic / Urdu synonym (e.g. किताब / वक़्त)
+  hindiVariant?: string; // Stylistic Sanskrit / Pure Hindi synonym (e.g. पुस्तक / समय)
   audioUrl: string;
   exampleHi: string;
   exampleRo: string;
@@ -210,9 +229,19 @@ export interface ShadowingTimestamp {
   endSec: number;
 }
 
+export interface CheckpointRecord {
+  score: number;
+  total: number;
+  passed: boolean;
+  date: string;
+}
+
 export interface UserProgressState {
   completedDays: number[]; // 1..90
   completedLessons: string[]; // "l1".."l24"
+  completedReadings: string[]; // "r1".."r8"
+  completedDrills: string[]; // "fsi1".."fsi12"
+  checkpointScores: Record<string, CheckpointRecord>; // "cp1".."cp6"
   exerciseScores: Record<string, { correct: number; total: number }>;
   hideRomanization: boolean;
   lastStudyDate: string | null;
@@ -269,5 +298,201 @@ export interface CommunicationScenario {
     explanation: string;
   }[];
 }
+
+export interface DailyPlanTask {
+  minutes: number;
+  label: string;
+  linkTo: string;
+}
+
+export interface DailyPlanItem {
+  day: number; // 1..90
+  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  week: number; // 1..13
+  title: string;
+  type: "lesson" | "reading" | "communication" | "drill" | "review" | "checkpoint";
+  focusSummary: string;
+  lessonId?: string;
+  readingId?: string;
+  scenarioSlug?: string;
+  drillId?: string;
+  checkpointId?: string;
+  vocabBatch: [number, number]; // 1-based inclusive range in VOCAB_CARDS
+  tasks: DailyPlanTask[];
+}
+
+export interface ReadingParagraph {
+  id: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  audioUrl: string;
+}
+
+export interface ReadingGlossaryItem {
+  hi: string;
+  ro: string;
+  vi: string;
+  tag: string; // e.g., "danh từ [m.]", "động từ [N]", "thành ngữ"
+  note?: string;
+}
+
+export interface ReadingQuestion {
+  id: string;
+  prompt: string;
+  options: string[];
+  correctAnswer: number;
+  explanation: string;
+}
+
+export interface ReadingPassage {
+  id: string; // "r1".."r8"
+  number: number;
+  slug: string;
+  level: string; // "A0+", "A1", "A1+", "A1+/A2"
+  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  title: string;
+  hindiTitle: string;
+  source: string;
+  summary: string;
+  culturalNote: string;
+  fullAudioUrl: string;
+  paragraphs: ReadingParagraph[];
+  glossary: ReadingGlossaryItem[];
+  questions: ReadingQuestion[];
+  video: {
+    url: string;
+    durationSec: number;
+    subtitles: {
+      devanagariVtt: string;
+      romanVtt: string;
+      vietnameseVtt: string;
+    };
+  };
+}
+
+export interface HindiNumberItem {
+  value: number; // 0..100
+  devanagariDigit: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  patternNote?: string;
+  audioUrl: string;
+}
+
+export interface BigNumberItem {
+  id: string;
+  valueLabel: string;
+  devanagariDigit: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  exampleHi: string;
+  exampleVi: string;
+  audioUrl: string;
+}
+
+export interface FractionItem {
+  id: string;
+  fractionLabel: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  rule: string;
+  exampleHi: string;
+  exampleRo: string;
+  exampleVi: string;
+  audioUrl: string;
+}
+
+export interface ClockExampleItem {
+  id: string;
+  hour: number; // 1..12
+  minute: number; // 0..59
+  timeLabel: string; // e.g. "01:30"
+  hi: string;
+  ro: string;
+  vi: string;
+  ruleNote: string;
+  audioUrl: string;
+}
+
+export interface DayPartItem {
+  id: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  postpositionRule: string;
+  exampleHi: string;
+  exampleVi: string;
+  audioUrl: string;
+}
+
+export interface NumbersTimeDataset {
+  numbers: HindiNumberItem[];
+  bigNumbers: BigNumberItem[];
+  fractions: FractionItem[];
+  clockExamples: ClockExampleItem[];
+  dayParts: DayPartItem[];
+}
+
+export interface FsiDrillUnit {
+  id: string; // "fsi1".."fsi12"
+  number: number;
+  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  fsiLessonRef: string;
+  title: string;
+  hindiTitle: string;
+  grammarFocus: string;
+  backwardsBuildup: {
+    id: string;
+    step: number;
+    hi: string;
+    ro: string;
+    vi: string;
+    audioUrl: string;
+  }[];
+  mPhasePatterns: {
+    id: string;
+    hi: string;
+    ro: string;
+    vi: string;
+    slotHighlight: string;
+    audioUrl: string;
+  }[];
+  cPhaseDialogue: {
+    id: string;
+    speaker: string;
+    voice: "female" | "male";
+    hi: string;
+    ro: string;
+    vi: string;
+    audioUrl: string;
+  }[];
+}
+
+export interface CheckpointQuestion {
+  id: string;
+  category: "listening" | "script" | "grammar" | "reading" | "numbers";
+  prompt: string;
+  hindiContext?: string;
+  audioUrl?: string;
+  options: string[];
+  correctAnswer: number;
+  explanation: string;
+}
+
+export interface CheckpointExam {
+  id: string; // "cp1".."cp6"
+  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  day: number; // 15, 30, 45, 60, 75, 90
+  title: string;
+  hindiTitle: string;
+  passScorePercent: number;
+  scopeSummary: string;
+  questions: CheckpointQuestion[];
+}
+
 
 

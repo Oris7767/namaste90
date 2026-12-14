@@ -1,0 +1,1165 @@
+[
+  {
+    "id": "r1",
+    "number": 1,
+    "slug": "dincharya",
+    "level": "A0+",
+    "phase": 2,
+    "title": "Nhịp sống hằng ngày của một sinh viên",
+    "hindiTitle": "मेरी दिनचर्या",
+    "source": "MSU Basic Hindi (Ch. 2–3, Daily Routine) — biên soạn cho Namaste 90",
+    "summary": "Bài đọc mở màn sau mốc Ngày 21 (tắt phiên âm): giới thiệu bản thân, giờ thức dậy, học tiếng Hindi và thói quen buổi tối bằng câu SOV rõ ràng.",
+    "culturalNote": "Tại Ấn Độ, tách trà sữa nóng pha gia vị (मसाला चाय) vào buổi sáng sớm và buổi chiều 4–5 giờ là nghi thức gắn kết gia đình không thể thiếu trong nhịp sống thường nhật.",
+    "fullAudioUrl": "/media/audio/readings/r1_full.mp3",
+    "video": {
+      "url": "/media/video/reading_dincharya.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_dincharya_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_dincharya_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_dincharya_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r1_p1",
+        "hi": "नमस्ते! मेरा नाम आरव है। मैं एक विद्यार्थी हूँ और मैं दिल्ली में रहता हूँ।",
+        "ro": "namaste! merā nām ārav hai. maĩ ek vidyārthī hū̃ aur maĩ dillī mẽ rahtā hū̃.",
+        "vi": "Xin chào! Tên tôi là Aarav. Tôi là một sinh viên và tôi sống ở Delhi.",
+        "audioUrl": "/media/audio/readings/r1_p1.mp3"
+      },
+      {
+        "id": "r1_p2",
+        "hi": "मैं रोज़ सवेरे छह बजे उठता हूँ। पहले मैं गरम चाय पीता हूँ और अख़बार पढ़ता हूँ।",
+        "ro": "maĩ roz savere chah baje uṭhtā hū̃. pahle maĩ garam cāy pītā hū̃ aur axbār paṛhtā hū̃.",
+        "vi": "Mỗi ngày tôi thức dậy lúc 6 giờ sáng. Trước tiên tôi uống trà nóng và đọc báo.",
+        "audioUrl": "/media/audio/readings/r1_p2.mp3"
+      },
+      {
+        "id": "r1_p3",
+        "hi": "आठ बजे मैं विश्वविद्यालय जाता हूँ। वहाँ मैं अपने दोस्तों के साथ हिंदी और इतिहास पढ़ता हूँ।",
+        "ro": "āṭh baje maĩ viśvavidyālay jātā hū̃. vahā̃ maĩ apne dostõ ke sāth hindī aur itihās paṛhtā hū̃.",
+        "vi": "Lúc 8 giờ tôi đến trường đại học. Ở đó tôi học tiếng Hindi và lịch sử cùng các bạn mình.",
+        "audioUrl": "/media/audio/readings/r1_p3.mp3"
+      },
+      {
+        "id": "r1_p4",
+        "hi": "शाम को मैं घर लौटता हूँ। रात को हम सब एक साथ खाना खाते हैं और दस बजे सोते हैं।",
+        "ro": "śām ko maĩ ghar lauṭtā hū̃. rāt ko ham sab ek sāth khānā khāte haĩ aur das baje sote haĩ.",
+        "vi": "Buổi tối tôi trở về nhà. Ban đêm cả nhà chúng tôi ăn cơm cùng nhau và đi ngủ lúc 10 giờ.",
+        "audioUrl": "/media/audio/readings/r1_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "दिनचर्या",
+        "ro": "dincaryā",
+        "vi": "lịch sinh hoạt hằng ngày",
+        "tag": "danh từ [f.]"
+      },
+      {
+        "hi": "विद्यार्थी",
+        "ro": "vidyārthī",
+        "vi": "học sinh, sinh viên",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "सवेरे",
+        "ro": "savere",
+        "vi": "vào buổi sáng sớm",
+        "tag": "trạng từ",
+        "note": "Không dùng kèm को"
+      },
+      {
+        "hi": "अख़बार",
+        "ro": "axbār",
+        "vi": "tờ báo",
+        "tag": "danh từ [m.]",
+        "note": "Chú ý Nukta ख़"
+      },
+      {
+        "hi": "विश्वविद्यालय",
+        "ro": "viśvavidyālay",
+        "vi": "trường đại học",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "लौटना",
+        "ro": "lauṭnā",
+        "vi": "trở về, quay lại",
+        "tag": "động từ [I]"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1_q1",
+        "prompt": "आरव (Aarav) thức dậy lúc mấy giờ mỗi sáng?",
+        "options": [
+          "5 giờ sáng",
+          "6 giờ sáng",
+          "7 giờ sáng",
+          "8 giờ sáng"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đoạn 2 viết: 'मैं रोज़ सवेरे छह बजे उठता हूँ।' (छह = 6)."
+      },
+      {
+        "id": "r1_q2",
+        "prompt": "Trước khi đến trường đại học, Aarav làm hai việc gì?",
+        "options": [
+          "Ăn cơm và đi ngủ",
+          "Uống trà nóng và đọc báo",
+          "Đi chợ và nấu ăn",
+          "Đọc sách lịch sử"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'पहले मैं गरम चाय पीता हूँ और अख़बार पढ़ता हूँ।'"
+      },
+      {
+        "id": "r1_q3",
+        "prompt": "Aarav học hai môn nào ở trường đại học?",
+        "options": [
+          "Toán và tiếng Anh",
+          "Tiếng Hindi và Lịch sử",
+          "Khoa học và Địa lý",
+          "Âm nhạc và Văn học"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'हिंदी और इतिहास पढ़ता हूँ।' (इतिहास = lịch sử)."
+      },
+      {
+        "id": "r1_q4",
+        "prompt": "Trong đoạn 3, tại sao dùng 'अपने दोस्तों' thay vì 'मेरे दोस्तों'?",
+        "options": [
+          "Vì chủ sở hữu trùng với chủ ngữ 'मैं' nên phải dùng đại từ phản thân अपना (cách xiên अपने)",
+          "Vì दोस्तों là giống cái",
+          "Vì là thì quá khứ",
+          "Không có lý do ngữ pháp"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Quy tắc अपना (UT Austin §36): sở hữu trùng với chủ ngữ luôn dùng अपना/अपने/अपनी."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "number": 2,
+    "slug": "phalwala",
+    "level": "A0+",
+    "phase": 2,
+    "title": "Người bán trái cây ở chợ Aligarh",
+    "hindiTitle": "फलवाला — अलीगढ़ बाज़ार",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Lesson 1, tr. 3–8)",
+    "summary": "Đoạn hội thoại kinh điển mở đầu giáo trình UT Austin: hỏi thăm trái cây tươi (cam, chuối, táo tàu, đu đủ), hỏi giá tiền và chọn quả chín bằng mệnh lệnh nguyên thể.",
+    "culturalNote": "Người bán hàng Ấn Độ rất hay mời khách bằng câu thân thiện 'आइये साहब' (Mời ngài ghé xem) và gọi tên các quả địa phương như बेर (táo tàu Ấn Độ) hay पपीता (đu đủ).",
+    "fullAudioUrl": "/media/audio/readings/r2_full.mp3",
+    "video": {
+      "url": "/media/video/reading_phalwala.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_phalwala_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_phalwala_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_phalwala_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r2_p1",
+        "hi": "फलवाला: आइये साहब! ताज़ा संतरा खाइये। आज बहुत अच्छे फल आये हैं।",
+        "ro": "phalvālā: āiye sāhab! tāzā santrā khāiye. āj bahut acche phal āye haĩ.",
+        "vi": "Người bán trái cây: Mời ngài vào ạ! Hãy nếm thử cam tươi. Hôm nay có nhiều trái cây ngon lắm.",
+        "audioUrl": "/media/audio/readings/r2_p1.mp3"
+      },
+      {
+        "id": "r2_p2",
+        "hi": "ग्राहक: ये केले कैसे हैं? और वह छोटा फल क्या है?",
+        "ro": "grāhak: ye kele kaise haĩ? aur vah choṭā phal kyā hai?",
+        "vi": "Khách hàng: Mấy quả chuối này thế nào? Còn quả nhỏ kia là gì vậy?",
+        "audioUrl": "/media/audio/readings/r2_p2.mp3"
+      },
+      {
+        "id": "r2_p3",
+        "hi": "फलवाला: केले बहुत ताज़े और मीठे हैं। वे बेर हैं, अलीगढ़ के बेर मशहूर हैं।",
+        "ro": "phalvālā: kele bahut tāze aur mīṭhe haĩ. ve ber haĩ, alīgaṛh ke ber maśhūr haĩ.",
+        "vi": "Người bán: Chuối rất tươi và ngọt ạ. Kia là quả táo tàu (ber), táo tàu Aligarh nổi tiếng lắm.",
+        "audioUrl": "/media/audio/readings/r2_p3.mp3"
+      },
+      {
+        "id": "r2_p4",
+        "hi": "ग्राहक: अच्छा, पपीते का दाम क्या है? — फलवाला: पाँच रुपये। — ग्राहक: दो पपीते देना, पके देना। बस, काफ़ी है।",
+        "ro": "grāhak: acchā, papīte kā dām kyā hai? — phalvālā: pā̃c rupaye. — grāhak: do papīte denā, pake denā. bas, kāfī hai.",
+        "vi": "Khách: Được rồi, giá đu đủ bao nhiêu? — Chủ tiệm: Năm rupee. — Khách: Lấy hai quả đu đủ nhé, lấy quả chín nhé. Thôi, đủ rồi.",
+        "audioUrl": "/media/audio/readings/r2_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "फलवाला",
+        "ro": "phalvālā",
+        "vi": "người bán trái cây",
+        "tag": "danh từ [m.]",
+        "note": "फल + वाला"
+      },
+      {
+        "hi": "संतरा",
+        "ro": "santrā",
+        "vi": "quả cam",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "बेर",
+        "ro": "ber",
+        "vi": "quả táo tàu Ấn Độ",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "पपीता",
+        "ro": "papītā",
+        "vi": "quả đu đủ",
+        "tag": "danh từ [m.]",
+        "note": "Cách xiên: पपीते का"
+      },
+      {
+        "hi": "दाम",
+        "ro": "dām",
+        "vi": "giá cả",
+        "tag": "danh từ [m.]",
+        "note": "Đồng nghĩa: क़ीमत [f.]"
+      },
+      {
+        "hi": "पका",
+        "ro": "pakā",
+        "vi": "chín (trái cây)",
+        "tag": "tính từ",
+        "note": "Trái nghĩa: कच्चा (xanh/sống)"
+      },
+      {
+        "hi": "काफ़ी",
+        "ro": "kāfī",
+        "vi": "đủ rồi",
+        "tag": "tính từ/trạng từ"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r2_q1",
+        "prompt": "Loại quả nhỏ nào được giới thiệu là đặc sản nổi tiếng của Aligarh?",
+        "options": [
+          "संतरा (cam)",
+          "बेर (táo tàu)",
+          "पपीता (đu đủ)",
+          "केला (chuối)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'वे बेर हैं, अलीगढ़ के बेर मशहूर हैं।' (मशहूर = nổi tiếng)."
+      },
+      {
+        "id": "r2_q2",
+        "prompt": "Khách hàng yêu cầu người bán chọn hai quả đu đủ như thế nào?",
+        "options": [
+          "कच्चे (quả xanh)",
+          "पके (quả chín)",
+          "छोटे (quả nhỏ)",
+          "खट्टे (quả chua)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'दो पपीते देना, पके देना।' (पके là số nhiều đực của पका — chín)."
+      },
+      {
+        "id": "r2_q3",
+        "prompt": "Vì sao từ 'पपीता' (đu đủ) biến thành 'पपीते' trong cụm 'पपीते का दाम'?",
+        "options": [
+          "Vì nó đứng trước giới từ sau 'का' nên phải đổi sang Cách xiên số ít (-आ -> -ए)",
+          "Vì nó là giống cái",
+          "Vì là thì quá khứ",
+          "Để tỏ ý kính trọng"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Danh từ đực đuôi -आ đổi sang -ए trước mọi postposition (पपीता -> पपीते का)."
+      },
+      {
+        "id": "r2_q4",
+        "prompt": "Cụm từ 'बस, काफ़ी है।' ở cuối hội thoại dùng để làm gì?",
+        "options": [
+          "Đòi giảm giá thêm",
+          "Báo là đã đủ rồi, không mua thêm nữa",
+          "Hỏi đường đi",
+          "Xin lỗi chủ quán"
+        ],
+        "correctAnswer": 1,
+        "explanation": "बस (thôi/dừng) + काफ़ी है (đủ rồi) là câu chốt mua hàng rất tự nhiên ngoài chợ Ấn Độ."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "number": 3,
+    "slug": "mithaiwala",
+    "level": "A1",
+    "phase": 3,
+    "title": "Tiệm bánh ngọt truyền thống Mathura",
+    "hindiTitle": "मिठाईवाला — मथुरा की दुकान",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Lesson 2, tr. 25–29)",
+    "summary": "Hội thoại mua đặc sản bánh sữa Mathura (पेड़े, खुरचन, रसगुल्ले), cách dùng phân số nửa cân (आधा किलो), hỏi tổng tiền và cách trả giá nhẹ nhàng.",
+    "culturalNote": "Thành phố Mathura (bang Uttar Pradesh) nổi tiếng khắp Ấn Độ với món bánh sữa cô đặc पेड़ा (peṛā). Câu chào tiễn khách kinh điển 'फिर आइये, आपकी दुकान है' (Lần sau lại ghé nhé, cứ coi như tiệm của ngài!) thể hiện lòng hiếu khách truyền thống của thương nhân Bắc Ấn.",
+    "fullAudioUrl": "/media/audio/readings/r3_full.mp3",
+    "video": {
+      "url": "/media/video/reading_mithaiwala.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_mithaiwala_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_mithaiwala_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_mithaiwala_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r3_p1",
+        "hi": "ग्राहक: नमस्ते भाई साहब! आपके पास कौन-कौन सी ताज़ी मिठाइयाँ हैं?",
+        "ro": "grāhak: namaste bhāī sāhab! āpke pās kaun-kaun sī tāzī miṭhāiyā̃ haĩ?",
+        "vi": "Khách hàng: Chào anh! Tiệm anh có những loại bánh ngọt tươi nào thế?",
+        "audioUrl": "/media/audio/readings/r3_p1.mp3"
+      },
+      {
+        "id": "r3_p2",
+        "hi": "मिठाईवाला: हमारे पास मथुरा के मशहूर पेड़े, खुरचन और गरम रसगुल्ले हैं। सब आज सवेरे बने हैं।",
+        "ro": "miṭhāīvālā: hamāre pās mathurā ke maśhūr peṛe, khurcan aur garam rasgulle haĩ. sab āj savere bane haĩ.",
+        "vi": "Chủ tiệm: Chúng tôi có bánh Peda nổi tiếng của Mathura, bánh Khurchan và Rasgulla nóng. Tất cả đều mới làm sáng nay.",
+        "audioUrl": "/media/audio/readings/r3_p2.mp3"
+      },
+      {
+        "id": "r3_p3",
+        "hi": "ग्राहक: अच्छा, आधा किलो पेड़े और सवा किलो रसगुल्ले देना। कितने पैसे हुए?",
+        "ro": "grāhak: acchā, ādhā kilo peṛe aur savā kilo rasgulle denā. kitne paise hue?",
+        "vi": "Khách hàng: Được rồi, lấy cho nửa cân bánh Peda và một cân tư bánh Rasgulla nhé. Hết bao nhiêu tiền vậy?",
+        "audioUrl": "/media/audio/readings/r3_p3.mp3"
+      },
+      {
+        "id": "r3_p4",
+        "hi": "मिठाईवाला: तीस रुपये दीजिये। बीस नहीं साहब, तीस रुपये ठीक दाम है। धन्यवाद, फिर आइये, आपकी दुकान है!",
+        "ro": "miṭhāīvālā: tīs rupaye dījiye. bīs nahī̃ sāhab, tīs rupaye ṭhīk dām hai. dhanyavād, phir āiye, āpkī dukān hai!",
+        "vi": "Chủ tiệm: Xin ngài gửi 30 rupee. Không phải 20 đâu thưa ngài, 30 rupee là giá chuẩn rồi. Cảm ơn, lần sau lại ghé nhé, cứ coi như tiệm của ngài!",
+        "audioUrl": "/media/audio/readings/r3_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "मिठाई",
+        "ro": "miṭhāī",
+        "vi": "bánh ngọt truyền thống Ấn Độ",
+        "tag": "danh từ [f.]",
+        "note": "Số nhiều: मिठाइयाँ"
+      },
+      {
+        "hi": "कौन-कौन सा",
+        "ro": "kaun-kaun sā",
+        "vi": "những loại nào (lặp để hỏi nhiều thứ)",
+        "tag": "nghi vấn từ"
+      },
+      {
+        "hi": "आधा",
+        "ro": "ādhā",
+        "vi": "một nửa (1/2)",
+        "tag": "phân số"
+      },
+      {
+        "hi": "सवा",
+        "ro": "savā",
+        "vi": "một phần tư hơn (1¼)",
+        "tag": "phân số"
+      },
+      {
+        "hi": "कितने पैसे हुए",
+        "ro": "kitne paise hue",
+        "vi": "hết bao nhiêu tiền?",
+        "tag": "thành ngữ"
+      },
+      {
+        "hi": "दीजिये",
+        "ro": "dījiye",
+        "vi": "xin vui lòng đưa (mệnh lệnh आप của देना)",
+        "tag": "động từ"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r3_q1",
+        "prompt": "Khách hàng đã mua bao nhiêu bánh Rasgulla (रसगुल्ले)?",
+        "options": [
+          "Nửa cân (आधा किलो)",
+          "Một cân (एक किलो)",
+          "Một cân tư (सवा किलो — 1.25 kg)",
+          "Hai cân rưỡi (ढाई किलो)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'सवा किलो रसगुल्ले' — phân số सवा đứng một mình mang nghĩa 1¼ (1,25)."
+      },
+      {
+        "id": "r3_q2",
+        "prompt": "Các loại bánh ngọt trong tiệm được làm vào lúc nào?",
+        "options": [
+          "Tối hôm qua",
+          "Sáng hôm nay (आज सवेरे)",
+          "Tuần trước",
+          "Không nhắc tới"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'सब आज सवेरे बने हैं।' (Tất cả đều mới làm sáng nay)."
+      },
+      {
+        "id": "r3_q3",
+        "prompt": "Cuối cùng chủ tiệm yêu cầu khách trả bao nhiêu tiền?",
+        "options": [
+          "बीस रुपये (20 rupee)",
+          "तीस रुपये (30 rupee)",
+          "पचास रुपये (50 rupee)",
+          "सौ रुपये (100 rupee)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'बीस नहीं साहब, तीस रुपये ठीक दाम है।'"
+      },
+      {
+        "id": "r3_q4",
+        "prompt": "Câu 'आपकी दुकान है!' khi tiễn khách có ý nghĩa văn hóa gì?",
+        "options": [
+          "Chủ tiệm muốn bán lại cửa hàng",
+          "Lời xã giao hiếu khách: 'Cứ tự nhiên như cửa tiệm của chính ngài vậy!'",
+          "Nhắc khách quên đồ",
+          "Hỏi khách có mở cửa hàng không"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đây là câu xã giao đặc trưng ấm áp tại các cửa hiệu Bắc Ấn (trích nguyên văn từ UT Austin Part 1)."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "number": 4,
+    "slug": "allahabad_sadak",
+    "level": "A1",
+    "phase": 3,
+    "title": "Một con đường ở Allahabad",
+    "hindiTitle": "इलाहाबाद की सड़क",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Reading §24, tr. 108–109)",
+    "summary": "Đoạn văn tả cảnh đường phố Bắc Ấn đích thực từ UT Austin: xe ngựa Ekka, hiệu sách đóng cửa ngày Chủ nhật, thực hành định vị trái/phải và trạng thái tĩnh (बैठा है / खड़ा है).",
+    "culturalNote": "Allahabad (nay có tên chính thức là Prayagraj) là trung tâm đại học, văn chương và xuất bản lớn của vùng tiếng Hindi. Chiếc xe ngựa một bánh इक्का (ikkā) từng là phương tiện biểu tượng trên các con phố cổ Bắc Ấn.",
+    "fullAudioUrl": "/media/audio/readings/r4_full.mp3",
+    "video": {
+      "url": "/media/video/reading_allahabad_sadak.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_allahabad_sadak_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_allahabad_sadak_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_allahabad_sadak_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r4_p1",
+        "hi": "यह इलाहाबाद की एक सड़क है। दाईं तरफ़ एक आदमी इक्के में बैठा है। वह इक्केवाला है।",
+        "ro": "yah ilāhābād kī ek saṛak hai. dāī̃ taraf ek ādmī ikke mẽ baiṭhā hai. vah ikkevālā hai.",
+        "vi": "Đây là một con đường ở Allahabad. Bên phía tay phải có một người đàn ông đang ngồi trên xe ngựa. Ông ấy là người đánh xe ngựa.",
+        "audioUrl": "/media/audio/readings/r4_p1.mp3"
+      },
+      {
+        "id": "r4_p2",
+        "hi": "इक्केवाला लोगों को लाता और ले जाता है। एक भूरा घोड़ा इक्का खींचता है।",
+        "ro": "ikkevālā logõ ko lātā aur le jātā hai. ek bhūrā ghoṛā ikkā khī̃chtā hai.",
+        "vi": "Người đánh xe đưa đón mọi người đi lại. Một con ngựa màu nâu kéo chiếc xe ngựa.",
+        "audioUrl": "/media/audio/readings/r4_p2.mp3"
+      },
+      {
+        "id": "r4_p3",
+        "hi": "बाईं तरफ़ एक आदमी छोटी सी दुकान के सामने खड़ा है। उस दुकान का नाम 'इलाहाबाद बुक हाउस' है।",
+        "ro": "bāī̃ taraf ek ādmī choṭī sī dukān ke sāmne khaṛā hai. us dukān kā nām 'ilāhābād buk hāus' hai.",
+        "vi": "Bên phía tay trái có một người đàn ông đang đứng trước một cửa tiệm nhỏ nhắn. Tên cửa tiệm đó là 'Hiệu sách Allahabad'.",
+        "audioUrl": "/media/audio/readings/r4_p3.mp3"
+      },
+      {
+        "id": "r4_p4",
+        "hi": "इस दुकान में हिंदी और अंग्रेज़ी की कई अच्छी किताबें मिलती हैं, लेकिन आज वह दुकान बंद है। शायद आज इतवार है।",
+        "ro": "is dukān mẽ hindī aur ãgrezī kī kaī acchī kitābẽ miltī haĩ, lekin āj vah dukān band hai. śāyad āj itvār hai.",
+        "vi": "Trong cửa tiệm này có bán nhiều sách tiếng Hindi và tiếng Anh hay, nhưng hôm nay cửa tiệm đó đóng cửa. Có lẽ hôm nay là Chủ nhật.",
+        "audioUrl": "/media/audio/readings/r4_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "सड़क",
+        "ro": "saṛak",
+        "vi": "con đường",
+        "tag": "danh từ [f.]"
+      },
+      {
+        "hi": "दाईं / बाईं तरफ़",
+        "ro": "dāī̃ / bāī̃ taraf",
+        "vi": "bên phải / bên trái",
+        "tag": "cụm định vị"
+      },
+      {
+        "hi": "इक्का",
+        "ro": "ikkā",
+        "vi": "xe ngựa một bánh truyền thống",
+        "tag": "danh từ [m.]",
+        "note": "Cách xiên: इक्के में"
+      },
+      {
+        "hi": "खींचना",
+        "ro": "khī̃cnā",
+        "vi": "kéo",
+        "tag": "động từ [N]"
+      },
+      {
+        "hi": "छोटी सी",
+        "ro": "choṭī sī",
+        "vi": "nho nhỏ, bé xinh",
+        "tag": "tính từ",
+        "note": "Hậu tố -सा/-सी làm dịu/giảm sắc thái"
+      },
+      {
+        "hi": "शायद",
+        "ro": "śāyad",
+        "vi": "có lẽ, chắc là",
+        "tag": "trạng từ"
+      },
+      {
+        "hi": "इतवार",
+        "ro": "itvār",
+        "vi": "Chủ nhật",
+        "tag": "danh từ [m.]",
+        "note": "Đồng nghĩa Sanskrit: रविवार"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r4_q1",
+        "prompt": "Người đánh xe ngựa (इक्केवाला) đang ở vị trí nào trên con đường?",
+        "options": [
+          "Bên trái (बाईं तरफ़)",
+          "Bên phải (दाईं तरफ़), đang ngồi trên xe ngựa",
+          "Trong hiệu sách",
+          "Ở cuối con đường"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'दाईं तरफ़ एक आदमी इक्के में बैठा है। वह इक्केवाला है।'"
+      },
+      {
+        "id": "r4_q2",
+        "prompt": "Cửa hàng 'Allahabad Book House' chuyên bán gì?",
+        "options": [
+          "Trái cây và bánh ngọt",
+          "Sách tiếng Hindi và tiếng Anh",
+          "Quần áo sari",
+          "Trà và cà phê"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'इस दुकान में हिंदी और अंग्रेज़ी की कई अच्छी किताबें मिलती हैं।'"
+      },
+      {
+        "id": "r4_q3",
+        "prompt": "Vì sao tác giả đoán hôm nay hiệu sách đóng cửa?",
+        "options": [
+          "Vì trời mưa to",
+          "Vì có lẽ hôm nay là Chủ nhật (इतवार)",
+          "Vì lễ hội Diwali",
+          "Vì chủ tiệm đi Delhi"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'आज वह दुकान बंद है। शायद आज इतवार है।'"
+      },
+      {
+        "id": "r4_q4",
+        "prompt": "Tiểu từ 'सी' trong cụm 'छोटी सी दुकान' mang sắc thái gì?",
+        "options": [
+          "So sánh hơn",
+          "Làm mềm nghĩa thành 'nho nhỏ, bé xinh'",
+          "Phủ định",
+          "Chỉ số nhiều"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cấu trúc tính từ + सा/सी/से (UT Austin §24) biểu thị sắc thái 'hơi..., nho nhỏ, xinh xinh'."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "number": 5,
+    "slug": "diwali",
+    "level": "A1",
+    "phase": 4,
+    "title": "Diwali — Lễ hội Ánh sáng của Ấn Độ",
+    "hindiTitle": "दीवाली — रोशनी का त्योहार",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Reading §25, tr. 110–111)",
+    "summary": "Bài đọc văn hóa kinh điển về lễ hội lớn nhất Ấn Độ: sự tích hoàng tử Ram trở về Ayodhya sau 14 năm lưu đày, thắp đèn đất nung Diya, cúng nữ thần Lakshmi và Saraswati.",
+    "culturalNote": "Tên đầy đủ theo tiếng Sanskrit là दीपावली (Dīpāvalī = 'hàng đèn ánh sáng'). Trước Diwali một ngày là lễ धनतेरस (Dhanteras) — ngày người Ấn thường mua đồ dùng mới hoặc vàng bạc cầu may mắn suốt năm.",
+    "fullAudioUrl": "/media/audio/readings/r5_full.mp3",
+    "video": {
+      "url": "/media/video/reading_diwali.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_diwali_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_diwali_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_diwali_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r5_p1",
+        "hi": "दीवाली भारत का एक बड़ा त्योहार है। इसे सारे देश में बड़े धूमधाम से मनाते हैं।",
+        "ro": "dīvālī bhārat kā ek baṛā tyohār hai. ise sāre deś mẽ baṛe dhūmdhām se manāte haĩ.",
+        "vi": "Diwali là một lễ hội lớn của Ấn Độ. Người ta tổ chức nó trên khắp cả nước với không khí tưng bừng rộn rã.",
+        "audioUrl": "/media/audio/readings/r5_p1.mp3"
+      },
+      {
+        "id": "r5_p2",
+        "hi": "इस दिन राम के चौदह साल के बनवास के बाद अयोध्या आने की ख़ुशी में मिट्टी के दीये जलाते हैं।",
+        "ro": "is din rām ke caudah sāl ke banvās ke bād ayodhyā āne kī xuśī mẽ miṭṭī ke dīye jalāte haĩ.",
+        "vi": "Vào ngày này, trong niềm vui mừng Ram trở về kinh thành Ayodhya sau 14 năm sống nơi rừng núi, mọi người thắp những chiếc đèn đất nung.",
+        "audioUrl": "/media/audio/readings/r5_p2.mp3"
+      },
+      {
+        "id": "r5_p3",
+        "hi": "दीवाली के एक दिन पहले धनतेरस मनाते हैं। शाम को लोग धन की देवी लक्ष्मी की पूजा करते हैं और मिठाइयाँ बाँटते हैं।",
+        "ro": "dīvālī ke ek din pahle dhanteras manāte haĩ. śām ko log dhan kī devī lakṣmī kī pūjā karte haĩ aur miṭhāiyā̃ bā̃ṭte haĩ.",
+        "vi": "Một ngày trước Diwali người ta đón lễ Dhanteras. Buổi tối mọi người cúng nữ thần tài lộc Lakshmi và chia bánh ngọt cho nhau.",
+        "audioUrl": "/media/audio/readings/r5_p3.mp3"
+      },
+      {
+        "id": "r5_p4",
+        "hi": "कुछ लोग विद्या की देवी सरस्वती की भी पूजा करते हैं। यह पावन त्योहार सैकड़ों साल पुराना है।",
+        "ro": "kuch log vidyā kī devī sarasvatī kī bhī pūjā karte haĩ. yah pāvan tyohār saikaṛõ sāl purānā hai.",
+        "vi": "Một số người còn cúng cả nữ thần tri thức Saraswati. Lễ hội thiêng liêng này đã có từ hàng trăm năm nay.",
+        "audioUrl": "/media/audio/readings/r5_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "त्योहार",
+        "ro": "tyohār",
+        "vi": "lễ hội",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "धूमधाम से",
+        "ro": "dhūmdhām se",
+        "vi": "tưng bừng, long trọng",
+        "tag": "trạng ngữ"
+      },
+      {
+        "hi": "बनवास",
+        "ro": "banvās",
+        "vi": "sự lưu đày nơi rừng núi",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "दीया",
+        "ro": "dīyā",
+        "vi": "đèn dầu đất nung",
+        "tag": "danh từ [m.]",
+        "note": "Số nhiều: दीये"
+      },
+      {
+        "hi": "पूजा करना",
+        "ro": "pūjā karnā",
+        "vi": "cúng lễ, thờ phụng",
+        "tag": "động từ [N]",
+        "note": "Đi với की: लक्ष्मी की पूजा"
+      },
+      {
+        "hi": "बाँटना",
+        "ro": "bā̃ṭnā",
+        "vi": "chia sẻ, phân phát",
+        "tag": "động từ [N]"
+      },
+      {
+        "hi": "सैकड़ों",
+        "ro": "saikaṛõ",
+        "vi": "hàng trăm",
+        "tag": "số ước lượng"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r5_q1",
+        "prompt": "Người ta thắp đèn Diya dịp Diwali để kỷ niệm Ram trở về Ayodhya sau bao nhiêu năm?",
+        "options": [
+          "10 năm (दस साल)",
+          "12 năm (बारह साल)",
+          "14 năm (चौदह साल)",
+          "20 năm (बीस साल)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'राम के चौदह साल के बनवास के बाद अयोध्या आने की ख़ुशी में' (चौदह = 14)."
+      },
+      {
+        "id": "r5_q2",
+        "prompt": "Ngày lễ diễn ra NGAY TRƯỚC Diwali một ngày gọi là gì?",
+        "options": [
+          "होली (Holi)",
+          "धनतेरस (Dhanteras)",
+          "इतवार (Chủ nhật)",
+          "रक्षाबंधन"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'दीवाली के एक दिन पहले धनतेरस मनाते हैं।'"
+      },
+      {
+        "id": "r5_q3",
+        "prompt": "Nữ thần Saraswati (सरस्वती) là vị thần bảo hộ cho lĩnh vực nào?",
+        "options": [
+          "Tài lộc (धन)",
+          "Tri thức, học vấn (विद्या)",
+          "Chiến tranh",
+          "Thời tiết"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'विद्या की देवी सरस्वती' — Lakshmi là nữ thần tài lộc (धन), còn Saraswati là nữ thần tri thức (विद्या)."
+      },
+      {
+        "id": "r5_q4",
+        "prompt": "Trong câu 'इसे सारे देश में मनाते हैं', từ 'इसे' là dạng rút gọn của cặp từ nào?",
+        "options": [
+          "यह + में",
+          "यह + को (इस + को)",
+          "वह + से",
+          "हम + को"
+        ],
+        "correctAnswer": 1,
+        "explanation": "इस + को rút gọn thành इसे ('nó' ở tân ngữ), chỉ chính lễ hội Diwali."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "number": 6,
+    "slug": "kala_niketan",
+    "level": "A1+",
+    "phase": 4,
+    "title": "Kala Niketan — Cửa hiệu Sari cưới New Delhi",
+    "hindiTitle": "कला निकेतन — वैवाहिक साड़ियाँ",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Reading §28, tr. 130–131)",
+    "summary": "Bài đọc kết hợp biển quảng cáo thực tế tại New Delhi (Connaught Place & Karol Bagh) và hội thoại mặc cả mua sari Banaras bằng lụa thêu kim tuyến.",
+    "culturalNote": "Connaught Place (कनॉट प्लेस) và Karol Bagh (करोल बाग़) là hai khu thương mại nổi tiếng nhất tại New Delhi. Khi mua sari cưới (वैवाहिक साड़ी), người Ấn đặc biệt chuộng lụa Banaras (बनारसी) và thêu chỉ kim tuyến Zari (ज़री कढ़ाई).",
+    "fullAudioUrl": "/media/audio/readings/r6_full.mp3",
+    "video": {
+      "url": "/media/video/reading_kala_niketan.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_kala_niketan_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_kala_niketan_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_kala_niketan_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r6_p1",
+        "hi": "नई दिल्ली के कनॉट प्लेस और करोल बाग़ में 'कला निकेतन' वैवाहिक साड़ियों का एकमात्र प्रसिद्ध स्थान है।",
+        "ro": "naī dillī ke kanāṭ ples aur karol bāg mẽ 'kalā niketan' vaivāhik sāṛiyõ kā ekmātra prasiddh sthān hai.",
+        "vi": "Tại Connaught Place và Karol Bagh ở New Delhi, 'Kala Niketan' là địa điểm nổi tiếng bậc nhất chuyên về sari cưới.",
+        "audioUrl": "/media/audio/readings/r6_p1.mp3"
+      },
+      {
+        "id": "r6_p2",
+        "hi": "यहाँ सुंदर रेशमी और ज़री कढ़ाईवाली साड़ियाँ उचित दाम पर मिलती हैं। दुकान सुबह दस से शाम आठ बजे तक खुली रहती है।",
+        "ro": "yahā̃ sundar reśmī aur zarī kaṛhāīvālī sāṛiyā̃ ucit dām par miltī haĩ. dukān subah das se śām āṭh baje tak khulī rahtī hai.",
+        "vi": "Ở đây có bán các mẫu sari lụa đẹp và thêu chỉ kim tuyến với mức giá hợp lý. Cửa hàng mở cửa từ 10 giờ sáng đến 8 giờ tối.",
+        "audioUrl": "/media/audio/readings/r6_p2.mp3"
+      },
+      {
+        "id": "r6_p3",
+        "hi": "ग्राहक: माफ़ कीजिये, क्या यह लाल साड़ी मदरासी है? — दुकानदार: जी नहीं, यह असली बनारसी साड़ी है।",
+        "ro": "grāhak: māf kījiye, kyā yah lāl sāṛī madrāsī hai? — dukāndār: jī nahī̃, yah aslī banārsī sāṛī hai.",
+        "vi": "Khách hàng: Xin lỗi, chiếc sari đỏ này có phải kiểu Madras không? — Chủ tiệm: Thưa không, đây là sari Banaras chính hiệu.",
+        "audioUrl": "/media/audio/readings/r6_p3.mp3"
+      },
+      {
+        "id": "r6_p4",
+        "hi": "ग्राहक: मुझे यह बहुत पसंद है, लेकिन दो सौ रुपये ज़्यादा हैं। कुछ कम कीजिये। — दुकानदार: आपके लिये सिर्फ़ एक सौ नब्बे रुपये।",
+        "ro": "grāhak: mujhe yah bahut pasand hai, lekin do sau rupaye zyādā haĩ. kuch kam kījiye. — dukāndār: āpke liye sirf ek sau nabbe rupaye.",
+        "vi": "Khách hàng: Tôi rất thích chiếc này, nhưng 200 rupee hơi cao. Bớt một chút đi ạ. — Chủ tiệm: Riêng với ngài chỉ 190 rupee thôi.",
+        "audioUrl": "/media/audio/readings/r6_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "वैवाहिक",
+        "ro": "vaivāhik",
+        "vi": "thuộc về hôn lễ, đám cưới",
+        "tag": "tính từ"
+      },
+      {
+        "hi": "रेशमी",
+        "ro": "reśmī",
+        "vi": "bằng lụa tơ tằm",
+        "tag": "tính từ"
+      },
+      {
+        "hi": "ज़री कढ़ाईवाली",
+        "ro": "zarī kaṛhāīvālī",
+        "vi": "có thêu chỉ kim tuyến Zari",
+        "tag": "tính từ ghép"
+      },
+      {
+        "hi": "उचित दाम",
+        "ro": "ucit dām",
+        "vi": "giá cả hợp lý",
+        "tag": "cụm danh từ [m.]"
+      },
+      {
+        "hi": "असली",
+        "ro": "aslī",
+        "vi": "thật, chính hiệu",
+        "tag": "tính từ",
+        "note": "Trái nghĩa: नक़ली (giả)"
+      },
+      {
+        "hi": "नब्बे",
+        "ro": "nabbe",
+        "vi": "chín mươi (90)",
+        "tag": "số đếm"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r6_q1",
+        "prompt": "Cửa hàng Kala Niketan mở cửa trong khung giờ nào?",
+        "options": [
+          "8 giờ sáng đến 6 giờ tối",
+          "10 giờ sáng đến 8 giờ tối",
+          "9 giờ sáng đến 9 giờ tối",
+          "Chỉ mở buổi chiều"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'दुकान सुबह दस से शाम आठ बजे तक खुली रहती है।'"
+      },
+      {
+        "id": "r6_q2",
+        "prompt": "Chiếc sari màu đỏ mà khách thích thuộc xuất xứ nào?",
+        "options": [
+          "मदरासी (Madras)",
+          "असली बनारसी (Banaras chính hiệu)",
+          "जयपुरी (Jaipur)",
+          "बंगाली (Bengal)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'जी नहीं, यह असली बनारसी साड़ी है।'"
+      },
+      {
+        "id": "r6_q3",
+        "prompt": "Sau khi khách mặc cả, chủ tiệm giảm từ 200 rupee xuống còn bao nhiêu?",
+        "options": [
+          "150 rupee",
+          "180 rupee",
+          "190 rupee (एक सौ नब्बे)",
+          "175 rupee"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'सिर्फ़ एक सौ नब्बे रुपये।' (नब्बे = 90)."
+      },
+      {
+        "id": "r6_q4",
+        "prompt": "Tại sao 'साड़ियाँ' đổi thành 'साड़ियों' trong cụm 'वैवाहिक साड़ियों का स्थान'?",
+        "options": [
+          "Vì đứng trước giới từ 'का' nên số nhiều đổi sang Cách xiên -इयों",
+          "Vì đổi sang giống đực",
+          "Vì là số ít",
+          "Vì đi với động từ quá khứ"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Danh từ giống cái đuôi -ई chuyển sang cách xiên số nhiều thành -इयों (साड़ी -> साड़ियों का)."
+      }
+    ]
+  },
+  {
+    "id": "r7",
+    "number": 7,
+    "slug": "dhobi_kasur",
+    "level": "A1+",
+    "phase": 5,
+    "title": "Đâu phải lỗi của anh thợ giặt!",
+    "hindiTitle": "इसमें धोबी का क्या कसूर!",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Reading §34, tr. 156–157)",
+    "summary": "Truyện hài hước kinh điển về bác thợ giặt (धोबी) trả lại chiếc váy bị co rút sau khi giặt: luyện chủ ngữ को (गुस्सा आना, वापस मिलना) và cấu trúc lẽ ra phải (होने चाहियें).",
+    "culturalNote": "Nghề giặt ủi truyền thống धोबी (dhobī) là một nét sinh hoạt lâu đời tại Ấn Độ: bác thợ giặt đến tận nhà gom quần áo, giặt sạch ở bến sông (धोबी घाट), ủi bằng bàn là than rồi giao lại đúng hẹn vào ngày cố định trong tuần.",
+    "fullAudioUrl": "/media/audio/readings/r7_full.mp3",
+    "video": {
+      "url": "/media/video/reading_dhobi_kasur.mp4",
+      "durationSec": 56,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_dhobi_kasur_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_dhobi_kasur_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_dhobi_kasur_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r7_p1",
+        "hi": "आज मेम साहब और उनकी छोटी लड़की को धोबी से अपने कपड़े वापस मिल रहे हैं। लेकिन उन्हें बहुत गुस्सा आ रहा है।",
+        "ro": "āj mem sāhab aur unkī choṭī laṛkī ko dhobī se apne kapṛe vāpas mil rahe haĩ. lekin unhẽ bahut gussā ā rahā hai.",
+        "vi": "Hôm nay bà chủ và cô con gái nhỏ đang nhận lại quần áo từ anh thợ giặt. Nhưng họ đang nổi giận đùng đùng.",
+        "audioUrl": "/media/audio/readings/r7_p1.mp3"
+      },
+      {
+        "id": "r7_p2",
+        "hi": "मेम साहब कहती हैं: देखो धोबी, तुमने मेरी बेटी की नई फ़्रॉक बहुत छोटी कर दी! यह पहले इतनी छोटी नहीं थी।",
+        "ro": "mem sāhab kahtī haĩ: dekho dhobī, tumne merī beṭī kī naī frāk bahut choṭī kar dī! yah pahle itnī choṭī nahī̃ thī.",
+        "vi": "Bà chủ nói: Này anh thợ giặt xem đi, anh đã làm chiếc váy mới của con gái tôi co ngắn lại hẳn! Trước đây nó đâu có nhỏ thế này.",
+        "audioUrl": "/media/audio/readings/r7_p2.mp3"
+      },
+      {
+        "id": "r7_p3",
+        "hi": "धोबी मुस्कराकर जवाब देता है: मेम साहब, इसमें मेरा क्या कसूर है? आजकल हम धोबियों को बहुत ज़्यादा काम है, फिर भी मैंने ध्यान से धोया।",
+        "ro": "dhobī muskarākar javāb detā hai: mem sāhab, ismẽ merā kyā kasūr hai? ājkal ham dhobiyõ ko bahut zyādā kām hai, phir bhī maĩne dhyān se dhoyā.",
+        "vi": "Anh thợ giặt mỉm cười đáp: Thưa bà chủ, chuyện này đâu phải lỗi của tôi? Dạo này cánh thợ giặt chúng tôi nhiều việc lắm, ấy vậy mà tôi vẫn giặt rất cẩn thận.",
+        "audioUrl": "/media/audio/readings/r7_p3.mp3"
+      },
+      {
+        "id": "r7_p4",
+        "hi": "ख़रीदते समय ये कपड़े सेनफ़ोरायज़्ड होने चाहियें। अच्छा मेम साहब, अब मंगलवार को फिर आना पड़ेगा!",
+        "ro": "xarīdte samay ye kapṛe senforāizḍ hone cāhiyẽ. acchā mem sāhab, ab maṅgalvār ko phir ānā paṛegā!",
+        "vi": "Lúc mua lẽ ra loại vải này phải được xử lý chống co (Sanforized) chứ ạ. Thôi thưa bà chủ, thứ Ba tuần tới tôi lại phải ghé lấy đồ nhé!",
+        "audioUrl": "/media/audio/readings/r7_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "धोबी",
+        "ro": "dhobī",
+        "vi": "người thợ giặt",
+        "tag": "danh từ [m.]",
+        "note": "Cách xiên nhiều: धोबियों"
+      },
+      {
+        "hi": "कसूर",
+        "ro": "kasūr",
+        "vi": "lỗi lầm, tội lỗi",
+        "tag": "danh từ [m.]",
+        "note": "Đồng nghĩa Hindi: दोष"
+      },
+      {
+        "hi": "वापस मिलना",
+        "ro": "vāpas milnā",
+        "vi": "nhận lại được",
+        "tag": "động từ [K]"
+      },
+      {
+        "hi": "गुस्सा आना",
+        "ro": "gussā ānā",
+        "vi": "nổi giận",
+        "tag": "động từ [K]",
+        "note": "Chủ ngữ mang को"
+      },
+      {
+        "hi": "धोना",
+        "ro": "dhonā",
+        "vi": "giặt, rửa",
+        "tag": "động từ [N]",
+        "note": "Quá khứ: धोया"
+      },
+      {
+        "hi": "मंगलवार",
+        "ro": "maṅgalvār",
+        "vi": "Thứ Ba",
+        "tag": "danh từ [m.]"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r7_q1",
+        "prompt": "Vì sao bà chủ (मेम साहब) nổi giận với anh thợ giặt?",
+        "options": [
+          "Vì anh làm mất chiếc sari",
+          "Vì chiếc váy mới của con gái bị co nhỏ lại sau khi giặt",
+          "Vì anh giao hàng muộn một tháng",
+          "Vì anh đòi tiền gấp đôi"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'तुमने मेरी बेटी की नई फ़्रॉक बहुत छोटी कर दी!'"
+      },
+      {
+        "id": "r7_q2",
+        "prompt": "Anh thợ giặt đã biện minh thế nào để đổ lỗi sang nhà sản xuất vải?",
+        "options": [
+          "Anh nói do nước sông quá nóng",
+          "Anh bảo khi mua lẽ ra vải phải được xử lý chống co (सेनफ़ोरायज़्ड होने चाहियें)",
+          "Anh bảo cô bé lớn quá nhanh",
+          "Anh không trả lời gì cả"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'ख़रीदते समय ये कपड़े सेनफ़ोरायज़्ड होने चाहियें।'"
+      },
+      {
+        "id": "r7_q3",
+        "prompt": "Anh thợ giặt hẹn sẽ quay lại vào thứ mấy?",
+        "options": [
+          "सोमवार (Thứ Hai)",
+          "मंगलवार (Thứ Ba)",
+          "बुधवार (Thứ Tư)",
+          "इतवार (Chủ nhật)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'मंगलवार को फिर आना पड़ेगा!' (मंगलवार = Thứ Ba)."
+      },
+      {
+        "id": "r7_q4",
+        "prompt": "Trong câu 'तुमने मेरी बेटी की नई फ़्रॉक बहुत छोटी कर दी', vì sao động từ ghép 'कर दी' chia ở giống cái?",
+        "options": [
+          "Vì đi với tiểu từ ने và tân ngữ trực tiếp 'फ़्रॉक' là danh từ giống cái [f.]",
+          "Vì chủ ngữ तुम là nữ",
+          "Vì कर देना luôn chia giống cái",
+          "Do lỗi in ấn"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Quy tắc Tác cách ने: không có को sau tân ngữ -> động từ hòa hợp với tân ngữ फ़्रॉक [f.] -> कर दी."
+      }
+    ]
+  },
+  {
+    "id": "r8",
+    "number": 8,
+    "slug": "shakuntala",
+    "level": "A1+/A2",
+    "phase": 6,
+    "title": "Vua Dushyant và truyền thuyết chiếc nhẫn Shakuntala",
+    "hindiTitle": "राजा दुष्यन्त और शकुन्तला",
+    "source": "UT Austin First Year Hindi Course, Part 1 (Final Reading §39, tr. 180–181)",
+    "summary": "Bài đọc đỉnh cao kết thúc Tập I: kể lại huyền thoại vĩ đại nhất văn học cổ điển Ấn Độ (vở kịch Abhijñānaśākuntalam của thi hào Kalidasa), tổng hợp toàn bộ quá khứ, ने, सकना và câu phức.",
+    "culturalNote": "Truyền thuyết Dushyant – Shakuntala là cốt truyện nổi tiếng từ sử thi Mahabharata và kiệt tác sân khấu của đại thi hào Kalidasa. Con trai của họ là hoàng đế भरत (Bharata) — nguồn gốc tên gọi cổ truyền भारत (Bhārat) của đất nước Ấn Độ.",
+    "fullAudioUrl": "/media/audio/readings/r8_full.mp3",
+    "video": {
+      "url": "/media/video/reading_shakuntala.mp4",
+      "durationSec": 60,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/reading_shakuntala_hi.vtt",
+        "romanVtt": "/media/subtitles/reading_shakuntala_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/reading_shakuntala_vi.vtt"
+      }
+    },
+    "paragraphs": [
+      {
+        "id": "r8_p1",
+        "hi": "बहुत दिन पहले की बात है। दुष्यन्त एक महान देश का राजा था। एक दिन वह जंगल में गया और वहाँ उसकी मुलाक़ात शकुन्तला से हुई।",
+        "ro": "bahut din pahle kī bāt hai. duṣyant ek mahān deś kā rājā thā. ek din vah jaṅgal mẽ gayā aur vahā̃ uskī mulāqāt śakuntalā se huī.",
+        "vi": "Chuyện từ rất lâu về trước. Dushyant là nhà vua của một vương quốc vĩ đại. Một hôm nhà vua đi vào rừng và tại đó ngài gặp gỡ nàng Shakuntala.",
+        "audioUrl": "/media/audio/readings/r8_p1.mp3"
+      },
+      {
+        "id": "r8_p2",
+        "hi": "राजा ने शकुन्तला से विवाह किया और निशानी के रूप में अपनी अँगूठी उसे दी। लेकिन एक ऋषि के शाप के कारण राजा सब कुछ भूल गया।",
+        "ro": "rājā ne śakuntalā se vivāh kiyā aur niśānī ke rūp mẽ apnī ãgūṭhī use dī. lekin ek ṛṣi ke śāp ke kāraṇ rājā sab kuch bhūl gayā.",
+        "vi": "Nhà vua kết hôn với Shakuntala và trao chiếc nhẫn của mình cho nàng làm tín vật. Nhưng vì lời nguyền của một vị ẩn sĩ, nhà vua đã quên sạch mọi thứ.",
+        "audioUrl": "/media/audio/readings/r8_p2.mp3"
+      },
+      {
+        "id": "r8_p3",
+        "hi": "नदी पार करते समय अँगूठी पानी में गिर गई और एक बड़ी मछली उसे निगल गई। अँगूठी के बिना राजा शकुन्तला को नहीं पहचान सकता था।",
+        "ro": "nadī pār karte samay ãgūṭhī pānī mẽ gir gaī aur ek baṛī machlī use nigal gaī. ãgūṭhī ke binā rājā śakuntalā ko nahī̃ pahcān saktā thā.",
+        "vi": "Lúc qua sông, chiếc nhẫn rơi xuống nước và bị một con cá lớn nuốt mất. Không có chiếc nhẫn, nhà vua không thể nào nhận ra Shakuntala.",
+        "audioUrl": "/media/audio/readings/r8_p3.mp3"
+      },
+      {
+        "id": "r8_p4",
+        "hi": "आख़िरकार एक मछुआरे ने मछली के पेट में वह अँगूठी पाई और राजा को लौटा दी। जब राजा ने अँगूठी देखी, तब उसे शकुन्तला की पूरी याद आ गई।",
+        "ro": "āxirkār ek machuāre ne machlī ke peṭ mẽ vah ãgūṭhī pāī aur rājā ko lauṭā dī. jab rājā ne ãgūṭhī dekhī, tab use śakuntalā kī pūrī yād ā gaī.",
+        "vi": "Cuối cùng một người đánh cá đã tìm thấy chiếc nhẫn ấy trong bụng cá và trả lại cho nhà vua. Khi nhà vua nhìn thấy chiếc nhẫn, ngài lập tức nhớ lại trọn vẹn về Shakuntala.",
+        "audioUrl": "/media/audio/readings/r8_p4.mp3"
+      }
+    ],
+    "glossary": [
+      {
+        "hi": "मुलाक़ात",
+        "ro": "mulāqāt",
+        "vi": "cuộc gặp gỡ",
+        "tag": "danh từ [f.]"
+      },
+      {
+        "hi": "विवाह करना",
+        "ro": "vivāh karnā",
+        "vi": "kết hôn",
+        "tag": "động từ [N]",
+        "note": "Đồng nghĩa Urdu: शादी करना"
+      },
+      {
+        "hi": "अँगूठी",
+        "ro": "ãgūṭhī",
+        "vi": "chiếc nhẫn",
+        "tag": "danh từ [f.]"
+      },
+      {
+        "hi": "शाप",
+        "ro": "śāp",
+        "vi": "lời nguyền",
+        "tag": "danh từ [m.]"
+      },
+      {
+        "hi": "पहचानना",
+        "ro": "pahcānnā",
+        "vi": "nhận ra, nhận diện",
+        "tag": "động từ [N]"
+      },
+      {
+        "hi": "मछुआरा",
+        "ro": "machuārā",
+        "vi": "người đánh cá",
+        "tag": "danh từ [m.]",
+        "note": "Cách xiên: मछुआरे ने"
+      },
+      {
+        "hi": "याद आना",
+        "ro": "yād ānā",
+        "vi": "nhớ lại, ký ức ùa về",
+        "tag": "động từ [K]"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r8_q1",
+        "prompt": "Vua Dushyant đã tặng vật gì cho Shakuntala làm tín vật?",
+        "options": [
+          "Một chiếc sari",
+          "Chiếc nhẫn của mình (अपनी अँगूठी)",
+          "Một quyển sách",
+          "Một con ngựa"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'निशानी के रूप में अपनी अँगूठी उसे दी।' (अँगूठी = chiếc nhẫn)."
+      },
+      {
+        "id": "r8_q2",
+        "prompt": "Điều gì đã xảy ra với chiếc nhẫn khi Shakuntala qua sông?",
+        "options": [
+          "Chiếc nhẫn rơi xuống nước và bị một con cá lớn nuốt mất",
+          "Nàng bán nó ở chợ",
+          "Nàng để quên ở nhà",
+          "Một con chim tha đi"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'अँगूठी पानी में गिर गई और एक बड़ी मछली उसे निगल गई।'"
+      },
+      {
+        "id": "r8_q3",
+        "prompt": "Ai là người đã tìm thấy chiếc nhẫn và mang trả cho nhà vua?",
+        "options": [
+          "Một vị ẩn sĩ",
+          "Một người đánh cá (मछुआरा)",
+          "Một thương nhân",
+          "Một người lính"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'एक मछुआरे ने मछली के पेट में वह अँगूठी पाई और राजा को लौटा दी।'"
+      },
+      {
+        "id": "r8_q4",
+        "prompt": "Tại sao trong câu 'राजा सब कुछ भूल गया' KHÔNG dùng tiểu từ 'ने' dù có tân ngữ 'सब कुछ'?",
+        "options": [
+          "Vì quên (भूलना) là ngoại lệ không dùng ने, và động từ ghép kết thúc bằng nội động từ गया",
+          "Vì là thì hiện tại",
+          "Vì राजा không bao giờ đi với ने",
+          "Vì câu phủ định"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cả động từ gốc भूलना lẫn trợ động từ kết quả जाना (गया) đều không nhận tiểu từ ने."
+      }
+    ]
+  }
+]

@@ -8,7 +8,7 @@
     "hindiTitle": "स्वर और शिरोरेखा",
     "summary": "Làm chủ hệ thống nguyên âm độc lập trong Devanagari, phân biệt trường độ ngắn/dài và quy tắc treo chữ dưới thanh ngang Shirorekha.",
     "formula": "अ / आ | इ / ई | उ / ऊ | ए / ऐ | ओ / औ | अं / अः",
-    "textbookRef": "Rupert Snell — Script & Sound System (tr. 5–8)",
+    "textbookRef": "Rupert Snell (tr. 5–8) · UT Austin Part 1 §1–§4 · MSU Basic Hindi Ch. 1",
     "video": {
       "url": "/media/video/l1.mp4",
       "provider": "remotion",
@@ -99,6 +99,24 @@
         "gloss": "इस (này) + ओर (hướng) + आइए (xin mời đến)",
         "audioNormalUrl": "/media/audio/examples/l1_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l1_ex4_slow.mp3"
+      },
+      {
+        "id": "l1_ex5_v2",
+        "hi": "आग और ईंट यहाँ हैं।",
+        "ro": "āg aur ī̃ṭ yahā̃ haĩ.",
+        "vi": "Lửa và gạch ở đây.",
+        "gloss": "आग (lửa) + और (và) + ईंट (gạch) + यहाँ (ở đây) + हैं (là/ở)",
+        "audioNormalUrl": "/media/audio/examples/l1_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l1_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l1_ex6_v2",
+        "hi": "औरत ऊपर आ रही है।",
+        "ro": "aurat ūpar ā rahī hai.",
+        "vi": "Người phụ nữ đang đi lên trên.",
+        "gloss": "औरत (phụ nữ) + ऊपर (lên trên) + आ रही है (đang đến)",
+        "audioNormalUrl": "/media/audio/examples/l1_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l1_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -171,8 +189,87 @@
         ],
         "correctAnswer": "ऊपर आसमान है",
         "explanation": "Động từ 'है' (là) luôn đứng ở vị trí cuối cùng trong câu tiếng Hindi."
+      },
+      {
+        "id": "l1_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Vowel Discrimination",
+        "prompt": "Cặp chữ nào sau đây thể hiện đúng nguyên âm ngắn và dài của âm 'u'?",
+        "options": [
+          "इ / ई",
+          "उ / ऊ",
+          "ए / ऐ",
+          "ओ / औ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "उ là 'u' ngắn (không móc đuôi ở lưng), còn ऊ có nét đuôi cong bên phải biểu thị 'ū' dài."
+      },
+      {
+        "id": "l1_q7_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Script Reading Drill",
+        "prompt": "Nghe âm đọc và gõ chính xác từ tiếng Hindi (nghĩa: 'một' và 'kính mắt' hoặc câu chứa nguyên âm đầu).",
+        "audioUrl": "/media/audio/examples/l1_ex5_v2_slow.mp3",
+        "correctAnswer": "आग और ईंट यहाँ हैं।",
+        "acceptedAnswers": [
+          "आग और ईंट यहाँ हैं।",
+          "आग और ईंट यहाँ हैं"
+        ],
+        "explanation": "आग (āg: lửa), और (aur: và), ईंट (ī̃ṭ: gạch) đều mở đầu bằng nguyên âm độc lập."
+      },
+      {
+        "id": "l1_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "MSU Basic Hindi Ch. 1 — Shirorekha Rule",
+        "prompt": "Khi viết tay tiếng Hindi, thanh ngang Shirorekha (शिरोरेखा) nên được kẻ vào lúc nào?",
+        "options": [
+          "Kẻ trước tiên như dòng kẻ vở rồi viết chữ bên dưới",
+          "Kẻ sau khi đã viết xong toàn bộ thân chữ của một từ",
+          "Chỉ kẻ trên các nguyên âm dài",
+          "Chỉ dùng khi viết tên riêng"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Trong Devanagari, người bản xứ luôn viết thân các chữ cái trước rồi mới kéo một nét Shirorekha liên tục nối cả từ lại."
       }
-    ]
+    ],
+    "culturalNote": "Trong truyền thống ngữ âm Ấn Độ (Shiksha), 13 nguyên âm (स्वर) luôn được xếp trước phụ âm và sắp theo đúng vị trí phát âm từ cuống họng ra môi. Chữ 'अ' là âm nền mặc định gắn sẵn vào mọi phụ âm không mang dấu khác.",
+    "vietnameseContrast": "Tiếng Việt phân biệt âm ngắn/dài chủ yếu qua thanh điệu hoặc chữ cái khác (a/ă, â/ơ), còn tiếng Hindi không có thanh điệu nhưng phân biệt cực chặt trường độ nguyên âm: đọc ngắn 'आ' thành 'अ' sẽ biến 'आम' (xoài) thành 'अम' (vô nghĩa).",
+    "patternDrill": {
+      "title": "Luyện đối lập trường độ nguyên âm (UT Austin §2)",
+      "patternHi": "अ / आ — इ / ई — उ / ऊ",
+      "patternVi": "Đọc nối cặp ngắn–dài để giữ chuẩn tỷ lệ thời lượng 1 : 2",
+      "source": "UT Austin First Year Hindi Part 1, Script Drills",
+      "slots": [
+        {
+          "id": "l1_pd1",
+          "hi": "अब — आम",
+          "ro": "ab — ām",
+          "vi": "bây giờ — quả xoài",
+          "audioUrl": "/media/audio/drills/l1_pd1.mp3"
+        },
+        {
+          "id": "l1_pd2",
+          "hi": "इस — ईख",
+          "ro": "is — īkh",
+          "vi": "này (xiên) — cây mía",
+          "audioUrl": "/media/audio/drills/l1_pd2.mp3"
+        },
+        {
+          "id": "l1_pd3",
+          "hi": "उस — ऊन",
+          "ro": "us — ūn",
+          "vi": "kia (xiên) — sợi len",
+          "audioUrl": "/media/audio/drills/l1_pd3.mp3"
+        },
+        {
+          "id": "l1_pd4",
+          "hi": "एक — ऐनक",
+          "ro": "ek — ainak",
+          "vi": "số một — kính mắt",
+          "audioUrl": "/media/audio/drills/l1_pd4.mp3"
+        }
+      ]
+    }
   },
   {
     "id": "l2",
@@ -183,7 +280,7 @@
     "hindiTitle": "मात्राएँ और बारहखड़ी",
     "summary": "Nắm vững 11 dấu phụ nguyên âm (Matra) gắn quanh phụ âm (trước, sau, trên, dưới) và giải mã quy luật ghép vần Barakhadi trên phụ âm क.",
     "formula": "क का कि की कु कू कृ के कै को कौ",
-    "textbookRef": "Rupert Snell — Script & Sound System (tr. 7–9)",
+    "textbookRef": "Rupert Snell (tr. 9–14) · UT Austin Part 1 §5–§6 · MSU Basic Hindi Ch. 1",
     "video": {
       "url": "/media/video/l2.mp4",
       "provider": "remotion",
@@ -274,6 +371,24 @@
         "gloss": "रुपया (rupee) + यहाँ (ở đây) + है (ở)",
         "audioNormalUrl": "/media/audio/examples/l2_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l2_ex4_slow.mp3"
+      },
+      {
+        "id": "l2_ex5_v2",
+        "hi": "किताब मेज़ पर है।",
+        "ro": "kitāb mez par hai.",
+        "vi": "Quyển sách ở trên bàn.",
+        "gloss": "किताब (sách: ि + ा) + मेज़ (bàn: े) + पर (trên) + है (ở)",
+        "audioNormalUrl": "/media/audio/examples/l2_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l2_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l2_ex6_v2",
+        "hi": "रुपया और रूप अलग हैं।",
+        "ro": "rupayā aur rūp alag haĩ.",
+        "vi": "Đồng rupee và hình dáng khác nhau.",
+        "gloss": "रुपया (rupee: रु ngắn) + और (và) + रूप (hình dáng: रू dài) + अलग (khác) + हैं (là)",
+        "audioNormalUrl": "/media/audio/examples/l2_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l2_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -347,8 +462,88 @@
         ],
         "correctAnswer": "यह पानी मीठा है",
         "explanation": "Trật tự chuẩn: Đại từ chỉ định (यह) + Danh từ (पानी) + Tính từ vị ngữ (मीठा) + Động từ (है)."
+      },
+      {
+        "id": "l2_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Special Matra on र",
+        "prompt": "Cách viết đúng của phụ âm र khi gắn dấu उ (ngắn) và ऊ (dài) là gì?",
+        "options": [
+          "र + ु ở chân / र + ू ở chân",
+          "रु (móc hông phải) / रू (vòng tròn hông phải)",
+          "रि / री",
+          "रो / रौ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "र là phụ âm duy nhất không gắn dấu ु/ू ở chân mà gắn ở giữa hông bên phải: रु (ru) và रू (rū)."
+      },
+      {
+        "id": "l2_q7_v2",
+        "type": "transform",
+        "pedagogySource": "Rupert Snell — Vowel Length Contrast",
+        "prompt": "Chuyển từ 'दिन' (din — ngày) bằng cách đổi dấu ि ngắn sang ी dài:",
+        "sourceSentence": "दिन",
+        "sourceRoman": "din",
+        "correctAnswer": "दीन",
+        "acceptedAnswers": [
+          "दीन"
+        ],
+        "explanation": "Đổi dấu ि (trái) sang ी (phải) tạo thành दीन (dīn — khiêm nhường/nghèo khó)."
+      },
+      {
+        "id": "l2_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Matra Dictation",
+        "prompt": "Nghe và viết lại câu có chứa dấu ि, ा và े:",
+        "audioUrl": "/media/audio/examples/l2_ex5_v2_slow.mp3",
+        "correctAnswer": "किताब मेज़ पर है।",
+        "acceptedAnswers": [
+          "किताब मेज़ पर है।",
+          "किताब मेज़ पर है",
+          "किताब मेज पर है।",
+          "किताब मेज पर है"
+        ],
+        "explanation": "किताब (kitāb) kết hợp Matra ि (trước क) và ा (sau त); मेज़ dùng Matra े trên म."
       }
-    ]
+    ],
+    "culturalNote": "Người học chữ Devanagari thường bất ngờ vì dấu Matra của 'i' ngắn (ि) nằm BÊN TRÁI phụ âm dù khi đọc lại phát âm SAU phụ âm (कि = k + i). Đây là di sản thư pháp cổ từ chữ Brahmi.",
+    "vietnameseContrast": "Khác với tiếng Việt viết nguyên âm là một chữ cái ngang hàng sau phụ âm (ka, ki, ku), Devanagari gắn dấu phụ (Matra) xoay quanh 4 phía của phụ âm: trái (ि), phải (ा, ी), trên (े, ै) và dưới (ु, ू).",
+    "patternDrill": {
+      "title": "Chuỗi Barahkhadi cơ bản trên phụ âm क (UT Austin §5)",
+      "patternHi": "क — का — कि — की — कु — कू — के — कै — को — कौ",
+      "patternVi": "Đọc nối 10 biến thể Matra gắn lên cùng một phụ âm trụ",
+      "source": "UT Austin First Year Hindi Part 1, Matra Drill",
+      "slots": [
+        {
+          "id": "l2_pd1",
+          "hi": "कम — काम",
+          "ro": "kam — kām",
+          "vi": "ít — công việc",
+          "audioUrl": "/media/audio/drills/l2_pd1.mp3"
+        },
+        {
+          "id": "l2_pd2",
+          "hi": "दिन — दीन",
+          "ro": "din — dīn",
+          "vi": "ngày — người nghèo khó",
+          "audioUrl": "/media/audio/drills/l2_pd2.mp3"
+        },
+        {
+          "id": "l2_pd3",
+          "hi": "कुल — कूल",
+          "ro": "kul — kūl",
+          "vi": "tổng cộng — bờ sông",
+          "audioUrl": "/media/audio/drills/l2_pd3.mp3"
+        },
+        {
+          "id": "l2_pd4",
+          "hi": "मेल — मैल",
+          "ro": "mel — mail",
+          "vi": "sự hòa hợp — vết bẩn",
+          "audioUrl": "/media/audio/drills/l2_pd4.mp3"
+        }
+      ]
+    }
   },
   {
     "id": "l3",
@@ -359,7 +554,7 @@
     "hindiTitle": "महाप्राण और मूर्धन्य व्यंजन",
     "summary": "Chinh phục hai trục đối lập ngữ âm sống còn của tiếng Hindi: Bật hơi (Mahaprana) và Uốn lưỡi (Retroflex) theo ma trận 5 hàng cổ điển của Pāṇini.",
     "formula": "Răng (त थ द ध न)  vs.  Uốn lưỡi (ट ठ ड ढ ण)",
-    "textbookRef": "Rupert Snell — Script & Sound System (tr. 6–10), Unit 8.6",
+    "textbookRef": "Rupert Snell (tr. 15–24) · FSI Introduction (p. ix–xiii) · UT Austin Part 1 §7",
     "video": {
       "url": "/media/video/l3.mp4",
       "provider": "remotion",
@@ -450,6 +645,24 @@
         "gloss": "डाल (uốn lưỡi ḍ) + मोती (răng t)",
         "audioNormalUrl": "/media/audio/examples/l3_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l3_ex4_slow.mp3"
+      },
+      {
+        "id": "l3_ex5_v2",
+        "hi": "ताज़ा फल और ठंडा पानी।",
+        "ro": "tāzā phal aur ṭhaṇḍā pānī.",
+        "vi": "Trái cây tươi và nước lạnh.",
+        "gloss": "ताज़ा (tươi) + फल (trái cây: फ bật hơi) + और (và) + ठंडा (lạnh: ठ/ड uốn lưỡi) + पानी (nước)",
+        "audioNormalUrl": "/media/audio/examples/l3_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l3_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l3_ex6_v2",
+        "hi": "भाई घर के भीतर बैठा है।",
+        "ro": "bhāī ghar ke bhītar baiṭhā hai.",
+        "vi": "Anh trai đang ngồi bên trong nhà.",
+        "gloss": "भाई (anh trai: भ) + घर (nhà: घ) + के भीतर (bên trong: भ) + बैठा है (đang ngồi: ठ)",
+        "audioNormalUrl": "/media/audio/examples/l3_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l3_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -528,8 +741,89 @@
           "साथ"
         ],
         "explanation": "Thay त (không hơi) bằng थ (bật hơi) tạo thành साथ (sāth — cùng với)."
+      },
+      {
+        "id": "l3_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Phonology — Dental vs Retroflex",
+        "prompt": "Trong câu 'ठंडा पानी' (nước lạnh), các phụ âm ठ và ड thuộc nhóm vị trí cấu âm nào?",
+        "options": [
+          "Âm môi (Labial)",
+          "Âm răng (Dental)",
+          "Âm uốn lưỡi (Retroflex)",
+          "Âm ngạc mềm (Velar)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "ट, ठ, ड, ढ, ण là toàn bộ hàng âm uốn lưỡi (Mūrdhanya), đầu lưỡi cong ngược chạm vòm cứng phía sau chân răng."
+      },
+      {
+        "id": "l3_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Voiced Aspirates",
+        "prompt": "Chữ cái nào sau đây là phụ âm HỮU THANH BẬT HƠI (voiced aspirated)?",
+        "options": [
+          "क (k)",
+          "ख (kh)",
+          "ग (g)",
+          "घ (gh)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Trong hàng ngạc mềm क–ख–ग–घ: क (vô thanh không bật), ख (vô thanh bật), ग (hữu thanh không bật), घ (hữu thanh bật hơi)."
+      },
+      {
+        "id": "l3_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Aspiration Dictation",
+        "prompt": "Nghe âm đọc và gõ lại cụm danh từ có chứa âm bật hơi फ và âm uốn lưỡi ठ/ड:",
+        "audioUrl": "/media/audio/examples/l3_ex5_v2_slow.mp3",
+        "correctAnswer": "ताज़ा फल और ठंडा पानी।",
+        "acceptedAnswers": [
+          "ताज़ा फल और ठंडा पानी।",
+          "ताज़ा फल और ठंडा पानी",
+          "ताजा फल और ठंडा पानी।",
+          "ताजा फल और ठंडा पानी"
+        ],
+        "explanation": "Chú ý फ (bật hơi môi) trong फल và ठ/ड (uốn lưỡi) trong ठंडा."
       }
-    ]
+    ],
+    "culturalNote": "Người Ấn Độ nhận diện độ chuẩn của phát âm chủ yếu qua hai trục: có bật hơi hay không (अल्पप्राण vs. महाप्राण) và đặt lưỡi ở răng hay uốn ngược lên vòm cứng (दन्त्य vs. मूर्धन्य).",
+    "vietnameseContrast": "Người Việt có sẵn âm bật hơi 'kh' (गần với ख) và 'th' (गần với थ), nhưng rất dễ bỏ sót âm bật hơi HỮU THANH (घ, झ, ढ, ध, भ) — vốn không tồn tại trong tiếng Việt. Hãy đặt lòng bàn tay trước miệng: hơi phải ấm và rung dây thanh quản cùng lúc.",
+    "patternDrill": {
+      "title": "Luyện cặp tối thiểu 4 chiều: Không bật hơi / Bật hơi / Răng / Uốn lưỡi",
+      "patternHi": "क–ख / प–फ / त–ट / द–ड",
+      "patternVi": "Nghe và lặp lại để phân tách hoàn toàn âm răng (dental) với âm uốn lưỡi (retroflex)",
+      "source": "FSI Hindi Active Introduction — Phonology Drills",
+      "slots": [
+        {
+          "id": "l3_pd1",
+          "hi": "पल — फल",
+          "ro": "pal — phal",
+          "vi": "khoảnh khắc — trái cây",
+          "audioUrl": "/media/audio/drills/l3_pd1.mp3"
+        },
+        {
+          "id": "l3_pd2",
+          "hi": "दान — धान",
+          "ro": "dān — dhān",
+          "vi": "bố thí — cây lúa",
+          "audioUrl": "/media/audio/drills/l3_pd2.mp3"
+        },
+        {
+          "id": "l3_pd3",
+          "hi": "सात — साठ",
+          "ro": "sāt — sāṭh",
+          "vi": "số bảy (răng) — số sáu mươi (uốn lưỡi)",
+          "audioUrl": "/media/audio/drills/l3_pd3.mp3"
+        },
+        {
+          "id": "l3_pd4",
+          "hi": "बात — बाट",
+          "ro": "bāt — bāṭ",
+          "vi": "câu chuyện — con đường/quả cân",
+          "audioUrl": "/media/audio/drills/l3_pd4.mp3"
+        }
+      ]
+    }
   },
   {
     "id": "l4",
@@ -540,7 +834,7 @@
     "hindiTitle": "अकारांत लोप और नुक़्ता",
     "summary": "Đọc trôi chảy từ đa âm tiết như người bản xứ nhờ quy tắc lược nguyên âm ẩn Schwa và nhận diện 7 phụ âm có dấu chấm Nukta vay mượn Ba Tư – Ả Rập.",
     "formula": "कमरा → kamrā (KHÔNG đọc kamarā) | ज़ / फ़ / क़",
-    "textbookRef": "Rupert Snell — Script & Sound System (tr. 8, 16)",
+    "textbookRef": "Rupert Snell (tr. 25–30) · UT Austin Part 1 §8 · MSU Basic Hindi Ch. 1",
     "video": {
       "url": "/media/video/l4.mp4",
       "provider": "remotion",
@@ -631,6 +925,24 @@
         "gloss": "ज़रूर (ज़ = z) + पढ़ता (ढ़ = ṛh vỗ uốn lưỡi)",
         "audioNormalUrl": "/media/audio/examples/l4_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l4_ex4_slow.mp3"
+      },
+      {
+        "id": "l4_ex5_v2",
+        "hi": "यह बाज़ार बहुत साफ़ है।",
+        "ro": "yah bāzār bahut sāf hai.",
+        "vi": "Khu chợ này rất sạch sẽ.",
+        "gloss": "यह (này) + बाज़ार (chợ: ज़) + बहुत (rất) + साफ़ (sạch: फ़) + है (là)",
+        "audioNormalUrl": "/media/audio/examples/l4_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l4_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l4_ex6_v2",
+        "hi": "लड़का कमरा साफ़ करता है।",
+        "ro": "laṛkā kamrā sāf kartā hai.",
+        "vi": "Cậu bé dọn sạch căn phòng.",
+        "gloss": "लड़का (cậu bé: ड़ + lược a ở ड़) + कमरा (phòng: lược a ở म) + साफ़ करता है (dọn sạch)",
+        "audioNormalUrl": "/media/audio/examples/l4_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l4_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -706,8 +1018,89 @@
         ],
         "correctAnswer": "यह बाज़ार बहुत साफ़ है",
         "explanation": "यह बाज़ार (chủ ngữ) + बहुत साफ़ (vị ngữ tính từ) + है (động từ)."
+      },
+      {
+        "id": "l4_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Medial Schwa Deletion",
+        "prompt": "Từ 'कमरा' (căn phòng) được phát âm chuẩn theo quy tắc lược Schwa như thế nào?",
+        "options": [
+          "ka-ma-rā",
+          "kam-rā",
+          "kma-rā",
+          "ka-mrā"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Âm Schwa ở âm tiết mở giữa (म) đứng trước âm tiết có nguyên âm dài (रा) bị lược: कमरा đọc là 'kamrā'."
+      },
+      {
+        "id": "l4_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Flapped Retroflex ड़/ढ़",
+        "prompt": "Khi thêm dấu Nukta dưới ड và ढ tạo thành ड़ và ढ़ (như trong बड़ा, पढ़ना), âm đọc biến đổi ra sao?",
+        "options": [
+          "Đọc thành âm rung vỗ đầu lưỡi uốn ngược (/ɽ/, /ɽʱ/)",
+          "Đọc thành âm /z/ và /f/",
+          "Trở thành âm câm",
+          "Đọc giống hệt त và थ"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ड़ (/ɽ/) và ढ़ (/ɽʱ/) là âm vỗ uốn lưỡi (flapped retroflex), chỉ xuất hiện ở giữa hoặc cuối từ, không đứng đầu từ."
+      },
+      {
+        "id": "l4_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Nukta Dictation",
+        "prompt": "Nghe và viết lại câu chứa hai chữ Nukta ज़ và फ़:",
+        "audioUrl": "/media/audio/examples/l4_ex5_v2_slow.mp3",
+        "correctAnswer": "यह बाज़ार बहुत साफ़ है।",
+        "acceptedAnswers": [
+          "यह बाज़ार बहुत साफ़ है।",
+          "यह बाज़ार बहुत साफ़ है",
+          "यह बाजार बहुत साफ है।",
+          "यह बाजार बहुत साफ है"
+        ],
+        "explanation": "बाज़ार (bāzār) dùng ज़ và साफ़ (sāf) dùng फ़."
       }
-    ]
+    ],
+    "culturalNote": "Dấu chấm dưới chân chữ (Nukta: क़, ख़, ग़, ज़, फ़) đánh dấu lớp từ mượn Ba Tư – Ả Rập cực kỳ phổ biến trong tiếng Hindi thành thị Bắc Ấn (बाज़ार, ज़िंदगी, फ़ोन, साफ़, ख़बर). Đọc chuẩn ज़ (/z/) và फ़ (/f/) giúp giọng tự nhiên hẳn lên.",
+    "vietnameseContrast": "Tiếng Việt có sẵn âm /f/ (ph) và /z/ (d/gi miền Bắc), nên người Việt phát âm फ़ và ज़ dễ hơn nhiều người học khác — điều duy nhất cần tránh là nhầm फ (bật hơi hai môi /pʰ/) với फ़ (răng-môi /f/).",
+    "patternDrill": {
+      "title": "Phân biệt lược Schwa và phụ âm có Nukta (UT Austin §8)",
+      "patternHi": "कमल (kamal) vs. कमरा (kamrā) | फल (phal) vs. फ़लसफ़ा (falsafā)",
+      "patternVi": "Nhận biết âm 'a' nào bị lược khi đọc tốc độ tự nhiên",
+      "source": "UT Austin Part 1 — Schwa Deletion & Nukta",
+      "slots": [
+        {
+          "id": "l4_pd1",
+          "hi": "कमरा — सड़क",
+          "ro": "kamrā — saṛak",
+          "vi": "căn phòng — con đường",
+          "audioUrl": "/media/audio/drills/l4_pd1.mp3"
+        },
+        {
+          "id": "l4_pd2",
+          "hi": "बाज़ार — ज़मीन",
+          "ro": "bāzār — zamīn",
+          "vi": "khu chợ — mặt đất",
+          "audioUrl": "/media/audio/drills/l4_pd2.mp3"
+        },
+        {
+          "id": "l4_pd3",
+          "hi": "साफ़ — फ़ौरन",
+          "ro": "sāf — fauran",
+          "vi": "sạch sẽ — ngay lập tức",
+          "audioUrl": "/media/audio/drills/l4_pd3.mp3"
+        },
+        {
+          "id": "l4_pd4",
+          "hi": "बड़ा — पढ़ना",
+          "ro": "baṛā — paṛhnā",
+          "vi": "to lớn — đọc/học",
+          "audioUrl": "/media/audio/drills/l4_pd4.mp3"
+        }
+      ]
+    }
   },
   {
     "id": "l5",
@@ -718,7 +1111,7 @@
     "hindiTitle": "संयुक्ताक्षर और हलंत",
     "summary": "Giải mã cấu trúc phụ âm ghép khi không có nguyên âm xen giữa, nhận diện 4 hình thái của र (Reph, Rakar) và các tổ hợp đặc biệt क्ष, त्र, ज्ञ.",
     "formula": "प् + र = प्र | र् + म = र्म | स् + त = स्त | क् + ष = क्ष",
-    "textbookRef": "Rupert Snell — Script & Sound System (tr. 11–14)",
+    "textbookRef": "Rupert Snell (tr. 31–38) · UT Austin Part 1 §8.4 · MSU Basic Hindi Ch. 1",
     "video": {
       "url": "/media/video/l5.mp4",
       "provider": "remotion",
@@ -809,6 +1202,24 @@
         "gloss": "न्द (n+d) + भ्य (bh+y)",
         "audioNormalUrl": "/media/audio/examples/l5_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l5_ex4_slow.mp3"
+      },
+      {
+        "id": "l5_ex5_v2",
+        "hi": "विद्यार्थी कक्षा में प्रश्न पूछता है।",
+        "ro": "vidyārthī kakṣā mẽ praśn pūchtā hai.",
+        "vi": "Học sinh đặt câu hỏi trong lớp học.",
+        "gloss": "विद्यार्थी (học sinh: द्य + र्थ) + कक्षा (lớp: क्ष) + में (trong) + प्रश्न (câu hỏi: प्र + श्न) + पूछता है (hỏi)",
+        "audioNormalUrl": "/media/audio/examples/l5_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l5_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l5_ex6_v2",
+        "hi": "दिल्ली भारत की राजधानी है।",
+        "ro": "dillī bhārat kī rājdhānī hai.",
+        "vi": "Delhi là thủ đô của Ấn Độ.",
+        "gloss": "दिल्ली (Delhi: ल्ल phụ âm kép) + भारत की (của Ấn Độ) + राजधानी (thủ đô) + है (là)",
+        "audioNormalUrl": "/media/audio/examples/l5_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l5_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -884,6 +1295,47 @@
         ],
         "correctAnswer": "वह मेरा अच्छा मित्र है",
         "explanation": "वह (chủ ngữ) + मेरा अच्छा मित्र (cụm danh từ vị ngữ) + है (động từ)."
+      },
+      {
+        "id": "l5_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Reph vs Rakar",
+        "prompt": "Trong từ 'धर्म' (đạo lý) và 'प्रेम' (tình yêu), dấu móc của chữ र khác nhau thế nào?",
+        "options": [
+          "धर्म có móc trên đầu (Reph) đọc TRƯỚC म; प्रेम có nét xiên dưới (Rakar) đọc SAU प",
+          "Cả hai đều đọc chữ r sau phụ âm",
+          "धर्म không có âm r",
+          "प्रेम đọc là pe-ram"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Dấu Reph (र् trên đỉnh) luôn đọc TRƯỚC phụ âm mang nó (dharm); nét Rakar (्र xiên chéo) đọc SAU phụ âm (prem)."
+      },
+      {
+        "id": "l5_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Gemination (Phụ âm kép)",
+        "prompt": "Vì sao từ 'पक्का' (pakkā — chín/chắc chắn) phải giữ hơi lâu hơn 'पका' (pakā — đã nấu)?",
+        "options": [
+          "Vì có cụm phụ âm kép क्क (hai chữ k liên tiếp) làm đổi nghĩa từ",
+          "Vì có dấu Nukta",
+          "Vì đọc nhanh hơn",
+          "Hai từ phát âm hoàn toàn giống nhau"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Phụ âm kép (geminate) như क्क, च्च, ल्ल trong tiếng Hindi có giá trị phân biệt nghĩa (पता 'địa chỉ' vs. पत्ता 'chiếc lá')."
+      },
+      {
+        "id": "l5_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Conjunct Reading",
+        "prompt": "Nghe và gõ lại câu chứa phụ âm kép ल्ल:",
+        "audioUrl": "/media/audio/examples/l5_ex6_v2_slow.mp3",
+        "correctAnswer": "दिल्ली भारत की राजधानी है।",
+        "acceptedAnswers": [
+          "दिल्ली भारत की राजधानी है।",
+          "दिल्ली भारत की राजधानी है"
+        ],
+        "explanation": "दिल्ली (Dillī) viết với phụ âm ghép ल्ल (ल् + ल) và Matra ी dài."
       }
     ],
     "dialogue": {
@@ -928,6 +1380,44 @@
           "audioUrl": "/media/audio/dialogues/l5_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Phụ âm ghép (संयुक्ताक्षर) là rào cản cuối cùng của hệ chữ Devanagari. Bốn chữ ghép đặc biệt bắt buộc nhớ mặt là क्ष (kṣ), त्र (tr), ज्ञ (gy/jñ) và श्र (śr) — gặp mỗi ngày trong कक्षा (lớp học), पत्र (lá thư), ज्ञान (tri thức), श्री (ngài).",
+    "vietnameseContrast": "Tiếng Việt hiện đại không có cụm phụ âm đầu/giữa (như 'pr', 'st', 'ky'), nên khi gặp 'क्या' (kyā) hay 'स्कूल' (skūl), tránh tự động chêm thêm nguyên âm 'ơ' ở giữa (không đọc 'ki-a' hay 'sơ-kun').",
+    "patternDrill": {
+      "title": "4 dạng ghép phụ âm र (Reph, Rakar, Chân mũ)",
+      "patternHi": "धर्म (r + m) | प्रेम (p + r) | ट्रेन (ṭ + r)",
+      "patternVi": "Phân biệt vị trí đọc chữ 'r' trước hay sau phụ âm trụ",
+      "source": "UT Austin Part 1 — Conjuncts with र",
+      "slots": [
+        {
+          "id": "l5_pd1",
+          "hi": "कर्म — धर्म",
+          "ro": "karm — dharm",
+          "vi": "hành động/nghiệp — đạo lý (Reph đọc TRƯỚC)",
+          "audioUrl": "/media/audio/drills/l5_pd1.mp3"
+        },
+        {
+          "id": "l5_pd2",
+          "hi": "प्रेम — प्रश्न",
+          "ro": "prem — praśn",
+          "vi": "tình yêu — câu hỏi (Rakar đọc SAU)",
+          "audioUrl": "/media/audio/drills/l5_pd2.mp3"
+        },
+        {
+          "id": "l5_pd3",
+          "hi": "ट्रेन — ड्राइवर",
+          "ro": "ṭren — ḍrāivar",
+          "vi": "tàu hỏa — tài xế (chữ V ngược dưới ट/ड)",
+          "audioUrl": "/media/audio/drills/l5_pd3.mp3"
+        },
+        {
+          "id": "l5_pd4",
+          "hi": "विद्यार्थी — विद्यालय",
+          "ro": "vidyārthī — vidyālay",
+          "vi": "học sinh — trường học (द्य = द् + य)",
+          "audioUrl": "/media/audio/drills/l5_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -939,7 +1429,7 @@
     "hindiTitle": "वाक्य क्रम (SOV) और होना क्रिया",
     "summary": "Thiết lập tư duy cú pháp Chủ ngữ – Tân ngữ – Động từ (SOV) và chia chính xác động từ 'là/ở' होना ở thì hiện tại cho toàn bộ đại từ nhân xưng.",
     "formula": "मैं ... हूँ | तू / यह / वह ... है | तुम ... हो | हम / आप / ये / वे ... हैं",
-    "textbookRef": "Rupert Snell — Unit 1.1 & 1.5 (tr. 21, 25–26)",
+    "textbookRef": "Rupert Snell Unit 1 · FSI Lesson 1–2 · UT Austin Part 1 §10",
     "video": {
       "url": "/media/video/l6.mp4",
       "provider": "remotion",
@@ -1030,6 +1520,24 @@
         "gloss": "वह आदमी (người đó) + अंग्रेज़ (người Anh) + नहीं है (không phải)",
         "audioNormalUrl": "/media/audio/examples/l6_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l6_ex4_slow.mp3"
+      },
+      {
+        "id": "l6_ex5_v2",
+        "hi": "यह इलाहाबाद की एक सड़क है।",
+        "ro": "yah ilāhābād kī ek saṛak hai.",
+        "vi": "Đây là một con đường ở Allahabad.",
+        "gloss": "यह (đây) + इलाहाबाद की (của Allahabad) + एक सड़क (một con đường) + है (là)",
+        "audioNormalUrl": "/media/audio/examples/l6_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l6_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l6_ex6_v2",
+        "hi": "वे मेरे पुराने मित्र हैं।",
+        "ro": "ve mere purāne mitra haĩ.",
+        "vi": "Họ (hoặc Ngài ấy) là bạn cũ của tôi.",
+        "gloss": "वे (họ/ngài ấy) + मेरे (của tôi) + पुराने मित्र (bạn cũ) + हैं (là)",
+        "audioNormalUrl": "/media/audio/examples/l6_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l6_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -1097,6 +1605,49 @@
         ],
         "correctAnswer": 0,
         "explanation": "क्या đứng đầu câu biến câu trần thuật thành câu hỏi Có/Không."
+      },
+      {
+        "id": "l6_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 2 — Pronoun Substitution",
+        "prompt": "Đổi chủ ngữ câu 'मैं छात्र हूँ।' (Tôi là sinh viên) sang 'हम' (Chúng tôi):",
+        "sourceSentence": "मैं छात्र हूँ।",
+        "sourceRoman": "maĩ chātra hū̃.",
+        "correctAnswer": "हम छात्र हैं।",
+        "acceptedAnswers": [
+          "हम छात्र हैं।",
+          "हम छात्र हैं"
+        ],
+        "explanation": "Với chủ ngữ số nhiều हम, động từ होना phải chia là हैं (có dấu chấm mũi Anusvara)."
+      },
+      {
+        "id": "l6_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §10 — Demonstratives",
+        "prompt": "Cặp đại từ chỉ định số nhiều nào tương ứng với 'यह' (này) và 'वह' (kia)?",
+        "options": [
+          "ये và वे",
+          "मैं và हम",
+          "तुम và आप",
+          "यहाँ và वहाँ"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Số nhiều của यह là ये (những cái/người này) và số nhiều của वह là वे (những cái/người kia, đồng thời dùng làm ngôi thứ 3 kính trọng)."
+      },
+      {
+        "id": "l6_q8_v2",
+        "type": "scramble",
+        "pedagogySource": "UT Austin Part 1 §10 — SOV Ordering",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đây là một con đường ở Allahabad.'",
+        "tokens": [
+          "इलाहाबाद की",
+          "सड़क",
+          "यह",
+          "है।",
+          "एक"
+        ],
+        "correctAnswer": "यह इलाहाबाद की एक सड़क है।",
+        "explanation": "Trật tự chuẩn SOV: Chủ ngữ (यह) + Định ngữ sở hữu (इलाहाबाद की) + Danh từ (एक सड़क) + Động từ (है)।"
       }
     ],
     "dialogue": {
@@ -1150,6 +1701,44 @@
           "audioUrl": "/media/audio/dialogues/l6_d5.mp3"
         }
       ]
+    },
+    "culturalNote": "Trong khẩu ngữ Ấn Độ, đại từ chỉ định यह/वह thường được đọc là 'ye/vo' ngay cả ở số ít, còn khi viết học thuật vẫn giữ đúng chính tả यह (yah) và वह (vah).",
+    "vietnameseContrast": "Tiếng Việt dùng trật tự S-V-O ('Tôi là sinh viên'), trong khi tiếng Hindi đảo cứng sang S-O-V ('Tôi sinh viên là' — मैं छात्र हूँ). Động từ होना luôn chốt ở vị trí cuối cùng của mệnh đề.",
+    "patternDrill": {
+      "title": "FSI M-Phase: Giới thiệu quốc tịch & nghề nghiệp (FSI Lesson 2)",
+      "patternHi": "मैं [danh từ] हूँ। / आप [danh từ] हैं।",
+      "patternVi": "Thay nhanh danh từ vị ngữ vào khung SOV chuẩn với động từ होना",
+      "source": "FSI Hindi Active Introduction, Lesson 1–2",
+      "slots": [
+        {
+          "id": "l6_pd1",
+          "hi": "मैं वियतनामी हूँ।",
+          "ro": "maĩ viyatnāmī hū̃.",
+          "vi": "Tôi là người Việt Nam.",
+          "audioUrl": "/media/audio/drills/l6_pd1.mp3"
+        },
+        {
+          "id": "l6_pd2",
+          "hi": "वह अध्यापक है।",
+          "ro": "vah adhyāpak hai.",
+          "vi": "Ông ấy là giáo viên.",
+          "audioUrl": "/media/audio/drills/l6_pd2.mp3"
+        },
+        {
+          "id": "l6_pd3",
+          "hi": "हम विद्यार्थी हैं।",
+          "ro": "ham vidyārthī haĩ.",
+          "vi": "Chúng tôi là học viên.",
+          "audioUrl": "/media/audio/drills/l6_pd3.mp3"
+        },
+        {
+          "id": "l6_pd4",
+          "hi": "ये लोग भारतीय हैं।",
+          "ro": "ye log bhārtīy haĩ.",
+          "vi": "Những người này là người Ấn Độ.",
+          "audioUrl": "/media/audio/drills/l6_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -1161,7 +1750,7 @@
     "hindiTitle": "आदर सूचक सर्वनाम और प्रश्नवाचक वाक्य",
     "summary": "Ứng xử chuẩn mực theo hệ thống kính ngữ 3 tầng của xã hội Ấn Độ và đặt câu hỏi Có/Không lẫn câu hỏi có từ để hỏi (k-words: क्या, कौन, कहाँ, कैसा).",
     "formula": "तू + है (cực thân) | तुम + हो (thân mật) | आप + हैं (kính trọng)",
-    "textbookRef": "Rupert Snell — Unit 1.1, 1.2 & 2.1 (tr. 21–22, 31)",
+    "textbookRef": "Rupert Snell Unit 2 · FSI Lesson 1, 3–4 · UT Austin Part 1 §12",
     "video": {
       "url": "/media/video/l7.mp4",
       "provider": "remotion",
@@ -1252,6 +1841,24 @@
         "gloss": "कितने (bao nhiêu [số nhiều đực]) + विद्यार्थी (sinh viên)",
         "audioNormalUrl": "/media/audio/examples/l7_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l7_ex4_slow.mp3"
+      },
+      {
+        "id": "l7_ex5_v2",
+        "hi": "जी नहीं, यह मदरासी नहीं, बनारसी है।",
+        "ro": "jī nahī̃, yah madrāsī nahī̃, banārsī hai.",
+        "vi": "Thưa không, chiếc này không phải hàng Madras mà là hàng Banaras.",
+        "gloss": "जी नहीं (thưa không) + यह (này) + मदरासी नहीं (không phải Madras) + बनारसी है (là Banaras)",
+        "audioNormalUrl": "/media/audio/examples/l7_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l7_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l7_ex6_v2",
+        "hi": "मिश्र जी आज घर पर हैं या दफ़्तर में?",
+        "ro": "miśra jī āj ghar par haĩ yā daftar mẽ?",
+        "vi": "Ông Mishra hôm nay ở nhà hay ở văn phòng?",
+        "gloss": "मिश्र जी (ông Mishra — kính trọng số nhiều) + आज (hôm nay) + घर पर (ở nhà) + या (hay) + दफ़्तर में (ở văn phòng)",
+        "audioNormalUrl": "/media/audio/examples/l7_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l7_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -1322,6 +1929,48 @@
         ],
         "correctAnswer": "यहाँ कितने विद्यार्थी हैं",
         "explanation": "यहाँ (ở đây) + कितने विद्यार्थी (bao nhiêu sinh viên) + हैं."
+      },
+      {
+        "id": "l7_q6_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §12 — Politeness Upgrade",
+        "prompt": "Chuyển câu thân mật 'तुम कहाँ से हो?' sang bậc lịch sự dùng 'आप':",
+        "sourceSentence": "तुम कहाँ से हो?",
+        "sourceRoman": "tum kahā̃ se ho?",
+        "correctAnswer": "आप कहाँ से हैं?",
+        "acceptedAnswers": [
+          "आप कहाँ से हैं?",
+          "आप कहाँ से हैं"
+        ],
+        "explanation": "Đổi तुम -> आप đồng thời đổi động từ हो -> हैं."
+      },
+      {
+        "id": "l7_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §12 — Position of क्या",
+        "prompt": "So sánh 'क्या यह चाय है?' và 'यह क्या है?'. Sự khác biệt về nghĩa là gì?",
+        "options": [
+          "Câu đầu là hỏi Có/Không ('Đây có phải trà không?'); câu sau hỏi 'Cái gì' ('Đây là cái gì?')",
+          "Hai câu đồng nghĩa hoàn toàn",
+          "Câu đầu là quá khứ, câu sau là hiện tại",
+          "Câu sau sai ngữ pháp"
+        ],
+        "correctAnswer": 0,
+        "explanation": "क्या ở đầu câu là tiểu từ nghi vấn Có/Không; क्या đứng ngay trước động từ là đại từ nghi vấn 'cái gì'."
+      },
+      {
+        "id": "l7_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §12 — Honorific Plural",
+        "prompt": "Tại sao câu 'मिश्र जी घर पर हैं।' lại dùng 'हैं' (số nhiều) dù chỉ nói về MỘT người?",
+        "options": [
+          "Do lỗi đánh máy",
+          "Tiếng Hindi dùng số nhiều kính trọng (Honorific Plural) khi nói về người được tôn trọng có hậu tố जी",
+          "Vì 'घर' là số nhiều",
+          "Vì động từ होना luôn dùng हैं ở ngôi thứ ba"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Khi nhắc tới bậc tôn trưởng hoặc kèm जी (như पिता जी, शर्मा जी), động từ và tính từ phải chia số nhiều kính trọng."
       }
     ],
     "dialogue": {
@@ -1366,6 +2015,44 @@
           "audioUrl": "/media/audio/dialogues/l7_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Theo UT Austin §12, thêm hậu tố 'जी' (jī) sau tên hoặc chức danh (शर्मा जी, भाई जी, बहन जी) và dùng 'जी हाँ' / 'जी नहीं' thay cho हाँ/नहीं trống không là phép lịch sự cốt lõi tại Ấn Độ. Trong gia đình, dùng 'तुम' với bạn đồng lứa, 'आप' với người lớn và người lạ, còn 'तू' chỉ dành cho trẻ rất nhỏ, cầu nguyện Thượng Đế hoặc khi rất thân mật.",
+    "vietnameseContrast": "Tiếng Việt dùng hệ thống đại từ thân tộc phong phú (anh/chị/cô/chú), còn tiếng Hindi mã hóa bậc kính ngữ trực tiếp vào ĐUÔI ĐỘNG TỪ (तू है / तुम हो / आप हैं).",
+    "patternDrill": {
+      "title": "FSI Greeting Ritual & Câu hỏi Yes/No với क्या (FSI Lesson 1)",
+      "patternHi": "क्या आप [tính từ/danh từ] हैं? — जी हाँ / जी नहीं।",
+      "patternVi": "Đặt क्या ở ĐẦU câu để tạo câu hỏi Có/Không mà không đảo trật tự từ",
+      "source": "FSI Hindi Active Introduction, Lesson 1 (p. 6) & UT Austin §12",
+      "slots": [
+        {
+          "id": "l7_pd1",
+          "hi": "क्या आप ठीक हैं? — जी हाँ, मैं ठीक हूँ।",
+          "ro": "kyā āp ṭhīk haĩ? — jī hā̃, maĩ ṭhīk hū̃.",
+          "vi": "Ngài có khỏe không? — Vâng, tôi khỏe.",
+          "audioUrl": "/media/audio/drills/l7_pd1.mp3"
+        },
+        {
+          "id": "l7_pd2",
+          "hi": "क्या यह साड़ी बनारसी है?",
+          "ro": "kyā yah sāṛī banārsī hai?",
+          "vi": "Chiếc sari này có phải hàng Banaras không?",
+          "audioUrl": "/media/audio/drills/l7_pd2.mp3"
+        },
+        {
+          "id": "l7_pd3",
+          "hi": "आप कहाँ से हैं?",
+          "ro": "āp kahā̃ se haĩ?",
+          "vi": "Ngài từ đâu đến?",
+          "audioUrl": "/media/audio/drills/l7_pd3.mp3"
+        },
+        {
+          "id": "l7_pd4",
+          "hi": "आपका शुभ नाम क्या है?",
+          "ro": "āpkā śubh nām kyā hai?",
+          "vi": "Quý danh của ngài là gì ạ?",
+          "audioUrl": "/media/audio/drills/l7_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -1377,7 +2064,7 @@
     "hindiTitle": "लिंग, वचन और विशेषण",
     "summary": "Nắm vững quy luật biến hình 4 kiểu danh từ (Đực loại 1/2, Cái loại 1/2) và quy tắc hòa hợp giống – số bắt buộc của tính từ đuôi -आ.",
     "formula": "बड़ा लड़का → बड़े लड़के | बड़ी लड़की → बड़ी लड़कियाँ",
-    "textbookRef": "Rupert Snell — Unit 1.3, 1.4 & 2.2 (tr. 23–25, 31–32)",
+    "textbookRef": "Rupert Snell Unit 3 · UT Austin Part 1 §9, §11 · FSI Lesson 8–9",
     "video": {
       "url": "/media/video/l8.mp4",
       "provider": "remotion",
@@ -1468,6 +2155,24 @@
         "gloss": "मकान [m. loại 2 bất biến] + साफ़ [tính từ bất biến]",
         "audioNormalUrl": "/media/audio/examples/l8_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l8_ex4_slow.mp3"
+      },
+      {
+        "id": "l8_ex5_v2",
+        "hi": "ये केले बहुत ताज़े और मीठे हैं।",
+        "ro": "ye kele bahut tāze aur mīṭhe haĩ.",
+        "vi": "Những quả chuối này rất tươi và ngọt.",
+        "gloss": "ये केले (những quả chuối này [m.pl]) + बहुत (rất) + ताज़े (tươi) + और (và) + मीठे (ngọt) + हैं",
+        "audioNormalUrl": "/media/audio/examples/l8_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l8_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l8_ex6_v2",
+        "hi": "वे लाल साड़ियाँ बहुत महँगी हैं।",
+        "ro": "ve lāl sāṛiyā̃ bahut mahãgī haĩ.",
+        "vi": "Những chiếc sari màu đỏ kia rất đắt.",
+        "gloss": "वे (kia) + लाल (đỏ — bất biến) + साड़ियाँ (những sari [f.pl]) + बहुत महँगी (rất đắt [f.]) + हैं",
+        "audioNormalUrl": "/media/audio/examples/l8_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l8_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -1540,6 +2245,47 @@
         ],
         "correctAnswer": "वे किताबें सस्ती और अच्छी हैं",
         "explanation": "वे किताबें (chủ ngữ cái số nhiều) + सस्ती और अच्छी (tính từ giống cái) + हैं."
+      },
+      {
+        "id": "l8_q6_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §9 — Feminine -ī Pluralization",
+        "prompt": "Đổi cụm danh từ giống cái 'अच्छी लड़की' (cô gái ngoan) sang số nhiều trực cách:",
+        "sourceSentence": "अच्छी लड़की",
+        "sourceRoman": "acchī laṛkī",
+        "correctAnswer": "अच्छी लड़कियाँ",
+        "acceptedAnswers": [
+          "अच्छी लड़कियाँ"
+        ],
+        "explanation": "Danh từ giống cái đuôi -ई chuyển sang số nhiều rút ngắn thành -इयाँ (लड़की -> लड़कियाँ); tính từ giống cái अच्छी giữ nguyên ở cả số ít và số nhiều."
+      },
+      {
+        "id": "l8_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §11 — Unmarked Adjectives",
+        "prompt": "Tính từ nào dưới đây KHÔNG đổi đuôi dù đứng trước danh từ đực số nhiều hay giống cái?",
+        "options": [
+          "बड़ा (to)",
+          "सस्ता (rẻ)",
+          "सुंदर (đẹp)",
+          "महँगा (đắt)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "सुंदर không kết thúc bằng -आ nên là tính từ bất biến (सुंदर लड़का, सुंदर लड़की, सुंदर फूल)."
+      },
+      {
+        "id": "l8_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §9 — Masculine Exceptions",
+        "prompt": "Danh từ nào sau đây kết thúc bằng -आ nhưng KHÔNG biến sang -ए ở số nhiều trực cách (vì là từ gốc Sanskrit/thân tộc)?",
+        "options": [
+          "कमरा (phòng)",
+          "केला (chuối)",
+          "राजा (nhà vua)",
+          "लड़का (cậu bé)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "राजा (vua), पिता (cha), चाचा (chú) là nhóm danh từ đực đuôi -आ bất biến ở trực cách số nhiều (दो राजा, दो पिता)."
       }
     ],
     "dialogue": {
@@ -1584,6 +2330,44 @@
           "audioUrl": "/media/audio/dialogues/l8_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §11 chia tính từ tiếng Hindi thành 2 nhóm: nhóm biến hình đuôi -आ (बड़ा/बड़ी/बड़े, अच्छा/अच्छी/अच्छे, पक्का/पक्की/पक्के) và nhóm bất biến (लाल, सफ़ेद, सुंदर, साफ़, ताज़ा — không đổi đuôi theo giống/số).",
+    "vietnameseContrast": "Tiếng Việt không có giống ngữ pháp cho đồ vật (cái bàn, quyển sách đều trung tính). Trong tiếng Hindi, MỌI danh từ đều mang giống đực [m.] hoặc cái [f.] và chi phối toàn bộ tính từ, sở hữu का/के/की lẫn động từ đi kèm.",
+    "patternDrill": {
+      "title": "Hòa hợp Giống – Số danh từ & tính từ (UT Austin §9 & §11)",
+      "patternHi": "बड़ा कमरा → बड़े कमरे | बड़ी किताब → बड़ी किताबें",
+      "patternVi": "Biến đổi đồng thời tính từ đuôi -आ và danh từ từ số ít sang số nhiều",
+      "source": "UT Austin First Year Hindi Part 1, §9–§11 Drills",
+      "slots": [
+        {
+          "id": "l8_pd1",
+          "hi": "पक्का केला — पक्के केले",
+          "ro": "pakkā kelā — pakke kele",
+          "vi": "quả chuối chín — những quả chuối chín [m.]",
+          "audioUrl": "/media/audio/drills/l8_pd1.mp3"
+        },
+        {
+          "id": "l8_pd2",
+          "hi": "सस्ती साड़ी — सस्ती साड़ियाँ",
+          "ro": "sastī sāṛī — sastī sāṛiyā̃",
+          "vi": "chiếc sari rẻ — những chiếc sari rẻ [f.]",
+          "audioUrl": "/media/audio/drills/l8_pd2.mp3"
+        },
+        {
+          "id": "l8_pd3",
+          "hi": "छोटी दुकान — छोटी दुकानें",
+          "ro": "choṭī dukān — choṭī dukānẽ",
+          "vi": "cửa hàng nhỏ — những cửa hàng nhỏ [f.]",
+          "audioUrl": "/media/audio/drills/l8_pd3.mp3"
+        },
+        {
+          "id": "l8_pd4",
+          "hi": "नया घर — नये घर",
+          "ro": "nayā ghar — naye ghar",
+          "vi": "ngôi nhà mới — những ngôi nhà mới [m. bất biến]",
+          "audioUrl": "/media/audio/drills/l8_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -1595,7 +2379,7 @@
     "hindiTitle": "सामान्य वर्तमान काल",
     "summary": "Diễn tả thói quen, lịch trình hằng ngày và sự thật hiển nhiên bằng cách tách gốc động từ (bỏ -ना) và gắn đuôi phân từ chưa hoàn thành theo giống – số.",
     "formula": "Gốc động từ + ता (m.sg) / ते (m.pl) / ती (f.) + हूँ / है / हो / हैं",
-    "textbookRef": "Rupert Snell — Unit 6.1 (tr. 75–77); Usha Jain — Ch. 5",
+    "textbookRef": "Rupert Snell Unit 5 · UT Austin Part 1 §23 · FSI Lesson 23",
     "video": {
       "url": "/media/video/l9.mp4",
       "provider": "remotion",
@@ -1686,6 +2470,24 @@
         "gloss": "आप luôn đi với -ते [m.] hoặc -ती [f.] + हैं",
         "audioNormalUrl": "/media/audio/examples/l9_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l9_ex4_slow.mp3"
+      },
+      {
+        "id": "l9_ex5_v2",
+        "hi": "घोड़ा इक्का खींचता है।",
+        "ro": "ghoṛā ikkā khī̃chtā hai.",
+        "vi": "Con ngựa kéo chiếc xe ngựa một bánh.",
+        "gloss": "घोड़ा (ngựa [m.]) + इक्का (xe ngựa) + खींचता है (kéo — từ bài đọc UT Austin)",
+        "audioNormalUrl": "/media/audio/examples/l9_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l9_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l9_ex6_v2",
+        "hi": "शाम को लोग लक्ष्मी की पूजा करते हैं।",
+        "ro": "śām ko log lakṣmī kī pūjā karte haĩ.",
+        "vi": "Buổi tối mọi người cúng nữ thần Lakshmi.",
+        "gloss": "शाम को (buổi tối) + लोग (mọi người [m.pl]) + लक्ष्मी की पूजा (lễ cúng Lakshmi) + करते हैं (thực hiện)",
+        "audioNormalUrl": "/media/audio/examples/l9_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l9_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -1757,6 +2559,48 @@
         ],
         "correctAnswer": "हम लोग शाम को चाय पीते हैं",
         "explanation": "Chủ ngữ (हम लोग) + Thời gian (शाम को) + Tân ngữ (चाय) + Động từ (पीते हैं)."
+      },
+      {
+        "id": "l9_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 23 — Gender & Number Agreement",
+        "prompt": "Đổi câu nói của nam 'मैं चाय पीता हूँ।' thành câu nói của NỮ giới:",
+        "sourceSentence": "मैं चाय पीता हूँ।",
+        "sourceRoman": "maĩ cāy pītā hū̃.",
+        "correctAnswer": "मैं चाय पीती हूँ।",
+        "acceptedAnswers": [
+          "मैं चाय पीती हूँ।",
+          "मैं चाय पीती हूँ"
+        ],
+        "explanation": "Chủ ngữ nữ chia phân từ thói quen đuôi -ती: पीता -> पीती."
+      },
+      {
+        "id": "l9_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §23 — Negative Present Habitual",
+        "prompt": "Trong câu phủ định thì Hiện tại đơn 'मैं मांस नहीं खाता', điều gì thường xảy ra với trợ động từ 'हूँ'?",
+        "options": [
+          "Thường được lược bỏ trong lời nói và văn tự nhiên",
+          "Phải lặp lại hai lần",
+          "Đổi sang quá khứ था",
+          "Đứng lên trước từ नहीं"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Trong câu phủ định hiện tại đơn với नहीं, trợ động từ होना (हूँ/है/हैं) thường được lược bỏ (मैं नहीं जानता = Tôi không biết)."
+      },
+      {
+        "id": "l9_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §23 — Impersonal Construction",
+        "prompt": "Câu nào diễn đạt đúng 'Ở đây người ta bán sách' theo mẫu vô nhân xưng Hindi?",
+        "options": [
+          "यहाँ किताबें बेचता है।",
+          "यहाँ किताबें बेचते हैं।",
+          "यहाँ किताबें बेचती है।",
+          "यहाँ किताबें बेचो।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu vô nhân xưng ('người ta...') luôn dùng đuôi số nhiều đực -ते हैं mà không cần nêu chủ ngữ."
       }
     ],
     "dialogue": {
@@ -1801,6 +2645,44 @@
           "audioUrl": "/media/audio/dialogues/l9_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §23 nhấn mạnh mẫu 'Câu vô nhân xưng' cực hay dùng trong tiếng Hindi: bỏ hẳn chủ ngữ và chia động từ ở số nhiều đực (भारत में हिन्दी बोलते हैं = 'Ở Ấn Độ người ta nói tiếng Hindi', इसे दीवाली कहते हैं = 'Người ta gọi cái này là Diwali').",
+    "vietnameseContrast": "Tiếng Việt dùng trạng từ 'thường/hay' để chỉ thói quen, còn tiếng Hindi gắn hậu tố -ता / -ती / -ते trực tiếp vào gốc động từ và cộng thêm होना (हूँ/है/हो/हैं) hòa hợp giống–số với chủ ngữ.",
+    "patternDrill": {
+      "title": "FSI Lesson 23: Thói quen hằng ngày & Câu vô nhân xưng",
+      "patternHi": "मैं रोज़ [động từ]-ता/ती हूँ। / भारत में [tân ngữ] [động từ]-ते हैं।",
+      "patternVi": "Luyện tốc độ chia đuôi -ता (nam) / -ती (nữ) / -ते (số nhiều, आप)",
+      "source": "FSI Hindi Active Introduction, Lesson 23 & UT Austin §23",
+      "slots": [
+        {
+          "id": "l9_pd1",
+          "hi": "मैं सवेरे छह बजे उठता हूँ।",
+          "ro": "maĩ savere chah baje uṭhtā hū̃.",
+          "vi": "Tôi (nam) thức dậy lúc 6 giờ sáng.",
+          "audioUrl": "/media/audio/drills/l9_pd1.mp3"
+        },
+        {
+          "id": "l9_pd2",
+          "hi": "सीता रोज़ हिंदी पढ़ती है।",
+          "ro": "sītā roz hindī paṛhtī hai.",
+          "vi": "Sita học tiếng Hindi mỗi ngày.",
+          "audioUrl": "/media/audio/drills/l9_pd2.mp3"
+        },
+        {
+          "id": "l9_pd3",
+          "hi": "भारत में हिन्दी बोलते हैं।",
+          "ro": "bhārat mẽ hindī bolte haĩ.",
+          "vi": "Ở Ấn Độ người ta nói tiếng Hindi.",
+          "audioUrl": "/media/audio/drills/l9_pd3.mp3"
+        },
+        {
+          "id": "l9_pd4",
+          "hi": "दीवाली पर लोग दीये जलाते हैं।",
+          "ro": "dīvālī par log dīye jalāte haĩ.",
+          "vi": "Vào dịp Diwali mọi người thắp đèn dầu.",
+          "audioUrl": "/media/audio/drills/l9_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -1812,7 +2694,7 @@
     "hindiTitle": "अपूर्ण वर्तमान काल",
     "summary": "Phân biệt rạch ròi giữa hành động lặp lại (-ता है) và hành động đang diễn ra ngay lúc nói (Gốc động từ + रहा/रही/रहे + होना).",
     "formula": "Gốc động từ + रहा (m.sg) / रहे (m.pl) / रही (f.) + हूँ / है / हो / हैं",
-    "textbookRef": "Rupert Snell — Unit 8.1 (tr. 99–100); Usha Jain — Ch. 7",
+    "textbookRef": "Rupert Snell Unit 7 · UT Austin Part 1 §26 & §24 · FSI Lesson 32–33",
     "video": {
       "url": "/media/video/l10.mp4",
       "provider": "remotion",
@@ -1903,6 +2785,24 @@
         "gloss": "Dùng tiếp diễn cho kế hoạch chắc chắn sắp tới",
         "audioNormalUrl": "/media/audio/examples/l10_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l10_ex4_slow.mp3"
+      },
+      {
+        "id": "l10_ex5_v2",
+        "hi": "उन्हें बहुत गुस्सा आ रहा है।",
+        "ro": "unhẽ bahut gussā ā rahā hai.",
+        "vi": "Họ đang nổi giận rất nhiều.",
+        "gloss": "उन्हें (họ + को) + बहुत गुस्सा (cơn giận lớn [m.]) + आ रहा है (đang kéo đến — từ bài Dhobi)",
+        "audioNormalUrl": "/media/audio/examples/l10_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l10_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l10_ex6_v2",
+        "hi": "बाईं तरफ़ एक आदमी दुकान में खड़ा है।",
+        "ro": "bāī̃ taraf ek ādmī dukān mẽ khaṛā hai.",
+        "vi": "Bên trái có một người đàn ông đang đứng trong cửa hàng.",
+        "gloss": "बाईं तरफ़ (bên trái) + एक आदमी (một người đàn ông) + दुकान में (trong cửa hàng) + खड़ा है (đang đứng)",
+        "audioNormalUrl": "/media/audio/examples/l10_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l10_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -1974,6 +2874,47 @@
         ],
         "correctAnswer": "हम लोग अभी हिन्दी सीख रहे हैं",
         "explanation": "हम लोग + अभी + हिन्दी + सीख रहे हैं।"
+      },
+      {
+        "id": "l10_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 32 — Habitual to Progressive",
+        "prompt": "Chuyển câu hiện tại đơn 'वह किताब पढ़ती है।' (Cô ấy hay đọc sách) sang Hiện tại tiếp diễn (Cô ấy đang đọc sách):",
+        "sourceSentence": "वह किताब पढ़ती है।",
+        "sourceRoman": "vah kitāb paṛhtī hai.",
+        "correctAnswer": "वह किताब पढ़ रही है।",
+        "acceptedAnswers": [
+          "वह किताब पढ़ रही है।",
+          "वह किताब पढ़ रही है"
+        ],
+        "explanation": "Giữ gốc động từ पढ़, thay đuôi -ती bằng रही (giống cái) + है."
+      },
+      {
+        "id": "l10_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §24 — Stative vs Progressive",
+        "prompt": "Để miêu tả 'Người đàn ông đang ngồi yên trên ghế', câu nào chuẩn ngữ pháp bản xứ nhất?",
+        "options": [
+          "आदमी कुर्सी पर बैठ रहा है।",
+          "आदमी कुर्सी पर बैठा है।",
+          "आदमी कुर्सी पर बैठता रहा है।",
+          "आदमी कुर्सी पर बैठी है।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "बैठा है diễn tả trạng thái đang ở tư thế ngồi; बैठ रहा है nghĩa là đang cúi người xuống để ngồi."
+      },
+      {
+        "id": "l10_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 §26 — Progressive Dictation",
+        "prompt": "Nghe và viết lại câu miêu tả thời tiết đang diễn ra:",
+        "audioUrl": "/media/audio/drills/l10_pd2.mp3",
+        "correctAnswer": "बाहर बारिश हो रही है।",
+        "acceptedAnswers": [
+          "बाहर बारिश हो रही है।",
+          "बाहर बारिश हो रही है"
+        ],
+        "explanation": "बारिश (cơn mưa) là danh từ giống cái [f.], nên động từ tiếp diễn chia giống cái: हो रही है."
       }
     ],
     "dialogue": {
@@ -2018,6 +2959,44 @@
           "audioUrl": "/media/audio/dialogues/l10_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §24 và §26 phân biệt rất rõ hai trạng thái mà người mới hay nhầm: hành động ĐANG diễn tiến dùng 'रहा/रही/रहे है' (वह बैठ रहा है = anh ấy đang từ từ ngồi xuống), còn trạng thái ĐÃ ngồi yên một chỗ dùng phân từ quá khứ 'बैठा है' hoặc 'बैठा हुआ है' (anh ấy đang ở tư thế ngồi).",
+    "vietnameseContrast": "Tiếng Việt đều dịch là 'đang ngồi' và 'đang đứng' bằng chữ 'đang', nhưng tiếng Hindi tách bạch: 'खड़ा है / बैठा है' (tư thế tĩnh) khác hẳn 'खड़ा हो रहा है / बैठ रहा है' (động tác đang chuyển tư thế).",
+    "patternDrill": {
+      "title": "FSI Lesson 32–33: Tiếp diễn (रहा/रही/रहे) vs. Trạng thái tĩnh",
+      "patternHi": "gốc động từ + रहा / रही / रहे + है / हैं",
+      "patternVi": "Nhấn mạnh hành động đang xảy ra ngay tại thời điểm nói",
+      "source": "FSI Hindi Active Introduction, Lesson 32–33 & UT Austin §24, §26",
+      "slots": [
+        {
+          "id": "l10_pd1",
+          "hi": "आजकल मैं हिंदी सीख रहा हूँ।",
+          "ro": "ājkal maĩ hindī sīkh rahā hū̃.",
+          "vi": "Dạo này tôi (nam) đang học tiếng Hindi.",
+          "audioUrl": "/media/audio/drills/l10_pd1.mp3"
+        },
+        {
+          "id": "l10_pd2",
+          "hi": "बाहर बारिश हो रही है।",
+          "ro": "bāhar bāriś ho rahī hai.",
+          "vi": "Ngoài trời đang mưa.",
+          "audioUrl": "/media/audio/drills/l10_pd2.mp3"
+        },
+        {
+          "id": "l10_pd3",
+          "hi": "आदमी इक्के में बैठा है।",
+          "ro": "ādmī ikke mẽ baiṭhā hai.",
+          "vi": "Người đàn ông đang ngồi trên xe ngựa (trạng thái).",
+          "audioUrl": "/media/audio/drills/l10_pd3.mp3"
+        },
+        {
+          "id": "l10_pd4",
+          "hi": "हम नए कपड़े ख़रीद रहे हैं।",
+          "ro": "ham nae kapṛe xarīd rahe haĩ.",
+          "vi": "Chúng tôi đang mua quần áo mới.",
+          "audioUrl": "/media/audio/drills/l10_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -2029,7 +3008,7 @@
     "hindiTitle": "परसर्ग और तिर्यक कारक (Oblique Case)",
     "summary": "Vượt qua trụ cột ngữ pháp quan trọng nhất bậc A1: mọi danh từ, tính từ và đại từ đứng TRƯỚC giới từ sau đều phải chuyển sang Cách xiên (Oblique Case).",
     "formula": "कमरा → कमरे में | कमरों में | बड़ा कमरा → बड़े कमरे में",
-    "textbookRef": "Rupert Snell — Unit 3.1–3.4 (tr. 40–46); Usha Jain — Ch. 4",
+    "textbookRef": "Rupert Snell Unit 4 · UT Austin Part 1 §14, §19, §21, §27 · FSI Lesson 10–14",
     "video": {
       "url": "/media/video/l11.mp4",
       "provider": "remotion",
@@ -2120,6 +3099,24 @@
         "gloss": "Đảo vị trí cụm địa điểm để phân biệt 'có một...' vs. 'ở trên...' (Rupert Snell 3.2)",
         "audioNormalUrl": "/media/audio/examples/l11_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l11_ex4_slow.mp3"
+      },
+      {
+        "id": "l11_ex5_v2",
+        "hi": "सड़क के दाईं तरफ़ एक बड़ी दुकान है।",
+        "ro": "saṛak ke dāī̃ taraf ek baṛī dukān hai.",
+        "vi": "Bên phía tay phải của con đường có một cửa hàng lớn.",
+        "gloss": "सड़क के (của con đường) + दाईं तरफ़ (bên phải) + एक बड़ी दुकान (một cửa hàng lớn) + है",
+        "audioNormalUrl": "/media/audio/examples/l11_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l11_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l11_ex6_v2",
+        "hi": "मैं अपने दोस्त से हिंदी में बात करता हूँ।",
+        "ro": "maĩ apne dost se hindī mẽ bāt kartā hū̃.",
+        "vi": "Tôi trò chuyện với bạn mình bằng tiếng Hindi.",
+        "gloss": "मैं (tôi) + अपने दोस्त से (với bạn mình — động từ बात करना đi với से) + हिंदी में (bằng tiếng Hindi)",
+        "audioNormalUrl": "/media/audio/examples/l11_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l11_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -2189,6 +3186,47 @@
         ],
         "correctAnswer": "लड़के इस बड़े कमरे में हैं",
         "explanation": "लड़के (chủ ngữ) + इस बड़े कमरे में (cụm địa điểm Cách xiên) + हैं."
+      },
+      {
+        "id": "l11_q6_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §27 — Oblique Plural Drill",
+        "prompt": "Đặt cụm 'अच्छे लड़के' (các cậu bé ngoan) vào trước giới từ 'को' (cho các cậu bé ngoan):",
+        "sourceSentence": "अच्छे लड़के + को",
+        "sourceRoman": "acche laṛke + ko",
+        "correctAnswer": "अच्छे लड़कों को",
+        "acceptedAnswers": [
+          "अच्छे लड़कों को"
+        ],
+        "explanation": "Mọi danh từ số nhiều trước giới từ sau đều đổi sang đuôi -ओं: लड़के -> लड़कों को."
+      },
+      {
+        "id": "l11_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §16 — Comparatives with से",
+        "prompt": "Cách nói chuẩn cho câu so sánh 'Hà Nội nhỏ hơn Delhi' (दिल्ली nhỏ/lớn hơn) là gì?",
+        "options": [
+          "हनोई दिल्ली में छोटा है।",
+          "हनोई दिल्ली से छोटा है।",
+          "हनोई दिल्ली को छोटा है।",
+          "हनोई दिल्ली पर छोटा है।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tiếng Hindi dùng giới từ 'से' sau đối tượng được so sánh (X, Y से + tính từ) để tạo cấp so sánh hơn, và 'सबसे + tính từ' cho so sánh nhất."
+      },
+      {
+        "id": "l11_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §18 — Verbs Taking से",
+        "prompt": "Với các động từ 'पूछना' (hỏi), 'कहना' (nói với), 'बात करना' (trò chuyện với), ta đặt giới từ nào sau người đối thoại?",
+        "options": [
+          "पर",
+          "से",
+          "में",
+          "तक"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Khác với tiếng Anh ('ask him'), trong tiếng Hindi các động từ hỏi/nói chuyện luôn dùng 'से' sau người nghe (उससे पूछिये = hãy hỏi anh ấy)."
       }
     ],
     "dialogue": {
@@ -2233,6 +3271,44 @@
           "audioUrl": "/media/audio/dialogues/l11_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Cách xiên (Oblique Case) là 'xương sống' của ngữ pháp Hindi. Bất cứ khi nào một danh từ hay đại từ đứng TRƯỚC giới từ sau (में, पर, से, को, का/के/की, के लिये, के पास), nó lập tức phải biến sang Cách xiên (कमरा → कमरे में; लड़के → लड़कों को; मैं → मुझसे).",
+    "vietnameseContrast": "Tiếng Việt dùng giới từ ĐỨNG TRƯỚC danh từ ('trong phòng', 'cho trẻ em') và danh từ không đổi hình thức. Tiếng Hindi đặt giới từ ĐỨNG SAU và bắt danh từ/tính từ đi trước đổi đuôi đồng loạt ('बड़े कमरे में' — ngay cả tính từ बड़ा cũng biến thành बड़े).",
+    "patternDrill": {
+      "title": "Biến đổi Cách xiên số ít & số nhiều (UT Austin §14 & §27)",
+      "patternHi": "बड़ा कमरा → बड़े कमरे में | बड़ा लड़का → बड़े लड़कों को",
+      "patternVi": "Quy tắc vàng: Số ít đực -आ → -ए | Mọi số nhiều → -ओं trước giới từ sau",
+      "source": "UT Austin First Year Hindi Part 1, §14 & §27 Drills",
+      "slots": [
+        {
+          "id": "l11_pd1",
+          "hi": "छोटी दुकान में",
+          "ro": "choṭī dukān mẽ",
+          "vi": "trong cửa hàng nhỏ (giống cái ít không đổi)",
+          "audioUrl": "/media/audio/drills/l11_pd1.mp3"
+        },
+        {
+          "id": "l11_pd2",
+          "hi": "मेज़ के ऊपर किताब है।",
+          "ro": "mez ke ūpar kitāb hai.",
+          "vi": "Trên mặt bàn có quyển sách.",
+          "audioUrl": "/media/audio/drills/l11_pd2.mp3"
+        },
+        {
+          "id": "l11_pd3",
+          "hi": "लड़कों के लिये मिठाई लाओ।",
+          "ro": "laṛkõ ke liye miṭhāī lāo.",
+          "vi": "Hãy mang bánh ngọt cho các cậu bé.",
+          "audioUrl": "/media/audio/drills/l11_pd3.mp3"
+        },
+        {
+          "id": "l11_pd4",
+          "hi": "यह घर उस घर से बड़ा है।",
+          "ro": "yah ghar us ghar se baṛā hai.",
+          "vi": "Ngôi nhà này lớn hơn ngôi nhà kia (so sánh với से).",
+          "audioUrl": "/media/audio/drills/l11_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -2244,7 +3320,7 @@
     "hindiTitle": "आज्ञार्थक वाक्य और विनम्र अनुरोध",
     "summary": "Giao tiếp lịch thiệp tại nhà hàng, phố xá và công sở với 3 cấp độ mệnh lệnh, 4 động từ bất quy tắc kinh điển và cách cấm đoán bằng मत / न.",
     "formula": "तू: Gốc | तुम: Gốc + ओ | आप: Gốc + इए | Cấm: मत + Động từ",
-    "textbookRef": "Rupert Snell — Unit 5.2 (tr. 63–64); Usha Jain — Ch. 6",
+    "textbookRef": "Rupert Snell Unit 6 · UT Austin Part 1 §13 · FSI Lesson 5–7",
     "video": {
       "url": "/media/video/l12.mp4",
       "provider": "remotion",
@@ -2335,6 +3411,24 @@
         "gloss": "सुनना → सुनिए | बोलना → बोलिए",
         "audioNormalUrl": "/media/audio/examples/l12_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l12_ex4_slow.mp3"
+      },
+      {
+        "id": "l12_ex5_v2",
+        "hi": "सीधे जाइये और फिर बाईं तरफ़ मुड़िये।",
+        "ro": "sīdhe jāiye aur phir bāī̃ taraf muṛiye.",
+        "vi": "Ngài hãy đi thẳng rồi rẽ sang bên trái.",
+        "gloss": "सीधे (thẳng) + जाइये (hãy đi [आप]) + और फिर (và rồi) + बाईं तरफ़ (bên trái) + मुड़िये (hãy rẽ)",
+        "audioNormalUrl": "/media/audio/examples/l12_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l12_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l12_ex6_v2",
+        "hi": "फिर आइयेगा, आपकी दुकान है!",
+        "ro": "phir āiyegā, āpkī dukān hai!",
+        "vi": "Lần sau nhất định ghé nữa nhé, cứ coi như tiệm của ngài!",
+        "gloss": "फिर (lại) + आइयेगा (hãy đến [lịch sự tương lai]) + आपकी दुकान है (là tiệm của ngài — câu chào tiễn khách Ấn)",
+        "audioNormalUrl": "/media/audio/examples/l12_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l12_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -2405,6 +3499,50 @@
         ],
         "correctAnswer": 0,
         "explanation": "कृपया (làm ơn) + मुझे (cho tôi) + एक कप गरम चाय (một tách trà nóng) + दीजिए (hãy đưa)."
+      },
+      {
+        "id": "l12_q6_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §13 — Irregular Polite Imperative",
+        "prompt": "Đổi mệnh lệnh thân mật 'पानी पियो।' (Uống nước đi) sang mệnh lệnh lịch sự bậc 'आप':",
+        "sourceSentence": "पानी पियो।",
+        "sourceRoman": "pānī piyo.",
+        "correctAnswer": "पानी पीजिये।",
+        "acceptedAnswers": [
+          "पानी पीजिये।",
+          "पानी पीजिए।",
+          "पानी पीजिये",
+          "पानी पीजिए"
+        ],
+        "explanation": "पीना là một trong 4 động từ bất quy tắc ở mệnh lệnh lịch sự: पीना -> पीजिये (hoặc पीजिए)."
+      },
+      {
+        "id": "l12_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §13 — Infinitive Imperative",
+        "prompt": "Trong hội thoại đi chợ ở UT Austin 'मंगलवार को फिर आना', tại sao dùng nguyên thể 'आना' thay vì 'आओ'?",
+        "options": [
+          "Để ra lệnh lịch sự nhẹ nhàng cho hành động sẽ làm ở tương lai (không phải ngay lập tức)",
+          "Vì chủ ngữ là giống cái",
+          "Vì là thì quá khứ",
+          "Đây là câu phủ định"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Mệnh lệnh dạng nguyên thể (-ना) diễn tả lời dặn dò/yêu cầu thực hiện sau đó (như 'Thứ Ba nhớ quay lại nhé', 'Lấy cho nửa cân nhé')."
+      },
+      {
+        "id": "l12_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Shopkeeper Farewell",
+        "prompt": "Nghe và gõ lại câu chỉ đường lịch sự dùng जाइये:",
+        "audioUrl": "/media/audio/examples/l12_ex5_v2_slow.mp3",
+        "correctAnswer": "सीधे जाइये और फिर बाईं तरफ़ मुड़िये।",
+        "acceptedAnswers": [
+          "सीधे जाइये और फिर बाईं तरफ़ मुड़िये।",
+          "सीधे जाइए और फिर बाईं तरफ़ मुड़िए।",
+          "सीधे जाइये और फिर बाईं तरफ मुड़िये"
+        ],
+        "explanation": "जाइये/जाइए và मुड़िये/मुड़िए đều là cách viết chính tả hợp lệ của mệnh lệnh bậc आप."
       }
     ],
     "dialogue": {
@@ -2449,6 +3587,44 @@
           "audioUrl": "/media/audio/dialogues/l12_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §13 phân biệt 4 bậc mệnh lệnh: thân mật 'तुम' (-ओ: बैठो), lịch sự 'आप' (-इये: बैठिये), cực lịch sự/mong chờ (-इयेगा: आइयेगा = xin nhất định hãy ghé nhé), và dạng nguyên thể (-ना: दो पपीते देना = lấy cho hai quả đu đủ) cực hay dùng ngoài chợ hoặc khi dặn dò nhẹ nhàng.",
+    "vietnameseContrast": "Trong tiếng Việt ta chỉ cần thêm 'hãy / làm ơn / đừng' trước động từ giữ nguyên. Tiếng Hindi vừa biến đổi đuôi động từ (आओ / आइये / आना) vừa phân biệt từ phủ định 'मत' (đừng — cho तुम) với 'न' (xin đừng — cho आप lịch sự).",
+    "patternDrill": {
+      "title": "4 động từ mệnh lệnh bất quy tắc kinh điển (UT Austin §13)",
+      "patternHi": "करना → कीजिये | लेना → लीजिये | देना → दीजिये | पीना → पीजिये",
+      "patternVi": "Thuộc lòng 4 dạng kính ngữ -जिये dùng ở mọi nhà hàng, cửa hiệu Ấn Độ",
+      "source": "UT Austin First Year Hindi Part 1, §13 & Fruit/Sweetshop Dialogues",
+      "slots": [
+        {
+          "id": "l12_pd1",
+          "hi": "माफ़ कीजिये, कपड़े की दुकान कहाँ है?",
+          "ro": "māf kījiye, kapṛe kī dukān kahā̃ hai?",
+          "vi": "Xin lỗi, cửa hàng quần áo ở đâu ạ?",
+          "audioUrl": "/media/audio/drills/l12_pd1.mp3"
+        },
+        {
+          "id": "l12_pd2",
+          "hi": "कृपया एक कप चाय लीजिये।",
+          "ro": "kṛpayā ek kap cāy lījiye.",
+          "vi": "Xin mời ngài dùng một tách trà.",
+          "audioUrl": "/media/audio/drills/l12_pd2.mp3"
+        },
+        {
+          "id": "l12_pd3",
+          "hi": "तीस रुपये दीजिये।",
+          "ro": "tīs rupaye dījiye.",
+          "vi": "Xin vui lòng đưa 30 rupee.",
+          "audioUrl": "/media/audio/drills/l12_pd3.mp3"
+        },
+        {
+          "id": "l12_pd4",
+          "hi": "दो पपीते देना, पके देना।",
+          "ro": "do papīte denā, pake denā.",
+          "vi": "Lấy cho hai quả đu đủ nhé, lấy quả chín nhé.",
+          "audioUrl": "/media/audio/drills/l12_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -2460,7 +3636,7 @@
     "hindiTitle": "सामान्य भविष्यत् काल",
     "summary": "Diễn đạt kế hoạch, dự định và suy đoán trong tương lai chỉ bằng MỘT từ động từ duy nhất (không cần trợ động từ như tiếng Anh), kèm 3 động từ bất quy tắc होना, लेना, देना.",
     "formula": "मैं: -ऊँगा/ऊँगी | वह: -एगा/एगी | तुम: -ओगे/ओगी | हम/आप/वे: -एँगे/एँगी",
-    "textbookRef": "Rupert Snell — Unit 9.1–9.3 (tr. 112–114); Usha Jain — Ch. 10",
+    "textbookRef": "Rupert Snell Unit 9 · FSI Lesson 34–35 · UT Austin Part 2 §43",
     "video": {
       "url": "/media/video/l13.mp4",
       "provider": "remotion",
@@ -2551,6 +3727,24 @@
         "gloss": "बनाना → बना + एँगी (kính trọng giống cái)",
         "audioNormalUrl": "/media/audio/examples/l13_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l13_ex4_slow.mp3"
+      },
+      {
+        "id": "l13_ex5_v2",
+        "hi": "मैं आपको कल सवेरे फ़ोन करूँगी।",
+        "ro": "maĩ āpko kal savere fon karū̃gī.",
+        "vi": "Sáng mai tôi (nữ) sẽ gọi điện cho ngài.",
+        "gloss": "मैं (tôi [f.]) + आपको (cho ngài) + कल सवेरे (sáng mai) + फ़ोन करूँगी (sẽ gọi điện)",
+        "audioNormalUrl": "/media/audio/examples/l13_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l13_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l13_ex6_v2",
+        "hi": "इस यात्रा में तीन घंटे लगेंगे।",
+        "ro": "is yātrā mẽ tīn ghaṇṭe lagẽge.",
+        "vi": "Chuyến đi này sẽ mất ba tiếng đồng hồ.",
+        "gloss": "इस यात्रा में (trong chuyến đi này) + तीन घंटे (ba giờ [m.pl]) + लगेंगे (sẽ tốn/mất — mẫu FSI Lesson 25)",
+        "audioNormalUrl": "/media/audio/examples/l13_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l13_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -2622,6 +3816,49 @@
         ],
         "correctAnswer": "शर्मा जी आज शाम को फ़ोन करेंगे",
         "explanation": "शर्मा जी + आज शाम को + फ़ोन करेंगे।"
+      },
+      {
+        "id": "l13_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 34 — Irregular Future of लेना/देना",
+        "prompt": "Chia động từ 'देना' (đưa/cho) ở thì Tương lai đơn cho ngôi 'मैं' (nam): 'मैं आपको किताब ____।' ",
+        "sourceSentence": "मैं आपको किताब (देना — tương lai, nam)।",
+        "sourceRoman": "maĩ āpko kitāb (denā).",
+        "correctAnswer": "दूँगा",
+        "acceptedAnswers": [
+          "दूँगा",
+          "मैं आपको किताब दूँगा।",
+          "मैं आपको किताब दूँगा"
+        ],
+        "explanation": "लेना và देना có gốc tương lai rút gọn đặc biệt: लूँगा/लेगा/लेंगे và दूँगा/देगा/देंगे (không viết देऊँगा)."
+      },
+      {
+        "id": "l13_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Lesson 35 — Future of होना",
+        "prompt": "Câu 'Ngày mai thời tiết sẽ đẹp' chia động từ होना ở tương lai như thế nào?",
+        "options": [
+          "कल मौसम अच्छा होगा।",
+          "कल मौसम अच्छा होएगा।",
+          "कल मौसम अच्छा हूँगा।",
+          "कल मौसम अच्छा था।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Động từ होना chia tương lai rút gọn: होऊँगा/हूँगा, होगा/होगी, होंगे/होंगी."
+      },
+      {
+        "id": "l13_q8_v2",
+        "type": "scramble",
+        "pedagogySource": "FSI Lesson 25/35 — Travel Time Future",
+        "prompt": "Sắp xếp câu: 'Chuyến đi này sẽ mất ba tiếng đồng hồ.'",
+        "tokens": [
+          "घंटे",
+          "इस यात्रा में",
+          "लगेंगे।",
+          "तीन"
+        ],
+        "correctAnswer": "इस यात्रा में तीन घंटे लगेंगे।",
+        "explanation": "Động từ लगना (tốn thời gian/tiền bạc) hòa hợp với 'तीन घंटे' (số nhiều đực) -> लगेंगे."
       }
     ],
     "dialogue": {
@@ -2666,6 +3903,44 @@
           "audioUrl": "/media/audio/dialogues/l13_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Thì Tương lai đơn trong tiếng Hindi thực chất được ghép từ dạng Giả định (Subjunctive: जाऊँ / जाए / जाएँ) cộng thêm hậu tố giống–số -गा / -गी / -गे. Nắm chắc bài này đồng nghĩa bạn đã mở sẵn 70% cánh cửa vào thì Giả định ở Tập II.",
+    "vietnameseContrast": "Tiếng Việt chỉ cần thêm từ 'sẽ' trước động từ. Tiếng Hindi phải chia đồng thời cả NGÔI ở phần giữa (-ऊँ/-ए/-ओ/-एँ) lẫn GIỐNG–SỐ ở đuôi (-गा/-गी/-गे), nên nữ giới nói 'मैं जाऊँगी' còn nam giới nói 'मैं जाऊँगा'.",
+    "patternDrill": {
+      "title": "FSI Lesson 34–35: Kế hoạch tuần tới & Thì Tương lai đơn",
+      "patternHi": "मैं [V]-ऊँगा/ऊँगी | वह [V]-एगा/एगी | हम/आप [V]-एँगे/एँगी",
+      "patternVi": "Luyện tốc độ chia 4 ngôi chuẩn cho động từ जाना, करना, लेना, देना",
+      "source": "FSI Hindi Active Introduction, Lesson 34–35",
+      "slots": [
+        {
+          "id": "l13_pd1",
+          "hi": "कल मैं आगरा जाऊँगा।",
+          "ro": "kal maĩ āgrā jāū̃gā.",
+          "vi": "Ngày mai tôi (nam) sẽ đi Agra.",
+          "audioUrl": "/media/audio/drills/l13_pd1.mp3"
+        },
+        {
+          "id": "l13_pd2",
+          "hi": "वह शाम को खाना बनाएगी।",
+          "ro": "vah śām ko khānā banāegī.",
+          "vi": "Cô ấy sẽ nấu ăn vào buổi tối.",
+          "audioUrl": "/media/audio/drills/l13_pd2.mp3"
+        },
+        {
+          "id": "l13_pd3",
+          "hi": "क्या आप हमारे साथ चलेंगे?",
+          "ro": "kyā āp hamāre sāth calẽge?",
+          "vi": "Ngài sẽ đi cùng chúng tôi chứ?",
+          "audioUrl": "/media/audio/drills/l13_pd3.mp3"
+        },
+        {
+          "id": "l13_pd4",
+          "hi": "हम अगले महीने भारत जाएँगे।",
+          "ro": "ham agle mahīne bhārat jāẽge.",
+          "vi": "Tháng sau chúng tôi sẽ đi Ấn Độ.",
+          "audioUrl": "/media/audio/drills/l13_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -2677,7 +3952,7 @@
     "hindiTitle": "स्वामित्व के तीन रूप (के पास, का/के/की, को)",
     "summary": "Tiếng Hindi KHÔNG có động từ 'to have'; người bản xứ phân chia rành mạch 3 mẫu sở hữu tùy theo vật sở hữu là đồ vật cầm nắm, người thân/bộ phận cơ thể, hay trạng thái trừu tượng.",
     "formula": "Đồ vật: X के पास Y है | Người thân/Nhà: X का/के/की Y है | Cảm giác/Bệnh: X को Y है",
-    "textbookRef": "Rupert Snell — Unit 5.3 & 8.2 (tr. 66, 101); Usha Jain — Ch. 8",
+    "textbookRef": "Rupert Snell Unit 8 · UT Austin Part 1 §31–§32 & §36 · FSI Lesson 15–18",
     "video": {
       "url": "/media/video/l14.mp4",
       "provider": "remotion",
@@ -2768,6 +4043,24 @@
         "gloss": "मुझे = मुझको (bệnh tật/trạng thái)",
         "audioNormalUrl": "/media/audio/examples/l14_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l14_ex4_slow.mp3"
+      },
+      {
+        "id": "l14_ex5_v2",
+        "hi": "गाय के चार पैर और दो सींग होते हैं।",
+        "ro": "gāy ke cār pair aur do sī̃g hote haĩ.",
+        "vi": "Con bò có bốn chân và hai sừng.",
+        "gloss": "गाय के (bộ phận cơ thể -> के) + चार पैर (bốn chân) + और दो सींग (và hai sừng) + होते हैं (có — chân lý chung)",
+        "audioNormalUrl": "/media/audio/examples/l14_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l14_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l14_ex6_v2",
+        "hi": "राम अपनी बहन के साथ बाज़ार जाता है।",
+        "ro": "rām apnī bahan ke sāth bāzār jātā hai.",
+        "vi": "Ram đi chợ cùng em gái của chính cậu ấy.",
+        "gloss": "राम (chủ ngữ) + अपनी बहन (em gái của chính mình [f.] -> अपनी) + के साथ (cùng) + बाज़ार जाता है",
+        "audioNormalUrl": "/media/audio/examples/l14_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l14_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -2840,6 +4133,49 @@
         ],
         "correctAnswer": "मेरे पास अभी ज़्यादा पैसा नहीं है",
         "explanation": "मेरे पास + अभी + ज़्यादा पैसा + नहीं है।"
+      },
+      {
+        "id": "l14_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §36 — Reflexive अपना",
+        "prompt": "Điền từ sở hữu đúng vào câu 'रमेश ____ किताब पढ़ रहा है।' (Ramesh đang đọc sách của chính mình):",
+        "options": [
+          "उसकी",
+          "अपनी",
+          "मेरी",
+          "उनकी"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Vì chủ sở hữu trùng với chủ ngữ (रमेश), phải dùng đại từ phản thân अपना, chia giống cái theo किताब -> अपनी."
+      },
+      {
+        "id": "l14_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §31–§32 — 3-Way Possession",
+        "prompt": "Câu nào diễn đạt đúng 'Anh ấy bị sốt' (trạng thái bệnh lý/trừu tượng)?",
+        "options": [
+          "उसके पास बुख़ार है।",
+          "उसका बुख़ार है।",
+          "उसको बुख़ार है।",
+          "वह बुख़ार है।"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Bệnh tật, cảm giác, thời gian rảnh (बुख़ार, जुकाम, फ़ुर्सत, काम) dùng giới từ को: उसको बुख़ार है."
+      },
+      {
+        "id": "l14_q8_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §31 — Possession with के पास",
+        "prompt": "Đổi 'मेरे पास एक घड़ी है।' (Tôi có một chiếc đồng hồ) sang chủ ngữ 'आप' (Ngài có một chiếc đồng hồ):",
+        "sourceSentence": "मेरे पास एक घड़ी है।",
+        "sourceRoman": "mere pās ek ghaṛī hai.",
+        "correctAnswer": "आपके पास एक घड़ी है।",
+        "acceptedAnswers": [
+          "आपके पास एक घड़ी है।",
+          "आपके पास एक घड़ी है",
+          "आप के पास एक घड़ी है।"
+        ],
+        "explanation": "Với आप, dạng sở hữu trước पास là आपके पास (आपके पास एक घड़ी है)."
       }
     ],
     "dialogue": {
@@ -2884,6 +4220,44 @@
           "audioUrl": "/media/audio/dialogues/l14_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §36 nhấn mạnh quy tắc đại từ phản thân 'अपना/अपने/अपनी': khi vật sở hữu thuộc về CHÍNH chủ ngữ của câu, tuyệt đối KHÔNG dùng मेरा/उसका/आपका mà PHẢI thay bằng अपना (वह अपनी किताब पढ़ता है = Anh ấy đọc sách của chính mình).",
+    "vietnameseContrast": "Tiếng Việt dùng một động từ 'có' cho mọi thứ ('Tôi có xe', 'Tôi có 2 em gái', 'Tôi có sốt'). Tiếng Hindi tách thành 3 cấu trúc hoàn toàn khác nhau: के पास (đồ vật cầm tay), का/के/की (người thân, bộ phận cơ thể, nhà đất) và को (bệnh tật, cảm xúc, thời gian rảnh).",
+    "patternDrill": {
+      "title": "3 mẫu sở hữu & Đại từ phản thân अपना (UT Austin §31–§32, §36)",
+      "patternHi": "मेरे पास [đồ vật] | मेरे [người thân] | मुझे [bệnh/cảm xúc]",
+      "patternVi": "Chọn đúng cấu trúc sở hữu ngay trong 1 giây theo bản chất danh từ",
+      "source": "UT Austin First Year Hindi Part 1, §31–§32 & §36",
+      "slots": [
+        {
+          "id": "l14_pd1",
+          "hi": "मेरे पास सिर्फ़ सौ रुपये हैं।",
+          "ro": "mere pās sirf sau rupaye haĩ.",
+          "vi": "Tôi chỉ có 100 rupee (vật di động -> के पास).",
+          "audioUrl": "/media/audio/drills/l14_pd1.mp3"
+        },
+        {
+          "id": "l14_pd2",
+          "hi": "मेरी दो छोटी बहनें हैं।",
+          "ro": "merī do choṭī bahanẽ haĩ.",
+          "vi": "Tôi có hai em gái (người thân -> का/के/की).",
+          "audioUrl": "/media/audio/drills/l14_pd2.mp3"
+        },
+        {
+          "id": "l14_pd3",
+          "hi": "आज मुझे बहुत काम है।",
+          "ro": "āj mujhe bahut kām hai.",
+          "vi": "Hôm nay tôi có rất nhiều việc (trừu tượng -> को).",
+          "audioUrl": "/media/audio/drills/l14_pd3.mp3"
+        },
+        {
+          "id": "l14_pd4",
+          "hi": "मैं अपने कमरे में पढ़ता हूँ।",
+          "ro": "maĩ apne kamre mẽ paṛhtā hū̃.",
+          "vi": "Tôi học trong phòng của chính mình (phản thân अपना).",
+          "audioUrl": "/media/audio/drills/l14_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -2895,7 +4269,7 @@
     "hindiTitle": "अप्रत्यक्ष कर्ता: को + चाहिए, पसंद, मालूम/पता",
     "summary": "Làm chủ tư duy 'Chủ ngữ gián tiếp' (Dative Subject với को): vật được cần, được thích hay được biết mới là chủ ngữ ngữ pháp chi phối động từ.",
     "formula": "X को [मुझे / आपको] + Danh từ Y + चाहिए / पसंद है / पता है",
-    "textbookRef": "Rupert Snell — Unit 4.4, 7.3 & 13.6 (tr. 55–56, 91, 171)",
+    "textbookRef": "Rupert Snell Unit 10 · UT Austin Part 1 §20, §23.4, §33–§35 · FSI Lesson 29–31",
     "video": {
       "url": "/media/video/l15.mp4",
       "provider": "remotion",
@@ -2986,6 +4360,24 @@
         "gloss": "बच्चों को + भूख/प्यास [f.] + लगी है",
         "audioNormalUrl": "/media/audio/examples/l15_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l15_ex4_slow.mp3"
+      },
+      {
+        "id": "l15_ex5_v2",
+        "hi": "मुझे भारत का खाना बहुत अच्छा लगता है।",
+        "ro": "mujhe bhārat kā khānā bahut acchā lagtā hai.",
+        "vi": "Tôi thấy đồ ăn Ấn Độ rất ngon.",
+        "gloss": "मुझे (đối với tôi) + भारत का खाना (đồ ăn Ấn Độ [m.]) + बहुत अच्छा लगता है (cảm thấy rất ngon)",
+        "audioNormalUrl": "/media/audio/examples/l15_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l15_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l15_ex6_v2",
+        "hi": "उन्हें शाम तक कपड़े वापस मिल रहे हैं।",
+        "ro": "unhẽ śām tak kapṛe vāpas mil rahe haĩ.",
+        "vi": "Họ đang nhận lại quần áo trước buổi tối.",
+        "gloss": "उन्हें (họ + को) + शाम तक (trước tối) + कपड़े (quần áo [m.pl]) + वापस मिल रहे हैं (đang nhận lại)",
+        "audioNormalUrl": "/media/audio/examples/l15_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l15_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -3057,6 +4449,47 @@
         ],
         "correctAnswer": "मुझे गरम चाय चाहिए",
         "explanation": "Chủ thể (मुझे) + Vật cần (गरम चाय) + चाहिए."
+      },
+      {
+        "id": "l15_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §23.4 — Skill Verb आना",
+        "prompt": "Cách nói tự nhiên nhất cho 'Cô ấy biết bơi' (kỹ năng) trong tiếng Hindi là:",
+        "options": [
+          "वह तैरना जानती है।",
+          "उसको तैरना आता है।",
+          "उसके पास तैरना है।",
+          "उसने तैरना आता है।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Với kỹ năng học được (nấu ăn, bơi lội, lái xe, nói ngoại ngữ), tiếng Hindi ưu tiên dùng 'को + V-ना + आना'."
+      },
+      {
+        "id": "l15_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Lesson 29 — Availability Verb मिलना",
+        "prompt": "Trong câu 'क्या यहाँ चाय मिलती है?' (Ở đây có bán trà không?), vì sao 'मिलती है' chia giống cái?",
+        "options": [
+          "Vì người hỏi là nữ",
+          "Vì 'चाय' (trà) là danh từ giống cái [f.] làm chủ ngữ ngữ pháp của मिलना",
+          "Vì यहाँ là giống cái",
+          "मिलना luôn chia đuôi -ती"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Với मिलना, vật được tìm thấy/bán (चाय [f.]) mới là chủ ngữ điều khiển động từ."
+      },
+      {
+        "id": "l15_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 §35 — Dative Subject Dictation",
+        "prompt": "Nghe và gõ lại câu bày tỏ cảm nhận về ẩm thực Ấn Độ:",
+        "audioUrl": "/media/audio/examples/l15_ex5_v2_slow.mp3",
+        "correctAnswer": "मुझे भारत का खाना बहुत अच्छा लगता है।",
+        "acceptedAnswers": [
+          "मुझे भारत का खाना बहुत अच्छा लगता है।",
+          "मुझे भारत का खाना बहुत अच्छा लगता है"
+        ],
+        "explanation": "अच्छा लगना đi với chủ ngữ को (मुझे) và chia theo खाना [m.] -> अच्छा लगता है."
       }
     ],
     "dialogue": {
@@ -3101,6 +4534,44 @@
           "audioUrl": "/media/audio/dialogues/l15_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §23.4 & §35 tổng hợp trọn bộ động từ 'chủ ngữ trải nghiệm को' (Dative Subject): thích (पसंद होना), cần (चाहिये), biết sự việc (मालूम/पता होना), biết kỹ năng (आना: मुझे हिंदी आती है), nhận được/tìm thấy (मिलना), cảm thấy (लगना).",
+    "vietnameseContrast": "Người Việt hay dịch từng chữ 'Tôi biết tiếng Hindi' thành 'मैं हिंदी जानता हूँ', nhưng người Ấn bản xứ dùng cấu trúc 'Tiếng Hindi đến với tôi' — 'मुझे हिंदी आती है' (động từ आती chia giống cái theo हिंदी!).",
+    "patternDrill": {
+      "title": "Bộ tứ động từ chủ ngữ को (UT Austin §20, §35 & FSI Lesson 29–31)",
+      "patternHi": "मुझे [danh từ] पसंद है / चाहिये / मालूम है / मिलता है / आता है",
+      "patternVi": "Nhớ nguyên tắc cốt lõi: Động từ chia theo VẬT ĐƯỢC NHẮC TỚI, không chia theo người!",
+      "source": "UT Austin Part 1 §20, §35 & FSI Lesson 29–31",
+      "slots": [
+        {
+          "id": "l15_pd1",
+          "hi": "मुझे यह साड़ी बहुत पसंद है।",
+          "ro": "mujhe yah sāṛī bahut pasand hai.",
+          "vi": "Tôi rất thích chiếc sari này.",
+          "audioUrl": "/media/audio/drills/l15_pd1.mp3"
+        },
+        {
+          "id": "l15_pd2",
+          "hi": "क्या आपको हिंदी बोलनी आती है?",
+          "ro": "kyā āpko hindī bolnī ātī hai?",
+          "vi": "Ngài có biết nói tiếng Hindi không? (kỹ năng -> आना)",
+          "audioUrl": "/media/audio/drills/l15_pd2.mp3"
+        },
+        {
+          "id": "l15_pd3",
+          "hi": "यहाँ अच्छी मिठाई कहाँ मिलती है?",
+          "ro": "yahā̃ acchī miṭhāī kahā̃ miltī hai?",
+          "vi": "Ở đây có thể mua/tìm thấy bánh ngọt ngon ở đâu? (मिलना)",
+          "audioUrl": "/media/audio/drills/l15_pd3.mp3"
+        },
+        {
+          "id": "l15_pd4",
+          "hi": "मुझे दो किताबें चाहियें।",
+          "ro": "mujhe do kitābẽ cāhiyẽ.",
+          "vi": "Tôi cần hai quyển sách (số nhiều -> चाहियें).",
+          "audioUrl": "/media/audio/drills/l15_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -3112,7 +4583,7 @@
     "hindiTitle": "सहायक क्रियाएँ: सकना और चाहना",
     "summary": "Phân biệt chuẩn xác 3 tầng khuyết thiếu dễ nhầm nhất của người học: Gốc + सकना (có thể), Nguyên mẫu + चाहना (muốn làm), và Nguyên mẫu + चाहिए (nên làm).",
     "formula": "Gốc + सकना (có thể) | Nguyên mẫu (-ना) + चाहना (muốn) | को + Nguyên mẫu + चाहिए (nên)",
-    "textbookRef": "Rupert Snell — Unit 10.3, 12.3 & 13.2 (tr. 127, 153, 165)",
+    "textbookRef": "Rupert Snell Unit 11 · UT Austin Part 1 §23.6–§23.7, §33–§34 · FSI Lesson 26, 36–37, 39–40, 45",
     "video": {
       "url": "/media/video/l16.mp4",
       "provider": "remotion",
@@ -3203,6 +4674,24 @@
         "gloss": "तुम्हें (को) + बोलनी [f. theo हिन्दी] + चाहिए (nên)",
         "audioNormalUrl": "/media/audio/examples/l16_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l16_ex4_slow.mp3"
+      },
+      {
+        "id": "l16_ex5_v2",
+        "hi": "राजा शकुन्तला को नहीं पहचान सकता था।",
+        "ro": "rājā śakuntalā ko nahī̃ pahcān saktā thā.",
+        "vi": "Nhà vua không thể nhận ra Shakuntala.",
+        "gloss": "राजा (vua) + शकुन्तला को (Shakuntala) + नहीं पहचान सकता था (không thể nhận ra — trích bài đọc Shakuntala)",
+        "audioNormalUrl": "/media/audio/examples/l16_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l16_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l16_ex6_v2",
+        "hi": "ये कपड़े सेनफ़ोरायज़्ड होने चाहियें।",
+        "ro": "ye kapṛe senforāizḍ hone cāhiyẽ.",
+        "vi": "Quần áo này lẽ ra phải được xử lý chống co chứ.",
+        "gloss": "ये कपड़े (quần áo này [m.pl]) + होने चाहियें (lẽ ra phải là — trích bài đọc Dhobi)",
+        "audioNormalUrl": "/media/audio/examples/l16_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l16_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -3275,6 +4764,49 @@
         ],
         "correctAnswer": "हम अगले साल भारत जाना चाहते हैं",
         "explanation": "हम + अगले साल + भारत + जाना चाहते हैं।"
+      },
+      {
+        "id": "l16_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §33–§34 — Compulsion Triad",
+        "prompt": "Khi muốn nói 'Vì trời mưa to nên tôi BẮT BUỘC phải đi taxi' (hoàn cảnh bên ngoài ép buộc), chọn động từ nào?",
+        "options": [
+          "मुझे टैक्सी लेनी चाहती है।",
+          "मुझे टैक्सी लेनी पड़ती है / पड़ी।",
+          "मैं टैक्सी ले सकता हूँ।",
+          "मुझे टैक्सी पसंद है।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "पड़ना diễn tả sự cưỡng bức ngoài ý muốn do hoàn cảnh khách quan áp đặt."
+      },
+      {
+        "id": "l16_q7_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 36 — Stem + सकना",
+        "prompt": "Viết lại câu dùng 'सकना': 'Tôi (nữ) có thể nói tiếng Hindi' (từ gốc बोलना):",
+        "sourceSentence": "मैं (नữ) + हिंदी + बोलना + सकना",
+        "sourceRoman": "maĩ (f.) + hindī + bolnā + saknā",
+        "correctAnswer": "मैं हिंदी बोल सकती हूँ।",
+        "acceptedAnswers": [
+          "मैं हिंदी बोल सकती हूँ।",
+          "मैं हिंदी बोल सकती हूँ",
+          "मैं हिन्दी बोल सकती हूँ।"
+        ],
+        "explanation": "Bỏ -ना của बोलना còn gốc बोल + सकती हूँ (giống cái)."
+      },
+      {
+        "id": "l16_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §37.3 — Past of चाहिये",
+        "prompt": "Mẫu 'तुम्हें वहाँ जाना चाहिये था' có nghĩa là gì?",
+        "options": [
+          "Bạn đang đi tới đó",
+          "Bạn lẽ ra đã nên đi tới đó (nhưng thực tế đã không đi)",
+          "Bạn sẽ đi tới đó",
+          "Bạn thích đi tới đó"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Thêm था/थी/थे sau चाहिये diễn tả điều lẽ ra phải làm trong quá khứ (should have)."
       }
     ],
     "dialogue": {
@@ -3319,6 +4851,44 @@
           "audioUrl": "/media/audio/dialogues/l16_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §33–§34 đặt 3 cấp độ 'phải / nên' cạnh nhau để người học không bao giờ nhầm: (1) को + V-ना + चाहिये (nên — đạo lý/lời khuyên), (2) को + V-ना + होना (phải — kế hoạch/ý định cá nhân), (3) को + V-ना + पड़ना (buộc phải — hoàn cảnh bên ngoài ép buộc).",
+    "vietnameseContrast": "Động từ 'सकना' (có thể) đứng ngay sau GỐC động từ trần (बोल सकना, KHÔNG có -ना), còn 'चाहना' (muốn làm) đứng sau nguyên thể đầy đủ (बोलना चाहना).",
+    "patternDrill": {
+      "title": "Bộ ba Cưỡng bức & Khuyết thiếu (UT Austin §33–§34 & FSI Lesson 36–45)",
+      "patternHi": "V-gốc + सकना | V-ना + चाहना | को + V-ना + होना / पड़ना / चाहिये",
+      "patternVi": "Phân biệt rõ 'có thể', 'muốn', 'cần/nên', 'có lịch phải' và 'bị ép buộc phải'",
+      "source": "UT Austin Part 1 §23.6, §33–§34 & FSI Lesson 36–45",
+      "slots": [
+        {
+          "id": "l16_pd1",
+          "hi": "मैं देवनागरी पढ़ सकता हूँ।",
+          "ro": "maĩ devnāgrī paṛh saktā hū̃.",
+          "vi": "Tôi có thể đọc chữ Devanagari (gốc + सकना).",
+          "audioUrl": "/media/audio/drills/l16_pd1.mp3"
+        },
+        {
+          "id": "l16_pd2",
+          "hi": "आपको रोज़ अभ्यास करना चाहिये।",
+          "ro": "āpko roz abhyās karnā cāhiye.",
+          "vi": "Ngài nên luyện tập hằng ngày (lời khuyên -> चाहिये).",
+          "audioUrl": "/media/audio/drills/l16_pd2.mp3"
+        },
+        {
+          "id": "l16_pd3",
+          "hi": "मुझे आज शाम को दिल्ली जाना है।",
+          "ro": "mujhe āj śām ko dillī jānā hai.",
+          "vi": "Tối nay tôi phải đi Delhi (kế hoạch -> होना).",
+          "audioUrl": "/media/audio/drills/l16_pd3.mp3"
+        },
+        {
+          "id": "l16_pd4",
+          "hi": "बीमारी के कारण मुझे घर पर रहना पड़ा।",
+          "ro": "bīmārī ke kāraṇ mujhe ghar par rahnā paṛā.",
+          "vi": "Vì ốm nên tôi buộc phải ở nhà (bị ép -> पड़ना).",
+          "audioUrl": "/media/audio/drills/l16_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -3330,7 +4900,7 @@
     "hindiTitle": "भूतकाल: था/थी/थे/थीं और अपूर्ण भूतकाल",
     "summary": "Kể chuyện quá khứ với 4 dạng biến hình theo giống – số của động từ होना và mở rộng mượt mà sang thì Quá khứ tiếp diễn & Quá khứ thường diễn.",
     "formula": "था (m.sg) | थे (m.pl) | थी (f.sg) | थीं (f.pl) — Gốc + रहा/रही/रहे + था/थी/थे/थीं",
-    "textbookRef": "Rupert Snell — Unit 4.1, 7.1 & 8.1 (tr. 51–52, 88, 100)",
+    "textbookRef": "Rupert Snell Unit 12 · UT Austin Part 1 §37 · FSI Lesson 27–28",
     "video": {
       "url": "/media/video/l17.mp4",
       "provider": "remotion",
@@ -3421,6 +4991,24 @@
         "gloss": "पढ़ाते थे (Quá khứ thói quen kính trọng)",
         "audioNormalUrl": "/media/audio/examples/l17_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l17_ex4_slow.mp3"
+      },
+      {
+        "id": "l17_ex5_v2",
+        "hi": "बहुत दिन पहले की बात है, दुष्यन्त देश का राजा था।",
+        "ro": "bahut din pahle kī bāt hai, duṣyant deś kā rājā thā.",
+        "vi": "Chuyện từ rất lâu về trước, Dushyant là nhà vua của đất nước.",
+        "gloss": "बहुत दिन पहले की बात है (chuyện từ rất lâu trước) + दुष्यन्त + देश का राजा (vua của nước) + था (đã là)",
+        "audioNormalUrl": "/media/audio/examples/l17_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l17_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l17_ex6_v2",
+        "hi": "उस समय लड़कियाँ स्कूल जा रही थीं।",
+        "ro": "us samay laṛkiyā̃ skūl jā rahī thī̃.",
+        "vi": "Lúc đó các cô bé đang đi đến trường.",
+        "gloss": "उस समय (lúc đó) + लड़कियाँ (các cô bé [f.pl]) + स्कूल जा रही थीं (đang đi học — थी + mũi थीं)",
+        "audioNormalUrl": "/media/audio/examples/l17_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l17_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -3492,6 +5080,49 @@
         ],
         "correctAnswer": "संगीता कल कॉलेज में नहीं थी",
         "explanation": "संगीता + कल + कॉलेज में + नहीं थी।"
+      },
+      {
+        "id": "l17_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 27 — Present to Past",
+        "prompt": "Đổi câu 'वे किताबें मेज़ पर हैं।' (Những quyển sách kia ở trên bàn) sang thì Quá khứ:",
+        "sourceSentence": "वे किताबें मेज़ पर हैं।",
+        "sourceRoman": "ve kitābẽ mez par haĩ.",
+        "correctAnswer": "वे किताबें मेज़ पर थीं।",
+        "acceptedAnswers": [
+          "वे किताबें मेज़ पर थीं।",
+          "वे किताबें मेज़ पर थीं"
+        ],
+        "explanation": "किताबें là danh từ giống cái số nhiều [f.pl] nên quá khứ của हैं là थीं (có chấm mũi Anusvara)."
+      },
+      {
+        "id": "l17_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §37 — Past Habitual",
+        "prompt": "Cấu trúc 'बचपन में हम क्रिकेट खेलते थे' diễn đạt ý nghĩa nào?",
+        "options": [
+          "Hồi nhỏ chúng tôi thường chơi cricket (thói quen trong quá khứ)",
+          "Hôm qua chúng tôi đang chơi cricket",
+          "Ngày mai chúng tôi sẽ chơi cricket",
+          "Chúng tôi phải chơi cricket"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Phân từ hiện tại (-ता/-ती/-ते) + था/थी/थे diễn tả thói quen đã chấm dứt trong quá khứ (used to)."
+      },
+      {
+        "id": "l17_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Story Opening Dictation",
+        "prompt": "Nghe và gõ lại câu kể chuyện từ truyền thuyết Shakuntala:",
+        "audioUrl": "/media/audio/drills/l17_pd2.mp3",
+        "correctAnswer": "अँगूठी मछली में थी।",
+        "acceptedAnswers": [
+          "अँगूठी मछली में थी।",
+          "अँगूठी मछली में थी",
+          "अंगूठी मछली में थी।",
+          "अंगूठी मछली में थी"
+        ],
+        "explanation": "अँगूठी (chiếc nhẫn) là danh từ giống cái [f.], nên quá khứ chia थी."
       }
     ],
     "dialogue": {
@@ -3536,6 +5167,44 @@
           "audioUrl": "/media/audio/dialogues/l17_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Cặp động từ quá khứ của होना cực gọn: था (đực ít), थे (đực nhiều / kính trọng आप), थी (cái ít), थीं (cái nhiều). Khi ghép vào quá khứ thói quen (-ता था) hoặc quá khứ tiếp diễn (-रहा था), nó kể lại bối cảnh chuyện kể cổ tích rất tự nhiên ('बहुत दिन पहले की बात है। दुष्यन्त देश का राजा था।').",
+    "vietnameseContrast": "Tiếng Việt dùng từ 'đã / hồi đó' bất biến, còn tiếng Hindi đòi hỏi khớp đúng 4 dạng था/थे/थी/थीं với giống–số của chủ ngữ (kể cả số nhiều giống cái có dấu chấm mũi थीं).",
+    "patternDrill": {
+      "title": "FSI Lesson 27–28: Kể chuyện quá khứ với था / थे / थी / थीं",
+      "patternHi": "मैं [V]-ता था / रही थी | वह [danh từ] था / थी",
+      "patternVi": "Chuyển đổi nhanh từ Hiện tại (हूँ/है/हैं) sang Quá khứ (था/थी/थे/थीं)",
+      "source": "FSI Hindi Active Introduction, Lesson 27–28 & UT Austin §37",
+      "slots": [
+        {
+          "id": "l17_pd1",
+          "hi": "कल मैं बहुत व्यस्त था।",
+          "ro": "kal maĩ bahut vyast thā.",
+          "vi": "Hôm qua tôi (nam) rất bận.",
+          "audioUrl": "/media/audio/drills/l17_pd1.mp3"
+        },
+        {
+          "id": "l17_pd2",
+          "hi": "अँगूठी मछली में थी।",
+          "ro": "ãgūṭhī machlī mẽ thī.",
+          "vi": "Chiếc nhẫn đã ở trong bụng con cá (trích Shakuntala).",
+          "audioUrl": "/media/audio/drills/l17_pd2.mp3"
+        },
+        {
+          "id": "l17_pd3",
+          "hi": "हम लोग बाज़ार जा रहे थे।",
+          "ro": "ham log bāzār jā rahe the.",
+          "vi": "Chúng tôi lúc đó đang đi chợ.",
+          "audioUrl": "/media/audio/drills/l17_pd3.mp3"
+        },
+        {
+          "id": "l17_pd4",
+          "hi": "पहले मैं हनोई में रहता था।",
+          "ro": "pahle maĩ hanoī mẽ rahtā thā.",
+          "vi": "Trước đây tôi từng sống ở Hà Nội (thói quen quá khứ).",
+          "audioUrl": "/media/audio/drills/l17_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -3547,7 +5216,7 @@
     "hindiTitle": "अकर्मक क्रियाओं का भूतकाल",
     "summary": "Phân biệt rạch ròi Nội động từ (không cần tân ngữ trực tiếp) để chia Quá khứ đơn khớp trực tiếp với Chủ ngữ, cùng 2 động từ bất quy tắc siêu phổ biến जाना và होना.",
     "formula": "Gốc + आ (m.sg) / ए (m.pl) / ई (f.sg) / ईं (f.pl) | जाना → गया / गए / गई / गईं",
-    "textbookRef": "Rupert Snell — Unit 11.1 & 11.2 (tr. 136–138); Usha Jain — Ch. 11",
+    "textbookRef": "Rupert Snell Unit 13 · FSI Lesson 38 · UT Austin Part 2 §40",
     "video": {
       "url": "/media/video/l18.mp4",
       "provider": "remotion",
@@ -3638,6 +5307,24 @@
         "gloss": "होना → हुआ [m.] / हुई [f. theo समस्या]",
         "audioNormalUrl": "/media/audio/examples/l18_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l18_ex4_slow.mp3"
+      },
+      {
+        "id": "l18_ex5_v2",
+        "hi": "मैं पिछले साल जयपुर गया था।",
+        "ro": "maĩ pichle sāl jaypur gayā thā.",
+        "vi": "Năm ngoái tôi (nam) đã từng đi Jaipur.",
+        "gloss": "मैं (tôi [m.]) + पिछले साल (năm ngoái) + जयपुर (Jaipur) + गया था (đã từng đi — Quá khứ hoàn thành)",
+        "audioNormalUrl": "/media/audio/examples/l18_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l18_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l18_ex6_v2",
+        "hi": "उस दिन बहुत तेज़ बारिश हुई।",
+        "ro": "us din bahut tez bāriś huī.",
+        "vi": "Hôm đó trời đã mưa rất to.",
+        "gloss": "उस दिन (hôm đó) + बहुत तेज़ बारिश (cơn mưa rất to [f.]) + हुई (đã xảy ra — होना [f.])",
+        "audioNormalUrl": "/media/audio/examples/l18_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l18_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -3710,6 +5397,50 @@
         ],
         "correctAnswer": "मैं कल रात दिल्ली लौटा",
         "explanation": "मैं + कल रात + दिल्ली + लौटा।"
+      },
+      {
+        "id": "l18_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 38 — Irregular Past of जाना",
+        "prompt": "Chuyển câu 'वे लोग दिल्ली जाते हैं।' (Họ đi Delhi) sang thì Quá khứ đơn:",
+        "sourceSentence": "वे लोग दिल्ली जाते हैं।",
+        "sourceRoman": "ve log dillī jāte haĩ.",
+        "correctAnswer": "वे लोग दिल्ली गये।",
+        "acceptedAnswers": [
+          "वे लोग दिल्ली गये।",
+          "वे लोग दिल्ली गए।",
+          "वे लोग दिल्ली गये",
+          "वे लोग दिल्ली गए"
+        ],
+        "explanation": "जाना là nội động từ nên KHÔNG dùng ने; quá khứ số nhiều đực của जाना là गये / गए."
+      },
+      {
+        "id": "l18_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 — Shopping Idiom कितने पैसे हुए",
+        "prompt": "Câu hỏi thanh toán cực thông dụng ngoài chợ Ấn Độ 'कितने पैसे हुए?' dùng dạng quá khứ của động từ nào?",
+        "options": [
+          "खाना (ăn)",
+          "होना (trở thành/tổng cộng)",
+          "जाना (đi)",
+          "करना (làm)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "होना ở quá khứ số nhiều đực là हुए (hòa hợp với पैसे [m.pl]): 'Đã thành bao nhiêu tiền rồi?'."
+      },
+      {
+        "id": "l18_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Lesson 38 — Intransitive Exception लाना",
+        "prompt": "Động từ nào tuy mang nghĩa chuyển đồ nhưng theo quy ước ngữ pháp Hindi lại là ngoại lệ KHÔNG dùng ने ở quá khứ?",
+        "options": [
+          "खाना (ăn)",
+          "पढ़ना (đọc)",
+          "लाना (mang tới)",
+          "ख़रीदना (mua)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "लाना (mang tới) và भूलना (quên) là hai ngoại lệ nổi tiếng: dù có tân ngữ vẫn KHÔNG lấy ने (मैं फल लाया = Tôi đã mang trái cây tới)."
       }
     ],
     "dialogue": {
@@ -3754,6 +5485,44 @@
           "audioUrl": "/media/audio/dialogues/l18_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Với nội động từ (आना, जाना, बैठना, सोना, उठना, पहुँचना, मिलना), tuyệt đối KHÔNG dùng tiểu từ ने ở thì Quá khứ đơn. Động từ chia trực tiếp theo CHỦ NGỮ, và đặc biệt nhất là जाना đổi gốc hoàn toàn sang गया / गई / गये / गईं.",
+    "vietnameseContrast": "Người học Việt hay gắn nhầm ने cho mọi câu quá khứ sau khi nghe nói về thì quá khứ Hindi. Hãy nhớ quy tắc lọc nhanh: 'đi, đến, ngủ, ngồi, đứng, tới nơi, trở thành' KHÔNG có tân ngữ trực tiếp -> CẤM dùng ने.",
+    "patternDrill": {
+      "title": "FSI Lesson 38: Quá khứ Nội động từ (không ने) & जाना → गया",
+      "patternHi": "आना → आया/आई/आये | जाना → गया/गई/गये | होना → हुआ/हुई/हुए",
+      "patternVi": "Chia đúng dạng quá khứ hoàn thành của nội động từ theo giống–số chủ ngữ",
+      "source": "FSI Hindi Active Introduction, Lesson 38",
+      "slots": [
+        {
+          "id": "l18_pd1",
+          "hi": "मैं कल रात नौ बजे पहुँचा।",
+          "ro": "maĩ kal rāt nau baje pahũcā.",
+          "vi": "Tối qua tôi (nam) đã đến nơi lúc 9 giờ.",
+          "audioUrl": "/media/audio/drills/l18_pd1.mp3"
+        },
+        {
+          "id": "l18_pd2",
+          "hi": "सीता कल बाज़ार गई।",
+          "ro": "sītā kal bāzār gaī.",
+          "vi": "Hôm qua Sita đã đi chợ.",
+          "audioUrl": "/media/audio/drills/l18_pd2.mp3"
+        },
+        {
+          "id": "l18_pd3",
+          "hi": "कितने पैसे हुए?",
+          "ro": "kitne paise hue?",
+          "vi": "Hết bao nhiêu tiền vậy? (होना -> हुए)",
+          "audioUrl": "/media/audio/drills/l18_pd3.mp3"
+        },
+        {
+          "id": "l18_pd4",
+          "hi": "अतिथि कमरे में बैठे।",
+          "ro": "atithi kamre mẽ baiṭhe.",
+          "vi": "Vị khách đã ngồi trong phòng (kính trọng số nhiều).",
+          "audioUrl": "/media/audio/drills/l18_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -3765,7 +5534,7 @@
     "hindiTitle": "ने कारक (सकर्मक क्रियाओं का भूतकाल)",
     "summary": "Chinh phục điểm ngữ pháp đặc sắc nhất của tiếng Hindi: với ngoại động từ ở thì hoàn thành, chủ ngữ nhận tiểu từ ने (Cách xiên) còn động từ quay sang hòa hợp giống – số với TÂN NGỮ TRỰC TIẾP.",
     "formula": "[Chủ ngữ + ने] + [Tân ngữ Y] + [Động từ chia theo Y]  |  Nếu Y có को → Động từ khóa cứng m.sg (-आ)",
-    "textbookRef": "Rupert Snell — Unit 11.3 & 11.4 (tr. 140–146); Usha Jain — Ch. 12",
+    "textbookRef": "Rupert Snell Unit 14 · FSI Lesson 42–44 · UT Austin Part 2 §41",
     "video": {
       "url": "/media/video/l19.mp4",
       "provider": "remotion",
@@ -3856,6 +5625,24 @@
         "gloss": "Có को sau tân ngữ → động từ khóa cứng m.sg पढ़ा",
         "audioNormalUrl": "/media/audio/examples/l19_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l19_ex4_slow.mp3"
+      },
+      {
+        "id": "l19_ex5_v2",
+        "hi": "मछुआरे ने मछली के पेट में अँगूठी पाई।",
+        "ro": "machuāre ne machlī ke peṭ mẽ ãgūṭhī pāī.",
+        "vi": "Người đánh cá đã tìm thấy chiếc nhẫn trong bụng cá.",
+        "gloss": "मछुआरे ने (người đánh cá + ने) + मछली के पेट में (trong bụng cá) + अँगूठी (nhẫn [f.]) + पाई (đã thấy [f.])",
+        "audioNormalUrl": "/media/audio/examples/l19_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l19_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l19_ex6_v2",
+        "hi": "क्या आपने मेरी नई साड़ी देखी?",
+        "ro": "kyā āpne merī naī sāṛī dekhī?",
+        "vi": "Ngài đã nhìn thấy chiếc sari mới của tôi chưa?",
+        "gloss": "क्या + आपने (ngài + ने) + मेरी नई साड़ी (sari mới của tôi [f.]) + देखी (đã thấy [f.])",
+        "audioNormalUrl": "/media/audio/examples/l19_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l19_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -3926,6 +5713,48 @@
         ],
         "correctAnswer": 0,
         "explanation": "Dù giọng nam đọc nhưng động từ vẫn là पी và खाई vì hòa hợp với चाय [f.] và रोटी [f.]."
+      },
+      {
+        "id": "l19_q6_v2",
+        "type": "transform",
+        "pedagogySource": "FSI Lesson 42 — Irregular Ergative Past",
+        "prompt": "Đổi câu 'वह काम करता है।' (Anh ấy làm việc) sang thì Quá khứ đơn với tiểu từ ने:",
+        "sourceSentence": "वह काम करता है।",
+        "sourceRoman": "vah kām kartā hai.",
+        "correctAnswer": "उसने काम किया।",
+        "acceptedAnswers": [
+          "उसने काम किया।",
+          "उसने काम किया"
+        ],
+        "explanation": "वह + ने = उसने; quá khứ bất quy tắc của करना hòa hợp với काम [m.sg] là किया."
+      },
+      {
+        "id": "l19_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Verb Agreement Chart (p. 131) — Blocked Agreement",
+        "prompt": "Tại sao trong câu 'मैंने उस लड़की को देखा।' (Tôi đã thấy cô gái ấy), động từ là 'देखा' (đực ít) chứ KHÔNG phải 'देखी'?",
+        "options": [
+          "Vì chủ ngữ là nam",
+          "Vì cả chủ ngữ (ने) lẫn tân ngữ (को) đều bị chặn bởi giới từ sau nên động từ mặc định khóa ở đực số ít (-आ)",
+          "Vì देखना là nội động từ",
+          "Vì लड़की là giống đực"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đây là nguyên tắc 'khóa mặc định' (default masculine singular) khi cả S lẫn O đều mang postposition."
+      },
+      {
+        "id": "l19_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §38 — Pronouns with ने",
+        "prompt": "Dạng ghép đúng của đại từ 'वे' (họ / ngài ấy) + tiểu từ 'ने' là gì?",
+        "options": [
+          "वेने",
+          "उनने",
+          "उन्होंने",
+          "उसने"
+        ],
+        "correctAnswer": 2,
+        "explanation": "यह + ने = इसने, वह + ने = उसने, ये + ने = इन्होंने, वे + ने = उन्होंने (nhớ tuyệt đối không viết उनने)."
       }
     ],
     "dialogue": {
@@ -3970,6 +5799,44 @@
           "audioUrl": "/media/audio/dialogues/l19_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Bảng hòa hợp động từ FSI (tr. 130–131) chỉ ra đúng 3 luật vàng của Tác cách ने: (1) Chủ ngữ + ने (phải đổi sang cách xiên: वह→उसने, वे→उन्होंने, मैं→मैंने), (2) Tân ngữ KHÔNG có को → động từ chia theo TÂN NGỮ, (3) Tân ngữ CÓ को → động từ khóa cứng ở Đực Số Ít (-आ).",
+    "vietnameseContrast": "Đây là cấu trúc xa lạ nhất với người Việt vì động từ quay sang chia giống–số theo TÂN NGỮ thay vì người làm hành động. Vì vậy dù người nói là NAM, câu 'Tôi đã uống trà' vẫn phải nói 'मैंने चाय पी' (giống cái theo चाय) chứ không phải 'पिया'!",
+    "patternDrill": {
+      "title": "FSI Lesson 42–44: 3 Luật vàng Tác cách ने (Ergative Agreement)",
+      "patternHi": "मैंने [O-m.] खाया | मैंने [O-f.] खाई | मैंने [O] को देखा (khóa đực ít!)",
+      "patternVi": "Thực hành 4 động từ bất quy tắc ở quá khứ: किया, लिया, दिया, पिया",
+      "source": "FSI Hindi Active Introduction, Lesson 42–44 (p. 107–113, 130–131)",
+      "slots": [
+        {
+          "id": "l19_pd1",
+          "hi": "मैंने दो आम खाये।",
+          "ro": "maĩne do ām khāye.",
+          "vi": "Tôi đã ăn hai quả xoài (chia đực nhiều theo आम).",
+          "audioUrl": "/media/audio/drills/l19_pd1.mp3"
+        },
+        {
+          "id": "l19_pd2",
+          "hi": "राम ने एक अच्छी किताब पढ़ी।",
+          "ro": "rām ne ek acchī kitāb paṛhī.",
+          "vi": "Ram đã đọc một quyển sách hay (chia cái ít theo किताब).",
+          "audioUrl": "/media/audio/drills/l19_pd2.mp3"
+        },
+        {
+          "id": "l19_pd3",
+          "hi": "उन्होंने हमें चाय दी।",
+          "ro": "unhõne hamẽ cāy dī.",
+          "vi": "Họ đã mời chúng tôi trà (देना -> दी theo चाय [f.]).",
+          "audioUrl": "/media/audio/drills/l19_pd3.mp3"
+        },
+        {
+          "id": "l19_pd4",
+          "hi": "लड़की ने किताब को पढ़ा।",
+          "ro": "laṛkī ne kitāb ko paṛhā.",
+          "vi": "Cô bé đã đọc quyển sách ấy (có को -> khóa đực ít पढ़ा!).",
+          "audioUrl": "/media/audio/drills/l19_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -3981,7 +5848,7 @@
     "hindiTitle": "संयुक्त क्रियाएँ (Compound Verbs)",
     "summary": "Nâng tầm tiếng Hindi từ 'đúng ngữ pháp' sang 'tự nhiên như người bản xứ' bằng cách phối hợp gốc động từ chính với 3 trợ động từ sắc thái: जाना (hoàn tất), लेना (hướng về mình), देना (hướng ra ngoài).",
     "formula": "Gốc động từ chính + जाना (trọn vẹn) / लेना (cho mình) / देना (cho người khác)",
-    "textbookRef": "Rupert Snell — Unit 12.4 (tr. 155–157); Usha Jain — Ch. 16",
+    "textbookRef": "Rupert Snell Unit 15 · UT Austin Part 2 §46 · FSI Lesson 46",
     "video": {
       "url": "/media/video/l20.mp4",
       "provider": "remotion",
@@ -4072,6 +5939,24 @@
         "gloss": "सो + जाना (chuyển sang trạng thái ngủ)",
         "audioNormalUrl": "/media/audio/examples/l20_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l20_ex4_slow.mp3"
+      },
+      {
+        "id": "l20_ex5_v2",
+        "hi": "मैं यह पाठ पहले ही पढ़ चुका हूँ।",
+        "ro": "maĩ yah pāṭh pahle hī paṛh cukā hū̃.",
+        "vi": "Tôi đã đọc xong bài học này từ trước rồi.",
+        "gloss": "मैं (không ने vì चुकना là nội động từ) + यह पाठ (bài này) + पहले ही (từ trước) + पढ़ चुका हूँ (đã đọc xong)",
+        "audioNormalUrl": "/media/audio/examples/l20_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l20_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l20_ex6_v2",
+        "hi": "वह सारा खाना खा गया।",
+        "ro": "vah sārā khānā khā gayā.",
+        "vi": "Cậu ấy đã ăn sạch toàn bộ thức ăn rồi.",
+        "gloss": "वह (không ने vì vector जाना là nội động từ) + सारा खाना (toàn bộ đồ ăn) + खा गया (ăn sạch)",
+        "audioNormalUrl": "/media/audio/examples/l20_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l20_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -4143,6 +6028,48 @@
         ],
         "correctAnswer": "मैंने सारा काम ख़त्म कर लिया है",
         "explanation": "मैंने + सारा काम + ख़त्म कर लिया है।"
+      },
+      {
+        "id": "l20_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "FSI Lesson 46 — No ने with जाना/चुकना",
+        "prompt": "Câu nào đúng ngữ pháp cho 'Tôi (nam) đã ăn xong cơm rồi' dùng động từ चुकना?",
+        "options": [
+          "मैंने खाना खा चुका हूँ।",
+          "मैं खाना खा चुका हूँ।",
+          "मुझे खाना खा चुका हूँ।",
+          "मैं खाना खा चुकी हूँ।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "चुकना (đã xong) luôn là nội động từ nên CẤM dùng ने ngay cả khi V1 (खाना) là ngoại động từ."
+      },
+      {
+        "id": "l20_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "Rupert Snell Unit 15 — लेना vs देना",
+        "prompt": "Sự khác biệt sắc thái giữa 'पैसे रख लो' và 'पैसे रख दो' là gì?",
+        "options": [
+          "रख लो = giữ lấy cho bản thân bạn; रख दो = đặt xuống/cất đi ra ngoài",
+          "रख लो là quá khứ, रख दो là tương lai",
+          "Hai câu giống hệt nhau",
+          "रख दो chỉ dùng cho giống cái"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Vector लेना mang hướng lợi ích/hành động quay về chủ ngữ; vector देना mang hướng ra bên ngoài chủ ngữ."
+      },
+      {
+        "id": "l20_q8_v2",
+        "type": "transform",
+        "pedagogySource": "Rupert Snell Unit 15 — Compound Verb Negation",
+        "prompt": "Phủ định câu 'मैंने पत्र लिख दिया।' (Tôi đã viết xong thư) bằng cách bỏ vector दिया về động từ đơn:",
+        "sourceSentence": "मैंने पत्र लिख दिया।",
+        "sourceRoman": "maĩne patra likh diyā.",
+        "correctAnswer": "मैंने पत्र नहीं लिखा।",
+        "acceptedAnswers": [
+          "मैंने पत्र नहीं लिखा।",
+          "मैंने पत्र नहीं लिखा"
+        ],
+        "explanation": "Trong câu phủ định thông thường tiếng Hindi, động từ ghép thường rút gọn trở về động từ đơn (लिख दिया -> नहीं लिखा)."
       }
     ],
     "dialogue": {
@@ -4187,6 +6114,44 @@
           "audioUrl": "/media/audio/dialogues/l20_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Động từ ghép (Compound Verbs: gốc V1 + động từ trợ sắc thái V2 như लेना, देना, जाना, डालना, बैठना) chính là dấu hiệu phân biệt người nói Hindi cấp độ sách giáo khoa với người nói tự nhiên như bản xứ. Ngoài ra, FSI Lesson 46 bổ sung cặp 'चुकना' (đã làm xong hẳn) và 'पाना' (xoay xở kịp làm được).",
+    "vietnameseContrast": "Tiếng Việt cũng có các động từ bổ ngữ kết quả rất gần với Hindi: ăn hết/xong (खा लेना / खा जाना), đưa đi cho xong (दे देना), làm xong rồi (कर चुकना), vỡ mất rồi (टूट जाना).",
+    "patternDrill": {
+      "title": "Sắc thái Động từ ghép & चुकना (FSI Lesson 46)",
+      "patternHi": "लेना (hướng vào mình) | देना (hướng ra ngoài) | जाना (hoàn tất/biến đổi) | चुकना (đã xong)",
+      "patternVi": "Lưu ý quan trọng: Với V2 là nội động từ (जाना, चुकना), câu quá khứ KHÔNG dùng ने!",
+      "source": "FSI Hindi Active Introduction, Lesson 46 & Rupert Snell Unit 15",
+      "slots": [
+        {
+          "id": "l20_pd1",
+          "hi": "मैंने किताब पढ़ ली।",
+          "ro": "maĩne kitāb paṛh lī.",
+          "vi": "Tôi đã đọc xong quyển sách cho mình rồi (लेना -> có ने).",
+          "audioUrl": "/media/audio/drills/l20_pd1.mp3"
+        },
+        {
+          "id": "l20_pd2",
+          "hi": "उसने मुझे पता बता दिया।",
+          "ro": "usne mujhe patā batā diyā.",
+          "vi": "Anh ấy đã nói cho tôi biết địa chỉ (देना -> hướng ra ngoài).",
+          "audioUrl": "/media/audio/drills/l20_pd2.mp3"
+        },
+        {
+          "id": "l20_pd3",
+          "hi": "मेरा गिलास टूट गया।",
+          "ro": "merā gilās ṭūṭ gayā.",
+          "vi": "Chiếc ly của tôi vỡ mất rồi (जाना -> không ने).",
+          "audioUrl": "/media/audio/drills/l20_pd3.mp3"
+        },
+        {
+          "id": "l20_pd4",
+          "hi": "मैं खाना खा चुका हूँ।",
+          "ro": "maĩ khānā khā cukā hū̃.",
+          "vi": "Tôi đã ăn cơm xong hẳn rồi (चुकना -> không ने).",
+          "audioUrl": "/media/audio/drills/l20_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -4198,7 +6163,7 @@
     "hindiTitle": "संयोजक अव्यय और मिश्र वाक्य",
     "summary": "Nối các mệnh đề đơn thành đoạn văn mạch lạc có lập luận nguyên nhân – kết quả, nhượng bộ tương phản và lời nói gián tiếp với liên từ कि.",
     "formula": "क्योंकि (vì) | इसलिए (vì vậy) | लेकिन / मगर (nhưng) | कि (rằng)",
-    "textbookRef": "Rupert Snell — Unit 4.4, 17.2 (tr. 56, 219); Usha Jain — Ch. 18",
+    "textbookRef": "Rupert Snell Unit 16 · UT Austin Part 1 §38 · MSU Basic Hindi Ch. 6",
     "video": {
       "url": "/media/video/l21.mp4",
       "provider": "remotion",
@@ -4289,6 +6254,24 @@
         "gloss": "हालाँकि... फिर भी... (Mặc dù... nhưng vẫn...)",
         "audioNormalUrl": "/media/audio/examples/l21_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l21_ex4_slow.mp3"
+      },
+      {
+        "id": "l21_ex5_v2",
+        "hi": "मैं रोज़ हिंदी बोलने की कोशिश करता हूँ।",
+        "ro": "maĩ roz hindī bolne kī kośiś kartā hū̃.",
+        "vi": "Mỗi ngày tôi đều cố gắng nói tiếng Hindi.",
+        "gloss": "मैं + रोज़ + हिंदी बोलने की (cách xiên + की) + कोशिश करता हूँ (cố gắng — कोशिश [f.])",
+        "audioNormalUrl": "/media/audio/examples/l21_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l21_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l21_ex6_v2",
+        "hi": "बारिश हो रही थी, इसलिए हम घर पर रुके।",
+        "ro": "bāriś ho rahī thī, islie ham ghar par ruke.",
+        "vi": "Trời lúc đó đang mưa, vì vậy chúng tôi ở lại nhà.",
+        "gloss": "बारिश हो रही थी (trời đang mưa) + इसलिए (vì vậy) + हम घर पर रुके (chúng tôi dừng/ở lại nhà)",
+        "audioNormalUrl": "/media/audio/examples/l21_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l21_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -4362,6 +6345,48 @@
         ],
         "correctAnswer": "दिल्ली सुंदर है, लेकिन हवा थोड़ी गर्म है",
         "explanation": "Mệnh đề 1 + लेकिन + Mệnh đề 2 chuẩn SOV."
+      },
+      {
+        "id": "l21_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §38 — Conjunct Verb with की",
+        "prompt": "Điền giới từ đúng cho cụm 'mẹ giúp đỡ con gái' (की मदद करना): 'माँ बेटी ____ मदद करती है।'",
+        "options": [
+          "का",
+          "के",
+          "की",
+          "से"
+        ],
+        "correctAnswer": 2,
+        "explanation": "मदद (sự giúp đỡ) là danh từ giống cái [f.], nên luôn dùng की मदद करना."
+      },
+      {
+        "id": "l21_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "Rupert Snell Unit 16 — Reported Speech with कि",
+        "prompt": "Câu 'सीता ने कहा कि मैं थक गई हूँ।' nghĩa là ai bị mệt?",
+        "options": [
+          "Người kể chuyện bị mệt",
+          "Chính Sita bị mệt (vì tiếng Hindi giữ nguyên ngôi trực tiếp sau कि)",
+          "Người nghe bị mệt",
+          "Cả hai cùng mệt"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau कि, tiếng Hindi giữ nguyên ngôi đại từ và thì như lúc người nói gốc phát ngôn."
+      },
+      {
+        "id": "l21_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "UT Austin Part 1 — Cause Clause Dictation",
+        "prompt": "Nghe và gõ lại câu giải thích lý do cửa hàng đóng cửa:",
+        "audioUrl": "/media/audio/drills/l21_pd1.mp3",
+        "correctAnswer": "आज दुकान बंद है क्योंकि आज इतवार है।",
+        "acceptedAnswers": [
+          "आज दुकान बंद है क्योंकि आज इतवार है।",
+          "आज दुकान बंद है क्योंकि आज इतवार है",
+          "आज दुकान बन्द है क्योंकि आज इतवार है।"
+        ],
+        "explanation": "क्योंकि (bởi vì) nối trực tiếp mệnh đề nguyên nhân phía sau."
       }
     ],
     "dialogue": {
@@ -4406,6 +6431,44 @@
           "audioUrl": "/media/audio/dialogues/l21_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "UT Austin §38 còn chỉ ra một cấu trúc câu rất hay đi cùng liên từ: 'Động từ ghép với करना' (Conjunct Verbs) phân biệt rõ nhóm giữ giới từ का/के/की như 'का इन्तज़ार करना' (chờ đợi ai), 'की मदद करना' (giúp đỡ ai), 'की कोशिश करना' (cố gắng làm gì).",
+    "vietnameseContrast": "Liên từ 'कि' (rằng) trong tiếng Hindi luôn kéo theo LỜI NÓI TRỰC TIẾP chứ không đổi ngôi như gián tiếp tiếng Anh: 'उसने कहा कि मैं आऊँगा' = 'Anh ấy nói rằng tôi (= anh ấy) sẽ đến'.",
+    "patternDrill": {
+      "title": "Nối mệnh đề với क्योंकि / इसलिए / लेकिन / कि (UT Austin §38)",
+      "patternHi": "A, क्योंकि B | A, इसलिए B | A, लेकिन B | उसने कहा कि ...",
+      "patternVi": "Luyện tư duy lập luận hai mệnh đề liền mạch không ngắt quãng",
+      "source": "UT Austin Part 1 §38 & MSU Basic Hindi Ch. 6",
+      "slots": [
+        {
+          "id": "l21_pd1",
+          "hi": "आज दुकान बंद है क्योंकि आज इतवार है।",
+          "ro": "āj dukān band hai kyõki āj itvār hai.",
+          "vi": "Hôm nay cửa hàng đóng cửa vì hôm nay là Chủ nhật.",
+          "audioUrl": "/media/audio/drills/l21_pd1.mp3"
+        },
+        {
+          "id": "l21_pd2",
+          "hi": "मैं आपका इंतज़ार कर रहा हूँ।",
+          "ro": "maĩ āpkā intazār kar rahā hū̃.",
+          "vi": "Tôi đang chờ đợi ngài (का इंतज़ार करना).",
+          "audioUrl": "/media/audio/drills/l21_pd2.mp3"
+        },
+        {
+          "id": "l21_pd3",
+          "hi": "यह साड़ी सुंदर है लेकिन थोड़ी महँगी है।",
+          "ro": "yah sāṛī sundar hai lekin thoṛī mahãgī hai.",
+          "vi": "Chiếc sari này đẹp nhưng hơi đắt.",
+          "audioUrl": "/media/audio/drills/l21_pd3.mp3"
+        },
+        {
+          "id": "l21_pd4",
+          "hi": "उसने कहा कि मैं कल आऊँगा।",
+          "ro": "usne kahā ki maĩ kal āū̃gā.",
+          "vi": "Anh ấy nói rằng ngày mai anh ấy ('tôi') sẽ đến.",
+          "audioUrl": "/media/audio/drills/l21_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -4417,7 +6480,7 @@
     "hindiTitle": "संबद्ध उपवाक्य (Relative-Correlative Clauses)",
     "summary": "Tư duy mệnh đề quan hệ độc đáo của tiếng Hindi: luôn xây dựng theo cặp đôi đối xứng chữ ज (mệnh đề quan hệ) đi kèm chữ त/व (mệnh đề đối ứng).",
     "formula": "अगर... तो... (Nếu... thì...) | जब... तब... (Khi... thì...) | जो... वह... (Người/vật mà... thì...)",
-    "textbookRef": "Rupert Snell — Unit 10.4, 13.1, 13.4 & 14.5–14.7 (tr. 129, 162–169, 183–185)",
+    "textbookRef": "Rupert Snell Unit 17 · UT Austin Part 2 §51 · FSI Lesson 48",
     "video": {
       "url": "/media/video/l22.mp4",
       "provider": "remotion",
@@ -4508,6 +6571,24 @@
         "gloss": "जहाँ... वहाँ... (Cặp địa điểm)",
         "audioNormalUrl": "/media/audio/examples/l22_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l22_ex4_slow.mp3"
+      },
+      {
+        "id": "l22_ex5_v2",
+        "hi": "जितना अभ्यास करेंगे, उतनी अच्छी हिंदी बोलेंगे।",
+        "ro": "jitnā abhyās karẽge, utnī acchī hindī bolẽge.",
+        "vi": "Càng luyện tập bao nhiêu, sẽ nói tiếng Hindi hay bấy nhiêu.",
+        "gloss": "जितना अभ्यास (luyện tập bao nhiêu) + करेंगे + उतनी अच्छी हिंदी (tiếng Hindi hay bấy nhiêu) + बोलेंगे",
+        "audioNormalUrl": "/media/audio/examples/l22_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l22_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l22_ex6_v2",
+        "hi": "जिस आदमी ने अँगूठी पाई, वह मछुआरा था।",
+        "ro": "jis ādmī ne ãgūṭhī pāī, vah machuārā thā.",
+        "vi": "Người đàn ông đã tìm thấy chiếc nhẫn chính là người đánh cá.",
+        "gloss": "जिस आदमी ने (cách xiên của जो + ने) + अँगूठी पाई + वह मछुआरा था (anh ta là ngư dân)",
+        "audioNormalUrl": "/media/audio/examples/l22_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l22_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -4581,6 +6662,47 @@
         ],
         "correctAnswer": "जब ट्रेन आएगी, तब हम दिल्ली जाएँगे",
         "explanation": "Mệnh đề phụ जब... đứng trước, mệnh đề chính तब... đứng sau."
+      },
+      {
+        "id": "l22_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 2 §51 — Oblique of जो",
+        "prompt": "Cách xiên số ít của đại từ quan hệ 'जो' trước giới từ (ví dụ 'ने', 'को', 'में') là gì?",
+        "options": [
+          "जोने / जोको",
+          "जिस (जिसने, जिसको, जिसमें)",
+          "जिन (số ít)",
+          "उस"
+        ],
+        "correctAnswer": 1,
+        "explanation": "जो đổi sang cách xiên số ít là जिस (जिसने, जिसको) và số nhiều là जिन (जिन्होंने, जिनको)."
+      },
+      {
+        "id": "l22_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "Rupert Snell Unit 17 — Correlative Pairing",
+        "prompt": "Từ đối xứng đi cặp chuẩn với 'जितना' (bao nhiêu) ở vế sau là:",
+        "options": [
+          "तब",
+          "वहाँ",
+          "उतना",
+          "वैसा"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Các cặp đối xứng cố định: जब–तब, जहाँ–वहाँ, जैसा–वैसा, जितना–उतना, जो–वह."
+      },
+      {
+        "id": "l22_q8_v2",
+        "type": "scramble",
+        "pedagogySource": "Rupert Snell Unit 17 — Relative Clause Ordering",
+        "prompt": "Sắp xếp câu: 'Quyển sách nằm trên bàn kia là của tôi.'",
+        "tokens": [
+          "वह मेरी है।",
+          "मेज़ पर है,",
+          "जो किताब"
+        ],
+        "correctAnswer": "जो किताब मेज़ पर है, वह मेरी है।",
+        "explanation": "Đặt mệnh đề जो lên trước để giới thiệu danh từ, sau dấu phẩy chốt bằng वह."
       }
     ],
     "dialogue": {
@@ -4625,6 +6747,44 @@
           "audioUrl": "/media/audio/dialogues/l22_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Hệ thống cặp liên từ đối xứng 'ज- ... त/व-' (Relative–Correlative) là tinh hoa văn phong học thuật Ấn–Âu: जब...तब (khi nào...lúc đó), जहाँ...वहाँ (nơi nào...nơi đó), जितना...उतना (bao nhiêu...bấy nhiêu), जैसा...वैसा (như thế nào...như thế ấy), जो...वह (người/cái nào...người/cái ấy).",
+    "vietnameseContrast": "Tiếng Việt đặt mệnh đề quan hệ sau danh từ ('Người đàn ông mà đứng ở kia là bác sĩ'), còn tiếng Hindi đặt mệnh đề जो lên trước rồi chốt lại bằng वह ở vế sau ('जो आदमी वहाँ खड़ा है, वह डॉक्टर है').",
+    "patternDrill": {
+      "title": "Hệ cặp đối xứng J-Series (अगर...तो, जब...तब, जो...वह, जहाँ...वहाँ)",
+      "patternHi": "अगर [A], तो [B] | जब [A], तब [B] | जो [A], वह [B]",
+      "patternVi": "Luyện bật ra ngay vế chốt (तो / तब / वह / वहाँ) sau khi mở vế đầu",
+      "source": "UT Austin Part 2 §51 & Rupert Snell Unit 17",
+      "slots": [
+        {
+          "id": "l22_pd1",
+          "hi": "अगर समय मिला, तो मैं ज़रूर आऊँगा।",
+          "ro": "agar samay milā, to maĩ zarūr āū̃gā.",
+          "vi": "Nếu có thời gian, tôi nhất định sẽ đến.",
+          "audioUrl": "/media/audio/drills/l22_pd1.mp3"
+        },
+        {
+          "id": "l22_pd2",
+          "hi": "जब ट्रेन आई, तब हम स्टेशन पर थे।",
+          "ro": "jab ṭren āī, tab ham sṭeśan par the.",
+          "vi": "Khi tàu đến, lúc đó chúng tôi đang ở nhà ga.",
+          "audioUrl": "/media/audio/drills/l22_pd2.mp3"
+        },
+        {
+          "id": "l22_pd3",
+          "hi": "जो किताब मेज़ पर है, वह मेरी है।",
+          "ro": "jo kitāb mez par hai, vah merī hai.",
+          "vi": "Quyển sách nằm trên bàn kia là của tôi.",
+          "audioUrl": "/media/audio/drills/l22_pd3.mp3"
+        },
+        {
+          "id": "l22_pd4",
+          "hi": "जहाँ आप रहते हैं, वहाँ बहुत शांति है।",
+          "ro": "jahā̃ āp rahte haĩ, vahā̃ bahut śānti hai.",
+          "vi": "Nơi ngài sống rất yên bình.",
+          "audioUrl": "/media/audio/drills/l22_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -4636,7 +6796,7 @@
     "hindiTitle": "चाय की दुकान पर बातचीत और बोलचाल के शब्द",
     "summary": "Hòa nhập nhịp giao tiếp đời thường của người Bắc Ấn với các tiểu từ nhấn mạnh (तो, ही, भी), từ lặp ngữ nghĩa (चाय-वाय, ठीक-ठाक) và các từ đệm khẩu ngữ giàu sắc thái.",
     "formula": "चाय-वाय (trà nước) | अच्छा! (thế à!) | तो / ही / भी (nhấn mạnh) | यार / भैया",
-    "textbookRef": "Rupert Snell — Unit 2.3, 4.2, 9.4 & 16.4–16.5 (tr. 33–34, 52, 116, 210–211)",
+    "textbookRef": "Rupert Snell Unit 18 · UT Austin Part 1 §25 (-वाला) & §29 · MSU Basic Hindi Ch. 7",
     "video": {
       "url": "/media/video/l23.mp4",
       "provider": "remotion",
@@ -4728,6 +6888,24 @@
         "gloss": "यहाँ + ही = यहीं (ngay tại đây) + न (xác nhận)",
         "audioNormalUrl": "/media/audio/examples/l23_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l23_ex4_slow.mp3"
+      },
+      {
+        "id": "l23_ex5_v2",
+        "hi": "ये रेशमी और ज़री कढ़ाईवाली साड़ियाँ हैं।",
+        "ro": "ye reśmī aur zarī kaṛhāīvālī sāṛiyā̃ haĩ.",
+        "vi": "Đây là những chiếc sari lụa thêu chỉ kim tuyến.",
+        "gloss": "रेशमी (lụa) + ज़री कढ़ाईवाली (có thêu kim tuyến — từ bài đọc Kala Niketan) + साड़ियाँ",
+        "audioNormalUrl": "/media/audio/examples/l23_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l23_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l23_ex6_v2",
+        "hi": "अच्छा, तो फिर कल शाम को मिलते हैं!",
+        "ro": "acchā, to phir kal śām ko milte haĩ!",
+        "vi": "Được rồi, vậy chiều mai gặp nhau nhé!",
+        "gloss": "अच्छा (được rồi/ừ) + तो फिर (vậy thì) + कल शाम को (chiều mai) + मिलते हैं (gặp nhau nhé)",
+        "audioNormalUrl": "/media/audio/examples/l23_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l23_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -4800,6 +6978,48 @@
           "यहीं"
         ],
         "explanation": "यहाँ + ही → यहीं (yahī̃ — ngay tại đây); tương tự वहाँ + ही → वहीं, अब + ही → अभी."
+      },
+      {
+        "id": "l23_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "UT Austin Part 1 §25 — Imminent Action -ने वाला",
+        "prompt": "Câu 'बारिश होने वाली है।' mang ý nghĩa gì?",
+        "options": [
+          "Trời đã mưa hôm qua",
+          "Trời sắp sửa mưa rồi",
+          "Trời không bao giờ mưa",
+          "Trời vừa tạnh mưa"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Động từ nguyên thể cách xiên (-ने) + वाला/वाली/वाले + होना diễn tả hành động sắp xảy ra ngay trước mắt."
+      },
+      {
+        "id": "l23_q7_v2",
+        "type": "transform",
+        "pedagogySource": "UT Austin Part 1 §25 — -वाला Agreement",
+        "prompt": "Hoàn thành cụm 'người bán trái cây' (từ फल) và 'cửa hàng màu đỏ' (लाल रंग ____ दुकान):",
+        "sourceSentence": "लाल रंग + वाला + दुकान (giống cái)",
+        "sourceRoman": "lāl raṅg + vālā + dukān (f.)",
+        "correctAnswer": "लाल रंग वाली दुकान",
+        "acceptedAnswers": [
+          "लाल रंग वाली दुकान",
+          "लाल रंगवाली दुकान"
+        ],
+        "explanation": "Vì दुकान là danh từ giống cái [f.], hậu tố -वाला phải chia giống cái thành वाली."
+      },
+      {
+        "id": "l23_q8_v2",
+        "type": "mcq",
+        "pedagogySource": "MSU Basic Hindi — Pragmatic Particles",
+        "prompt": "Từ đệm 'अच्छा' ở đầu câu trong khẩu ngữ Hindi có thể mang bao nhiêu sắc thái tùy ngữ điệu?",
+        "options": [
+          "Chỉ có nghĩa là 'tốt'",
+          "Rất đa nghĩa: 'Ồ thế à!' (ngạc nhiên), 'Được rồi' (đồng ý), 'À này...' (chuyển chủ đề)",
+          "Chỉ dùng khi xin lỗi",
+          "Chỉ dùng trong văn bản pháp luật"
+        ],
+        "correctAnswer": 1,
+        "explanation": "अच्छा là tiểu từ giao tiếp phổ biến bậc nhất tại Ấn Độ, đổi nghĩa hoàn toàn theo ngữ điệu lên hay xuống."
       }
     ],
     "dialogue": {
@@ -4844,6 +7064,44 @@
           "audioUrl": "/media/audio/dialogues/l23_d4.mp3"
         }
       ]
+    },
+    "culturalNote": "Hậu tố đa năng '-वाला / -वाली / -वाले' (UT Austin §25) xuất hiện khắp mọi ngóc ngách đời sống Ấn Độ: chỉ nghề bán hàng (चायवाला, फलवाला, मिठाईवाला, इक्केवाला), chỉ đặc điểm (लाल रंग वाली साड़ी = chiếc sari màu đỏ), hoặc chỉ việc sắp xảy ra (ट्रेन आने वाली है = tàu sắp tới).",
+    "vietnameseContrast": "Tiếng Việt dùng nhiều từ khác nhau ('người bán...', 'loại có...', 'sắp...'), còn tiếng Hindi gom gọn tất cả bằng hậu tố biến hình -वाला/-वाली/-वाले rất linh hoạt.",
+    "patternDrill": {
+      "title": "Hậu tố -वाला & Khẩu ngữ đời thường (UT Austin §25)",
+      "patternHi": "[Danh từ]-वाला | [Tính từ/Cụm] वाला | [V-ने] वाला है (sắp...)",
+      "patternVi": "Ứng dụng 3 nghĩa cốt lõi của -वाला trong hội thoại quán trà & chợ Bắc Ấn",
+      "source": "UT Austin First Year Hindi Part 1, §25 & Street Dialogues",
+      "slots": [
+        {
+          "id": "l23_pd1",
+          "hi": "चायवाला गरम चाय बना रहा है।",
+          "ro": "cāyvālā garam cāy banā rahā hai.",
+          "vi": "Chú bán trà đang pha trà nóng.",
+          "audioUrl": "/media/audio/drills/l23_pd1.mp3"
+        },
+        {
+          "id": "l23_pd2",
+          "hi": "मुझे बिना चीनी वाली चाय दीजिये।",
+          "ro": "mujhe binā cīnī vālī cāy dījiye.",
+          "vi": "Cho tôi một ly trà không đường (वाली theo चाय [f.]).",
+          "audioUrl": "/media/audio/drills/l23_pd2.mp3"
+        },
+        {
+          "id": "l23_pd3",
+          "hi": "गाड़ी अभी आने वाली है।",
+          "ro": "gāṛī abhī āne vālī hai.",
+          "vi": "Tàu/xe sắp đến ngay bây giờ rồi (V-ने + वाली).",
+          "audioUrl": "/media/audio/drills/l23_pd3.mp3"
+        },
+        {
+          "id": "l23_pd4",
+          "hi": "अरे भाई, थोड़ा कम कीजिये न!",
+          "ro": "are bhāī, thoṛā kam kījiye na!",
+          "vi": "Này anh bạn, bớt chút xíu đi mà! (từ đệm अरे / न).",
+          "audioUrl": "/media/audio/drills/l23_pd4.mp3"
+        }
+      ]
     }
   },
   {
@@ -4855,7 +7113,7 @@
     "hindiTitle": "तीन कालों की पुनरावृत्ति और अंतिम भाषण",
     "summary": "Tổng hợp toàn bộ hệ thống 3 thì (Quá khứ – Hiện tại – Tương lai), cấu trúc ने, mệnh đề phức và trình bày bài độc thoại tốt nghiệp 5 phút hoàn toàn không cần phiên âm Latinh.",
     "formula": "Quá khứ (था / गया / ने)  ↔  Hiện tại (-ता है / रहा है)  ↔  Tương lai (-ऊँगा / एगा)",
-    "textbookRef": "Rupert Snell — Appendix 7: Summary of Verb Tenses (tr. 258–259) & Ex. 18b.3",
+    "textbookRef": "Tổng ôn Tập I (UT Austin Part 1 §1–§39 · FSI Lesson 1–46) → Cầu nối Tập II",
     "video": {
       "url": "/media/video/l24.mp4",
       "provider": "remotion",
@@ -4947,6 +7205,24 @@
         "gloss": "Cặp đối xứng जब... तो... + Tương lai đơn",
         "audioNormalUrl": "/media/audio/examples/l24_ex4_normal.mp3",
         "audioSlowUrl": "/media/audio/examples/l24_ex4_slow.mp3"
+      },
+      {
+        "id": "l24_ex5_v2",
+        "hi": "पहले देवनागरी कठिन लगती थी, लेकिन अब मैं आसानी से पढ़ सकता हूँ।",
+        "ro": "pahle devnāgrī kaṭhin lagtī thī, lekin ab maĩ āsānī se paṛh saktā hū̃.",
+        "vi": "Trước đây chữ Devanagari có vẻ khó, nhưng bây giờ tôi có thể đọc dễ dàng.",
+        "gloss": "पहले (trước đây) + कठिन लगती थी (cảm thấy khó [f.]) + लेकिन अब (nhưng nay) + आसानी से (dễ dàng) + पढ़ सकता हूँ",
+        "audioNormalUrl": "/media/audio/examples/l24_ex5_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l24_ex5_v2_slow.mp3"
+      },
+      {
+        "id": "l24_ex6_v2",
+        "hi": "मेरा लक्ष्य है कि मैं भारतीय दोस्तों से खुलकर बात कर सकूँ।",
+        "ro": "merā lakṣya hai ki maĩ bhārtīy dostõ se khulkar bāt kar sakū̃.",
+        "vi": "Mục tiêu của tôi là có thể trò chuyện cởi mở với những người bạn Ấn Độ.",
+        "gloss": "मेरा लक्ष्य है कि (mục tiêu của tôi là) + भारतीय दोस्तों से (với bạn Ấn) + खुलकर (cởi mở) + बात कर सकूँ (có thể nói chuyện)",
+        "audioNormalUrl": "/media/audio/examples/l24_ex6_v2_normal.mp3",
+        "audioSlowUrl": "/media/audio/examples/l24_ex6_v2_slow.mp3"
       }
     ],
     "exercises": [
@@ -5021,6 +7297,48 @@
         ],
         "correctAnswer": "इन नब्बे दिनों में मैंने चौबीस पाठ पूरे कर लिए हैं",
         "explanation": "Trạng ngữ thời gian Cách xiên + Chủ ngữ ने + Tân ngữ + Động từ ghép hoàn thành."
+      },
+      {
+        "id": "l24_q6_v2",
+        "type": "mcq",
+        "pedagogySource": "Capstone Diagnostic — Ergative vs Intransitive",
+        "prompt": "Tìm câu ĐÚNG ngữ pháp hoàn toàn trong 4 phương án sau:",
+        "options": [
+          "मैंने कल बाज़ार गया।",
+          "मैं कल एक नई किताब ख़रीदी।",
+          "कल मैं बाज़ार गया और मैंने एक नई किताब ख़रीदी।",
+          "कल मुझे बाज़ार गया और किताब ख़रीदा।"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Vế 1 dùng nội động từ जाना (không ने: मैं गया); vế 2 dùng ngoại động từ ख़रीदना (có ने + chia giống cái theo किताब: मैंने ख़रीदी)."
+      },
+      {
+        "id": "l24_q7_v2",
+        "type": "mcq",
+        "pedagogySource": "Capstone Diagnostic — Clock & Time",
+        "prompt": "Cách nói 'Tôi thức dậy lúc 6 giờ rưỡi sáng' chuẩn theo quy tắc UT Austin §29 là:",
+        "options": [
+          "मैं सवेरे साढ़े छह बजे उठता हूँ।",
+          "मैं सवेरे को साढ़े छह बजे पर उठता हूँ।",
+          "मैं सवेरे ढाई छह बजे उठता हूँ।",
+          "मैं सवेरे पौने छह बजे उठता हूँ।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "सवेरे KHÔNG đi với को, và giờ chẵn/giờ rưỡi KHÔNG đi với पर; 6:30 là साढ़े छह बजे."
+      },
+      {
+        "id": "l24_q8_v2",
+        "type": "dictation",
+        "pedagogySource": "Capstone Speech Dictation",
+        "prompt": "Nghe và gõ lại câu mở đầu mẫu cho bài nói tốt nghiệp 5 phút:",
+        "audioUrl": "/media/audio/drills/l24_pd1.mp3",
+        "correctAnswer": "तीन महीने पहले मैंने हिंदी सीखना शुरू किया।",
+        "acceptedAnswers": [
+          "तीन महीने पहले मैंने हिंदी सीखना शुरू किया।",
+          "तीन महीने पहले मैंने हिंदी सीखना शुरू किया",
+          "तीन महीने पहले मैंने हिन्दी सीखना शुरू किया।"
+        ],
+        "explanation": "तीन महीने पहले (ba tháng trước) + मैंने + हिंदी सीखना शुरू किया (đã bắt đầu học tiếng Hindi)."
       }
     ],
     "dialogue": {
@@ -5063,6 +7381,44 @@
           "ro": "bilkul! agle sāl maĩ bhārat jāū̃gā aur vahā̃ ke logõ se hindī mẽ hī bāt karū̃gā.",
           "vi": "Chắc chắn rồi! Năm tới tôi sẽ sang Ấn Độ và chỉ nói chuyện bằng tiếng Hindi với mọi người ở đó.",
           "audioUrl": "/media/audio/dialogues/l24_d4.mp3"
+        }
+      ]
+    },
+    "culturalNote": "Hoàn tất Bài 24 và Ngày 90 nghĩa là bạn đã làm chủ trọn vẹn nền tảng Tập I (trình độ A1+ / tiền A2): đọc thạo Devanagari không cần phiên âm, chủ động 3 hệ thì (Hiện tại, Tương lai, Quá khứ nội/ngoại + ने), số đếm 0–100, giờ giấc Ấn Độ và 8 chủ đề giao tiếp thực tế.",
+    "vietnameseContrast": "Trước khi thu âm bài nói tốt nghiệp 5 phút, hãy rà nhanh 4 lỗi phổ biến nhất của người Việt nói Hindi: (1) quên đảo động từ về cuối câu SOV, (2) quên đổi cách xiên trước में/पर/को/से, (3) quên chia động từ theo tân ngữ sau ने, và (4) dịch sai sở hữu 'có' (के पास vs का vs को).",
+    "patternDrill": {
+      "title": "Khung tổng hợp 3 thì cho Bài nói tốt nghiệp 5 phút",
+      "patternHi": "Quá khứ (था / गया / ने) → Hiện tại (-ता हूँ / रहा हूँ) → Tương lai (-ऊँगा)",
+      "patternVi": "Kết nối mượt mà tiểu sử quá khứ, thói quen hiện tại và dự định tương lai trong cùng một mạch nói",
+      "source": "Namaste 90 Capstone — Synthesis of FSI & UT Austin Part 1",
+      "slots": [
+        {
+          "id": "l24_pd1",
+          "hi": "तीन महीने पहले मैंने हिंदी सीखना शुरू किया।",
+          "ro": "tīn mahīne pahle maĩne hindī sīkhnā śurū kiyā.",
+          "vi": "Ba tháng trước tôi đã bắt đầu học tiếng Hindi.",
+          "audioUrl": "/media/audio/drills/l24_pd1.mp3"
+        },
+        {
+          "id": "l24_pd2",
+          "hi": "अब मैं रोज़ एक घंटा अभ्यास करता हूँ।",
+          "ro": "ab maĩ roz ek ghaṇṭā abhyās kartā hū̃.",
+          "vi": "Bây giờ mỗi ngày tôi luyện tập một tiếng đồng hồ.",
+          "audioUrl": "/media/audio/drills/l24_pd2.mp3"
+        },
+        {
+          "id": "l24_pd3",
+          "hi": "मुझे भारतीय संस्कृति और भोजन बहुत पसंद हैं।",
+          "ro": "mujhe bhārtīy saṃskṛti aur bhojan bahut pasand haĩ.",
+          "vi": "Tôi rất thích văn hóa và ẩm thực Ấn Độ.",
+          "audioUrl": "/media/audio/drills/l24_pd3.mp3"
+        },
+        {
+          "id": "l24_pd4",
+          "hi": "अगले साल मैं भारत की यात्रा करूँगा।",
+          "ro": "agle sāl maĩ bhārat kī yātrā karū̃gā.",
+          "vi": "Năm tới tôi sẽ đi du lịch Ấn Độ.",
+          "audioUrl": "/media/audio/drills/l24_pd4.mp3"
         }
       ]
     }

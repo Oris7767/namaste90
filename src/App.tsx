@@ -5,6 +5,8 @@ import { AppShell } from "./components/AppShell";
 import { DashboardPage } from "./pages/DashboardPage";
 import { LessonsPage } from "./pages/LessonsPage";
 import { CommunicationPage } from "./pages/CommunicationPage";
+import { ReadingsPage } from "./pages/ReadingsPage";
+import { PracticeLabPage } from "./pages/PracticeLabPage";
 import { DevanagariPage } from "./pages/DevanagariPage";
 import { FlashcardsPage } from "./pages/FlashcardsPage";
 import { TimerPage } from "./pages/TimerPage";
@@ -22,6 +24,9 @@ export const App: React.FC = () => {
             <Route path="/lessons/:id" element={<LessonsPage />} />
             <Route path="/communication" element={<CommunicationPage />} />
             <Route path="/communication/:id" element={<CommunicationPage />} />
+            <Route path="/readings" element={<ReadingsPage />} />
+            <Route path="/readings/:id" element={<ReadingsPage />} />
+            <Route path="/practice" element={<PracticeLabPage />} />
             <Route path="/devanagari" element={<DevanagariPage />} />
             <Route path="/flashcards" element={<FlashcardsPage />} />
             <Route path="/timer" element={<TimerPage />} />

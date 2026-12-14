@@ -79,9 +79,25 @@ export const Flashcard3D: React.FC<Props> = ({
             {card.takesNe && (
               <span
                 className="font-mono-academic text-[11px] uppercase tracking-wider px-2 py-0.5 border border-[#111111] bg-[#f4f4f5] text-[#111111]"
-                title="Ngoại động từ lấy tiểu từ ने ở thì quá khứ hoàn thành (chuẩn từ điển Rupert Snell)"
+                title="Ngoại động từ lấy tiểu từ ने ở thì quá khứ hoàn thành (chuẩn UT Austin / Rupert Snell)"
               >
                 [N] Lấy ने
+              </span>
+            )}
+            {card.takesKo && (
+              <span
+                className="font-mono-academic text-[11px] uppercase tracking-wider px-2 py-0.5 border border-[#111111] bg-white text-[#111111]"
+                title="Vị ngữ trải nghiệm dùng chủ ngữ mang giới từ को"
+              >
+                [K] Chủ ngữ को
+              </span>
+            )}
+            {card.isIntransitive && (
+              <span
+                className="font-mono-academic text-[11px] uppercase tracking-wider px-2 py-0.5 border border-[#71717a] bg-white text-[#52525b]"
+                title="Nội động từ — không dùng tiểu từ ने ở thì quá khứ"
+              >
+                [I] Nội động từ
               </span>
             )}
           </div>
@@ -115,6 +131,23 @@ export const Flashcard3D: React.FC<Props> = ({
               <p className="font-serif-academic text-2xl sm:text-3xl font-semibold text-[#111111]">
                 {card.vi}
               </p>
+
+              {(card.hindiVariant || card.urduVariant) && (
+                <div className="inline-flex flex-wrap items-center justify-center gap-2 border border-[#111111] bg-[#fafafa] px-3 py-1.5 text-xs font-mono-academic">
+                  {card.hindiVariant && (
+                    <span>
+                      Từ cặp Hindi (Sanskrit):{" "}
+                      <strong className="font-devanagari text-base">{card.hindiVariant}</strong>
+                    </span>
+                  )}
+                  {card.urduVariant && (
+                    <span>
+                      Từ cặp Urdu (Ba Tư–Ả Rập):{" "}
+                      <strong className="font-devanagari text-base">{card.urduVariant}</strong>
+                    </span>
+                  )}
+                </div>
+              )}
 
               <div className="bg-[#fafafa] border border-[#d4d4d8] p-4 text-left max-w-xl mx-auto">
                 <div className="flex items-start justify-between gap-3">
@@ -183,11 +216,10 @@ export const Flashcard3D: React.FC<Props> = ({
               key={btn.q}
               type="button"
               onClick={() => onRate(btn.q)}
-              className={`py-3 px-3 border border-[#111111] text-center cursor-pointer transition-colors min-h-[56px] ${
-                btn.q === 3
+              className={`py-3 px-3 border border-[#111111] text-center cursor-pointer transition-colors min-h-[56px] ${btn.q === 3
                   ? "bg-[#111111] text-white hover:bg-[#27272a]"
                   : "bg-white text-[#111111] hover:bg-[#111111] hover:text-white"
-              }`}
+                }`}
             >
               <div className="font-mono-academic text-xs uppercase tracking-wider font-semibold">
                 [{btn.key}] {btn.label}

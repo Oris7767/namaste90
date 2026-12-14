@@ -110,8 +110,39 @@ def main():
         write_vtt(SUB_DIR / f"{sid}_ro.vtt", c_ro)
         write_vtt(SUB_DIR / f"{sid}_vi.vtt", c_vi)
 
+    # Generate 3-layer VTT subtitles for all 8 Graded Readings (56s-60s timeline)
+    # 0-7s: Intro, 7-(dur-8)s: 4 paragraphs evenly split, (dur-8)-dur: Cultural Note & Glossary wrap
+    readings_path = CONTENT_DIR / "readings.json"
+    readings = json.loads(readings_path.read_text(encoding="utf-8")) if readings_path.exists() else []
+    for rd in readings:
+        slug = rd["slug"]
+        dur = float(rd["video"]["durationSec"])
+        c_hi, c_ro, c_vi = [], [], []
+        c_hi.append((0.4, 6.8, f"पठन {rd['number']}: {rd['hindiTitle']}"))
+        c_ro.append((0.4, 6.8, f"Bài đọc {rd['number']} ({rd['level']}) — {rd['title']}"))
+        c_vi.append((0.4, 6.8, rd["summary"]))
+
+        body_start = 7.0
+        body_end = dur - 8.0
+        paras = rd["paragraphs"]
+        step = (body_end - body_start) / max(1, len(paras))
+        for idx, p in enumerate(paras):
+            s = body_start + idx * step
+            e = s + step - 0.2
+            c_hi.append((s, e, p["hi"]))
+            c_ro.append((s, e, p["ro"]))
+            c_vi.append((s, e, p["vi"]))
+
+        c_hi.append((body_end, dur - 0.3, f"सांस्कृतिक टिप्पणी — {rd['hindiTitle']}"))
+        c_ro.append((body_end, dur - 0.3, f"Ghi chú văn hóa · {rd['source']}"))
+        c_vi.append((body_end, dur - 0.3, rd["culturalNote"]))
+
+        write_vtt(SUB_DIR / f"reading_{slug}_hi.vtt", c_hi)
+        write_vtt(SUB_DIR / f"reading_{slug}_ro.vtt", c_ro)
+        write_vtt(SUB_DIR / f"reading_{slug}_vi.vtt", c_vi)
+
     print(
-        f"Generated 3-layer VTT subtitles for {len(lessons)} lessons and {len(comm_scenarios)} communication scenarios."
+        f"Generated 3-layer VTT subtitles for {len(lessons)} lessons, {len(comm_scenarios)} scenarios, and {len(readings)} readings."
     )
 
 

@@ -225,6 +225,81 @@ export const LessonsPage: React.FC = () => {
                 ))}
               </div>
 
+              {/* Cultural & Vietnamese Contrastive Notes */}
+              {(lesson.vietnameseContrast || lesson.culturalNote) && (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {lesson.vietnameseContrast && (
+                    <div className="border-2 border-[#111111] bg-[#fafafa] p-5 space-y-1.5">
+                      <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                        ĐỐI CHIẾU NGÔN NGỮ VIỆT – HINDI
+                      </p>
+                      <p className="text-sm text-[#111111] leading-relaxed">
+                        {lesson.vietnameseContrast}
+                      </p>
+                    </div>
+                  )}
+                  {lesson.culturalNote && (
+                    <div className="border border-[#111111] bg-white p-5 space-y-1.5">
+                      <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                        GHI CHÚ HỌC THUẬT &amp; VĂN HÓA ẤN ĐỘ
+                      </p>
+                      <p className="text-sm text-[#27272a] leading-relaxed">
+                        {lesson.culturalNote}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* Interactive FSI / UT Austin Substitution Pattern Drill */}
+              {lesson.patternDrill && (
+                <div className="border-2 border-[#111111] bg-white">
+                  <div className="px-5 py-3.5 border-b border-[#111111] bg-[#111111] text-white space-y-1">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h3 className="font-mono-academic text-xs uppercase tracking-widest font-semibold">
+                        KHUNG KHOAN PHẢN XẠ MẪU · {lesson.patternDrill.title}
+                      </h3>
+                      <span className="font-mono-academic text-[10px] text-[#d4d4d8]">
+                        {lesson.patternDrill.source}
+                      </span>
+                    </div>
+                    <p className="font-devanagari text-lg font-semibold text-white">
+                      {lesson.patternDrill.patternHi}
+                    </p>
+                    <p className="text-xs text-[#d4d4d8]">{lesson.patternDrill.patternVi}</p>
+                  </div>
+                  <div className="divide-y divide-[#e4e4e7]">
+                    {lesson.patternDrill.slots.map((slot, sIdx) => (
+                      <div
+                        key={slot.id}
+                        className="p-4 sm:px-5 flex items-center justify-between gap-4 hover:bg-[#fafafa]"
+                      >
+                        <div className="space-y-0.5 min-w-0">
+                          <span className="font-mono-academic text-[10px] uppercase text-[#52525b]">
+                            MẪU 0{sIdx + 1}
+                          </span>
+                          <p className="font-devanagari text-xl font-bold text-[#111111]">
+                            {slot.hi}
+                          </p>
+                          {!progress.hideRomanization && (
+                            <p className="font-mono-academic text-xs text-[#52525b]">{slot.ro}</p>
+                          )}
+                          <p className="text-xs sm:text-sm text-[#27272a]">{slot.vi}</p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => playAudioFile(slot.audioUrl)}
+                          className="btn-outline-ink px-3 py-2 text-xs font-mono-academic flex items-center gap-1.5 shrink-0 cursor-pointer"
+                        >
+                          <Volume2 className="w-3.5 h-3.5" />
+                          <span>Nghe mẫu</span>
+                        </button>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Structural Visual Breakdown Table */}
               <div className="border-2 border-[#111111] bg-white">
                 <div className="px-5 py-3 border-b border-[#111111] bg-[#fafafa]">

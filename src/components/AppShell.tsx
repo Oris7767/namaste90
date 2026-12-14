@@ -2,7 +2,9 @@ import React, { useState } from "react";
 import { NavLink, Outlet } from "react-router-dom";
 import {
   BookOpen,
+  BookText,
   Clock,
+  Compass,
   Eye,
   EyeOff,
   Grid2X2,
@@ -17,12 +19,14 @@ import { useProgress } from "../context/ProgressContext";
 
 const NAV_ITEMS = [
   { to: "/dashboard", numeral: "I", label: "Lộ trình", icon: Grid2X2 },
-  { to: "/lessons", numeral: "II", label: "24 Bài học", icon: BookOpen },
-  { to: "/communication", numeral: "III", label: "Giao tiếp", icon: MessageSquare },
-  { to: "/devanagari", numeral: "IV", label: "Devanagari", icon: PenTool },
-  { to: "/flashcards", numeral: "V", label: "Thẻ SM-2", icon: Layers },
-  { to: "/timer", numeral: "VI", label: "60 Phút", icon: Clock },
-  { to: "/speaking", numeral: "VII", label: "Thu âm", icon: Mic },
+  { to: "/lessons", numeral: "II", label: "Bài học", icon: BookOpen },
+  { to: "/readings", numeral: "III", label: "Đọc hiểu", icon: BookText },
+  { to: "/communication", numeral: "IV", label: "Giao tiếp", icon: MessageSquare },
+  { to: "/practice", numeral: "V", label: "Luyện tập", icon: Compass },
+  { to: "/devanagari", numeral: "VI", label: "Chữ viết", icon: PenTool },
+  { to: "/flashcards", numeral: "VII", label: "SM-2", icon: Layers },
+  { to: "/timer", numeral: "VIII", label: "60 Phút", icon: Clock },
+  { to: "/speaking", numeral: "IX", label: "Thu âm", icon: Mic },
 ];
 
 export const AppShell: React.FC = () => {
@@ -49,19 +53,19 @@ export const AppShell: React.FC = () => {
             </NavLink>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center gap-1" aria-label="Điều hướng chính">
+            <nav className="hidden xl:flex items-center gap-0.5" aria-label="Điều hướng chính">
               {NAV_ITEMS.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
                   className={({ isActive }) =>
-                    `px-3 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 flex items-center gap-1.5 min-h-[40px] ${isActive
+                    `px-2.5 py-2 text-[12px] font-medium tracking-tight border transition-colors duration-150 flex items-center gap-1 min-h-[38px] whitespace-nowrap ${isActive
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
                     }`
                   }
                 >
-                  <span className="font-mono-academic text-[11px] opacity-70">{item.numeral}.</span>
+                  <span className="font-mono-academic text-[10px] opacity-70">{item.numeral}.</span>
                   <span>{item.label}</span>
                 </NavLink>
               ))}
@@ -74,8 +78,8 @@ export const AppShell: React.FC = () => {
                 onClick={() => setHideRomanization(!progress.hideRomanization)}
                 title="Bật hoặc ẩn phiên âm Latinh toàn ứng dụng (khuyến nghị ẩn sau Ngày 21)"
                 className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-2 transition-colors duration-150 cursor-pointer ${progress.hideRomanization
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
                   }`}
               >
                 {progress.hideRomanization ? (
@@ -95,7 +99,7 @@ export const AppShell: React.FC = () => {
                 type="button"
                 onClick={() => setMobileMenuOpen((v) => !v)}
                 aria-label="Mở trình đơn"
-                className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center border border-[#111111] bg-white text-[#111111]"
+                className="xl:hidden min-w-[44px] min-h-[44px] flex items-center justify-center border border-[#111111] bg-white text-[#111111]"
               >
                 {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
@@ -123,7 +127,7 @@ export const AppShell: React.FC = () => {
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-[#111111] bg-white">
+          <div className="xl:hidden border-t border-[#111111] bg-white">
             <nav className="max-w-7xl mx-auto px-4 py-3 grid grid-cols-1 sm:grid-cols-2 gap-1.5">
               {NAV_ITEMS.map((item) => {
                 const Icon = item.icon;
@@ -163,7 +167,7 @@ export const AppShell: React.FC = () => {
               Namaste 90 — Giáo trình tiếng Hindi học thuật cho người Việt (A0 → A1+/A2)
             </p>
             <p className="mt-1">
-              Hệ thống bài tập tham khảo chuẩn học thuật từ Rupert Snell (*Teach Yourself Hindi*, SOAS), Usha R. Jain (*Introduction to Hindi Grammar*, UC Berkeley) và *A Door Into Hindi*.
+              Hệ thống học liệu tổng hợp từ các giáo trình chuẩn học thuật: UT Austin (First Year Hindi Course), FSI (Hindi Active Introduction), Michigan State University (Basic Hindi), Rupert Snell (SOAS) và Usha R. Jain (UC Berkeley).
             </p>
           </div>
           <div className="font-mono-academic text-[11px] uppercase tracking-wider md:text-right space-y-1">

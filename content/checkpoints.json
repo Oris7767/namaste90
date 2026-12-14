@@ -1,0 +1,866 @@
+[
+  {
+    "id": "cp1",
+    "phase": 1,
+    "day": 15,
+    "title": "Bài thi Chặng I: Chữ Devanagari & Ngữ âm học",
+    "hindiTitle": "प्रथम चरण परीक्षा (दिन १५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra nhận diện 13 nguyên âm, Matras, đối lập bật hơi/uốn lưỡi, lược Schwa, dấu Nukta và nghe phân biệt âm.",
+    "questions": [
+      {
+        "id": "cp1_q1",
+        "category": "script",
+        "prompt": "Trong tiếng Hindi, nguyên âm dài tương ứng với इ (i ngắn) là chữ nào?",
+        "options": [
+          "आ",
+          "ई",
+          "ऊ",
+          "ऐ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "इ (i ngắn) có cặp trường độ dài là ई (ī dài, thêm nét móc trên thanh ngang)."
+      },
+      {
+        "id": "cp1_q2",
+        "category": "script",
+        "prompt": "Cách viết chuẩn của phụ âm र khi ghép với dấu nguyên âm ngắn उ là:",
+        "options": [
+          "रु",
+          "रू",
+          "रि",
+          "रे"
+        ],
+        "correctAnswer": 0,
+        "explanation": "र + ु viết móc nhẹ ở hông phải (रु như रुपया); còn रू có vòng tròn là ऊ dài (रूप)."
+      },
+      {
+        "id": "cp1_q3",
+        "category": "listening",
+        "prompt": "Nghe âm đọc bản xứ và chọn đúng từ bạn nghe thấy:",
+        "audioUrl": "/media/audio/checkpoints/cp1_l1.mp3",
+        "options": [
+          "पल (pal — khoảnh khắc)",
+          "फल (phal — trái cây)",
+          "कल (kal — hôm qua/mai)",
+          "बल (bal — sức mạnh)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Âm đầu bật hơi mạnh hai môi /pʰ/ là फ trong फल (trái cây)."
+      },
+      {
+        "id": "cp1_q4",
+        "category": "script",
+        "prompt": "Nhóm chữ cái nào dưới đây thuộc hàng ÂM UỐN LƯỠI (Retroflex)?",
+        "options": [
+          "त, थ, द, ध, न",
+          "ट, ठ, ड, ढ, ण",
+          "प, फ, ब, भ, म",
+          "क, ख, ग, घ, ङ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Hàng ट–वर्ग (ट, ठ, ड, ढ, ण) phát âm bằng cách uốn cong đầu lưỡi chạm vòm cứng."
+      },
+      {
+        "id": "cp1_q5",
+        "category": "script",
+        "prompt": "Theo quy tắc lược Schwa, từ 'कमरा' (căn phòng) đọc chuẩn là:",
+        "options": [
+          "ka-ma-rā",
+          "kam-rā",
+          "kma-rā",
+          "ka-mar"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Âm 'a' ngầm ở phụ âm giữa म bị lược khi đứng trước âm tiết dài रा -> kamrā."
+      },
+      {
+        "id": "cp1_q6",
+        "category": "listening",
+        "prompt": "Nghe từ có dấu Nukta và chọn chính tả Devanagari tương ứng:",
+        "audioUrl": "/media/audio/checkpoints/cp1_l2.mp3",
+        "options": [
+          "बाज़ार (bāzār — chợ)",
+          "बाहर (bāhar — bên ngoài)",
+          "बारिश (bāriś — mưa)",
+          "बादल (bādal — mây)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "बाज़ार sử dụng phụ âm ज़ (/z/) mang dấu chấm Nukta dưới chân."
+      },
+      {
+        "id": "cp1_q7",
+        "category": "script",
+        "prompt": "Phụ âm nào sau đây là âm HỮU THANH BẬT HƠI (voiced aspirated)?",
+        "options": [
+          "प (p)",
+          "त (t)",
+          "भ (bh)",
+          "क (k)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "भ (bh) là âm môi hữu thanh bật hơi (như trong भारत, भाई)."
+      },
+      {
+        "id": "cp1_q8",
+        "category": "script",
+        "prompt": "Dấu Matra của nguyên âm ngắn इ (ि) nằm ở phía nào so với phụ âm mang nó?",
+        "options": [
+          "Bên phải phụ âm",
+          "Bên trái phụ âm (nhưng đọc sau phụ âm)",
+          "Dưới chân phụ âm",
+          "Không có dấu phụ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Trong कि (ki), dấu ि nằm bên trái क nhưng luôn đọc là k + i."
+      },
+      {
+        "id": "cp1_q9",
+        "category": "numbers",
+        "prompt": "Chữ số Devanagari '७' và từ 'सात' biểu thị con số nào?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctAnswer": 1,
+        "explanation": "७ là chữ số 7 (सात — sāt)."
+      },
+      {
+        "id": "cp1_q10",
+        "category": "listening",
+        "prompt": "Nghe cặp âm răng/uốn lưỡi sau và chọn nghĩa đúng của từ được đọc:",
+        "audioUrl": "/media/audio/checkpoints/cp1_l3.mp3",
+        "options": [
+          "सात (số 7)",
+          "साठ (số 60)",
+          "आठ (số 8)",
+          "चार (số 4)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Âm cuối uốn lưỡi bật hơi ठ là साठ (60), khác với âm răng त trong सात (7)."
+      }
+    ]
+  },
+  {
+    "id": "cp2",
+    "phase": 2,
+    "day": 30,
+    "title": "Bài thi Chặng II: Phụ âm ghép, SOV, Kính ngữ & Danh–Tính từ",
+    "hindiTitle": "द्वितीय चरण परीक्षा (दिन ३०)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra đọc phụ âm ghép, trật tự câu SOV, chia होना, 3 bậc kính ngữ, giống/số danh–tính từ và đọc hiểu A0+.",
+    "questions": [
+      {
+        "id": "cp2_q1",
+        "category": "script",
+        "prompt": "Trong từ 'धर्म' (dharm) và 'प्रेम' (prem), chữ र trong từ nào được đọc TRƯỚC phụ âm đi kèm?",
+        "options": [
+          "धर्म (dấu Reph र् trên đầu म)",
+          "प्रेम (dấu Rakar ्र dưới प)",
+          "Cả hai đọc trước",
+          "Cả hai đọc sau"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Reph trên đầu phụ âm luôn đọc trước phụ âm đó (dh-a-r-m)."
+      },
+      {
+        "id": "cp2_q2",
+        "category": "grammar",
+        "prompt": "Chọn câu chia đúng động từ होना cho chủ ngữ 'आप' (Ngài):",
+        "options": [
+          "आप छात्र हूँ।",
+          "आप छात्र हो।",
+          "आप छात्र है।",
+          "आप छात्र हैं।"
+        ],
+        "correctAnswer": 3,
+        "explanation": "आप luôn đi với dạng số nhiều हैं (có chấm mũi Anusvara)."
+      },
+      {
+        "id": "cp2_q3",
+        "category": "grammar",
+        "prompt": "Số nhiều trực cách của 'बड़ी लड़की' (cô gái lớn) là gì?",
+        "options": [
+          "बड़े लड़कियाँ",
+          "बड़ी लड़कियाँ",
+          "बड़ी लड़कें",
+          "बड़ा लड़कियाँ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tính từ giống cái बड़ी không đổi ở số nhiều; लड़की -> लड़कियाँ."
+      },
+      {
+        "id": "cp2_q4",
+        "category": "listening",
+        "prompt": "Nghe câu hỏi tiếng Hindi và chọn đáp án trả lời phù hợp nhất:",
+        "audioUrl": "/media/audio/checkpoints/cp2_l1.mp3",
+        "options": [
+          "जी हाँ, मैं वियतनाम से हूँ।",
+          "पाँच रुपये।",
+          "आज इतवार है।",
+          "यह केला मीठा है।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu hỏi là 'क्या आप वियतनाम से हैं?' (Ngài đến từ Việt Nam phải không?)."
+      },
+      {
+        "id": "cp2_q5",
+        "category": "grammar",
+        "prompt": "Từ 'राजा' (nhà vua) ở số nhiều trực cách ('hai vị vua') viết là:",
+        "options": [
+          "दो राजे",
+          "दो राजा",
+          "दो राजियाँ",
+          "दो राजाएँ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "राजा là danh từ đực đuôi -आ gốc Sanskrit bất biến ở trực cách số nhiều: दो राजा."
+      },
+      {
+        "id": "cp2_q6",
+        "category": "grammar",
+        "prompt": "Câu 'क्या यह साड़ी बनारसी है?' thuộc loại câu hỏi nào?",
+        "options": [
+          "Câu hỏi Có/Không (Yes/No)",
+          "Câu hỏi 'Ở đâu'",
+          "Câu hỏi 'Bao nhiêu'",
+          "Câu mệnh lệnh"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tiểu từ क्या đứng ở đầu câu biến câu trần thuật thành câu hỏi Có/Không."
+      },
+      {
+        "id": "cp2_q7",
+        "category": "reading",
+        "prompt": "Đọc đoạn trích: 'ये केले बहुत ताज़े और मीठे हैं। पपीते का दाम पाँच रुपये है।' — Giá một quả đu đủ là bao nhiêu?",
+        "hindiContext": "ये केले बहुत ताज़े और मीठे हैं। पपीते का दाम पाँच रुपये है।",
+        "options": [
+          "Hai rupee",
+          "Ba rupee",
+          "Năm rupee",
+          "Mười rupee"
+        ],
+        "correctAnswer": 2,
+        "explanation": "पाँच रुपये = 5 rupee."
+      },
+      {
+        "id": "cp2_q8",
+        "category": "grammar",
+        "prompt": "Tính từ nào dưới đây là tính từ BẤT BIẾN (không đổi đuôi theo giống/số)?",
+        "options": [
+          "नया (mới)",
+          "छोटा (nhỏ)",
+          "सफ़ेद (trắng)",
+          "महँगा (đắt)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "सफ़ेद không kết thúc bằng -आ nên giữ nguyên với mọi danh từ."
+      },
+      {
+        "id": "cp2_q9",
+        "category": "numbers",
+        "prompt": "Số 'चौबीस' (२४) trong bảng số Hindi là bao nhiêu?",
+        "options": [
+          "14",
+          "24",
+          "34",
+          "42"
+        ],
+        "correctAnswer": 1,
+        "explanation": "चौबीस = 24 (khác चौदह = 14 và चौंतीस = 34)."
+      },
+      {
+        "id": "cp2_q10",
+        "category": "listening",
+        "prompt": "Nghe câu sau và xác định giới tính người được nhắc tới:",
+        "audioUrl": "/media/audio/checkpoints/cp2_l2.mp3",
+        "options": [
+          "Nam số ít",
+          "Nữ số ít",
+          "Nam số nhiều",
+          "Đồ vật"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu đọc là 'वह मेरी छोटी बहन है।' (बहन = em gái [f.])."
+      }
+    ]
+  },
+  {
+    "id": "cp3",
+    "phase": 3,
+    "day": 45,
+    "title": "Bài thi Chặng III: Hiện tại, Cách xiên, Mệnh lệnh & Đồng hồ",
+    "hindiTitle": "तृतीय चरण परीक्षा (दिन ४५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra Hiện tại đơn/tiếp diễn, trạng thái tĩnh, biến đổi Cách xiên số ít/nhiều, 4 mệnh lệnh bất quy tắc và xem giờ Ấn Độ.",
+    "questions": [
+      {
+        "id": "cp3_q1",
+        "category": "grammar",
+        "prompt": "Điền đúng dạng Hiện tại đơn cho nữ giới: 'मैं रोज़ हिंदी ____ हूँ।'",
+        "options": [
+          "पढ़ता",
+          "पढ़ती",
+          "पढ़ते",
+          "पढ़ना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Chủ ngữ nữ số ít chia đuôi -ती: पढ़ती हूँ."
+      },
+      {
+        "id": "cp3_q2",
+        "category": "grammar",
+        "prompt": "Đặt cụm 'बड़ा कमरा' vào trước giới từ 'में' (trong căn phòng lớn):",
+        "options": [
+          "बड़ा कमरा में",
+          "बड़े कमरे में",
+          "बड़ा कमरे में",
+          "बड़ों कमरों में"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cả tính từ बड़ा lẫn danh từ कमरा đều phải chuyển sang Cách xiên số ít: बड़े कमरे में."
+      },
+      {
+        "id": "cp3_q3",
+        "category": "grammar",
+        "prompt": "Cách xiên số nhiều của 'लड़का' (cậu bé) trước giới từ 'के लिये' là:",
+        "options": [
+          "लड़के के लिये",
+          "लड़कों के लिये",
+          "लड़काओं के लिये",
+          "लड़की के लिये"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mọi danh từ số nhiều trước postposition đổi sang đuôi -ओं: लड़कों के लिये."
+      },
+      {
+        "id": "cp3_q4",
+        "category": "grammar",
+        "prompt": "Dạng mệnh lệnh lịch sự bậc 'आप' của 4 động từ करना, लेना, देना, पीना lần lượt là:",
+        "options": [
+          "करिये, लेिये, देिये, पीिये",
+          "कीजिये, लीजिये, दीजिये, पीजिये",
+          "करो, लो, दो, पियो",
+          "करना, लेना, देना, पीना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đây là 4 động từ mệnh lệnh bất quy tắc bắt buộc thuộc lòng trong tiếng Hindi."
+      },
+      {
+        "id": "cp3_q5",
+        "category": "numbers",
+        "prompt": "Mốc giờ 'पौने दो बजे हैं' tương ứng với mấy giờ trên đồng hồ?",
+        "options": [
+          "02:15",
+          "02:30",
+          "01:45",
+          "01:15"
+        ],
+        "correctAnswer": 2,
+        "explanation": "पौने दो = 2 giờ kém 15 = 01:45."
+      },
+      {
+        "id": "cp3_q6",
+        "category": "listening",
+        "prompt": "Nghe giờ đọc bằng tiếng Hindi và chọn khung giờ tương ứng:",
+        "audioUrl": "/media/audio/checkpoints/cp3_l1.mp3",
+        "options": [
+          "01:30 (डेढ़)",
+          "02:30 (ढाई)",
+          "03:30 (साढ़े तीन)",
+          "03:15 (सवा तीन)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Âm đọc là 'अभी ढाई बजे हैं।' — ढाई luôn là 2:30."
+      },
+      {
+        "id": "cp3_q7",
+        "category": "grammar",
+        "prompt": "Câu nào dùng đúng mẫu so sánh hơn trong tiếng Hindi?",
+        "options": [
+          "यह घर उस घर से बड़ा है।",
+          "यह घर उस घर को बड़ा है।",
+          "यह घर उस घर में बड़ा है।",
+          "यह घर उस घर पर बड़ा है।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "So sánh hơn luôn dùng giới từ 'से' sau đối tượng bị so sánh."
+      },
+      {
+        "id": "cp3_q8",
+        "category": "reading",
+        "prompt": "Đọc câu: 'बाईं तरफ़ एक आदमी दुकान के सामने खड़ा है।' — Người đàn ông đang làm gì?",
+        "hindiContext": "बाईं तरफ़ एक आदमी दुकान के सामने खड़ा है।",
+        "options": [
+          "Đang ngồi trên xe ngựa",
+          "Đang đứng trước cửa hàng bên tay trái",
+          "Đang mua bánh ngọt bên phải",
+          "Đang đi thẳng vào cửa hàng"
+        ],
+        "correctAnswer": 1,
+        "explanation": "बाईं तरफ़ (bên trái) + दुकान के सामने (trước cửa hàng) + खड़ा है (đang đứng)."
+      },
+      {
+        "id": "cp3_q9",
+        "category": "grammar",
+        "prompt": "Với động từ 'पूछना' (hỏi), câu 'Hãy hỏi anh ấy' dùng giới từ nào sau 'उस'?",
+        "options": [
+          "उससे पूछिये।",
+          "उसपर पूछिये।",
+          "उसमें पूछिये।",
+          "उसके लिये पूछिये।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "पूछना, कहना, बोलना, बात करना đi với giới từ 'से' sau người đối thoại."
+      },
+      {
+        "id": "cp3_q10",
+        "category": "listening",
+        "prompt": "Nghe câu mua bánh ở tiệm Mathura và chọn khối lượng khách yêu cầu:",
+        "audioUrl": "/media/audio/checkpoints/cp3_l2.mp3",
+        "options": [
+          "Nửa cân (आधा किलो)",
+          "Một cân tư (सवा किलो)",
+          "Một cân rưỡi (डेढ़ किलो)",
+          "Hai cân rưỡi (ढाई किलो)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu đọc là 'आधा किलो पेड़े देना।' (आधा किलो = 0,5 kg)."
+      }
+    ]
+  },
+  {
+    "id": "cp4",
+    "phase": 4,
+    "day": 60,
+    "title": "Bài thi Chặng IV: Tương lai, Sở hữu, Chủ ngữ को & Khuyết thiếu",
+    "hindiTitle": "चतुर्थ चरण परीक्षा (दिन ६०)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra Tương lai đơn, 3 mẫu sở hữu + अपना, chủ ngữ trải nghiệm को (पसंद/चाहिये/मिलना/आना), bộ ba cưỡng bức và số đếm 51–100.",
+    "questions": [
+      {
+        "id": "cp4_q1",
+        "category": "grammar",
+        "prompt": "Chia thì Tương lai đơn cho nữ giới ở ngôi 'मैं': 'कल मैं आगरा ____।'",
+        "options": [
+          "जाऊँगा",
+          "जाऊँगी",
+          "जायेगी",
+          "जायेंगे"
+        ],
+        "correctAnswer": 1,
+        "explanation": "मैं (nữ) + जाना ở tương lai là जाऊँगी."
+      },
+      {
+        "id": "cp4_q2",
+        "category": "grammar",
+        "prompt": "Chọn đúng cấu trúc sở hữu cho 'Tôi có hai em trai':",
+        "options": [
+          "मेरे पास दो भाई हैं।",
+          "मेरे दो भाई हैं।",
+          "मुझे दो भाई हैं।",
+          "मैं दो भाई हूँ।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Người thân trong gia đình dùng sở hữu का/के/की (मेरे दो भाई हैं), không dùng के पास."
+      },
+      {
+        "id": "cp4_q3",
+        "category": "grammar",
+        "prompt": "Điền đại từ sở hữu chuẩn vào 'सीता ____ कमरे में पढ़ रही है।' (Sita đang học trong phòng của chính mình):",
+        "options": [
+          "उसके",
+          "अपने",
+          "मेरी",
+          "आपकी"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sở hữu trùng chủ ngữ phải dùng अपना; vì कमरे đang ở cách xiên trước में -> अपने."
+      },
+      {
+        "id": "cp4_q4",
+        "category": "grammar",
+        "prompt": "Câu 'Tôi biết nói tiếng Hindi' (kỹ năng) nói tự nhiên nhất là:",
+        "options": [
+          "मुझे हिंदी बोलनी आती है।",
+          "मेरे पास हिंदी है।",
+          "मैं हिंदी बोल सकता नहीं।",
+          "मैंने हिंदी आती है।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Kỹ năng học được dùng cấu trúc dative को + V-ना + आना."
+      },
+      {
+        "id": "cp4_q5",
+        "category": "grammar",
+        "prompt": "Trong 3 mẫu cưỡng bức (होना / पड़ना / चाहिये), động từ nào diễn tả sự BẮT BUỘC do hoàn cảnh bên ngoài ép buộc?",
+        "options": [
+          "चाहिये",
+          "होना",
+          "पड़ना",
+          "सकना"
+        ],
+        "correctAnswer": 2,
+        "explanation": "पड़ना (như मुझे जाना पड़ा) thể hiện sự cưỡng bức ngoài ý muốn do hoàn cảnh."
+      },
+      {
+        "id": "cp4_q6",
+        "category": "listening",
+        "prompt": "Nghe câu hỏi tại cửa hiệu và chọn đúng sản phẩm khách đang hỏi mua:",
+        "audioUrl": "/media/audio/checkpoints/cp4_l1.mp3",
+        "options": [
+          "Trái cây tươi",
+          "Sách tiếng Hindi",
+          "Bánh ngọt Mathura",
+          "Sari lụa"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu đọc là 'यहाँ हिंदी की किताबें कहाँ मिलती हैं?'."
+      },
+      {
+        "id": "cp4_q7",
+        "category": "numbers",
+        "prompt": "Số tiền 'एक सौ नब्बे रुपये' (trích bài đọc Kala Niketan) là bao nhiêu rupee?",
+        "options": [
+          "140 rupee",
+          "160 rupee",
+          "180 rupee",
+          "190 rupee"
+        ],
+        "correctAnswer": 3,
+        "explanation": "एक सौ (100) + नब्बे (90) = 190 rupee."
+      },
+      {
+        "id": "cp4_q8",
+        "category": "reading",
+        "prompt": "Đọc đoạn trích Diwali: 'शाम को लोग लक्ष्मी की पूजा करते हैं और मिठाइयाँ बाँटते हैं।' — Mọi người làm gì vào buổi tối Diwali?",
+        "hindiContext": "शाम को लोग लक्ष्मी की पूजा करते हैं और मिठाइयाँ बाँटते हैं।",
+        "options": [
+          "Đóng cửa hiệu sách",
+          "Cúng nữ thần Lakshmi và chia bánh ngọt",
+          "Đi du lịch Agra",
+          "Mua sari cưới"
+        ],
+        "correctAnswer": 1,
+        "explanation": "लक्ष्मी की पूजा करते हैं (cúng Lakshmi) + मिठाइयाँ बाँटते हैं (chia bánh ngọt)."
+      },
+      {
+        "id": "cp4_q9",
+        "category": "grammar",
+        "prompt": "Cách chia tương lai rút gọn đúng của động từ 'देना' (cho/đưa) ở ngôi 'हम' là:",
+        "options": [
+          "देएँगे",
+          "देंगे",
+          "दूँगा",
+          "दोगी"
+        ],
+        "correctAnswer": 1,
+        "explanation": "देना và लेना rút gọn gốc ở tương lai: देंगे / लेंगे."
+      },
+      {
+        "id": "cp4_q10",
+        "category": "listening",
+        "prompt": "Nghe thời lượng chuyến đi và chọn con số chính xác:",
+        "audioUrl": "/media/audio/checkpoints/cp4_l2.mp3",
+        "options": [
+          "2 tiếng",
+          "3 tiếng",
+          "4 tiếng",
+          "5 tiếng"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu đọc là 'इस यात्रा में तीन घंटे लगेंगे।' (तीन घंटे = 3 giờ)."
+      }
+    ]
+  },
+  {
+    "id": "cp5",
+    "phase": 5,
+    "day": 75,
+    "title": "Bài thi Chặng V: Hệ Quá khứ, Tác cách ने & Động từ ghép",
+    "hindiTitle": "पंचम चरण परीक्षा (दिन ७५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra chuyên sâu था/थे/थी/थीं, quá khứ nội động từ, cửa ải Tác cách ने (bao gồm luật khóa को) và động từ ghép लेना/देना/जाना/चुकना.",
+    "questions": [
+      {
+        "id": "cp5_q1",
+        "category": "grammar",
+        "prompt": "Chọn câu quá khứ ĐÚNG cho 'Hôm qua Sita đã đi chợ' (जाना là nội động từ):",
+        "options": [
+          "सीता ने कल बाज़ार गई।",
+          "सीता कल बाज़ार गई।",
+          "सीता कल बाज़ार गया।",
+          "सीता को कल बाज़ार गई।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "जाना là nội động từ nên KHÔNG dùng ने và chia theo chủ ngữ Sita [f.] -> गई."
+      },
+      {
+        "id": "cp5_q2",
+        "category": "grammar",
+        "prompt": "Người nói là NAM giới muốn nói 'Tôi đã uống trà' (चाय [f.]). Câu nào ĐÚNG?",
+        "options": [
+          "मैंने चाय पिया।",
+          "मैंने चाय पी।",
+          "मैं चाय पिया।",
+          "मैंने चाय पिये।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "पीना là ngoại động từ [N], có ने -> động từ chia theo tân ngữ चाय [f.] -> पी (bất kể người nói nam hay nữ)."
+      },
+      {
+        "id": "cp5_q3",
+        "category": "grammar",
+        "prompt": "Chọn dạng đúng cho câu có tân ngữ mang को: 'राम ने उस लड़की को ____।' (Ram đã nhìn thấy cô gái đó):",
+        "options": [
+          "देखी",
+          "देखा",
+          "देखे",
+          "देखीं"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cả chủ ngữ (ने) lẫn tân ngữ (को) đều có postposition -> động từ khóa cứng ở Đực Số Ít: देखा!"
+      },
+      {
+        "id": "cp5_q4",
+        "category": "grammar",
+        "prompt": "Dạng ghép đúng của đại từ số nhiều 'वे' + 'ने' là:",
+        "options": [
+          "वेने",
+          "उसने",
+          "उन्होंने",
+          "इन्होंने"
+        ],
+        "correctAnswer": 2,
+        "explanation": "वे + ने luôn là उन्होंने."
+      },
+      {
+        "id": "cp5_q5",
+        "category": "grammar",
+        "prompt": "Quá khứ bất quy tắc của động từ 'करना' khi hòa hợp với danh từ giống cái số ít (như मदद [f.]) là:",
+        "options": [
+          "किया",
+          "की",
+          "किये",
+          "करा"
+        ],
+        "correctAnswer": 1,
+        "explanation": "करना ở quá khứ: किया (m.sg), किये (m.pl), की (f.sg), कीं (f.pl)."
+      },
+      {
+        "id": "cp5_q6",
+        "category": "grammar",
+        "prompt": "Câu 'Tôi (nam) đã ăn cơm xong hẳn rồi' dùng động từ ghép với चुकना viết đúng là:",
+        "options": [
+          "मैंने खाना खा चुका हूँ।",
+          "मैं खाना खा चुका हूँ।",
+          "मुझे खाना खा चुका हूँ।",
+          "मैंने खाना खा चुकी हूँ।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "चुकना là nội động từ nên KHÔNG dùng ने -> मैं खाना खा चुका हूँ."
+      },
+      {
+        "id": "cp5_q7",
+        "category": "listening",
+        "prompt": "Nghe câu kể quá khứ và cho biết nhân vật đã mua bao nhiêu vật và là giống gì?",
+        "audioUrl": "/media/audio/checkpoints/cp5_l1.mp3",
+        "options": [
+          "1 chiếc bánh Samosa [m.sg]",
+          "2 chiếc bánh Samosa [m.pl]",
+          "3 quyển sách [f.pl]",
+          "1 tách trà [f.sg]"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Câu đọc là 'उन्होंने तीन नई किताबें लिखीं।' (3 quyển sách mới [f.pl])."
+      },
+      {
+        "id": "cp5_q8",
+        "category": "reading",
+        "prompt": "Đọc trích đoạn truyện Dhobi: 'तुमने मेरी बेटी की नई फ़्रॉक बहुत छोटी कर दी!' — Động từ ghép 'कर दी' nhấn mạnh sắc thái gì?",
+        "hindiContext": "तुमने मेरी बेटी की नई फ़्रॉक बहुत छोटी कर दी!",
+        "options": [
+          "Hành động đã làm hỏng/biến đổi hoàn toàn chiếc váy (tác động ra ngoài)",
+          "Hành động sẽ xảy ra tuần sau",
+          "Hành động thói quen hằng ngày",
+          "Lời đề nghị lịch sự"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Vector देना (दी) kết hợp với करना diễn tả hành động đã hoàn tất với tác động hướng ra bên ngoài."
+      },
+      {
+        "id": "cp5_q9",
+        "category": "grammar",
+        "prompt": "Điền đúng dạng quá khứ của होना cho danh từ giống cái số nhiều: 'लड़कियाँ स्कूल जा रही ____।'",
+        "options": [
+          "था",
+          "थे",
+          "थी",
+          "थीं"
+        ],
+        "correctAnswer": 3,
+        "explanation": "लड़कियाँ là giống cái số nhiều [f.pl] -> थीं (có dấu chấm mũi)."
+      },
+      {
+        "id": "cp5_q10",
+        "category": "listening",
+        "prompt": "Nghe câu về đồ vật bị vỡ và chọn đúng nguyên nhân tại sao câu không có 'ने':",
+        "audioUrl": "/media/audio/checkpoints/cp5_l2.mp3",
+        "options": [
+          "Vì टूट जाना (vỡ mất) là nội động từ kép kết thúc bằng जाना",
+          "Vì là câu tương lai",
+          "Vì गिलास là giống cái",
+          "Vì nói thiếu từ"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu đọc là 'मेरा गिलास टूट गया।' — cả टूटना lẫn जाना đều là nội động từ."
+      }
+    ]
+  },
+  {
+    "id": "cp6",
+    "phase": 6,
+    "day": 90,
+    "title": "Kỳ thi Tốt nghiệp Tập I (Ngày 90 · Trình độ A1+/A2)",
+    "hindiTitle": "समापन परीक्षा — नव्वे दिन (A1+/A2)",
+    "passScorePercent": 75,
+    "scopeSummary": "Tổng kiểm tra toàn bộ Tập I: câu phức đối xứng, -वाला, sắc thái Hindi–Urdu, đọc hiểu Shakuntala, nghe hiểu và tổng hợp 3 hệ thì.",
+    "questions": [
+      {
+        "id": "cp6_q1",
+        "category": "grammar",
+        "prompt": "Chọn cặp liên từ đối xứng ĐÚNG cho 'Nếu có thời gian, tôi nhất định sẽ đến':",
+        "options": [
+          "अगर समय मिला, तो मैं ज़रूर आऊँगा।",
+          "अगर समय मिला, लेकिन मैं ज़रूर आऊँगा।",
+          "क्योंकि समय मिला, तब मैं ज़रूर आऊँगा।",
+          "जब समय मिला, इसलिए मैं ज़रूर आऊँगा।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cặp điều kiện chuẩn là अगर ... तो ...."
+      },
+      {
+        "id": "cp6_q2",
+        "category": "grammar",
+        "prompt": "Cách xiên số ít của đại từ quan hệ 'जो' trong câu 'Người đàn ông đã tìm thấy chiếc nhẫn' là:",
+        "options": [
+          "जो आदमी ने",
+          "जिस आदमी ने",
+          "जिन आदमी ने",
+          "उस आदमी ने"
+        ],
+        "correctAnswer": 1,
+        "explanation": "जो + danh từ số ít + postposition đổi thành जिस (जिस आदमी ने)."
+      },
+      {
+        "id": "cp6_q3",
+        "category": "grammar",
+        "prompt": "Câu 'ट्रेन अभी आने वाली है।' mang nghĩa nào?",
+        "options": [
+          "Tàu đã chạy mất rồi",
+          "Tàu sắp sửa đến ngay bây giờ",
+          "Tàu đến hôm qua",
+          "Tàu không bao giờ đến"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Động từ nguyên thể cách xiên (-ने) + वाला/वाली + है diễn tả hành động sắp xảy ra."
+      },
+      {
+        "id": "cp6_q4",
+        "category": "grammar",
+        "prompt": "Điền giới từ đúng cho cụm động từ ghép 'cố gắng học tiếng Hindi': 'मैं हिंदी सीखने ____ कोशिश करता हूँ।'",
+        "options": [
+          "का",
+          "के",
+          "की",
+          "से"
+        ],
+        "correctAnswer": 2,
+        "explanation": "कोशिश [f.] luôn đi với की: की कोशिश करना."
+      },
+      {
+        "id": "cp6_q5",
+        "category": "reading",
+        "prompt": "Đọc trích đoạn Shakuntala: 'जब राजा ने अँगूठी देखी, तब उसे शकुन्तला की पूरी याद आ गई।' — Điều gì khiến nhà vua nhớ lại Shakuntala?",
+        "hindiContext": "जब राजा ने अँगूठी देखी, तब उसे शकुन्तला की पूरी याद आ गई।",
+        "options": [
+          "Khi nhà vua đi săn trong rừng",
+          "Khi nhà vua nhìn thấy chiếc nhẫn tín vật",
+          "Khi nhà vua đọc một lá thư",
+          "Khi nhà vua nghe tiếng hát"
+        ],
+        "correctAnswer": 1,
+        "explanation": "जब राजा ने अँगूठी देखी (Khi nhà vua nhìn thấy chiếc nhẫn), तब उसे याद आ गई (lập tức ngài nhớ lại)."
+      },
+      {
+        "id": "cp6_q6",
+        "category": "grammar",
+        "prompt": "Cặp từ nào sau đây là cặp đồng nghĩa phong cách Hindi (Sanskrit) / Urdu (Ba Tư–Ả Rập) chuẩn xác?",
+        "options": [
+          "पुस्तक / किताब (quyển sách)",
+          "सवेरे / रात (sáng / đêm)",
+          "बड़ा / छोटा (to / nhỏ)",
+          "खाना / पीना (ăn / uống)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "पुस्तक (Sanskrit) và किताब (Ả Rập–Ba Tư) là cặp đồng nghĩa phong cách kinh điển trong tiếng Hindi hiện đại."
+      },
+      {
+        "id": "cp6_q7",
+        "category": "listening",
+        "prompt": "Nghe câu phát biểu tổng kết và chọn chính xác mốc thời gian người nói nhắc tới:",
+        "audioUrl": "/media/audio/checkpoints/cp6_l1.mp3",
+        "options": [
+          "Một tuần trước",
+          "Ba tháng trước (तीन महीने पहले)",
+          "Hai năm trước",
+          "Ngày mai"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu đọc là 'तीन महीने पहले मैंने हिंदी सीखना शुरू किया।'"
+      },
+      {
+        "id": "cp6_q8",
+        "category": "grammar",
+        "prompt": "Câu gián tiếp 'राम ने कहा कि मैं कल दिल्ली जाऊँगा।' có nghĩa là ai sẽ đi Delhi?",
+        "options": [
+          "Người nghe",
+          "Chính Ram (vì sau कि tiếng Hindi giữ nguyên lời nói trực tiếp)",
+          "Một người thứ ba",
+          "Cả lớp học"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tiếng Hindi không lùi ngôi sau liên từ कि."
+      },
+      {
+        "id": "cp6_q9",
+        "category": "numbers",
+        "prompt": "Đơn vị 'एक लाख' (1,00,000) trong hệ đếm Ấn Độ tương đương bao nhiêu?",
+        "options": [
+          "10.000",
+          "100.000 (một trăm nghìn)",
+          "1.000.000 (một triệu)",
+          "10.000.000 (mười triệu)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "1 लाख = 100.000; 1 करोड़ = 10.000.000 (100 लाख)."
+      },
+      {
+        "id": "cp6_q10",
+        "category": "listening",
+        "prompt": "Nghe câu kết thúc lộ trình và chọn bản dịch tiếng Việt đúng nhất:",
+        "audioUrl": "/media/audio/checkpoints/cp6_l2.mp3",
+        "options": [
+          "Hôm qua tôi đã đi chợ mua trái cây.",
+          "Năm tới tôi sẽ đi du lịch Ấn Độ.",
+          "Cửa hàng hôm nay đóng cửa vì là Chủ nhật.",
+          "Tôi muốn một ly trà không đường."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu đọc là 'अगले साल मैं भारत की यात्रा करूँगा।'"
+      }
+    ]
+  }
+]

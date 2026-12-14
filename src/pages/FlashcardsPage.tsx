@@ -7,11 +7,13 @@ import { Flashcard3D } from "../components/Flashcard3D";
 import { playAudioFile } from "../lib/audio";
 
 type StatusFilter = "due" | "all" | "new" | "mastered";
+type GrammarTagFilter = "all" | "ne" | "ko" | "intransitive" | "pairs";
 
 export const FlashcardsPage: React.FC = () => {
   const { progress, srsMap, reviewVocab } = useProgress();
   const [phaseFilter, setPhaseFilter] = useState<number | "all">("all");
   const [categoryFilter, setCategoryFilter] = useState<string>("all");
+  const [tagFilter, setTagFilter] = useState<GrammarTagFilter>("all");
   const [statusFilter, setStatusFilter] = useState<StatusFilter>("due");
   const [hideFrontRoman, setHideFrontRoman] = useState(progress.hideRomanization);
   const [cursor, setCursor] = useState(0);
@@ -27,13 +29,17 @@ export const FlashcardsPage: React.FC = () => {
     return VOCAB_CARDS.filter((c) => {
       if (phaseFilter !== "all" && c.phase !== phaseFilter) return false;
       if (categoryFilter !== "all" && c.category !== categoryFilter) return false;
+      if (tagFilter === "ne" && !c.takesNe) return false;
+      if (tagFilter === "ko" && !c.takesKo) return false;
+      if (tagFilter === "intransitive" && !c.isIntransitive) return false;
+      if (tagFilter === "pairs" && !c.hindiVariant && !c.urduVariant) return false;
       const st = srsMap[c.id];
       if (statusFilter === "due") return isCardDue(st);
       if (statusFilter === "new") return !st;
       if (statusFilter === "mastered") return isCardMastered(st);
       return true;
     });
-  }, [phaseFilter, categoryFilter, statusFilter, srsMap]);
+  }, [phaseFilter, categoryFilter, tagFilter, statusFilter, srsMap]);
 
   const currentCard = filteredCards[cursor % Math.max(1, filteredCards.length)];
 
@@ -71,22 +77,20 @@ export const FlashcardsPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setViewMode("review")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "review"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "review"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Ôn thẻ SM-2
           </button>
           <button
             type="button"
             onClick={() => setViewMode("glossary")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "glossary"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "glossary"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Bảng từ điển ({VOCAB_CARDS.length})
           </button>
@@ -133,6 +137,24 @@ export const FlashcardsPage: React.FC = () => {
                 {cat}
               </option>
             ))}
+          </select>
+
+          {/* Grammar Tag Filter */}
+          <select
+            value={tagFilter}
+            onChange={(e) => {
+              setTagFilter(e.target.value as GrammarTagFilter);
+              setCursor(0);
+              setFlipped(false);
+            }}
+            aria-label="Lọc theo Nhãn ngữ pháp"
+            className="border border-[#111111] bg-white px-3 py-2 text-xs font-mono-academic min-h-[40px]"
+          >
+            <option value="all">Tất cả nhãn ngữ pháp</option>
+            <option value="ne">[N] Động từ lấy ने</option>
+            <option value="ko">[K] Chủ ngữ trải nghiệm को</option>
+            <option value="intransitive">[I] Nội động từ (không ने)</option>
+            <option value="pairs">Cặp song sinh Hindi–Urdu</option>
           </select>
 
           {/* Status Select */}

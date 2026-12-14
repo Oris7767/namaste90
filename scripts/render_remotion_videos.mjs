@@ -1,10 +1,9 @@
 /**
- * Batch Remotion MP4 Renderer for Namaste 90 (24 Lessons + 8 Communication Videos)
+ * Batch Remotion MP4 Renderer for Namaste 90
+ * Supports: 24 Lessons (l1..l24), 8 Communication Scenarios (comm_<slug>), 8 Readings (reading_<slug>)
  * Usage:
- *   node scripts/render_remotion_videos.mjs l1
- *   node scripts/render_remotion_videos.mjs comm_airport
- *   node scripts/render_remotion_videos.mjs l1 l2 l3 l4
- *   node scripts/render_remotion_videos.mjs comm_all
+ *   node scripts/render_remotion_videos.mjs l1 l12 comm_market reading_diwali
+ *   node scripts/render_remotion_videos.mjs reading_all
  *   node scripts/render_remotion_videos.mjs all
  */
 import { execSync } from "node:child_process";
@@ -26,18 +25,35 @@ const COMM_IDS = [
   "comm_health",
 ];
 
+const READING_IDS = [
+  "reading_dincharya",
+  "reading_phalwala",
+  "reading_mithaiwala",
+  "reading_allahabad_sadak",
+  "reading_diwali",
+  "reading_kala_niketan",
+  "reading_dhobi_kasur",
+  "reading_shakuntala",
+];
+
 const args = process.argv.slice(2);
 let targets = args.length ? args : ["l1"];
 
 if (targets.includes("all")) {
-  targets = [...Array.from({ length: 24 }, (_, i) => `l${i + 1}`), ...COMM_IDS];
+  targets = [...Array.from({ length: 24 }, (_, i) => `l${i + 1}`), ...COMM_IDS, ...READING_IDS];
 } else if (targets.includes("comm_all")) {
   targets = COMM_IDS;
+} else if (targets.includes("reading_all")) {
+  targets = READING_IDS;
 }
 
 for (const id of targets) {
-  const isComm = id.startsWith("comm_");
-  const compId = isComm ? `Comm-${id.replace(/^comm_/, "")}` : `Lesson-${id}`;
+  let compId = `Lesson-${id}`;
+  if (id.startsWith("comm_")) {
+    compId = `Comm-${id.replace(/^comm_/, "")}`;
+  } else if (id.startsWith("reading_")) {
+    compId = `Reading-${id.replace(/^reading_/, "").replace(/_/g, "-")}`;
+  }
   const outPath = path.join(OUT_DIR, `${id}.mp4`);
   console.log(`\n[Remotion] Rendering ${compId} -> ${outPath}`);
   execSync(

@@ -1,0 +1,1296 @@
+{
+  "numbers": [
+    {
+      "value": 0,
+      "devanagariDigit": "०",
+      "hi": "शून्य",
+      "ro": "śūnya",
+      "vi": "không",
+      "patternNote": "Cũng đọc là ज़ीरो (zīro) trong số điện thoại",
+      "audioUrl": "/media/audio/numbers/num_000.mp3"
+    },
+    {
+      "value": 1,
+      "devanagariDigit": "१",
+      "hi": "एक",
+      "ro": "ek",
+      "vi": "một",
+      "patternNote": "Cơ sở",
+      "audioUrl": "/media/audio/numbers/num_001.mp3"
+    },
+    {
+      "value": 2,
+      "devanagariDigit": "२",
+      "hi": "दो",
+      "ro": "do",
+      "vi": "hai",
+      "patternNote": "Cơ sở",
+      "audioUrl": "/media/audio/numbers/num_002.mp3"
+    },
+    {
+      "value": 3,
+      "devanagariDigit": "३",
+      "hi": "तीन",
+      "ro": "tīn",
+      "vi": "ba",
+      "patternNote": "Cơ sở",
+      "audioUrl": "/media/audio/numbers/num_003.mp3"
+    },
+    {
+      "value": 4,
+      "devanagariDigit": "४",
+      "hi": "चार",
+      "ro": "cār",
+      "vi": "bốn",
+      "patternNote": "Cơ sở",
+      "audioUrl": "/media/audio/numbers/num_004.mp3"
+    },
+    {
+      "value": 5,
+      "devanagariDigit": "५",
+      "hi": "पाँच",
+      "ro": "pā̃c",
+      "vi": "năm",
+      "patternNote": "Âm mũi ँ",
+      "audioUrl": "/media/audio/numbers/num_005.mp3"
+    },
+    {
+      "value": 6,
+      "devanagariDigit": "६",
+      "hi": "छह",
+      "ro": "chah",
+      "vi": "sáu",
+      "patternNote": "Khẩu ngữ thường đọc 'chai/che'",
+      "audioUrl": "/media/audio/numbers/num_006.mp3"
+    },
+    {
+      "value": 7,
+      "devanagariDigit": "७",
+      "hi": "सात",
+      "ro": "sāt",
+      "vi": "bảy",
+      "patternNote": "Âm răng त (khác साठ = 60)",
+      "audioUrl": "/media/audio/numbers/num_007.mp3"
+    },
+    {
+      "value": 8,
+      "devanagariDigit": "८",
+      "hi": "आठ",
+      "ro": "āṭh",
+      "vi": "tám",
+      "patternNote": "Âm uốn lưỡi bật hơi ठ",
+      "audioUrl": "/media/audio/numbers/num_008.mp3"
+    },
+    {
+      "value": 9,
+      "devanagariDigit": "९",
+      "hi": "नौ",
+      "ro": "nau",
+      "vi": "chín",
+      "patternNote": "Cơ sở",
+      "audioUrl": "/media/audio/numbers/num_009.mp3"
+    },
+    {
+      "value": 10,
+      "devanagariDigit": "१०",
+      "hi": "दस",
+      "ro": "das",
+      "vi": "mười",
+      "patternNote": "Hàng chục đầu tiên",
+      "audioUrl": "/media/audio/numbers/num_010.mp3"
+    },
+    {
+      "value": 11,
+      "devanagariDigit": "११",
+      "hi": "ग्यारह",
+      "ro": "gyārah",
+      "vi": "mười một",
+      "patternNote": "Nhóm -रह (11–18)",
+      "audioUrl": "/media/audio/numbers/num_011.mp3"
+    },
+    {
+      "value": 12,
+      "devanagariDigit": "१२",
+      "hi": "बारह",
+      "ro": "bārah",
+      "vi": "mười hai",
+      "patternNote": "Nhóm -रह",
+      "audioUrl": "/media/audio/numbers/num_012.mp3"
+    },
+    {
+      "value": 13,
+      "devanagariDigit": "१३",
+      "hi": "तेरह",
+      "ro": "terah",
+      "vi": "mười ba",
+      "patternNote": "Nhóm -रह",
+      "audioUrl": "/media/audio/numbers/num_013.mp3"
+    },
+    {
+      "value": 14,
+      "devanagariDigit": "१४",
+      "hi": "चौदह",
+      "ro": "caudah",
+      "vi": "mười bốn",
+      "patternNote": "14 năm lưu đày của Ram",
+      "audioUrl": "/media/audio/numbers/num_014.mp3"
+    },
+    {
+      "value": 15,
+      "devanagariDigit": "१५",
+      "hi": "पंद्रह",
+      "ro": "pandrah",
+      "vi": "mười lăm",
+      "patternNote": "Nhóm -रह",
+      "audioUrl": "/media/audio/numbers/num_015.mp3"
+    },
+    {
+      "value": 16,
+      "devanagariDigit": "१६",
+      "hi": "सोलह",
+      "ro": "solah",
+      "vi": "mười sáu",
+      "patternNote": "Nhóm -लह",
+      "audioUrl": "/media/audio/numbers/num_016.mp3"
+    },
+    {
+      "value": 17,
+      "devanagariDigit": "१७",
+      "hi": "सत्रह",
+      "ro": "satrah",
+      "vi": "mười bảy",
+      "patternNote": "Nhóm -रह",
+      "audioUrl": "/media/audio/numbers/num_017.mp3"
+    },
+    {
+      "value": 18,
+      "devanagariDigit": "१८",
+      "hi": "अठारह",
+      "ro": "aṭhārah",
+      "vi": "mười tám",
+      "patternNote": "Nhóm -रह",
+      "audioUrl": "/media/audio/numbers/num_018.mp3"
+    },
+    {
+      "value": 19,
+      "devanagariDigit": "१९",
+      "hi": "उन्नीस",
+      "ro": "unnīs",
+      "vi": "mười chín",
+      "patternNote": "Quy tắc उन- = kém 1 so với 20 (बीस)",
+      "audioUrl": "/media/audio/numbers/num_019.mp3"
+    },
+    {
+      "value": 20,
+      "devanagariDigit": "२०",
+      "hi": "बीस",
+      "ro": "bīs",
+      "vi": "hai mươi",
+      "patternNote": "Mốc 20",
+      "audioUrl": "/media/audio/numbers/num_020.mp3"
+    },
+    {
+      "value": 21,
+      "devanagariDigit": "२१",
+      "hi": "इक्कीस",
+      "ro": "ikkīs",
+      "vi": "hai mươi mốt",
+      "patternNote": "Nhóm -ईस",
+      "audioUrl": "/media/audio/numbers/num_021.mp3"
+    },
+    {
+      "value": 22,
+      "devanagariDigit": "२२",
+      "hi": "बाईस",
+      "ro": "bāīs",
+      "vi": "hai mươi hai",
+      "patternNote": "Nhóm -ईस",
+      "audioUrl": "/media/audio/numbers/num_022.mp3"
+    },
+    {
+      "value": 23,
+      "devanagariDigit": "२३",
+      "hi": "तेईस",
+      "ro": "teīs",
+      "vi": "hai mươi ba",
+      "patternNote": "Nhóm -ईस",
+      "audioUrl": "/media/audio/numbers/num_023.mp3"
+    },
+    {
+      "value": 24,
+      "devanagariDigit": "२४",
+      "hi": "चौबीस",
+      "ro": "caubīs",
+      "vi": "hai mươi tư",
+      "patternNote": "24 bài học cốt lõi!",
+      "audioUrl": "/media/audio/numbers/num_024.mp3"
+    },
+    {
+      "value": 25,
+      "devanagariDigit": "२५",
+      "hi": "पच्चीस",
+      "ro": "paccīs",
+      "vi": "hai mươi lăm",
+      "patternNote": "Phụ âm kép च्च",
+      "audioUrl": "/media/audio/numbers/num_025.mp3"
+    },
+    {
+      "value": 26,
+      "devanagariDigit": "२६",
+      "hi": "छब्बीस",
+      "ro": "chabbīs",
+      "vi": "hai mươi sáu",
+      "patternNote": "Phụ âm kép ब्ब",
+      "audioUrl": "/media/audio/numbers/num_026.mp3"
+    },
+    {
+      "value": 27,
+      "devanagariDigit": "२७",
+      "hi": "सत्ताईस",
+      "ro": "sattāīs",
+      "vi": "hai mươi bảy",
+      "patternNote": "Phụ âm kép त्त",
+      "audioUrl": "/media/audio/numbers/num_027.mp3"
+    },
+    {
+      "value": 28,
+      "devanagariDigit": "२८",
+      "hi": "अट्ठाईस",
+      "ro": "aṭṭhāīs",
+      "vi": "hai mươi tám",
+      "patternNote": "Phụ âm kép ट्ठ",
+      "audioUrl": "/media/audio/numbers/num_028.mp3"
+    },
+    {
+      "value": 29,
+      "devanagariDigit": "२९",
+      "hi": "उनतीस",
+      "ro": "untīs",
+      "vi": "hai mươi chín",
+      "patternNote": "उन- = kém 1 so với 30 (तीस)",
+      "audioUrl": "/media/audio/numbers/num_029.mp3"
+    },
+    {
+      "value": 30,
+      "devanagariDigit": "३०",
+      "hi": "तीस",
+      "ro": "tīs",
+      "vi": "ba mươi",
+      "patternNote": "Mốc 30",
+      "audioUrl": "/media/audio/numbers/num_030.mp3"
+    },
+    {
+      "value": 31,
+      "devanagariDigit": "३१",
+      "hi": "इकतीस",
+      "ro": "iktīs",
+      "vi": "ba mươi mốt",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_031.mp3"
+    },
+    {
+      "value": 32,
+      "devanagariDigit": "३२",
+      "hi": "बत्तीस",
+      "ro": "battīs",
+      "vi": "ba mươi hai",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_032.mp3"
+    },
+    {
+      "value": 33,
+      "devanagariDigit": "३३",
+      "hi": "तैंतीस",
+      "ro": "taĩtīs",
+      "vi": "ba mươi ba",
+      "patternNote": "33 phụ âm Devanagari!",
+      "audioUrl": "/media/audio/numbers/num_033.mp3"
+    },
+    {
+      "value": 34,
+      "devanagariDigit": "३४",
+      "hi": "चौंतीस",
+      "ro": "caũtīs",
+      "vi": "ba mươi tư",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_034.mp3"
+    },
+    {
+      "value": 35,
+      "devanagariDigit": "३५",
+      "hi": "पैंतीस",
+      "ro": "paĩtīs",
+      "vi": "ba mươi lăm",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_035.mp3"
+    },
+    {
+      "value": 36,
+      "devanagariDigit": "३६",
+      "hi": "छत्तीस",
+      "ro": "chattīs",
+      "vi": "ba mươi sáu",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_036.mp3"
+    },
+    {
+      "value": 37,
+      "devanagariDigit": "३७",
+      "hi": "सैंतीस",
+      "ro": "saĩtīs",
+      "vi": "ba mươi bảy",
+      "patternNote": "Nhóm -तीस",
+      "audioUrl": "/media/audio/numbers/num_037.mp3"
+    },
+    {
+      "value": 38,
+      "devanagariDigit": "३८",
+      "hi": "अड़तीस",
+      "ro": "aṛtīs",
+      "vi": "ba mươi tám",
+      "patternNote": "Chú ý âm vỗ ड़",
+      "audioUrl": "/media/audio/numbers/num_038.mp3"
+    },
+    {
+      "value": 39,
+      "devanagariDigit": "३९",
+      "hi": "उनतालीस",
+      "ro": "untālīs",
+      "vi": "ba mươi chín",
+      "patternNote": "उन- = kém 1 so với 40 (चालीस)",
+      "audioUrl": "/media/audio/numbers/num_039.mp3"
+    },
+    {
+      "value": 40,
+      "devanagariDigit": "४०",
+      "hi": "चालीस",
+      "ro": "cālīs",
+      "vi": "bốn mươi",
+      "patternNote": "Mốc 40",
+      "audioUrl": "/media/audio/numbers/num_040.mp3"
+    },
+    {
+      "value": 41,
+      "devanagariDigit": "४१",
+      "hi": "इकतालीस",
+      "ro": "iktālīs",
+      "vi": "bốn mươi mốt",
+      "patternNote": "Nhóm -तालीस",
+      "audioUrl": "/media/audio/numbers/num_041.mp3"
+    },
+    {
+      "value": 42,
+      "devanagariDigit": "४२",
+      "hi": "बयालीस",
+      "ro": "bayālīs",
+      "vi": "bốn mươi hai",
+      "patternNote": "Nhóm -आलीस",
+      "audioUrl": "/media/audio/numbers/num_042.mp3"
+    },
+    {
+      "value": 43,
+      "devanagariDigit": "४३",
+      "hi": "तैंतालीस",
+      "ro": "taĩtālīs",
+      "vi": "bốn mươi ba",
+      "patternNote": "Nhóm -तालीस",
+      "audioUrl": "/media/audio/numbers/num_043.mp3"
+    },
+    {
+      "value": 44,
+      "devanagariDigit": "४४",
+      "hi": "चौवालीस",
+      "ro": "cauvālīs",
+      "vi": "bốn mươi tư",
+      "patternNote": "Nhóm -वालीस",
+      "audioUrl": "/media/audio/numbers/num_044.mp3"
+    },
+    {
+      "value": 45,
+      "devanagariDigit": "४५",
+      "hi": "पैंतालीस",
+      "ro": "paĩtālīs",
+      "vi": "bốn mươi lăm",
+      "patternNote": "Nửa chặng 90 ngày!",
+      "audioUrl": "/media/audio/numbers/num_045.mp3"
+    },
+    {
+      "value": 46,
+      "devanagariDigit": "४६",
+      "hi": "छियालीस",
+      "ro": "chiyālīs",
+      "vi": "bốn mươi sáu",
+      "patternNote": "Nhóm -आलीस",
+      "audioUrl": "/media/audio/numbers/num_046.mp3"
+    },
+    {
+      "value": 47,
+      "devanagariDigit": "४७",
+      "hi": "सैंतालीस",
+      "ro": "saĩtālīs",
+      "vi": "bốn mươi bảy",
+      "patternNote": "Nhóm -तालीस",
+      "audioUrl": "/media/audio/numbers/num_047.mp3"
+    },
+    {
+      "value": 48,
+      "devanagariDigit": "४८",
+      "hi": "अड़तालीस",
+      "ro": "aṛtālīs",
+      "vi": "bốn mươi tám",
+      "patternNote": "Chú ý âm vỗ ड़",
+      "audioUrl": "/media/audio/numbers/num_048.mp3"
+    },
+    {
+      "value": 49,
+      "devanagariDigit": "४९",
+      "hi": "उनचास",
+      "ro": "uncās",
+      "vi": "bốn mươi chín",
+      "patternNote": "उन- = kém 1 so với 50 (पचास)",
+      "audioUrl": "/media/audio/numbers/num_049.mp3"
+    },
+    {
+      "value": 50,
+      "devanagariDigit": "५०",
+      "hi": "पचास",
+      "ro": "pacās",
+      "vi": "năm mươi",
+      "patternNote": "Mốc 50",
+      "audioUrl": "/media/audio/numbers/num_050.mp3"
+    },
+    {
+      "value": 51,
+      "devanagariDigit": "५१",
+      "hi": "इक्यावन",
+      "ro": "ikyāvan",
+      "vi": "năm mươi mốt",
+      "patternNote": "Nhóm -वन",
+      "audioUrl": "/media/audio/numbers/num_051.mp3"
+    },
+    {
+      "value": 52,
+      "devanagariDigit": "५२",
+      "hi": "बावन",
+      "ro": "bāvan",
+      "vi": "năm mươi hai",
+      "patternNote": "Nhóm -वन",
+      "audioUrl": "/media/audio/numbers/num_052.mp3"
+    },
+    {
+      "value": 53,
+      "devanagariDigit": "५३",
+      "hi": "तिरपन",
+      "ro": "tirpan",
+      "vi": "năm mươi ba",
+      "patternNote": "Nhóm -पन",
+      "audioUrl": "/media/audio/numbers/num_053.mp3"
+    },
+    {
+      "value": 54,
+      "devanagariDigit": "५४",
+      "hi": "चौवन",
+      "ro": "cauvan",
+      "vi": "năm mươi tư",
+      "patternNote": "Nhóm -वन",
+      "audioUrl": "/media/audio/numbers/num_054.mp3"
+    },
+    {
+      "value": 55,
+      "devanagariDigit": "५५",
+      "hi": "पचपन",
+      "ro": "pacpan",
+      "vi": "năm mươi lăm",
+      "patternNote": "Nhóm -पन",
+      "audioUrl": "/media/audio/numbers/num_055.mp3"
+    },
+    {
+      "value": 56,
+      "devanagariDigit": "५६",
+      "hi": "छप्पन",
+      "ro": "chappan",
+      "vi": "năm mươi sáu",
+      "patternNote": "Nhóm -पन",
+      "audioUrl": "/media/audio/numbers/num_056.mp3"
+    },
+    {
+      "value": 57,
+      "devanagariDigit": "५७",
+      "hi": "सत्तावन",
+      "ro": "sattāvan",
+      "vi": "năm mươi bảy",
+      "patternNote": "Nhóm -वन",
+      "audioUrl": "/media/audio/numbers/num_057.mp3"
+    },
+    {
+      "value": 58,
+      "devanagariDigit": "५८",
+      "hi": "अट्ठावन",
+      "ro": "aṭṭhāvan",
+      "vi": "năm mươi tám",
+      "patternNote": "Nhóm -वन",
+      "audioUrl": "/media/audio/numbers/num_058.mp3"
+    },
+    {
+      "value": 59,
+      "devanagariDigit": "५९",
+      "hi": "उनसठ",
+      "ro": "unsaṭh",
+      "vi": "năm mươi chín",
+      "patternNote": "उन- = kém 1 so với 60 (साठ)",
+      "audioUrl": "/media/audio/numbers/num_059.mp3"
+    },
+    {
+      "value": 60,
+      "devanagariDigit": "६०",
+      "hi": "साठ",
+      "ro": "sāṭh",
+      "vi": "sáu mươi",
+      "patternNote": "Mốc 60 (uốn lưỡi ठ, khác सात = 7)",
+      "audioUrl": "/media/audio/numbers/num_060.mp3"
+    },
+    {
+      "value": 61,
+      "devanagariDigit": "६१",
+      "hi": "इकसठ",
+      "ro": "iksaṭh",
+      "vi": "sáu mươi mốt",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_061.mp3"
+    },
+    {
+      "value": 62,
+      "devanagariDigit": "६२",
+      "hi": "बासठ",
+      "ro": "bāsaṭh",
+      "vi": "sáu mươi hai",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_062.mp3"
+    },
+    {
+      "value": 63,
+      "devanagariDigit": "६३",
+      "hi": "तिरसठ",
+      "ro": "tirsaṭh",
+      "vi": "sáu mươi ba",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_063.mp3"
+    },
+    {
+      "value": 64,
+      "devanagariDigit": "६४",
+      "hi": "चौंसठ",
+      "ro": "caũsaṭh",
+      "vi": "sáu mươi tư",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_064.mp3"
+    },
+    {
+      "value": 65,
+      "devanagariDigit": "६५",
+      "hi": "पैंसठ",
+      "ro": "paĩsaṭh",
+      "vi": "sáu mươi lăm",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_065.mp3"
+    },
+    {
+      "value": 66,
+      "devanagariDigit": "६६",
+      "hi": "छियासठ",
+      "ro": "chiyāsaṭh",
+      "vi": "sáu mươi sáu",
+      "patternNote": "Nhóm -सठ",
+      "audioUrl": "/media/audio/numbers/num_066.mp3"
+    },
+    {
+      "value": 67,
+      "devanagariDigit": "६७",
+      "hi": "सड़सठ",
+      "ro": "saṛsaṭh",
+      "vi": "sáu mươi bảy",
+      "patternNote": "Chú ý âm vỗ ड़",
+      "audioUrl": "/media/audio/numbers/num_067.mp3"
+    },
+    {
+      "value": 68,
+      "devanagariDigit": "६८",
+      "hi": "अड़सठ",
+      "ro": "aṛsaṭh",
+      "vi": "sáu mươi tám",
+      "patternNote": "Chú ý âm vỗ ड़",
+      "audioUrl": "/media/audio/numbers/num_068.mp3"
+    },
+    {
+      "value": 69,
+      "devanagariDigit": "६९",
+      "hi": "उनहत्तर",
+      "ro": "unhattar",
+      "vi": "sáu mươi chín",
+      "patternNote": "उन- = kém 1 so với 70 (सत्तर)",
+      "audioUrl": "/media/audio/numbers/num_069.mp3"
+    },
+    {
+      "value": 70,
+      "devanagariDigit": "७०",
+      "hi": "सत्तर",
+      "ro": "sattar",
+      "vi": "bảy mươi",
+      "patternNote": "Mốc 70",
+      "audioUrl": "/media/audio/numbers/num_070.mp3"
+    },
+    {
+      "value": 71,
+      "devanagariDigit": "७१",
+      "hi": "इकहत्तर",
+      "ro": "ikhattar",
+      "vi": "bảy mươi mốt",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_071.mp3"
+    },
+    {
+      "value": 72,
+      "devanagariDigit": "७२",
+      "hi": "बहत्तर",
+      "ro": "bahattar",
+      "vi": "bảy mươi hai",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_072.mp3"
+    },
+    {
+      "value": 73,
+      "devanagariDigit": "७३",
+      "hi": "तिहत्तर",
+      "ro": "tihattar",
+      "vi": "bảy mươi ba",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_073.mp3"
+    },
+    {
+      "value": 74,
+      "devanagariDigit": "७४",
+      "hi": "चौहत्तर",
+      "ro": "cauhattar",
+      "vi": "bảy mươi tư",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_074.mp3"
+    },
+    {
+      "value": 75,
+      "devanagariDigit": "७५",
+      "hi": "पचहत्तर",
+      "ro": "pachattar",
+      "vi": "bảy mươi lăm",
+      "patternNote": "Mốc Chặng V!",
+      "audioUrl": "/media/audio/numbers/num_075.mp3"
+    },
+    {
+      "value": 76,
+      "devanagariDigit": "७६",
+      "hi": "छिहत्तर",
+      "ro": "chihattar",
+      "vi": "bảy mươi sáu",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_076.mp3"
+    },
+    {
+      "value": 77,
+      "devanagariDigit": "७७",
+      "hi": "सतहत्तर",
+      "ro": "sathattar",
+      "vi": "bảy mươi bảy",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_077.mp3"
+    },
+    {
+      "value": 78,
+      "devanagariDigit": "७८",
+      "hi": "अठहत्तर",
+      "ro": "aṭhhattar",
+      "vi": "bảy mươi tám",
+      "patternNote": "Nhóm -हत्तर",
+      "audioUrl": "/media/audio/numbers/num_078.mp3"
+    },
+    {
+      "value": 79,
+      "devanagariDigit": "७९",
+      "hi": "उनासी",
+      "ro": "unāsī",
+      "vi": "bảy mươi chín",
+      "patternNote": "उन- = kém 1 so với 80 (अस्सी)",
+      "audioUrl": "/media/audio/numbers/num_079.mp3"
+    },
+    {
+      "value": 80,
+      "devanagariDigit": "८०",
+      "hi": "अस्सी",
+      "ro": "assī",
+      "vi": "tám mươi",
+      "patternNote": "Mốc 80",
+      "audioUrl": "/media/audio/numbers/num_080.mp3"
+    },
+    {
+      "value": 81,
+      "devanagariDigit": "८१",
+      "hi": "इक्यासी",
+      "ro": "ikyāsī",
+      "vi": "tám mươi mốt",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_081.mp3"
+    },
+    {
+      "value": 82,
+      "devanagariDigit": "८२",
+      "hi": "बयासी",
+      "ro": "bayāsī",
+      "vi": "tám mươi hai",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_082.mp3"
+    },
+    {
+      "value": 83,
+      "devanagariDigit": "८३",
+      "hi": "तिरासी",
+      "ro": "tirāsī",
+      "vi": "tám mươi ba",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_083.mp3"
+    },
+    {
+      "value": 84,
+      "devanagariDigit": "८४",
+      "hi": "चौरासी",
+      "ro": "caurāsī",
+      "vi": "tám mươi tư",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_084.mp3"
+    },
+    {
+      "value": 85,
+      "devanagariDigit": "८५",
+      "hi": "पचासी",
+      "ro": "pacāsī",
+      "vi": "tám mươi lăm",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_085.mp3"
+    },
+    {
+      "value": 86,
+      "devanagariDigit": "८६",
+      "hi": "छियासी",
+      "ro": "chiyāsī",
+      "vi": "tám mươi sáu",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_086.mp3"
+    },
+    {
+      "value": 87,
+      "devanagariDigit": "८७",
+      "hi": "सत्तासी",
+      "ro": "sattāsī",
+      "vi": "tám mươi bảy",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_087.mp3"
+    },
+    {
+      "value": 88,
+      "devanagariDigit": "८८",
+      "hi": "अट्ठासी",
+      "ro": "aṭṭhāsī",
+      "vi": "tám mươi tám",
+      "patternNote": "Nhóm -आसी",
+      "audioUrl": "/media/audio/numbers/num_088.mp3"
+    },
+    {
+      "value": 89,
+      "devanagariDigit": "८९",
+      "hi": "नवासी",
+      "ro": "navāsī",
+      "vi": "tám mươi chín",
+      "patternNote": "Ngoại lệ KHÔNG bắt đầu bằng उन-!",
+      "audioUrl": "/media/audio/numbers/num_089.mp3"
+    },
+    {
+      "value": 90,
+      "devanagariDigit": "९०",
+      "hi": "नब्बे",
+      "ro": "nabbe",
+      "vi": "chín mươi",
+      "patternNote": "Mốc Namaste 90!",
+      "audioUrl": "/media/audio/numbers/num_090.mp3"
+    },
+    {
+      "value": 91,
+      "devanagariDigit": "९१",
+      "hi": "इक्यानवे",
+      "ro": "ikyānve",
+      "vi": "chín mươi mốt",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_091.mp3"
+    },
+    {
+      "value": 92,
+      "devanagariDigit": "९२",
+      "hi": "बानवे",
+      "ro": "bānve",
+      "vi": "chín mươi hai",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_092.mp3"
+    },
+    {
+      "value": 93,
+      "devanagariDigit": "९३",
+      "hi": "तिरानवे",
+      "ro": "tirānve",
+      "vi": "chín mươi ba",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_093.mp3"
+    },
+    {
+      "value": 94,
+      "devanagariDigit": "९४",
+      "hi": "चौरानवे",
+      "ro": "caurānve",
+      "vi": "chín mươi tư",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_094.mp3"
+    },
+    {
+      "value": 95,
+      "devanagariDigit": "९५",
+      "hi": "पचानवे",
+      "ro": "pacānve",
+      "vi": "chín mươi lăm",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_095.mp3"
+    },
+    {
+      "value": 96,
+      "devanagariDigit": "९६",
+      "hi": "छियानवे",
+      "ro": "chiyānve",
+      "vi": "chín mươi sáu",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_096.mp3"
+    },
+    {
+      "value": 97,
+      "devanagariDigit": "९७",
+      "hi": "सत्तानवे",
+      "ro": "sattānve",
+      "vi": "chín mươi bảy",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_097.mp3"
+    },
+    {
+      "value": 98,
+      "devanagariDigit": "९८",
+      "hi": "अट्ठानवे",
+      "ro": "aṭṭhānve",
+      "vi": "chín mươi tám",
+      "patternNote": "Nhóm -आनवे",
+      "audioUrl": "/media/audio/numbers/num_098.mp3"
+    },
+    {
+      "value": 99,
+      "devanagariDigit": "९९",
+      "hi": "निन्यानवे",
+      "ro": "ninyānve",
+      "vi": "chín mươi chín",
+      "patternNote": "Ngoại lệ KHÔNG bắt đầu bằng उन-!",
+      "audioUrl": "/media/audio/numbers/num_099.mp3"
+    },
+    {
+      "value": 100,
+      "devanagariDigit": "१००",
+      "hi": "सौ",
+      "ro": "sau",
+      "vi": "một trăm",
+      "patternNote": "Mốc 100 (एक सौ)",
+      "audioUrl": "/media/audio/numbers/num_100.mp3"
+    }
+  ],
+  "bigNumbers": [
+    {
+      "id": "bn_100",
+      "valueLabel": "100",
+      "devanagariDigit": "१००",
+      "hi": "एक सौ",
+      "ro": "ek sau",
+      "vi": "một trăm",
+      "exampleHi": "दो सौ पचास रुपये",
+      "exampleVi": "250 rupee",
+      "audioUrl": "/media/audio/numbers/bn_100.mp3"
+    },
+    {
+      "id": "bn_1000",
+      "valueLabel": "1.000",
+      "devanagariDigit": "१,०००",
+      "hi": "एक हज़ार",
+      "ro": "ek hazār",
+      "vi": "một nghìn",
+      "exampleHi": "पाँच हज़ार रुपये",
+      "exampleVi": "5.000 rupee",
+      "audioUrl": "/media/audio/numbers/bn_1000.mp3"
+    },
+    {
+      "id": "bn_10000",
+      "valueLabel": "10.000",
+      "devanagariDigit": "१०,०००",
+      "hi": "दस हज़ार",
+      "ro": "das hazār",
+      "vi": "mười nghìn",
+      "exampleHi": "पंद्रह हज़ार लोग",
+      "exampleVi": "15.000 người",
+      "audioUrl": "/media/audio/numbers/bn_10000.mp3"
+    },
+    {
+      "id": "bn_100000",
+      "valueLabel": "1,00,000 (100 nghìn)",
+      "devanagariDigit": "१,००,०००",
+      "hi": "एक लाख",
+      "ro": "ek lākh",
+      "vi": "một Lakh (100.000 — hệ đếm Ấn Độ nhóm 2 chữ số sau hàng nghìn)",
+      "exampleHi": "दिल्ली की आबादी कई लाख है।",
+      "exampleVi": "Dân số Delhi lên tới nhiều trăm nghìn (nhiều lakh).",
+      "audioUrl": "/media/audio/numbers/bn_100000.mp3"
+    },
+    {
+      "id": "bn_10000000",
+      "valueLabel": "1,00,00,000 (10 triệu)",
+      "devanagariDigit": "१,००,००,०००",
+      "hi": "एक करोड़",
+      "ro": "ek karoṛ",
+      "vi": "một Crore (10.000.000 = 100 Lakh)",
+      "exampleHi": "भारत की जनसंख्या सौ करोड़ से अधिक है।",
+      "exampleVi": "Dân số Ấn Độ lớn hơn 100 crore (1 tỷ).",
+      "audioUrl": "/media/audio/numbers/bn_10000000.mp3"
+    }
+  ],
+  "fractions": [
+    {
+      "id": "fr_half",
+      "fractionLabel": "1/2",
+      "hi": "आधा / आधे / आधी",
+      "ro": "ādhā / ādhe / ādhī",
+      "vi": "một nửa (biến hình theo giống–số danh từ)",
+      "rule": "Đứng trước danh từ như tính từ đuôi -आ: आधा किलो (m.), आधी रोटी (f.), आधे घंटे (oblique).",
+      "exampleHi": "आधा किलो पेड़े देना।",
+      "exampleRo": "ādhā kilo peṛe denā.",
+      "exampleVi": "Lấy cho nửa cân bánh Peda nhé.",
+      "audioUrl": "/media/audio/numbers/fr_half.mp3"
+    },
+    {
+      "id": "fr_3q",
+      "fractionLabel": "3/4",
+      "hi": "पौन",
+      "ro": "paun",
+      "vi": "ba phần tư (0,75) — bất biến",
+      "rule": "Dùng một mình cho 3/4 đơn vị hoặc 12:45 (पौन बजा है).",
+      "exampleHi": "पौन घंटा लग गया।",
+      "exampleRo": "paun ghaṇṭā lag gayā.",
+      "exampleVi": "Đã mất ba phần tư tiếng (45 phút).",
+      "audioUrl": "/media/audio/numbers/fr_3q.mp3"
+    },
+    {
+      "id": "fr_sava",
+      "fractionLabel": "1¼ / +¼",
+      "hi": "सवा",
+      "ro": "savā",
+      "vi": "một phần tư hơn (đứng một mình = 1,25; trước số N = N + 0,25)",
+      "rule": "सवा = 1¼; सवा दो = 2¼ (2:15); सवा सौ = 125; सवा हज़ार = 1.250.",
+      "exampleHi": "सवा तीन बजे मिलिये।",
+      "exampleRo": "savā tīn baje miliye.",
+      "exampleVi": "Hãy gặp nhau lúc 3 giờ 15 nhé.",
+      "audioUrl": "/media/audio/numbers/fr_sava.mp3"
+    },
+    {
+      "id": "fr_dedh",
+      "fractionLabel": "1½",
+      "hi": "डेढ़",
+      "ro": "ḍeṛh",
+      "vi": "một rưỡi (1,5) — từ riêng biệt!",
+      "rule": "KHÔNG BAO GIỜ nói 'साढ़े एक'; 1,5 luôn là डेढ़ (डेढ़ बजा है = 1:30; डेढ़ सौ = 150).",
+      "exampleHi": "अभी डेढ़ बजा है।",
+      "exampleRo": "abhī ḍeṛh bajā hai.",
+      "exampleVi": "Bây giờ là 1 giờ rưỡi.",
+      "audioUrl": "/media/audio/numbers/fr_dedh.mp3"
+    },
+    {
+      "id": "fr_dhai",
+      "fractionLabel": "2½",
+      "hi": "ढाई",
+      "ro": "ḍhāī",
+      "vi": "hai rưỡi (2,5) — từ riêng biệt!",
+      "rule": "KHÔNG BAO GIỜ nói 'साढ़े दो'; 2,5 luôn là ढाई (ढाई बजे हैं = 2:30; ढाई सौ = 250).",
+      "exampleHi": "ट्रेन ढाई बजे आयेगी।",
+      "exampleRo": "ṭren ḍhāī baje āyegī.",
+      "exampleVi": "Tàu sẽ đến lúc 2 giờ rưỡi.",
+      "audioUrl": "/media/audio/numbers/fr_dhai.mp3"
+    },
+    {
+      "id": "fr_sadhe",
+      "fractionLabel": "N + ½ (từ 3 trở lên)",
+      "hi": "साढ़े",
+      "ro": "sāṛhe",
+      "vi": "rưỡi (chỉ dùng từ số 3 trở lên)",
+      "rule": "साढ़े तीन (3,5), साढ़े छह (6,5), साढ़े नौ (9,5), साढ़े बारह (12,5).",
+      "exampleHi": "मैं साढ़े छह बजे उठता हूँ।",
+      "exampleRo": "maĩ sāṛhe chah baje uṭhtā hū̃.",
+      "exampleVi": "Tôi thức dậy lúc 6 giờ rưỡi.",
+      "audioUrl": "/media/audio/numbers/fr_sadhe.mp3"
+    },
+    {
+      "id": "fr_paune",
+      "fractionLabel": "N − ¼ (kém 15)",
+      "hi": "पौने",
+      "ro": "paune",
+      "vi": "kém một phần tư (trước số N từ 2 trở lên = N − 0,25)",
+      "rule": "पौने दो = 1:45 (2 giờ kém 15); पौने पाँच = 4:45; पौने सौ = 75.",
+      "exampleHi": "कक्षा पौने नौ बजे शुरू होती है।",
+      "exampleRo": "kakṣā paune nau baje śurū hotī hai.",
+      "exampleVi": "Lớp học bắt đầu lúc 8 giờ 45 (9 giờ kém 15).",
+      "audioUrl": "/media/audio/numbers/fr_paune.mp3"
+    }
+  ],
+  "clockExamples": [
+    {
+      "id": "clk_01",
+      "hour": 1,
+      "minute": 0,
+      "timeLabel": "01:00",
+      "hi": "एक बजा है।",
+      "ro": "ek bajā hai.",
+      "vi": "Một giờ đúng.",
+      "ruleNote": "Chỉ riêng 1 giờ (và 1:15, 1:30, 12:45) dùng số ít 'बजा है'.",
+      "audioUrl": "/media/audio/numbers/clk_01.mp3"
+    },
+    {
+      "id": "clk_02",
+      "hour": 2,
+      "minute": 0,
+      "timeLabel": "02:00",
+      "hi": "दो बजे हैं।",
+      "ro": "do baje haĩ.",
+      "vi": "Hai giờ đúng.",
+      "ruleNote": "Từ 2 giờ trở lên dùng số nhiều 'बजे हैं'.",
+      "audioUrl": "/media/audio/numbers/clk_02.mp3"
+    },
+    {
+      "id": "clk_03",
+      "hour": 1,
+      "minute": 15,
+      "timeLabel": "01:15",
+      "hi": "सवा बजा है।",
+      "ro": "savā bajā hai.",
+      "vi": "Một giờ mười lăm.",
+      "ruleNote": "सवा đứng một mình = 1:15 (cũng nói सवा एक बजा है).",
+      "audioUrl": "/media/audio/numbers/clk_03.mp3"
+    },
+    {
+      "id": "clk_04",
+      "hour": 1,
+      "minute": 30,
+      "timeLabel": "01:30",
+      "hi": "डेढ़ बजा है।",
+      "ro": "ḍeṛh bajā hai.",
+      "vi": "Một giờ rưỡi.",
+      "ruleNote": "1:30 bắt buộc dùng डेढ़ + số ít बजा है.",
+      "audioUrl": "/media/audio/numbers/clk_04.mp3"
+    },
+    {
+      "id": "clk_05",
+      "hour": 1,
+      "minute": 45,
+      "timeLabel": "01:45",
+      "hi": "पौने दो बजे हैं।",
+      "ro": "paune do baje haĩ.",
+      "vi": "Hai giờ kém mười lăm (1:45).",
+      "ruleNote": "पौने + giờ kế tiếp (दो) -> số nhiều बजे हैं.",
+      "audioUrl": "/media/audio/numbers/clk_05.mp3"
+    },
+    {
+      "id": "clk_06",
+      "hour": 2,
+      "minute": 15,
+      "timeLabel": "02:15",
+      "hi": "सवा दो बजे हैं।",
+      "ro": "savā do baje haĩ.",
+      "vi": "Hai giờ mười lăm.",
+      "ruleNote": "सवा + giờ.",
+      "audioUrl": "/media/audio/numbers/clk_06.mp3"
+    },
+    {
+      "id": "clk_07",
+      "hour": 2,
+      "minute": 30,
+      "timeLabel": "02:30",
+      "hi": "ढाई बजे हैं।",
+      "ro": "ḍhāī baje haĩ.",
+      "vi": "Hai giờ rưỡi.",
+      "ruleNote": "2:30 bắt buộc dùng ढाई + बजे हैं.",
+      "audioUrl": "/media/audio/numbers/clk_07.mp3"
+    },
+    {
+      "id": "clk_08",
+      "hour": 3,
+      "minute": 30,
+      "timeLabel": "03:30",
+      "hi": "साढ़े तीन बजे हैं।",
+      "ro": "sāṛhe tīn baje haĩ.",
+      "vi": "Ba giờ rưỡi.",
+      "ruleNote": "Từ 3 giờ rưỡi trở đi dùng साढ़े + giờ.",
+      "audioUrl": "/media/audio/numbers/clk_08.mp3"
+    },
+    {
+      "id": "clk_09",
+      "hour": 4,
+      "minute": 10,
+      "timeLabel": "04:10",
+      "hi": "चार बजकर दस मिनट हुए हैं।",
+      "ro": "cār bajkar das minaṭ hue haĩ.",
+      "vi": "Bốn giờ mười phút.",
+      "ruleNote": "Giờ hơn lẻ phút: [Giờ] बजकर [Phút] मिनट.",
+      "audioUrl": "/media/audio/numbers/clk_09.mp3"
+    },
+    {
+      "id": "clk_10",
+      "hour": 5,
+      "minute": 45,
+      "timeLabel": "05:45",
+      "hi": "पौने छह बजे हैं।",
+      "ro": "paune chah baje haĩ.",
+      "vi": "Sáu giờ kém mười lăm (5:45).",
+      "ruleNote": "पौने छह = kém 15 phút tới 6 giờ.",
+      "audioUrl": "/media/audio/numbers/clk_10.mp3"
+    },
+    {
+      "id": "clk_11",
+      "hour": 6,
+      "minute": 30,
+      "timeLabel": "06:30",
+      "hi": "साढ़े छह बजे हैं।",
+      "ro": "sāṛhe chah baje haĩ.",
+      "vi": "Sáu giờ rưỡi.",
+      "ruleNote": "Không thêm 'पर' khi nói 'lúc 6:30' (साढ़े छह बजे आओ).",
+      "audioUrl": "/media/audio/numbers/clk_11.mp3"
+    },
+    {
+      "id": "clk_12",
+      "hour": 7,
+      "minute": 20,
+      "timeLabel": "07:20",
+      "hi": "सात बजकर बीस मिनट हुए हैं।",
+      "ro": "sāt bajkar bīs minaṭ hue haĩ.",
+      "vi": "Bảy giờ hai mươi phút.",
+      "ruleNote": "बजकर = sau khi điểm chuông.",
+      "audioUrl": "/media/audio/numbers/clk_12.mp3"
+    },
+    {
+      "id": "clk_13",
+      "hour": 8,
+      "minute": 55,
+      "timeLabel": "08:55",
+      "hi": "नौ बजने में पाँच मिनट बाक़ी हैं।",
+      "ro": "nau bajne mẽ pā̃c minaṭ bāqī haĩ.",
+      "vi": "Chín giờ kém năm phút (8:55).",
+      "ruleNote": "Giờ kém lẻ phút: [Giờ tới] बजने में [Phút] मिनट बाक़ी हैं.",
+      "audioUrl": "/media/audio/numbers/clk_13.mp3"
+    },
+    {
+      "id": "clk_14",
+      "hour": 9,
+      "minute": 15,
+      "timeLabel": "09:15",
+      "hi": "रात के सवा नौ बजे हैं।",
+      "ro": "rāt ke savā nau baje haĩ.",
+      "vi": "Chín giờ mười lăm tối.",
+      "ruleNote": "Nối buổi với giờ bằng 'के': रात के सवा नौ बजे.",
+      "audioUrl": "/media/audio/numbers/clk_14.mp3"
+    },
+    {
+      "id": "clk_15",
+      "hour": 11,
+      "minute": 50,
+      "timeLabel": "11:50",
+      "hi": "बारह बजने में दस मिनट बाक़ी हैं।",
+      "ro": "bārah bajne mẽ das minaṭ bāqī haĩ.",
+      "vi": "Mười hai giờ kém mười (11:50).",
+      "ruleNote": "Mẫu UT Austin §29 chuẩn học thuật.",
+      "audioUrl": "/media/audio/numbers/clk_15.mp3"
+    },
+    {
+      "id": "clk_16",
+      "hour": 12,
+      "minute": 45,
+      "timeLabel": "12:45",
+      "hi": "पौन बजा है।",
+      "ro": "paun bajā hai.",
+      "vi": "Một giờ kém mười lăm (12:45).",
+      "ruleNote": "12:45 là trường hợp đặc biệt dùng पौन + số ít बजा है!",
+      "audioUrl": "/media/audio/numbers/clk_16.mp3"
+    }
+  ],
+  "dayParts": [
+    {
+      "id": "dp_1",
+      "hi": "सवेरे / सुबह",
+      "ro": "savere / subah",
+      "vi": "buổi sáng",
+      "postpositionRule": "KHÔNG đi kèm giới từ 'को' (nói सवेरे, không nói सवेरे को).",
+      "exampleHi": "मैं सवेरे सात बजे चाय पीता हूँ।",
+      "exampleVi": "Tôi uống trà lúc 7 giờ sáng.",
+      "audioUrl": "/media/audio/numbers/dp_1.mp3"
+    },
+    {
+      "id": "dp_2",
+      "hi": "दोपहर को",
+      "ro": "dopahar ko",
+      "vi": "buổi trưa",
+      "postpositionRule": "Đi kèm 'को' (hoặc 'में' khi nhấn mạnh giữa trưa).",
+      "exampleHi": "दोपहर को बहुत गर्मी होती है।",
+      "exampleVi": "Buổi trưa trời rất nóng.",
+      "audioUrl": "/media/audio/numbers/dp_2.mp3"
+    },
+    {
+      "id": "dp_3",
+      "hi": "शाम को",
+      "ro": "śām ko",
+      "vi": "buổi chiều tối",
+      "postpositionRule": "Luôn dùng kèm 'को' (शाम को, आज शाम को).",
+      "exampleHi": "आज शाम को हम बाज़ार चलेंगे।",
+      "exampleVi": "Chiều tối nay chúng ta sẽ đi chợ.",
+      "audioUrl": "/media/audio/numbers/dp_3.mp3"
+    },
+    {
+      "id": "dp_4",
+      "hi": "रात को",
+      "ro": "rāt ko",
+      "vi": "ban đêm",
+      "postpositionRule": "Dùng kèm 'को' (hoặc रात के दस बजे khi gắn giờ cụ thể).",
+      "exampleHi": "रात को सड़क शांत रहती है।",
+      "exampleVi": "Ban đêm con đường rất yên tĩnh.",
+      "audioUrl": "/media/audio/numbers/dp_4.mp3"
+    },
+    {
+      "id": "dp_5",
+      "hi": "कल / परसों",
+      "ro": "kal / parsõ",
+      "vi": "hôm qua & ngày mai / hôm kia & ngày kia",
+      "postpositionRule": "Không dùng 'को'; ngữ cảnh động từ quá khứ hay tương lai quyết định nghĩa!",
+      "exampleHi": "कल मैं दिल्ली गया था और कल फिर जाऊँगा।",
+      "exampleVi": "Hôm qua tôi đã đi Delhi và ngày mai sẽ lại đi.",
+      "audioUrl": "/media/audio/numbers/dp_5.mp3"
+    },
+    {
+      "id": "dp_6",
+      "hi": "सोमवार को / पहली तारीख़ को",
+      "ro": "somvār ko / pahlī tārīx ko",
+      "vi": "vào Thứ Hai / vào ngày mùng 1",
+      "postpositionRule": "Các thứ trong tuần và ngày dương lịch luôn dùng 'को' (UT Austin §17).",
+      "exampleHi": "हम सोमवार को और पहली तारीख़ को मिलते हैं।",
+      "exampleVi": "Chúng tôi gặp nhau vào Thứ Hai và ngày mùng 1.",
+      "audioUrl": "/media/audio/numbers/dp_6.mp3"
+    }
+  ]
+}

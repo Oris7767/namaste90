@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "fsi1",
+    "number": 1,
+    "phase": 1,
+    "fsiLessonRef": "FSI Lesson 1 (p. xii & p. 6) — Backwards Buildup & Greeting Ritual",
+    "title": "Kỹ thuật Đọc ngược (Backwards Buildup) & Nghi thức Chào hỏi",
+    "hindiTitle": "नमस्ते और परिचय",
+    "grammarFocus": "Luyện giữ nguyên ngữ điệu cuối câu SOV bằng cách ghép ngược từ cuối câu lên đầu câu (phương pháp kinh điển của Viện Ngoại giao Hoa Kỳ FSI).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi1_bb1",
+        "step": 1,
+        "hi": "क्या है?",
+        "ro": "kyā hai?",
+        "vi": "... là gì?",
+        "audioUrl": "/media/audio/fsi/fsi1_bb1.mp3"
+      },
+      {
+        "id": "fsi1_bb2",
+        "step": 2,
+        "hi": "नाम क्या है?",
+        "ro": "nām kyā hai?",
+        "vi": "... tên là gì?",
+        "audioUrl": "/media/audio/fsi/fsi1_bb2.mp3"
+      },
+      {
+        "id": "fsi1_bb3",
+        "step": 3,
+        "hi": "देश का नाम क्या है?",
+        "ro": "deś kā nām kyā hai?",
+        "vi": "... tên của đất nước là gì?",
+        "audioUrl": "/media/audio/fsi/fsi1_bb3.mp3"
+      },
+      {
+        "id": "fsi1_bb4",
+        "step": 4,
+        "hi": "इस देश का नाम क्या है?",
+        "ro": "is deś kā nām kyā hai?",
+        "vi": "Tên của đất nước này là gì?",
+        "audioUrl": "/media/audio/fsi/fsi1_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi1_m1",
+        "hi": "नमस्ते, आप कैसे हैं?",
+        "ro": "namaste, āp kaise haĩ?",
+        "vi": "Xin chào, ngài (nam) có khỏe không?",
+        "slotHighlight": "कैसे (nam/kính trọng)",
+        "audioUrl": "/media/audio/fsi/fsi1_m1.mp3"
+      },
+      {
+        "id": "fsi1_m2",
+        "hi": "नमस्ते, आप कैसी हैं?",
+        "ro": "namaste, āp kaisī haĩ?",
+        "vi": "Xin chào, chị/bà (nữ) có khỏe không?",
+        "slotHighlight": "कैसी (nữ)",
+        "audioUrl": "/media/audio/fsi/fsi1_m2.mp3"
+      },
+      {
+        "id": "fsi1_m3",
+        "hi": "जी, मैं बिलकुल ठीक हूँ।",
+        "ro": "jī, maĩ bilkul ṭhīk hū̃.",
+        "vi": "Vâng, tôi hoàn toàn khỏe ạ.",
+        "slotHighlight": "बिलकुल ठीक",
+        "audioUrl": "/media/audio/fsi/fsi1_m3.mp3"
+      },
+      {
+        "id": "fsi1_m4",
+        "hi": "और आपके घर में सब कैसे हैं?",
+        "ro": "aur āpke ghar mẽ sab kaise haĩ?",
+        "vi": "Và mọi người trong nhà ngài thế nào ạ?",
+        "slotHighlight": "घर में सब",
+        "audioUrl": "/media/audio/fsi/fsi1_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi1_c1",
+        "speaker": "Học viên A",
+        "voice": "male",
+        "hi": "नमस्ते शर्मा जी, आप कैसे हैं?",
+        "ro": "namaste śarmā jī, āp kaise haĩ?",
+        "vi": "Chào ông Sharma, ông có khỏe không?",
+        "audioUrl": "/media/audio/fsi/fsi1_c1.mp3"
+      },
+      {
+        "id": "fsi1_c2",
+        "speaker": "Bà Sharma",
+        "voice": "female",
+        "hi": "नमस्ते, भगवान की दया से मैं ठीक हूँ। आप सुनाइये?",
+        "ro": "namaste, bhagvān kī dayā se maĩ ṭhīk hū̃. āp sunāiye?",
+        "vi": "Chào anh, ơn trời tôi khỏe. Còn anh thế nào?",
+        "audioUrl": "/media/audio/fsi/fsi1_c2.mp3"
+      },
+      {
+        "id": "fsi1_c3",
+        "speaker": "Học viên A",
+        "voice": "male",
+        "hi": "मैं भी ठीक हूँ। बहुत धन्यवाद।",
+        "ro": "maĩ bhī ṭhīk hū̃. bahut dhanyavād.",
+        "vi": "Tôi cũng khỏe ạ. Cảm ơn nhiều.",
+        "audioUrl": "/media/audio/fsi/fsi1_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi2",
+    "number": 2,
+    "phase": 2,
+    "fsiLessonRef": "FSI Lesson 2–4 — Geography, Nationality & Where Are You From?",
+    "title": "Địa lý, Quốc tịch & Xuất xứ (कहाँ से)",
+    "hindiTitle": "देश, शहर और राष्ट्रीयता",
+    "grammarFocus": "Luyện thay thế danh từ thành phố/quốc gia với giới từ से (từ) và में (tại).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi2_bb1",
+        "step": 1,
+        "hi": "रहते हैं?",
+        "ro": "rahte haĩ?",
+        "vi": "... sống?",
+        "audioUrl": "/media/audio/fsi/fsi2_bb1.mp3"
+      },
+      {
+        "id": "fsi2_bb2",
+        "step": 2,
+        "hi": "कहाँ रहते हैं?",
+        "ro": "kahā̃ rahte haĩ?",
+        "vi": "... sống ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi2_bb2.mp3"
+      },
+      {
+        "id": "fsi2_bb3",
+        "step": 3,
+        "hi": "आजकल कहाँ रहते हैं?",
+        "ro": "ājkal kahā̃ rahte haĩ?",
+        "vi": "... dạo này sống ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi2_bb3.mp3"
+      },
+      {
+        "id": "fsi2_bb4",
+        "step": 4,
+        "hi": "आप आजकल कहाँ रहते हैं?",
+        "ro": "āp ājkal kahā̃ rahte haĩ?",
+        "vi": "Dạo này ngài sống ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi2_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi2_m1",
+        "hi": "मैं वियतनाम से हूँ।",
+        "ro": "maĩ viyatnām se hū̃.",
+        "vi": "Tôi đến từ Việt Nam.",
+        "slotHighlight": "वियतनाम से",
+        "audioUrl": "/media/audio/fsi/fsi2_m1.mp3"
+      },
+      {
+        "id": "fsi2_m2",
+        "hi": "मेरा घर हनोई में है।",
+        "ro": "merā ghar hanoī mẽ hai.",
+        "vi": "Nhà tôi ở Hà Nội.",
+        "slotHighlight": "हनोई में",
+        "audioUrl": "/media/audio/fsi/fsi2_m2.mp3"
+      },
+      {
+        "id": "fsi2_m3",
+        "hi": "जयपुर राजस्थान की राजधानी है।",
+        "ro": "jaypur rājasthān kī rājdhānī hai.",
+        "vi": "Jaipur là thủ phủ của bang Rajasthan.",
+        "slotHighlight": "की राजधानी",
+        "audioUrl": "/media/audio/fsi/fsi2_m3.mp3"
+      },
+      {
+        "id": "fsi2_m4",
+        "hi": "आगरा उत्तर प्रदेश में है।",
+        "ro": "āgrā uttar pradeś mẽ hai.",
+        "vi": "Agra thuộc bang Uttar Pradesh.",
+        "slotHighlight": "उत्तर प्रदेश में",
+        "audioUrl": "/media/audio/fsi/fsi2_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi2_c1",
+        "speaker": "Người Ấn",
+        "voice": "female",
+        "hi": "आप किस देश से हैं?",
+        "ro": "āp kis deś se haĩ?",
+        "vi": "Ngài đến từ đất nước nào?",
+        "audioUrl": "/media/audio/fsi/fsi2_c1.mp3"
+      },
+      {
+        "id": "fsi2_c2",
+        "speaker": "Người Việt",
+        "voice": "male",
+        "hi": "मैं वियतनाम से हूँ। मेरा शहर हनोई है।",
+        "ro": "maĩ viyatnām se hū̃. merā śahar hanoī hai.",
+        "vi": "Tôi từ Việt Nam. Thành phố của tôi là Hà Nội.",
+        "audioUrl": "/media/audio/fsi/fsi2_c2.mp3"
+      },
+      {
+        "id": "fsi2_c3",
+        "speaker": "Người Ấn",
+        "voice": "female",
+        "hi": "बहुत अच्छा! आपका भारत में स्वागत है।",
+        "ro": "bahut acchā! āpkā bhārat mẽ svāgat hai.",
+        "vi": "Tuyệt lắm! Chào mừng ngài đến với Ấn Độ.",
+        "audioUrl": "/media/audio/fsi/fsi2_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi3",
+    "number": 3,
+    "phase": 2,
+    "fsiLessonRef": "FSI Lesson 11–13 & UT Austin §17 — Days, Dates & Age",
+    "title": "Thứ ngày, Lịch dương & Hỏi tuổi",
+    "hindiTitle": "दिन, तारीख़ और उम्र",
+    "grammarFocus": "Luyện gắn giới từ को sau các thứ trong tuần và mẫu hỏi tuổi 'साल का/की होना'.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi3_bb1",
+        "step": 1,
+        "hi": "कौन सा दिन है?",
+        "ro": "kaun sā din hai?",
+        "vi": "... là thứ mấy?",
+        "audioUrl": "/media/audio/fsi/fsi3_bb1.mp3"
+      },
+      {
+        "id": "fsi3_bb2",
+        "step": 2,
+        "hi": "आज कौन सा दिन है?",
+        "ro": "āj kaun sā din hai?",
+        "vi": "Hôm nay là thứ mấy?",
+        "audioUrl": "/media/audio/fsi/fsi3_bb2.mp3"
+      },
+      {
+        "id": "fsi3_bb3",
+        "step": 3,
+        "hi": "आज सोमवार और पहली तारीख़ है।",
+        "ro": "āj somvār aur pahlī tārīx hai.",
+        "vi": "Hôm nay là Thứ Hai ngày mùng 1.",
+        "audioUrl": "/media/audio/fsi/fsi3_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi3_m1",
+        "hi": "मैं पच्चीस साल का हूँ।",
+        "ro": "maĩ paccīs sāl kā hū̃.",
+        "vi": "Tôi (nam) 25 tuổi.",
+        "slotHighlight": "साल का (nam)",
+        "audioUrl": "/media/audio/fsi/fsi3_m1.mp3"
+      },
+      {
+        "id": "fsi3_m2",
+        "hi": "मेरी बहन बाईस साल की है।",
+        "ro": "merī bahan bāīs sāl kī hai.",
+        "vi": "Em gái tôi 22 tuổi.",
+        "slotHighlight": "साल की (nữ)",
+        "audioUrl": "/media/audio/fsi/fsi3_m2.mp3"
+      },
+      {
+        "id": "fsi3_m3",
+        "hi": "परीक्षा शुक्रवार को है।",
+        "ro": "parīkṣā śukravār ko hai.",
+        "vi": "Kỳ thi diễn ra vào Thứ Sáu.",
+        "slotHighlight": "शुक्रवार को",
+        "audioUrl": "/media/audio/fsi/fsi3_m3.mp3"
+      },
+      {
+        "id": "fsi3_m4",
+        "hi": "दुकान रविवार को बंद रहती है।",
+        "ro": "dukān ravivār ko band rahtī hai.",
+        "vi": "Cửa hàng đóng cửa vào Chủ nhật.",
+        "slotHighlight": "रविवार को",
+        "audioUrl": "/media/audio/fsi/fsi3_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi3_c1",
+        "speaker": "Giáo viên",
+        "voice": "female",
+        "hi": "आज कौन सी तारीख़ है?",
+        "ro": "āj kaun sī tārīx hai?",
+        "vi": "Hôm nay là ngày mấy tháng mấy?",
+        "audioUrl": "/media/audio/fsi/fsi3_c1.mp3"
+      },
+      {
+        "id": "fsi3_c2",
+        "speaker": "Học viên",
+        "voice": "male",
+        "hi": "आज पंद्रह अगस्त और बुधवार है।",
+        "ro": "āj pandrah agast aur budhvār hai.",
+        "vi": "Hôm nay là ngày 15 tháng 8, Thứ Tư.",
+        "audioUrl": "/media/audio/fsi/fsi3_c2.mp3"
+      },
+      {
+        "id": "fsi3_c3",
+        "speaker": "Giáo viên",
+        "voice": "female",
+        "hi": "जी हाँ, पंद्रह अगस्त भारत का स्वतंत्रता दिवस है!",
+        "ro": "jī hā̃, pandrah agast bhārat kā svatantratā divas hai!",
+        "vi": "Đúng rồi, 15 tháng 8 là Ngày Độc lập của Ấn Độ!",
+        "audioUrl": "/media/audio/fsi/fsi3_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi4",
+    "number": 4,
+    "phase": 2,
+    "fsiLessonRef": "FSI Lesson 8–9 & UT Austin §11 — Adjectives & Gender Substitution",
+    "title": "Hòa hợp Tính từ – Danh từ & Màu sắc",
+    "hindiTitle": "विशेषण और रंग",
+    "grammarFocus": "Phản xạ đổi đuôi -आ / -ई / -ए của tính từ theo giống và số của danh từ đứng ngay sau.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi4_bb1",
+        "step": 1,
+        "hi": "पसंद है?",
+        "ro": "pasand hai?",
+        "vi": "... thích?",
+        "audioUrl": "/media/audio/fsi/fsi4_bb1.mp3"
+      },
+      {
+        "id": "fsi4_bb2",
+        "step": 2,
+        "hi": "कौन सा रंग पसंद है?",
+        "ro": "kaun sā raṅg pasand hai?",
+        "vi": "... thích màu nào?",
+        "audioUrl": "/media/audio/fsi/fsi4_bb2.mp3"
+      },
+      {
+        "id": "fsi4_bb3",
+        "step": 3,
+        "hi": "आपको कौन सा रंग सबसे ज़्यादा पसंद है?",
+        "ro": "āpko kaun sā raṅg sabse zyādā pasand hai?",
+        "vi": "Ngài thích màu nào nhất?",
+        "audioUrl": "/media/audio/fsi/fsi4_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi4_m1",
+        "hi": "यह नीला कुरता सस्ता है।",
+        "ro": "yah nīlā kurtā sastā hai.",
+        "vi": "Chiếc áo Kurta xanh này rẻ [m.sg].",
+        "slotHighlight": "नीला ... सस्ता",
+        "audioUrl": "/media/audio/fsi/fsi4_m1.mp3"
+      },
+      {
+        "id": "fsi4_m2",
+        "hi": "यह नीली साड़ी सस्ती है।",
+        "ro": "yah nīlī sāṛī sastī hai.",
+        "vi": "Chiếc sari xanh này rẻ [f.sg].",
+        "slotHighlight": "नीली ... सस्ती",
+        "audioUrl": "/media/audio/fsi/fsi4_m2.mp3"
+      },
+      {
+        "id": "fsi4_m3",
+        "hi": "ये पीले आम बहुत मीठे हैं।",
+        "ro": "ye pīle ām bahut mīṭhe haĩ.",
+        "vi": "Những quả xoài vàng này rất ngọt [m.pl].",
+        "slotHighlight": "पीले ... मीठे",
+        "audioUrl": "/media/audio/fsi/fsi4_m3.mp3"
+      },
+      {
+        "id": "fsi4_m4",
+        "hi": "सफ़ेद कमीज़ बहुत साफ़ है।",
+        "ro": "safed kamīz bahut sāf hai.",
+        "vi": "Chiếc áo sơ mi trắng rất sạch (tính từ bất biến).",
+        "slotHighlight": "सफ़ेद / साफ़",
+        "audioUrl": "/media/audio/fsi/fsi4_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi4_c1",
+        "speaker": "Khách",
+        "voice": "female",
+        "hi": "क्या आपके पास लाल रंग की साड़ी है?",
+        "ro": "kyā āpke pās lāl raṅg kī sāṛī hai?",
+        "vi": "Anh có chiếc sari màu đỏ không?",
+        "audioUrl": "/media/audio/fsi/fsi4_c1.mp3"
+      },
+      {
+        "id": "fsi4_c2",
+        "speaker": "Chủ tiệm",
+        "voice": "male",
+        "hi": "जी हाँ, ये दोनों लाल साड़ियाँ नयी और सुंदर हैं।",
+        "ro": "jī hā̃, ye donõ lāl sāṛiyā̃ nayī aur sundar haĩ.",
+        "vi": "Có ạ, cả hai chiếc sari đỏ này đều mới và đẹp.",
+        "audioUrl": "/media/audio/fsi/fsi4_c2.mp3"
+      },
+      {
+        "id": "fsi4_c3",
+        "speaker": "Khách",
+        "voice": "female",
+        "hi": "बड़ी अच्छी हैं! दाम बताइये।",
+        "ro": "baṛī acchī haĩ! dām batāiye.",
+        "vi": "Đẹp quá! Cho tôi biết giá đi ạ.",
+        "audioUrl": "/media/audio/fsi/fsi4_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi5",
+    "number": 5,
+    "phase": 3,
+    "fsiLessonRef": "FSI Lesson 14–16 & UT Austin §16 — Comparatives & Spatial Postpositions",
+    "title": "So sánh hơn (से), So sánh nhất (सबसे) & Định vị",
+    "hindiTitle": "तुलना और दिशाएँ",
+    "grammarFocus": "Lập phản xạ cấu trúc 'X, Y से + tính từ' và các giới từ phức के सामने, के पास, के पीछे.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi5_bb1",
+        "step": 1,
+        "hi": "बड़ा शहर है।",
+        "ro": "baṛā śahar hai.",
+        "vi": "... là thành phố lớn.",
+        "audioUrl": "/media/audio/fsi/fsi5_bb1.mp3"
+      },
+      {
+        "id": "fsi5_bb2",
+        "step": 2,
+        "hi": "सबसे बड़ा शहर है।",
+        "ro": "sabse baṛā śahar hai.",
+        "vi": "... là thành phố lớn nhất.",
+        "audioUrl": "/media/audio/fsi/fsi5_bb2.mp3"
+      },
+      {
+        "id": "fsi5_bb3",
+        "step": 3,
+        "hi": "मुंबई भारत का सबसे बड़ा शहर है।",
+        "ro": "mũbaī bhārat kā sabse baṛā śahar hai.",
+        "vi": "Mumbai là thành phố lớn nhất Ấn Độ.",
+        "audioUrl": "/media/audio/fsi/fsi5_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi5_m1",
+        "hi": "चाय कॉफ़ी से सस्ती है।",
+        "ro": "cāy kāfī se sastī hai.",
+        "vi": "Trà rẻ hơn cà phê.",
+        "slotHighlight": "कॉफ़ी से",
+        "audioUrl": "/media/audio/fsi/fsi5_m1.mp3"
+      },
+      {
+        "id": "fsi5_m2",
+        "hi": "मेरा कमरा आपके कमरे से बड़ा है।",
+        "ro": "merā kamrā āpke kamre se baṛā hai.",
+        "vi": "Phòng tôi lớn hơn phòng ngài.",
+        "slotHighlight": "कमरे से",
+        "audioUrl": "/media/audio/fsi/fsi5_m2.mp3"
+      },
+      {
+        "id": "fsi5_m3",
+        "hi": "स्टेशन होटल के सामने है।",
+        "ro": "sṭeśan hoṭal ke sāmne hai.",
+        "vi": "Nhà ga ở ngay đối diện khách sạn.",
+        "slotHighlight": "के सामने",
+        "audioUrl": "/media/audio/fsi/fsi5_m3.mp3"
+      },
+      {
+        "id": "fsi5_m4",
+        "hi": "डाकघर बैंक के पास है।",
+        "ro": "ḍākghar baĩk ke pās hai.",
+        "vi": "Bưu điện ở gần ngân hàng.",
+        "slotHighlight": "के पास",
+        "audioUrl": "/media/audio/fsi/fsi5_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi5_c1",
+        "speaker": "Du khách",
+        "voice": "male",
+        "hi": "माफ़ कीजिये, क्या स्टेशन यहाँ से दूर है?",
+        "ro": "māf kījiye, kyā sṭeśan yahā̃ se dūr hai?",
+        "vi": "Xin lỗi, nhà ga có xa đây không ạ?",
+        "audioUrl": "/media/audio/fsi/fsi5_c1.mp3"
+      },
+      {
+        "id": "fsi5_c2",
+        "speaker": "Người địa phương",
+        "voice": "female",
+        "hi": "नहीं, बिलकुल पास है। बड़े बाज़ार के पीछे है।",
+        "ro": "nahī̃, bilkul pās hai. baṛe bāzār ke pīche hai.",
+        "vi": "Không, ngay gần thôi. Nó ở đằng sau khu chợ lớn.",
+        "audioUrl": "/media/audio/fsi/fsi5_c2.mp3"
+      },
+      {
+        "id": "fsi5_c3",
+        "speaker": "Du khách",
+        "voice": "male",
+        "hi": "बहुत शुक्रिया, बहन जी।",
+        "ro": "bahut śukriyā, bahan jī.",
+        "vi": "Cảm ơn chị nhiều lắm.",
+        "audioUrl": "/media/audio/fsi/fsi5_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi6",
+    "number": 6,
+    "phase": 3,
+    "fsiLessonRef": "FSI Lesson 23 (p. 59–60) — Daily Routine & Clock Time",
+    "title": "Thói quen hằng ngày kết hợp Giờ giấc",
+    "hindiTitle": "रोज़ का काम और समय",
+    "grammarFocus": "Lắp ghép liền mạch giờ Ấn Độ (साढ़े, सवा, पौने) vào câu Hiện tại đơn -ता/-ती/-ते.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi6_bb1",
+        "step": 1,
+        "hi": "दफ़्तर जाते हैं?",
+        "ro": "daftar jāte haĩ?",
+        "vi": "... đi đến văn phòng?",
+        "audioUrl": "/media/audio/fsi/fsi6_bb1.mp3"
+      },
+      {
+        "id": "fsi6_bb2",
+        "step": 2,
+        "hi": "कितने बजे दफ़्तर जाते हैं?",
+        "ro": "kitne baje daftar jāte haĩ?",
+        "vi": "... mấy giờ đi đến văn phòng?",
+        "audioUrl": "/media/audio/fsi/fsi6_bb2.mp3"
+      },
+      {
+        "id": "fsi6_bb3",
+        "step": 3,
+        "hi": "आप सवेरे कितने बजे दफ़्तर जाते हैं?",
+        "ro": "āp savere kitne baje daftar jāte haĩ?",
+        "vi": "Buổi sáng mấy giờ ngài đi làm?",
+        "audioUrl": "/media/audio/fsi/fsi6_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi6_m1",
+        "hi": "मैं सवेरे साढ़े छह बजे उठता हूँ।",
+        "ro": "maĩ savere sāṛhe chah baje uṭhtā hū̃.",
+        "vi": "Tôi thức dậy lúc 6 giờ rưỡi sáng.",
+        "slotHighlight": "साढ़े छह बजे",
+        "audioUrl": "/media/audio/fsi/fsi6_m1.mp3"
+      },
+      {
+        "id": "fsi6_m2",
+        "hi": "हम पौने नौ बजे नाश्ता करते हैं।",
+        "ro": "ham paune nau baje nāśtā karte haĩ.",
+        "vi": "Chúng tôi ăn sáng lúc 8 giờ 45.",
+        "slotHighlight": "पौने नौ बजे",
+        "audioUrl": "/media/audio/fsi/fsi6_m2.mp3"
+      },
+      {
+        "id": "fsi6_m3",
+        "hi": "वह दोपहर को डेढ़ बजे खाना खाती है।",
+        "ro": "vah dopahar ko ḍeṛh baje khānā khātī hai.",
+        "vi": "Cô ấy ăn trưa lúc 1 giờ rưỡi.",
+        "slotHighlight": "डेढ़ बजे",
+        "audioUrl": "/media/audio/fsi/fsi6_m3.mp3"
+      },
+      {
+        "id": "fsi6_m4",
+        "hi": "दफ़्तर शाम को साढ़े पाँच बजे बंद होता है।",
+        "ro": "daftar śām ko sāṛhe pā̃c baje band hotā hai.",
+        "vi": "Văn phòng đóng cửa lúc 5 giờ rưỡi chiều.",
+        "slotHighlight": "साढ़े पाँच बजे",
+        "audioUrl": "/media/audio/fsi/fsi6_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi6_c1",
+        "speaker": "Bạn A",
+        "voice": "male",
+        "hi": "आप रोज़ कितने बजे हिंदी पढ़ते हैं?",
+        "ro": "āp roz kitne baje hindī paṛhte haĩ?",
+        "vi": "Hằng ngày mấy giờ bạn học tiếng Hindi?",
+        "audioUrl": "/media/audio/fsi/fsi6_c1.mp3"
+      },
+      {
+        "id": "fsi6_c2",
+        "speaker": "Bạn B",
+        "voice": "female",
+        "hi": "मैं रात को सवा आठ से सवा नौ बजे तक पढ़ती हूँ।",
+        "ro": "maĩ rāt ko savā āṭh se savā nau baje tak paṛhtī hū̃.",
+        "vi": "Mình học từ 8 giờ 15 đến 9 giờ 15 tối.",
+        "audioUrl": "/media/audio/fsi/fsi6_c2.mp3"
+      },
+      {
+        "id": "fsi6_c3",
+        "speaker": "Bạn A",
+        "voice": "male",
+        "hi": "शाबाश! रोज़ एक घंटा अभ्यास बहुत असरदार है।",
+        "ro": "śābāś! roz ek ghaṇṭā abhyās bahut asardār hai.",
+        "vi": "Giỏi lắm! Luyện một tiếng mỗi ngày rất hiệu quả.",
+        "audioUrl": "/media/audio/fsi/fsi6_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi7",
+    "number": 7,
+    "phase": 4,
+    "fsiLessonRef": "FSI Lesson 24 (p. 61–62) — Seasons, Weather & Climate",
+    "title": "Thời tiết & Ba mùa chính tại Ấn Độ",
+    "hindiTitle": "मौसम और ऋतुएँ",
+    "grammarFocus": "Luyện cặp động từ thời tiết 'गर्मी/सर्दी पड़ना' và 'बारिश होना' theo đúng giống danh từ.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi7_bb1",
+        "step": 1,
+        "hi": "कैसा रहता है?",
+        "ro": "kaisā rahtā hai?",
+        "vi": "... thường thế nào?",
+        "audioUrl": "/media/audio/fsi/fsi7_bb1.mp3"
+      },
+      {
+        "id": "fsi7_bb2",
+        "step": 2,
+        "hi": "मौसम कैसा रहता है?",
+        "ro": "mausam kaisā rahtā hai?",
+        "vi": "... thời tiết thường thế nào?",
+        "audioUrl": "/media/audio/fsi/fsi7_bb2.mp3"
+      },
+      {
+        "id": "fsi7_bb3",
+        "step": 3,
+        "hi": "मई में दिल्ली का मौसम कैसा रहता है?",
+        "ro": "maī mẽ dillī kā mausam kaisā rahtā hai?",
+        "vi": "Tháng Năm thời tiết Delhi thường thế nào?",
+        "audioUrl": "/media/audio/fsi/fsi7_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi7_m1",
+        "hi": "मई-जून में बहुत गर्मी पड़ती है।",
+        "ro": "maī-jūn mẽ bahut garmī paṛtī hai.",
+        "vi": "Tháng 5–6 trời rất nóng (गर्मी [f.] + पड़ती है).",
+        "slotHighlight": "गर्मी पड़ती है",
+        "audioUrl": "/media/audio/fsi/fsi7_m1.mp3"
+      },
+      {
+        "id": "fsi7_m2",
+        "hi": "जुलाई-अगस्त में भारी बारिश होती है।",
+        "ro": "julāī-agast mẽ bhārī bāriś hotī hai.",
+        "vi": "Tháng 7–8 có mưa gió mùa lớn.",
+        "slotHighlight": "बारिश होती है",
+        "audioUrl": "/media/audio/fsi/fsi7_m2.mp3"
+      },
+      {
+        "id": "fsi7_m3",
+        "hi": "दिसंबर में उत्तर भारत में ठंड पड़ती है।",
+        "ro": "disambar mẽ uttar bhārat mẽ ṭhaṇḍ paṛtī hai.",
+        "vi": "Tháng 12 miền Bắc Ấn có rét.",
+        "slotHighlight": "ठंड पड़ती है",
+        "audioUrl": "/media/audio/fsi/fsi7_m3.mp3"
+      },
+      {
+        "id": "fsi7_m4",
+        "hi": "अक्टूबर-नवंबर में मौसम सुहावना रहता है।",
+        "ro": "akṭūbar-navambar mẽ mausam suhāvnā rahtā hai.",
+        "vi": "Tháng 10–11 thời tiết rất dễ chịu.",
+        "slotHighlight": "सुहावना",
+        "audioUrl": "/media/audio/fsi/fsi7_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi7_c1",
+        "speaker": "Du khách",
+        "voice": "male",
+        "hi": "भारत घूमने के लिये कौन सा महीना सबसे अच्छा है?",
+        "ro": "bhārat ghūmne ke liye kaun sā mahīnā sabse acchā hai?",
+        "vi": "Tháng nào đẹp nhất để đi du lịch Ấn Độ?",
+        "audioUrl": "/media/audio/fsi/fsi7_c1.mp3"
+      },
+      {
+        "id": "fsi7_c2",
+        "speaker": "Hướng dẫn",
+        "voice": "female",
+        "hi": "नवंबर से फ़रवरी तक मौसम बहुत अच्छा रहता है।",
+        "ro": "navambar se farvarī tak mausam bahut acchā rahtā hai.",
+        "vi": "Từ tháng 11 đến tháng 2 thời tiết rất đẹp ạ.",
+        "audioUrl": "/media/audio/fsi/fsi7_c2.mp3"
+      },
+      {
+        "id": "fsi7_c3",
+        "speaker": "Du khách",
+        "voice": "male",
+        "hi": "अच्छा, तब मैं नवंबर में ही जाऊँगा।",
+        "ro": "acchā, tab maĩ navambar mẽ hī jāū̃gā.",
+        "vi": "Hay quá, vậy tôi sẽ đi đúng tháng 11.",
+        "audioUrl": "/media/audio/fsi/fsi7_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi8",
+    "number": 8,
+    "phase": 4,
+    "fsiLessonRef": "FSI Lesson 25 (p. 65–66) — Travel Time & Cost with लगना",
+    "title": "Thời lượng di chuyển & Chi phí với लगना",
+    "hindiTitle": "यात्रा का समय और किराया",
+    "grammarFocus": "Dùng động từ लगना (mất bao lâu / tốn bao nhiêu tiền) hòa hợp với danh từ thời gian hoặc tiền bạc.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi8_bb1",
+        "step": 1,
+        "hi": "लगता है?",
+        "ro": "lagtā hai?",
+        "vi": "... mất/tốn?",
+        "audioUrl": "/media/audio/fsi/fsi8_bb1.mp3"
+      },
+      {
+        "id": "fsi8_bb2",
+        "step": 2,
+        "hi": "कितना समय लगता है?",
+        "ro": "kitnā samay lagtā hai?",
+        "vi": "... mất bao nhiêu thời gian?",
+        "audioUrl": "/media/audio/fsi/fsi8_bb2.mp3"
+      },
+      {
+        "id": "fsi8_bb3",
+        "step": 3,
+        "hi": "दिल्ली से आगरा जाने में कितना समय लगता है?",
+        "ro": "dillī se āgrā jāne mẽ kitnā samay lagtā hai?",
+        "vi": "Đi từ Delhi tới Agra mất bao lâu?",
+        "audioUrl": "/media/audio/fsi/fsi8_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi8_m1",
+        "hi": "ट्रेन से तीन घंटे लगते हैं।",
+        "ro": "ṭren se tīn ghaṇṭe lagte haĩ.",
+        "vi": "Đi tàu hỏa mất 3 tiếng (घंटे [m.pl] -> लगते हैं).",
+        "slotHighlight": "तीन घंटे लगते हैं",
+        "audioUrl": "/media/audio/fsi/fsi8_m1.mp3"
+      },
+      {
+        "id": "fsi8_m2",
+        "hi": "पैदल जाने में पंद्रह मिनट लगते हैं।",
+        "ro": "paidal jāne mẽ pandrah minaṭ lagte haĩ.",
+        "vi": "Đi bộ mất 15 phút.",
+        "slotHighlight": "पंद्रह मिनट",
+        "audioUrl": "/media/audio/fsi/fsi8_m2.mp3"
+      },
+      {
+        "id": "fsi8_m3",
+        "hi": "हवाई अड्डे तक कितने पैसे लगते हैं?",
+        "ro": "havāī aḍḍe tak kitne paise lagte haĩ?",
+        "vi": "Tới sân bay hết bao nhiêu tiền?",
+        "slotHighlight": "कितने पैसे",
+        "audioUrl": "/media/audio/fsi/fsi8_m3.mp3"
+      },
+      {
+        "id": "fsi8_m4",
+        "hi": "टैक्सी में लगभग पाँच सौ रुपये लगेंगे।",
+        "ro": "ṭaiksī mẽ lagbhag pā̃c sau rupaye lagẽge.",
+        "vi": "Đi taxi sẽ tốn khoảng 500 rupee.",
+        "slotHighlight": "पाँच सौ रुपये लगेंगे",
+        "audioUrl": "/media/audio/fsi/fsi8_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi8_c1",
+        "speaker": "Hành khách",
+        "voice": "female",
+        "hi": "भैया, लाल क़िले तक जाने में कितना समय लगेगा?",
+        "ro": "bhaiyā, lāl qile tak jāne mẽ kitnā samay lagegā?",
+        "vi": "Anh ơi, tới Pháo đài Đỏ mất khoảng bao lâu?",
+        "audioUrl": "/media/audio/fsi/fsi8_c1.mp3"
+      },
+      {
+        "id": "fsi8_c2",
+        "speaker": "Tài xế Auto",
+        "voice": "male",
+        "hi": "मैडम, अभी भीड़ कम है, बीस मिनट लगेंगे और अस्सी रुपये।",
+        "ro": "maiḍam, abhī bhīṛ kam hai, bīs minaṭ lagẽge aur assī rupaye.",
+        "vi": "Thưa cô, giờ vắng xe, mất 20 phút và 80 rupee ạ.",
+        "audioUrl": "/media/audio/fsi/fsi8_c2.mp3"
+      },
+      {
+        "id": "fsi8_c3",
+        "speaker": "Hành khách",
+        "voice": "female",
+        "hi": "ठीक है, चलिये।",
+        "ro": "ṭhīk hai, caliye.",
+        "vi": "Được rồi, đi thôi.",
+        "audioUrl": "/media/audio/fsi/fsi8_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi9",
+    "number": 9,
+    "phase": 4,
+    "fsiLessonRef": "FSI Lesson 29 (p. 75–76) — Availability & Receiving with मिलना",
+    "title": "Hỏi chỗ bán & Nhận được với मिलना",
+    "hindiTitle": "मिलना — कहाँ मिलता है?",
+    "grammarFocus": "Dùng मिलना (có bán / tìm thấy / nhận được) chia theo GIỐNG–SỐ của món hàng, KHÔNG chia theo người.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi9_bb1",
+        "step": 1,
+        "hi": "कहाँ मिलती हैं?",
+        "ro": "kahā̃ miltī haĩ?",
+        "vi": "... có bán ở đâu [f.]?",
+        "audioUrl": "/media/audio/fsi/fsi9_bb1.mp3"
+      },
+      {
+        "id": "fsi9_bb2",
+        "step": 2,
+        "hi": "हिंदी की किताबें कहाँ मिलती हैं?",
+        "ro": "hindī kī kitābẽ kahā̃ miltī haĩ?",
+        "vi": "Sách tiếng Hindi bán ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi9_bb2.mp3"
+      },
+      {
+        "id": "fsi9_bb3",
+        "step": 3,
+        "hi": "इस बाज़ार में हिंदी की किताबें कहाँ मिलती हैं?",
+        "ro": "is bāzār mẽ hindī kī kitābẽ kahā̃ miltī haĩ?",
+        "vi": "Trong khu chợ này sách tiếng Hindi bán ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi9_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi9_m1",
+        "hi": "यहाँ ताज़ा दूध मिलता है।",
+        "ro": "yahā̃ tāzā dūdh miltā hai.",
+        "vi": "Ở đây có bán sữa tươi (दूध [m.] -> मिलता).",
+        "slotHighlight": "दूध मिलता है",
+        "audioUrl": "/media/audio/fsi/fsi9_m1.mp3"
+      },
+      {
+        "id": "fsi9_m2",
+        "hi": "यहाँ अच्छी चाय मिलती है।",
+        "ro": "yahā̃ acchī cāy miltī hai.",
+        "vi": "Ở đây có bán trà ngon (चाय [f.] -> मिलती).",
+        "slotHighlight": "चाय मिलती है",
+        "audioUrl": "/media/audio/fsi/fsi9_m2.mp3"
+      },
+      {
+        "id": "fsi9_m3",
+        "hi": "क्या यहाँ भारतीय मसाले मिलते हैं?",
+        "ro": "kyā yahā̃ bhārtīy masāle milte haĩ?",
+        "vi": "Ở đây có bán gia vị Ấn Độ không? (मसाले [m.pl] -> मिलते).",
+        "slotHighlight": "मसाले मिलते हैं",
+        "audioUrl": "/media/audio/fsi/fsi9_m3.mp3"
+      },
+      {
+        "id": "fsi9_m4",
+        "hi": "कल मुझे आपका पत्र मिला।",
+        "ro": "kal mujhe āpkā patra milā.",
+        "vi": "Hôm qua tôi đã nhận được thư của ngài (chủ ngữ को).",
+        "slotHighlight": "मुझे ... मिला",
+        "audioUrl": "/media/audio/fsi/fsi9_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi9_c1",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "क्या इस दुकान में रेल का टिकट मिलता है?",
+        "ro": "kyā is dukān mẽ rel kā ṭikaṭ miltā hai?",
+        "vi": "Cửa hàng này có bán vé tàu hỏa không?",
+        "audioUrl": "/media/audio/fsi/fsi9_c1.mp3"
+      },
+      {
+        "id": "fsi9_c2",
+        "speaker": "Nhân viên",
+        "voice": "female",
+        "hi": "जी नहीं, रेल का टिकट सिर्फ़ स्टेशन पर या ऑनलाइन मिलता है।",
+        "ro": "jī nahī̃, rel kā ṭikaṭ sirf sṭeśan par yā ŏnlāin miltā hai.",
+        "vi": "Dạ không, vé tàu chỉ bán ở nhà ga hoặc trực tuyến thôi ạ.",
+        "audioUrl": "/media/audio/fsi/fsi9_c2.mp3"
+      },
+      {
+        "id": "fsi9_c3",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "धन्यवाद, जानकारी के लिये शुक्रिया।",
+        "ro": "dhanyavād, jānkārī ke liye śukriyā.",
+        "vi": "Cảm ơn nhiều vì thông tin ạ.",
+        "audioUrl": "/media/audio/fsi/fsi9_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi10",
+    "number": 10,
+    "phase": 5,
+    "fsiLessonRef": "FSI Lesson 30–31 & UT Austin §33, §37.3 — चाहिये Present & Past",
+    "title": "Nhu cầu, Lời khuyên (चाहिये) & Tiếc nuối (चाहिये था)",
+    "hindiTitle": "चाहिये और चाहिये था",
+    "grammarFocus": "Luyện phân biệt 'मुझे X चाहिये' (cần đồ vật), 'मुझे V-ना चाहिये' (nên làm) và 'V-ना चाहिये था' (lẽ ra đã nên).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi10_bb1",
+        "step": 1,
+        "hi": "करना चाहिये।",
+        "ro": "karnā cāhiye.",
+        "vi": "... nên làm.",
+        "audioUrl": "/media/audio/fsi/fsi10_bb1.mp3"
+      },
+      {
+        "id": "fsi10_bb2",
+        "step": 2,
+        "hi": "बोलने का अभ्यास करना चाहिये।",
+        "ro": "bolne kā abhyās karnā cāhiye.",
+        "vi": "... nên luyện tập nói.",
+        "audioUrl": "/media/audio/fsi/fsi10_bb2.mp3"
+      },
+      {
+        "id": "fsi10_bb3",
+        "step": 3,
+        "hi": "हमें रोज़ हिंदी बोलने का अभ्यास करना चाहिये।",
+        "ro": "hamẽ roz hindī bolne kā abhyās karnā cāhiye.",
+        "vi": "Chúng ta nên luyện nói tiếng Hindi hằng ngày.",
+        "audioUrl": "/media/audio/fsi/fsi10_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi10_m1",
+        "hi": "मुझे एक गिलास ठंडा पानी चाहिये।",
+        "ro": "mujhe ek gilās ṭhaṇḍā pānī cāhiye.",
+        "vi": "Tôi cần một ly nước lạnh.",
+        "slotHighlight": "पानी चाहिये",
+        "audioUrl": "/media/audio/fsi/fsi10_m1.mp3"
+      },
+      {
+        "id": "fsi10_m2",
+        "hi": "आपको थोड़ा आराम करना चाहिये।",
+        "ro": "āpko thoṛā ārām karnā cāhiye.",
+        "vi": "Ngài nên nghỉ ngơi một chút.",
+        "slotHighlight": "आराम करना चाहिये",
+        "audioUrl": "/media/audio/fsi/fsi10_m2.mp3"
+      },
+      {
+        "id": "fsi10_m3",
+        "hi": "तुम्हें समय पर आना चाहिये था।",
+        "ro": "tumhẽ samay par ānā cāhiye thā.",
+        "vi": "Lẽ ra bạn đã nên đến đúng giờ.",
+        "slotHighlight": "चाहिये था",
+        "audioUrl": "/media/audio/fsi/fsi10_m3.mp3"
+      },
+      {
+        "id": "fsi10_m4",
+        "hi": "मुझे दो हिंदी शब्दकोश चाहियें।",
+        "ro": "mujhe do hindī śabdkoś cāhiyẽ.",
+        "vi": "Tôi cần hai cuốn từ điển tiếng Hindi (số nhiều चाहियें).",
+        "slotHighlight": "चाहियें (số nhiều)",
+        "audioUrl": "/media/audio/fsi/fsi10_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi10_c1",
+        "speaker": "Bác sĩ",
+        "voice": "female",
+        "hi": "आपको यह दवा दिन में दो बार लेनी चाहिये।",
+        "ro": "āpko yah davā din mẽ do bār lenī cāhiye.",
+        "vi": "Anh nên uống thuốc này ngày hai lần.",
+        "audioUrl": "/media/audio/fsi/fsi10_c1.mp3"
+      },
+      {
+        "id": "fsi10_c2",
+        "speaker": "Bệnh nhân",
+        "voice": "male",
+        "hi": "क्या मुझे ठंडा पानी पीना चाहिये?",
+        "ro": "kyā mujhe ṭhaṇḍā pānī pīnā cāhiye?",
+        "vi": "Tôi có nên uống nước lạnh không ạ?",
+        "audioUrl": "/media/audio/fsi/fsi10_c2.mp3"
+      },
+      {
+        "id": "fsi10_c3",
+        "speaker": "Bác sĩ",
+        "voice": "female",
+        "hi": "बिलकुल नहीं! आपको सिर्फ़ गुनगुना पानी पीना चाहिये।",
+        "ro": "bilkul nahī̃! āpko sirf gungunā pānī pīnā cāhiye.",
+        "vi": "Tuyệt đối không! Anh chỉ nên uống nước ấm thôi.",
+        "audioUrl": "/media/audio/fsi/fsi10_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi11",
+    "number": 11,
+    "phase": 6,
+    "fsiLessonRef": "FSI Lesson 34–35 (p. 87–91) — Future Plans & Appointments",
+    "title": "Lên kế hoạch & Đặt lịch hẹn (Thì Tương lai)",
+    "hindiTitle": "भविष्य की योजना",
+    "grammarFocus": "Luyện bật nhanh đuôi tương lai -ऊँगा/-ऊँगी/-एगा/-एँगे kèm các mốc thời gian tương lai (अगले हफ़्ते, परसों).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi11_bb1",
+        "step": 1,
+        "hi": "यात्रा करेंगे?",
+        "ro": "yātrā karẽge?",
+        "vi": "... sẽ đi du lịch?",
+        "audioUrl": "/media/audio/fsi/fsi11_bb1.mp3"
+      },
+      {
+        "id": "fsi11_bb2",
+        "step": 2,
+        "hi": "किस शहर की यात्रा करेंगे?",
+        "ro": "kis śahar kī yātrā karẽge?",
+        "vi": "... sẽ thăm thành phố nào?",
+        "audioUrl": "/media/audio/fsi/fsi11_bb2.mp3"
+      },
+      {
+        "id": "fsi11_bb3",
+        "step": 3,
+        "hi": "अगले महीने आप किस शहर की यात्रा करेंगे?",
+        "ro": "agle mahīne āp kis śahar kī yātrā karẽge?",
+        "vi": "Tháng tới ngài sẽ đi thăm thành phố nào?",
+        "audioUrl": "/media/audio/fsi/fsi11_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi11_m1",
+        "hi": "परसों मैं वाराणसी जाऊँगा।",
+        "ro": "parsõ maĩ vārāṇasī jāū̃gā.",
+        "vi": "Ngày kia tôi (nam) sẽ đi Varanasi.",
+        "slotHighlight": "जाऊँगा",
+        "audioUrl": "/media/audio/fsi/fsi11_m1.mp3"
+      },
+      {
+        "id": "fsi11_m2",
+        "hi": "वह कल हमें ताजमहल दिखायेगी।",
+        "ro": "vah kal hamẽ tājmahal dikhāyegī.",
+        "vi": "Ngày mai cô ấy sẽ dẫn chúng tôi xem Taj Mahal.",
+        "slotHighlight": "दिखायेगी",
+        "audioUrl": "/media/audio/fsi/fsi11_m2.mp3"
+      },
+      {
+        "id": "fsi11_m3",
+        "hi": "हम शाम पाँच बजे स्टेशन पर मिलेंगे।",
+        "ro": "ham śām pā̃c baje sṭeśan par milẽge.",
+        "vi": "Chúng ta sẽ gặp nhau ở nhà ga lúc 5 giờ chiều.",
+        "slotHighlight": "मिलेंगे",
+        "audioUrl": "/media/audio/fsi/fsi11_m3.mp3"
+      },
+      {
+        "id": "fsi11_m4",
+        "hi": "मैं आपका संदेश उन्हें दे दूँगी।",
+        "ro": "maĩ āpkā sandeś unhẽ de dū̃gī.",
+        "vi": "Tôi (nữ) sẽ chuyển lời nhắn của ngài cho họ.",
+        "slotHighlight": "दे दूँगी",
+        "audioUrl": "/media/audio/fsi/fsi11_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi11_c1",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "क्या आप कल शाम को फ़ुरसत में होंगे?",
+        "ro": "kyā āp kal śām ko fursat mẽ hõge?",
+        "vi": "Chiều mai anh có rảnh không?",
+        "audioUrl": "/media/audio/fsi/fsi11_c1.mp3"
+      },
+      {
+        "id": "fsi11_c2",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "जी हाँ, छह बजे के बाद मैं खाली रहूँगा।",
+        "ro": "jī hā̃, chah baje ke bād maĩ khālī rahū̃gā.",
+        "vi": "Vâng, sau 6 giờ tôi sẽ rảnh.",
+        "audioUrl": "/media/audio/fsi/fsi11_c2.mp3"
+      },
+      {
+        "id": "fsi11_c3",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "तो हम साढ़े छह बजे चाय पीने चलेंगे।",
+        "ro": "to ham sāṛhe chah baje cāy pīne calẽge.",
+        "vi": "Vậy 6 giờ rưỡi chúng ta đi uống trà nhé.",
+        "audioUrl": "/media/audio/fsi/fsi11_c3.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi12",
+    "number": 12,
+    "phase": 5,
+    "fsiLessonRef": "FSI Lesson 42–44 (p. 107–113, 130–131) — Transitive ने Past Reflex",
+    "title": "Khoan sâu Tác cách ने & Hòa hợp Tân ngữ",
+    "hindiTitle": "भूतकाल और 'ने' का अभ्यास",
+    "grammarFocus": "Luyện phản xạ tự động 3 trường hợp quá khứ ngoại động từ: tân ngữ đực ít (-आ), đực nhiều (-ए), cái (-ई/-ईं) và khóa को (-आ).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi12_bb1",
+        "step": 1,
+        "hi": "ख़रीदी है?",
+        "ro": "xarīdī hai?",
+        "vi": "... đã mua [f.]?",
+        "audioUrl": "/media/audio/fsi/fsi12_bb1.mp3"
+      },
+      {
+        "id": "fsi12_bb2",
+        "step": 2,
+        "hi": "यह किताब कहाँ से ख़रीदी?",
+        "ro": "yah kitāb kahā̃ se xarīdī?",
+        "vi": "... đã mua quyển sách này ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi12_bb2.mp3"
+      },
+      {
+        "id": "fsi12_bb3",
+        "step": 3,
+        "hi": "आपने यह हिंदी किताब कहाँ से ख़रीदी?",
+        "ro": "āpne yah hindī kitāb kahā̃ se xarīdī?",
+        "vi": "Ngài đã mua quyển sách tiếng Hindi này ở đâu?",
+        "audioUrl": "/media/audio/fsi/fsi12_bb3.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi12_m1",
+        "hi": "मैंने गरम समोसा खाया।",
+        "ro": "maĩne garam samosā khāyā.",
+        "vi": "Tôi đã ăn bánh Samosa nóng (समोसा [m.sg] -> खाया).",
+        "slotHighlight": "समोसा → खाया",
+        "audioUrl": "/media/audio/fsi/fsi12_m1.mp3"
+      },
+      {
+        "id": "fsi12_m2",
+        "hi": "मैंने दो समोसे खाये।",
+        "ro": "maĩne do samose khāye.",
+        "vi": "Tôi đã ăn hai chiếc Samosa (समोसे [m.pl] -> खाये).",
+        "slotHighlight": "समोसे → खाये",
+        "audioUrl": "/media/audio/fsi/fsi12_m2.mp3"
+      },
+      {
+        "id": "fsi12_m3",
+        "hi": "मैंने मसाला चाय पी।",
+        "ro": "maĩne masālā cāy pī.",
+        "vi": "Tôi đã uống trà gia vị (चाय [f.sg] -> पी).",
+        "slotHighlight": "चाय → पी",
+        "audioUrl": "/media/audio/fsi/fsi12_m3.mp3"
+      },
+      {
+        "id": "fsi12_m4",
+        "hi": "उन्होंने तीन नई किताबें लिखीं।",
+        "ro": "unhõne tīn naī kitābẽ likhī̃.",
+        "vi": "Họ đã viết ba quyển sách mới (किताबें [f.pl] -> लिखीं).",
+        "slotHighlight": "किताबें → लिखीं",
+        "audioUrl": "/media/audio/fsi/fsi12_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi12_c1",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "कल रात आपने खाने में क्या खाया?",
+        "ro": "kal rāt āpne khāne mẽ kyā khāyā?",
+        "vi": "Tối qua bữa tối anh đã ăn món gì?",
+        "audioUrl": "/media/audio/fsi/fsi12_c1.mp3"
+      },
+      {
+        "id": "fsi12_c2",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "मैंने दाल, चावल और दो गरम रोटियाँ खाईं।",
+        "ro": "maĩne dāl, cāval aur do garam roṭiyā̃ khāī̃.",
+        "vi": "Tôi đã ăn đậu Dal, cơm và hai chiếc bánh Roti nóng.",
+        "audioUrl": "/media/audio/fsi/fsi12_c2.mp3"
+      },
+      {
+        "id": "fsi12_c3",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "वाह! क्या आपने ख़ुद खाना बनाया?",
+        "ro": "vāh! kyā āpne xud khānā banāyā?",
+        "vi": "Chà! Anh tự nấu ăn luôn sao?",
+        "audioUrl": "/media/audio/fsi/fsi12_c3.mp3"
+      }
+    ]
+  }
+]

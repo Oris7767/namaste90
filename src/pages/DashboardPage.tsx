@@ -9,7 +9,17 @@ import {
   Mic,
   Upload,
 } from "lucide-react";
-import { COMMUNICATION_SCENARIOS, LESSONS, PHASES, VOCAB_CARDS } from "../lib/data";
+import {
+  CHECKPOINTS,
+  COMMUNICATION_SCENARIOS,
+  DAILY_PLAN_90,
+  FSI_DRILLS,
+  LESSONS,
+  PHASES,
+  READINGS,
+  ROADMAP_180_PREVIEW,
+  VOCAB_CARDS,
+} from "../lib/data";
 import { useProgress } from "../context/ProgressContext";
 import { isCardDue, isCardMastered } from "../lib/sm2";
 
@@ -27,6 +37,18 @@ export const DashboardPage: React.FC = () => {
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [backupNotice, setBackupNotice] = useState<string | null>(null);
+  const [inspectedDay, setInspectedDay] = useState<number>(currentDayNumber);
+
+  const inspectedPlan = useMemo(
+    () => DAILY_PLAN_90.find((d) => d.day === inspectedDay) ?? DAILY_PLAN_90[0],
+    [inspectedDay]
+  );
+
+  const passedCheckpoints = useMemo(
+    () =>
+      Object.values(progress.checkpointScores ?? {}).filter((r) => r.passed).length,
+    [progress.checkpointScores]
+  );
 
   const currentPhase = useMemo(() => {
     const idx = Math.min(5, Math.floor((currentDayNumber - 1) / 15));
@@ -88,9 +110,10 @@ export const DashboardPage: React.FC = () => {
               Lộ Trình Chinh Phục Tiếng Hindi Chuẩn Học Thuật
             </h1>
             <p className="text-sm sm:text-base text-[#3f3f46] leading-relaxed">
-              Hệ thống 6 chặng, 24 bài giảng video Remotion có phụ đề 3 lớp, Audio phát âm bản xứ
-              Bắc Ấn (Swara &amp; Madhur Neural), bảng chữ cái Devanagari luyện viết tay và thẻ
-              nhớ lặp lại ngắt quãng SM-2.
+              Tập I chuyên sâu 90 ngày gồm 6 chặng, 24 bài giảng nâng cao (144 mẫu câu, 192 bài tập),
+              8 bài đọc hiểu văn hóa phân cấp, 8 tình huống giao tiếp thực tế, bảng số 0–100 &amp;
+              đồng hồ Ấn Độ, 12 bài khoan phản xạ FSI, 6 kỳ thi chặng và {VOCAB_CARDS.length} thẻ SM-2
+              với 100% âm thanh bản xứ Swara &amp; Madhur Neural.
             </p>
           </div>
 
@@ -197,21 +220,20 @@ export const DashboardPage: React.FC = () => {
                 <button
                   key={day}
                   type="button"
-                  onClick={() => toggleDay(day)}
-                  title={
-                    isDay21
-                      ? "Ngày 21: Mốc tắt phiên âm Latinh toàn ứng dụng"
-                      : isSunday
-                        ? `Ngày ${day}: Chốt sổ Chủ Nhật — thu âm 2 phút`
-                        : `Ngày ${day}`
-                  }
-                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${done
-                      ? "bg-[#111111] text-white border-[#111111] font-semibold"
-                      : isDay21
-                        ? "bg-[#f4f4f2] text-[#111111] border-2 border-[#111111] font-semibold"
-                        : isSunday
-                          ? "bg-white text-[#111111] border-[#111111]"
-                          : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
+                  onClick={() => setInspectedDay(day)}
+                  title={`Ngày ${day}: ${DAILY_PLAN_90[day - 1]?.title ?? ""}`}
+                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${inspectedDay === day
+                      ? "ring-2 ring-offset-1 ring-[#111111] " +
+                      (done
+                        ? "bg-[#111111] text-white border-[#111111] font-bold"
+                        : "bg-[#f4f4f2] text-[#111111] border-[#111111] font-bold")
+                      : done
+                        ? "bg-[#111111] text-white border-[#111111] font-semibold"
+                        : isDay21
+                          ? "bg-[#f4f4f2] text-[#111111] border-2 border-[#111111] font-semibold"
+                          : isSunday
+                            ? "bg-white text-[#111111] border-[#111111]"
+                            : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
                     }`}
                 >
                   <span>{day}</span>
@@ -223,10 +245,58 @@ export const DashboardPage: React.FC = () => {
             })}
           </div>
 
+          {/* Interactive Day Plan Inspector */}
+          {inspectedPlan && (
+            <div className="border-2 border-[#111111] bg-[#fafafa] p-4 sm:p-5 space-y-3">
+              <div className="flex flex-wrap items-start justify-between gap-3 border-b border-[#d4d4d8] pb-3">
+                <div>
+                  <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                    LỊCH HỌC CHI TIẾT NGÀY {String(inspectedPlan.day).padStart(2, "0")}/90 · CHẶNG{" "}
+                    {inspectedPlan.phase} · TUẦN {inspectedPlan.week}
+                  </p>
+                  <h3 className="font-serif-academic text-lg sm:text-xl font-bold mt-0.5">
+                    {inspectedPlan.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#3f3f46] mt-1">
+                    {inspectedPlan.focusSummary}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => toggleDay(inspectedPlan.day)}
+                  className={`px-3.5 py-2 text-xs font-mono-academic uppercase border min-h-[38px] cursor-pointer shrink-0 ${progress.completedDays.includes(inspectedPlan.day)
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
+                    }`}
+                >
+                  {progress.completedDays.includes(inspectedPlan.day)
+                    ? "Đã chốt Ngày " + inspectedPlan.day
+                    : "Chốt hoàn thành Ngày " + inspectedPlan.day}
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {inspectedPlan.tasks.map((t, i) => (
+                  <Link
+                    key={i}
+                    to={t.linkTo}
+                    className="border border-[#d4d4d8] bg-white px-3.5 py-2.5 flex items-center justify-between gap-2 hover:border-[#111111] transition-colors"
+                  >
+                    <div className="min-w-0">
+                      <span className="font-mono-academic text-[10px] uppercase text-[#52525b]">
+                        {t.minutes} phút
+                      </span>
+                      <p className="text-xs font-medium text-[#111111] truncate">{t.label}</p>
+                    </div>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0 text-[#52525b]" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
           <p className="text-xs text-[#52525b] leading-relaxed">
-            Ghi chú sư phạm: Mốc <strong>Ngày 21</strong> (viền kép) là điểm cắt phiên âm Latinh theo
-            nguyên tắc giáo trình SOAS. Các ô có dấu chấm đáy là mốc <strong>Chốt sổ Chủ Nhật</strong>{" "}
-            (Tuần 1 đến Tuần 12) để thu âm bài nói 2 phút kiểm tra tiến bộ phát âm.
+            Ghi chú sư phạm: Nhấp bất kỳ ô ngày nào (1–90) để xem giáo án 60 phút cụ thể của ngày đó và chốt tiến độ. Mốc <strong>Ngày 21</strong> (viền kép) là điểm cắt phiên âm Latinh; các ngày 15, 30, 45, 60, 75, 90 là <strong>6 Kỳ thi Chặng</strong>.
           </p>
         </div>
 
@@ -324,7 +394,7 @@ export const DashboardPage: React.FC = () => {
             Mục Lục Giáo Trình 6 Chặng · 24 Bài Học Cốt Lõi
           </h2>
           <span className="font-mono-academic text-xs text-[#52525b]">
-            96 mẫu câu · 240 từ vựng · 120 bài tập · 24 video Remotion khẩu hình
+            144 mẫu câu · {VOCAB_CARDS.length} từ vựng · 192 bài tập · {READINGS.length} bài đọc · {FSI_DRILLS.length} bài FSI · {passedCheckpoints}/{CHECKPOINTS.length} kỳ thi chặng đạt
           </span>
         </div>
 
@@ -368,8 +438,8 @@ export const DashboardPage: React.FC = () => {
                         <div className="flex items-start gap-3 min-w-0">
                           <span
                             className={`w-6 h-6 shrink-0 border flex items-center justify-center font-mono-academic text-[11px] mt-0.5 ${completed
-                                ? "bg-[#111111] text-white border-[#111111]"
-                                : "border-[#111111] text-[#111111]"
+                              ? "bg-[#111111] text-white border-[#111111]"
+                              : "border-[#111111] text-[#111111]"
                               }`}
                           >
                             {completed ? <Check className="w-3.5 h-3.5" /> : lesson.number}
@@ -446,6 +516,123 @@ export const DashboardPage: React.FC = () => {
               </p>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Graded Readings & Practice Lab Quick Access */}
+      <section className="space-y-4">
+        <div className="academic-rule-double" />
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="border-2 border-[#111111] bg-white p-5 space-y-4">
+            <div className="flex items-baseline justify-between gap-2 border-b border-[#d4d4d8] pb-3">
+              <div>
+                <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                  THƯ VIỆN ĐỌC HIỂU PHÂN CẤP · UT AUSTIN &amp; MSU
+                </p>
+                <h2 className="font-serif-academic text-2xl font-bold mt-0.5">
+                  8 Bài đọc Văn hóa &amp; Truyện kể
+                </h2>
+              </div>
+              <Link
+                to="/readings"
+                className="font-mono-academic text-xs underline underline-offset-4"
+              >
+                Mở tất cả →
+              </Link>
+            </div>
+            <div className="divide-y divide-[#e4e4e7]">
+              {READINGS.slice(0, 4).map((rd) => (
+                <Link
+                  key={rd.id}
+                  to={`/readings/${rd.id}`}
+                  className="py-2.5 flex items-center justify-between gap-3 hover:underline"
+                >
+                  <div className="min-w-0">
+                    <p className="font-devanagari text-base font-bold truncate">{rd.hindiTitle}</p>
+                    <p className="text-xs text-[#52525b] truncate">{rd.title}</p>
+                  </div>
+                  <span className="font-mono-academic text-[11px] border border-[#111111] px-2 py-0.5 shrink-0">
+                    {rd.level}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="border-2 border-[#111111] bg-[#fafafa] p-5 space-y-4">
+            <div className="flex items-baseline justify-between gap-2 border-b border-[#d4d4d8] pb-3">
+              <div>
+                <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                  PHÒNG THÍ NGHIỆM THỰC HÀNH &amp; KIỂM TRA
+                </p>
+                <h2 className="font-serif-academic text-2xl font-bold mt-0.5">
+                  Số đếm, Đồng hồ, FSI &amp; 6 Kỳ thi
+                </h2>
+              </div>
+              <Link
+                to="/practice"
+                className="font-mono-academic text-xs underline underline-offset-4"
+              >
+                Vào phòng lab →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <Link to="/practice?tab=numbers" className="border border-[#111111] bg-white p-3 hover:bg-[#111111] hover:text-white transition-colors">
+                <p className="font-mono-academic text-[11px] uppercase opacity-75">Mục I</p>
+                <p className="font-serif-academic font-bold text-sm mt-0.5">Số đếm 0–100 &amp; Lakh/Crore</p>
+              </Link>
+              <Link to="/practice?tab=clock" className="border border-[#111111] bg-white p-3 hover:bg-[#111111] hover:text-white transition-colors">
+                <p className="font-mono-academic text-[11px] uppercase opacity-75">Mục II</p>
+                <p className="font-serif-academic font-bold text-sm mt-0.5">Đồng hồ Ấn &amp; Phân số सवा/साढ़े</p>
+              </Link>
+              <Link to="/practice?tab=fsi" className="border border-[#111111] bg-white p-3 hover:bg-[#111111] hover:text-white transition-colors">
+                <p className="font-mono-academic text-[11px] uppercase opacity-75">Mục III</p>
+                <p className="font-serif-academic font-bold text-sm mt-0.5">12 Bài Khoan Phản xạ FSI</p>
+              </Link>
+              <Link to="/practice?tab=checkpoints" className="border border-[#111111] bg-white p-3 hover:bg-[#111111] hover:text-white transition-colors">
+                <p className="font-mono-academic text-[11px] uppercase opacity-75">
+                  Mục IV ({passedCheckpoints}/6 ĐẠT)
+                </p>
+                <p className="font-serif-academic font-bold text-sm mt-0.5">6 Kỳ thi Chặng (Ngày 15–90)</p>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Future Expansion Preview: Track II (Days 91-180, A2 -> B1) */}
+      <section className="space-y-4">
+        <div className="academic-rule-double" />
+        <div className="border-2 border-[#111111] bg-white p-5 sm:p-6 space-y-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#d4d4d8] pb-3">
+            <div>
+              <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                LỘ TRÌNH MỞ RỘNG GIAI ĐOẠN 2 · TẬP II (DỰA TRÊN UT AUSTIN PART 2 &amp; FSI BÀI 41–51)
+              </p>
+              <h2 className="font-serif-academic text-2xl font-bold mt-0.5">
+                Tập II: Ngày 91–180 (A2 → B1 — Chuẩn bị triển khai)
+              </h2>
+            </div>
+            <span className="font-mono-academic text-[11px] uppercase px-2.5 py-1 border border-[#111111] bg-[#fafafa]">
+              Sắp mở sau khi hoàn tất Tập I
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {ROADMAP_180_PREVIEW.map((item) => (
+              <div key={item.roman} className="border border-[#d4d4d8] p-3.5 bg-[#fafafa] space-y-1.5">
+                <p className="font-mono-academic text-[11px] uppercase text-[#52525b]">
+                  CHẶNG {item.roman} · {item.days}
+                </p>
+                <h3 className="font-serif-academic text-sm font-bold text-[#111111]">
+                  {item.title}
+                </h3>
+                <p className="text-xs text-[#3f3f46]">{item.grammar}</p>
+                <p className="font-devanagari text-xs text-[#52525b] border-t border-[#e4e4e7] pt-1.5">
+                  Đọc hiểu: {item.readings}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </div>

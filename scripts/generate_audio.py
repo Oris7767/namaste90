@@ -133,6 +133,10 @@ async def generate_all():
                 v = VOICE_FEMALE if line["voice"] == "female" else VOICE_MALE
                 tasks.append(synth(line["hi"], url_to_path(line["audioUrl"]), v, "-4%"))
 
+        if "patternDrill" in lesson:
+            for slot in lesson["patternDrill"]["slots"]:
+                tasks.append(synth(slot["hi"], url_to_path(slot["audioUrl"]), base_voice, "-6%"))
+
     # 4. Vocabulary words + examples
     for card in vocab:
         tasks.append(synth(card["hi"], url_to_path(card["audioUrl"]), VOICE_FEMALE, "-8%"))
@@ -149,6 +153,63 @@ async def generate_all():
         for line in sc["dialogue"]["lines"]:
             v = VOICE_FEMALE if line["voice"] == "female" else VOICE_MALE
             tasks.append(synth(line["hi"], url_to_path(line["audioUrl"]), v, "-3%"))
+
+    # 4c. 8 Graded Readings (paragraphs)
+    readings_path = CONTENT_DIR / "readings.json"
+    readings = json.loads(readings_path.read_text(encoding="utf-8")) if readings_path.exists() else []
+    for rd in readings:
+        v = VOICE_FEMALE if rd["number"] % 2 == 1 else VOICE_MALE
+        for p in rd["paragraphs"]:
+            # Strip speaker prefix before colon if present for natural reading
+            spoken = p["hi"]
+            tasks.append(synth(spoken, url_to_path(p["audioUrl"]), v, "-8%"))
+
+    # 4d. Numbers 0-100, Big Numbers, Fractions, Clock & Day Parts
+    nt_path = CONTENT_DIR / "numbers_time.json"
+    if nt_path.exists():
+        nt = json.loads(nt_path.read_text(encoding="utf-8"))
+        for item in nt["numbers"]:
+            tasks.append(synth(item["hi"], url_to_path(item["audioUrl"]), VOICE_FEMALE, "-10%"))
+        for item in nt["bigNumbers"]:
+            tasks.append(synth(f"{item['hi']}। {item['exampleHi']}", url_to_path(item["audioUrl"]), VOICE_MALE, "-8%"))
+        for item in nt["fractions"]:
+            tasks.append(synth(item["exampleHi"], url_to_path(item["audioUrl"]), VOICE_FEMALE, "-8%"))
+        for item in nt["clockExamples"]:
+            tasks.append(synth(item["hi"], url_to_path(item["audioUrl"]), VOICE_MALE, "-8%"))
+        for item in nt["dayParts"]:
+            tasks.append(synth(item["exampleHi"], url_to_path(item["audioUrl"]), VOICE_FEMALE, "-6%"))
+
+    # 4e. 12 FSI Active Reflex Drills
+    fsi_path = CONTENT_DIR / "fsi_drills.json"
+    fsi_units = json.loads(fsi_path.read_text(encoding="utf-8")) if fsi_path.exists() else []
+    for unit in fsi_units:
+        v_main = VOICE_MALE if unit["number"] % 2 == 1 else VOICE_FEMALE
+        for bb in unit["backwardsBuildup"]:
+            tasks.append(synth(bb["hi"], url_to_path(bb["audioUrl"]), v_main, "-10%"))
+        for mp in unit["mPhasePatterns"]:
+            tasks.append(synth(mp["hi"], url_to_path(mp["audioUrl"]), v_main, "-5%"))
+        for line in unit["cPhaseDialogue"]:
+            v = VOICE_FEMALE if line["voice"] == "female" else VOICE_MALE
+            tasks.append(synth(line["hi"], url_to_path(line["audioUrl"]), v, "-4%"))
+
+    # 4f. Checkpoint Listening Exam Audio Clips
+    checkpoint_listening_texts = {
+        "/media/audio/checkpoints/cp1_l1.mp3": ("फल", VOICE_FEMALE, "-14%"),
+        "/media/audio/checkpoints/cp1_l2.mp3": ("बाज़ार", VOICE_MALE, "-14%"),
+        "/media/audio/checkpoints/cp1_l3.mp3": ("साठ", VOICE_FEMALE, "-14%"),
+        "/media/audio/checkpoints/cp2_l1.mp3": ("क्या आप वियतनाम से हैं?", VOICE_MALE, "-8%"),
+        "/media/audio/checkpoints/cp2_l2.mp3": ("वह मेरी छोटी बहन है।", VOICE_FEMALE, "-8%"),
+        "/media/audio/checkpoints/cp3_l1.mp3": ("अभी ढाई बजे हैं।", VOICE_MALE, "-8%"),
+        "/media/audio/checkpoints/cp3_l2.mp3": ("आधा किलो पेड़े देना।", VOICE_FEMALE, "-8%"),
+        "/media/audio/checkpoints/cp4_l1.mp3": ("यहाँ हिंदी की किताबें कहाँ मिलती हैं?", VOICE_MALE, "-8%"),
+        "/media/audio/checkpoints/cp4_l2.mp3": ("इस यात्रा में तीन घंटे लगेंगे।", VOICE_FEMALE, "-8%"),
+        "/media/audio/checkpoints/cp5_l1.mp3": ("उन्होंने तीन नई किताबें लिखीं।", VOICE_MALE, "-8%"),
+        "/media/audio/checkpoints/cp5_l2.mp3": ("मेरा गिलास टूट गया।", VOICE_FEMALE, "-8%"),
+        "/media/audio/checkpoints/cp6_l1.mp3": ("तीन महीने पहले मैंने हिंदी सीखना शुरू किया।", VOICE_MALE, "-6%"),
+        "/media/audio/checkpoints/cp6_l2.mp3": ("अगले साल मैं भारत की यात्रा करूँगा।", VOICE_FEMALE, "-6%"),
+    }
+    for url, (text, voice, rate) in checkpoint_listening_texts.items():
+        tasks.append(synth(text, url_to_path(url), voice, rate))
 
     print(f"Synthesizing / checking {len(tasks)} native Hindi MP3 clips via edge-tts...")
     await asyncio.gather(*tasks)
@@ -314,7 +375,21 @@ async def generate_all():
             ts_dest.parent.mkdir(parents=True, exist_ok=True)
             ts_dest.write_text(json.dumps(timestamps, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print("All dialogues and shadowing tracks (24 lessons + 8 communication scenarios) generated successfully.")
+        # 8. Stitch 8 Graded Reading full tracks (550ms pause between paragraphs)
+        gap_550 = tmp / "gap_550ms.mp3"
+        make_silence(0.55, gap_550)
+        for rd in readings:
+            full_dest = url_to_path(rd["fullAudioUrl"])
+            if full_dest.exists() and full_dest.stat().st_size > 1500:
+                continue
+            r_parts: list[Path] = []
+            for idx, p in enumerate(rd["paragraphs"]):
+                r_parts.append(url_to_path(p["audioUrl"]))
+                if idx < len(rd["paragraphs"]) - 1:
+                    r_parts.append(gap_550)
+            concat_mp3(r_parts, full_dest)
+
+    print("All audio tracks (24 lessons, 8 scenarios, 8 readings, numbers 0-100, 12 FSI units, checkpoints, 562 vocab) ready.")
 
 
 if __name__ == "__main__":

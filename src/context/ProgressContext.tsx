@@ -8,6 +8,9 @@ const SRS_KEY = "namaste90_srs_v1";
 const DEFAULT_PROGRESS: UserProgressState = {
   completedDays: [],
   completedLessons: [],
+  completedReadings: [],
+  completedDrills: [],
+  checkpointScores: {},
   exerciseScores: {},
   hideRomanization: false,
   lastStudyDate: null,
@@ -37,6 +40,9 @@ interface ProgressContextValue {
   toggleDay: (day: number) => void;
   markNextDayComplete: (minutesAdded?: number) => number;
   toggleLessonComplete: (lessonId: string) => void;
+  toggleReadingComplete: (readingId: string) => void;
+  toggleDrillComplete: (drillId: string) => void;
+  recordCheckpointScore: (checkpointId: string, score: number, total: number, passPercent: number) => void;
   recordExerciseScore: (lessonId: string, correct: number, total: number) => void;
   setHideRomanization: (hide: boolean) => void;
   reviewVocab: (vocabId: string, quality: 1 | 2 | 3 | 4) => void;
@@ -134,6 +140,44 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     });
   }, []);
 
+  const toggleReadingComplete = useCallback((readingId: string) => {
+    setProgress((prev) => {
+      const list = prev.completedReadings ?? [];
+      const exists = list.includes(readingId);
+      const next = exists ? list.filter((id) => id !== readingId) : [...list, readingId];
+      return { ...prev, completedReadings: next };
+    });
+  }, []);
+
+  const toggleDrillComplete = useCallback((drillId: string) => {
+    setProgress((prev) => {
+      const list = prev.completedDrills ?? [];
+      const exists = list.includes(drillId);
+      const next = exists ? list.filter((id) => id !== drillId) : [...list, drillId];
+      return { ...prev, completedDrills: next };
+    });
+  }, []);
+
+  const recordCheckpointScore = useCallback(
+    (checkpointId: string, score: number, total: number, passPercent: number) => {
+      const pct = total > 0 ? Math.round((score / total) * 100) : 0;
+      const passed = pct >= passPercent;
+      setProgress((prev) => ({
+        ...prev,
+        checkpointScores: {
+          ...(prev.checkpointScores ?? {}),
+          [checkpointId]: {
+            score,
+            total,
+            passed,
+            date: new Date().toISOString().slice(0, 10),
+          },
+        },
+      }));
+    },
+    []
+  );
+
   const recordExerciseScore = useCallback((lessonId: string, correct: number, total: number) => {
     setProgress((prev) => ({
       ...prev,
@@ -194,6 +238,9 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       toggleDay,
       markNextDayComplete,
       toggleLessonComplete,
+      toggleReadingComplete,
+      toggleDrillComplete,
+      recordCheckpointScore,
       recordExerciseScore,
       setHideRomanization,
       reviewVocab,
@@ -209,6 +256,9 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       toggleDay,
       markNextDayComplete,
       toggleLessonComplete,
+      toggleReadingComplete,
+      toggleDrillComplete,
+      recordCheckpointScore,
       recordExerciseScore,
       setHideRomanization,
       reviewVocab,
