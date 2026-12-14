@@ -151,10 +151,9 @@ export const AppShell: React.FC = () => {
                   to={item.to}
                   end={item.end}
                   className={({ isActive }) =>
-                    `px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center min-h-[40px] whitespace-nowrap ${
-                      isActive
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
+                    `px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center min-h-[40px] whitespace-nowrap ${isActive
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
                     }`
                   }
                 >
@@ -169,17 +168,15 @@ export const AppShell: React.FC = () => {
                   aria-expanded={openDropdown === "skills"}
                   aria-haspopup="menu"
                   onClick={() => setOpenDropdown((cur) => (cur === "skills" ? null : "skills"))}
-                  className={`px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center gap-1.5 min-h-[40px] whitespace-nowrap cursor-pointer ${
-                    isSkillsActive || openDropdown === "skills"
-                      ? "bg-[#111111] text-white border-[#111111]"
-                      : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
-                  }`}
+                  className={`px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center gap-1.5 min-h-[40px] whitespace-nowrap cursor-pointer ${isSkillsActive || openDropdown === "skills"
+                    ? "bg-[#111111] text-white border-[#111111]"
+                    : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
+                    }`}
                 >
                   <span>Kỹ năng</span>
                   <ChevronDown
-                    className={`w-3.5 h-3.5 transition-transform duration-150 ${
-                      openDropdown === "skills" ? "rotate-180" : ""
-                    }`}
+                    className={`w-3.5 h-3.5 transition-transform duration-150 ${openDropdown === "skills" ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
@@ -196,10 +193,9 @@ export const AppShell: React.FC = () => {
                           to={item.to}
                           role="menuitem"
                           className={({ isActive }) =>
-                            `px-4 py-3 flex items-start gap-3 transition-colors duration-150 ${
-                              isActive
-                                ? "bg-[#111111] text-white"
-                                : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                            `px-4 py-3 flex items-start gap-3 transition-colors duration-150 ${isActive
+                              ? "bg-[#111111] text-white"
+                              : "bg-white text-[#111111] hover:bg-[#fafafa]"
                             }`
                           }
                         >
@@ -209,9 +205,8 @@ export const AppShell: React.FC = () => {
                               <div className="min-w-0">
                                 <p className="text-[13px] font-semibold leading-snug">{item.label}</p>
                                 <p
-                                  className={`text-[11px] mt-0.5 leading-snug ${
-                                    isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
-                                  }`}
+                                  className={`text-[11px] mt-0.5 leading-snug ${isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
+                                    }`}
                                 >
                                   {item.desc}
                                 </p>
@@ -232,17 +227,15 @@ export const AppShell: React.FC = () => {
                   aria-expanded={openDropdown === "practice"}
                   aria-haspopup="menu"
                   onClick={() => setOpenDropdown((cur) => (cur === "practice" ? null : "practice"))}
-                  className={`px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center gap-1.5 min-h-[40px] whitespace-nowrap cursor-pointer ${
-                    isPracticeActive || openDropdown === "practice"
-                      ? "bg-[#111111] text-white border-[#111111]"
-                      : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
-                  }`}
+                  className={`px-3.5 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 inline-flex items-center gap-1.5 min-h-[40px] whitespace-nowrap cursor-pointer ${isPracticeActive || openDropdown === "practice"
+                    ? "bg-[#111111] text-white border-[#111111]"
+                    : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
+                    }`}
                 >
                   <span>Thực hành</span>
                   <ChevronDown
-                    className={`w-3.5 h-3.5 transition-transform duration-150 ${
-                      openDropdown === "practice" ? "rotate-180" : ""
-                    }`}
+                    className={`w-3.5 h-3.5 transition-transform duration-150 ${openDropdown === "practice" ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
@@ -259,10 +252,9 @@ export const AppShell: React.FC = () => {
                           to={item.to}
                           role="menuitem"
                           className={({ isActive }) =>
-                            `px-4 py-3 flex items-start gap-3 transition-colors duration-150 ${
-                              isActive
-                                ? "bg-[#111111] text-white"
-                                : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                            `px-4 py-3 flex items-start gap-3 transition-colors duration-150 ${isActive
+                              ? "bg-[#111111] text-white"
+                              : "bg-white text-[#111111] hover:bg-[#fafafa]"
                             }`
                           }
                         >
@@ -272,9 +264,8 @@ export const AppShell: React.FC = () => {
                               <div className="min-w-0">
                                 <p className="text-[13px] font-semibold leading-snug">{item.label}</p>
                                 <p
-                                  className={`text-[11px] mt-0.5 leading-snug ${
-                                    isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
-                                  }`}
+                                  className={`text-[11px] mt-0.5 leading-snug ${isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
+                                    }`}
                                 >
                                   {item.desc}
                                 </p>
@@ -303,11 +294,10 @@ export const AppShell: React.FC = () => {
                 type="button"
                 onClick={() => setHideRomanization(!progress.hideRomanization)}
                 title="Bật hoặc ẩn phiên âm Latinh toàn ứng dụng (khuyến nghị ẩn từ Ngày 21)"
-                className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 transition-colors duration-150 cursor-pointer ${
-                  progress.hideRomanization
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                }`}
+                className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 transition-colors duration-150 cursor-pointer ${progress.hideRomanization
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                  }`}
               >
                 {progress.hideRomanization ? (
                   <>
@@ -370,10 +360,9 @@ export const AppShell: React.FC = () => {
                         to={item.to}
                         end={item.end}
                         className={({ isActive }) =>
-                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${
-                            isActive
-                              ? "bg-[#111111] text-white border-[#111111]"
-                              : "bg-white text-[#111111] border-[#d4d4d8]"
+                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${isActive
+                            ? "bg-[#111111] text-white border-[#111111]"
+                            : "bg-white text-[#111111] border-[#d4d4d8]"
                           }`
                         }
                       >
@@ -397,10 +386,9 @@ export const AppShell: React.FC = () => {
                         key={item.to}
                         to={item.to}
                         className={({ isActive }) =>
-                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${
-                            isActive
-                              ? "bg-[#111111] text-white border-[#111111]"
-                              : "bg-white text-[#111111] border-[#d4d4d8]"
+                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${isActive
+                            ? "bg-[#111111] text-white border-[#111111]"
+                            : "bg-white text-[#111111] border-[#d4d4d8]"
                           }`
                         }
                       >
@@ -424,10 +412,9 @@ export const AppShell: React.FC = () => {
                         key={item.to}
                         to={item.to}
                         className={({ isActive }) =>
-                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${
-                            isActive
-                              ? "bg-[#111111] text-white border-[#111111]"
-                              : "bg-white text-[#111111] border-[#d4d4d8]"
+                          `px-3.5 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${isActive
+                            ? "bg-[#111111] text-white border-[#111111]"
+                            : "bg-white text-[#111111] border-[#d4d4d8]"
                           }`
                         }
                       >

@@ -150,11 +150,10 @@ export const ReadingVideoPlayer: React.FC<Props> = ({ reading }) => {
           <button
             type="button"
             onClick={() => setMode("remotion")}
-            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-              mode === "remotion"
-                ? "bg-[#111111] text-white border-[#111111]"
-                : "bg-white text-[#111111] border-[#d4d4d8]"
-            }`}
+            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "remotion"
+              ? "bg-[#111111] text-white border-[#111111]"
+              : "bg-white text-[#111111] border-[#d4d4d8]"
+              }`}
           >
             <Film className="w-3.5 h-3.5" />
             <span>Video bài đọc &amp; khẩu hình</span>
@@ -163,11 +162,10 @@ export const ReadingVideoPlayer: React.FC<Props> = ({ reading }) => {
             <button
               type="button"
               onClick={() => setMode("mp4")}
-              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-                mode === "mp4"
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#d4d4d8]"
-              }`}
+              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "mp4"
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#111111] border-[#d4d4d8]"
+                }`}
             >
               <Film className="w-3.5 h-3.5" />
               <span>MP4 1080p</span>
@@ -190,11 +188,10 @@ export const ReadingVideoPlayer: React.FC<Props> = ({ reading }) => {
               key={lbl}
               type="button"
               onClick={toggle}
-              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                on
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#52525b] border-[#d4d4d8]"
-              }`}
+              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${on
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#52525b] border-[#d4d4d8]"
+                }`}
             >
               {lbl}
             </button>
@@ -283,11 +280,10 @@ export const ReadingVideoPlayer: React.FC<Props> = ({ reading }) => {
               key={r}
               type="button"
               onClick={() => setPlaybackRate(r)}
-              className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                playbackRate === r
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#d4d4d8]"
-              }`}
+              className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${playbackRate === r
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#111111] border-[#d4d4d8]"
+                }`}
             >
               {r}x
             </button>

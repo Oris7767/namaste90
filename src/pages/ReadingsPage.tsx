@@ -115,11 +115,10 @@ export const ReadingsPage: React.FC = () => {
                   key={String(val)}
                   type="button"
                   onClick={() => setTrackFilter(val)}
-                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${
-                    trackFilter === val
-                      ? "bg-[#111111] text-white border-[#111111]"
-                      : "bg-white text-[#111111] border-[#d4d4d8]"
-                  }`}
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${trackFilter === val
+                    ? "bg-[#111111] text-white border-[#111111]"
+                    : "bg-white text-[#111111] border-[#d4d4d8]"
+                    }`}
                 >
                   {lbl}
                 </button>
@@ -134,11 +133,10 @@ export const ReadingsPage: React.FC = () => {
                 key={rd.id}
                 type="button"
                 onClick={() => navigate(`/readings/${rd.id}`)}
-                className={`w-full text-left p-3.5 border transition-colors cursor-pointer ${
-                  active
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                }`}
+                className={`w-full text-left p-3.5 border transition-colors cursor-pointer ${active
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
+                  }`}
               >
                 <div className="flex items-center justify-between gap-2 text-[11px] font-mono-academic uppercase">
                   <span>
@@ -166,11 +164,10 @@ export const ReadingsPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => toggleReadingComplete(activeReading.id)}
-                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${
-                  isCompleted
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                }`}
+                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${isCompleted
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                  }`}
               >
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 <span>{isCompleted ? "Đã hoàn thành bài đọc" : "Đánh dấu hoàn thành"}</span>
@@ -248,9 +245,8 @@ export const ReadingsPage: React.FC = () => {
                 return (
                   <article
                     key={p.id}
-                    className={`border p-5 transition-colors ${
-                      isPlaying ? "border-2 border-[#111111] bg-[#fafafa]" : "border-[#d4d4d8] bg-white"
-                    }`}
+                    className={`border p-5 transition-colors ${isPlaying ? "border-2 border-[#111111] bg-[#fafafa]" : "border-[#d4d4d8] bg-white"
+                      }`}
                   >
                     <div className="flex items-center justify-between gap-2 mb-3">
                       <span className="font-mono-academic text-xs uppercase tracking-widest text-[#52525b]">
@@ -260,11 +256,10 @@ export const ReadingsPage: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => handlePlay(p.audioUrl, 1.0)}
-                          className={`px-3 py-1 text-xs font-mono-academic border flex items-center gap-1.5 cursor-pointer ${
-                            isPlaying
-                              ? "bg-[#111111] text-white border-[#111111]"
-                              : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                          }`}
+                          className={`px-3 py-1 text-xs font-mono-academic border flex items-center gap-1.5 cursor-pointer ${isPlaying
+                            ? "bg-[#111111] text-white border-[#111111]"
+                            : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                            }`}
                         >
                           <Volume2 className="w-3.5 h-3.5" />
                           <span>{isPlaying ? "Đang phát..." : "Nghe đoạn"}</span>
