@@ -106,8 +106,8 @@ export const DevanagariPage: React.FC = () => {
             type="button"
             onClick={() => setActiveTab(t.id)}
             className={`flex-1 min-w-[180px] px-4 py-3 text-xs font-mono-academic uppercase tracking-wider border-r last:border-r-0 border-b lg:border-b-0 border-[#111111] min-h-[44px] cursor-pointer ${activeTab === t.id
-                ? "bg-[#111111] text-white font-semibold"
-                : "bg-white text-[#111111] hover:bg-[#fafafa]"
+              ? "bg-[#111111] text-white font-semibold"
+              : "bg-white text-[#111111] hover:bg-[#fafafa]"
               }`}
           >
             {t.label}
@@ -140,8 +140,8 @@ export const DevanagariPage: React.FC = () => {
                       playAudioFile(v.audioUrl);
                     }}
                     className={`p-4 border text-left transition-colors cursor-pointer ${isSel
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
                       }`}
                   >
                     <div className="flex items-start justify-between">
@@ -211,8 +211,8 @@ export const DevanagariPage: React.FC = () => {
                             playAudioFile(c.audioUrl);
                           }}
                           className={`p-3 text-center transition-colors cursor-pointer flex flex-col items-center justify-between min-h-[112px] ${isSel
-                              ? "bg-[#111111] text-white"
-                              : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                            ? "bg-[#111111] text-white"
+                            : "bg-white text-[#111111] hover:bg-[#fafafa]"
                             }`}
                         >
                           <span className="font-devanagari text-4xl font-bold leading-tight">
@@ -223,8 +223,8 @@ export const DevanagariPage: React.FC = () => {
                             {c.aspirated && (
                               <span
                                 className={`text-[9px] font-mono-academic px-1 py-0.5 ${isSel
-                                    ? "bg-white text-[#111111]"
-                                    : "bg-[#111111] text-white"
+                                  ? "bg-white text-[#111111]"
+                                  : "bg-[#111111] text-white"
                                   }`}
                               >
                                 ASP.
