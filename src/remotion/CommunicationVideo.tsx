@@ -393,7 +393,7 @@ const DialogueTurnSlide: React.FC<{
               textTransform: "uppercase",
             }}
           >
-            {current.speaker} · {current.voice === "female" ? "GIỌNG NỮ (SWARA)" : "GIỌNG NAM (MADHUR)"}
+            {current.speaker} · {current.voice === "female" ? "GIỌNG NỮ BẢN XỨ" : "GIỌNG NAM BẢN XỨ"}
           </div>
 
           {showDevanagari && (

@@ -2,6 +2,7 @@ import React from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { ProgressProvider } from "./context/ProgressContext";
 import { AppShell } from "./components/AppShell";
+import { HomePage } from "./pages/HomePage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { LessonsPage } from "./pages/LessonsPage";
 import { CommunicationPage } from "./pages/CommunicationPage";
@@ -18,7 +19,7 @@ export const App: React.FC = () => {
       <BrowserRouter>
         <Routes>
           <Route element={<AppShell />}>
-            <Route path="/" element={<Navigate to="/dashboard" replace />} />
+            <Route path="/" element={<HomePage />} />
             <Route path="/dashboard" element={<DashboardPage />} />
             <Route path="/lessons" element={<LessonsPage />} />
             <Route path="/lessons/:id" element={<LessonsPage />} />
@@ -31,7 +32,7 @@ export const App: React.FC = () => {
             <Route path="/flashcards" element={<FlashcardsPage />} />
             <Route path="/timer" element={<TimerPage />} />
             <Route path="/speaking" element={<SpeakingPage />} />
-            <Route path="*" element={<Navigate to="/dashboard" replace />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>
       </BrowserRouter>

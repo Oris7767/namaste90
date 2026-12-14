@@ -183,25 +183,23 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
           <button
             type="button"
             onClick={() => setMode("remotion")}
-            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-              mode === "remotion"
+            className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "remotion"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-            }`}
+              }`}
           >
             <Film className="w-3.5 h-3.5" />
-            <span>Remotion Trực tiếp</span>
+            <span>Bài giảng tương tác</span>
           </button>
 
           {mp4Available && (
             <button
               type="button"
               onClick={() => setMode("mp4")}
-              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-                mode === "mp4"
+              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "mp4"
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-              }`}
+                }`}
             >
               <Film className="w-3.5 h-3.5" />
               <span>MP4 1080p</span>
@@ -212,11 +210,10 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
             <button
               type="button"
               onClick={() => setMode("youtube")}
-              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${
-                mode === "youtube"
+              className={`px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-1.5 min-h-[38px] cursor-pointer ${mode === "youtube"
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-              }`}
+                }`}
             >
               <Youtube className="w-3.5 h-3.5" />
               <span>YouTube Thực tế</span>
@@ -233,33 +230,30 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
             <button
               type="button"
               onClick={() => setShowDevanagari((v) => !v)}
-              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                showDevanagari
+              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${showDevanagari
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#52525b] border-[#d4d4d8]"
-              }`}
+                }`}
             >
               Devanagari
             </button>
             <button
               type="button"
               onClick={() => setShowRoman((v) => !v)}
-              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                showRoman
+              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${showRoman
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#52525b] border-[#d4d4d8]"
-              }`}
+                }`}
             >
               Latinh
             </button>
             <button
               type="button"
               onClick={() => setShowVietnamese((v) => !v)}
-              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                showVietnamese
+              className={`px-2.5 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${showVietnamese
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#52525b] border-[#d4d4d8]"
-              }`}
+                }`}
             >
               Tiếng Việt
             </button>
@@ -376,11 +370,10 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
                 key={rate}
                 type="button"
                 onClick={() => setPlaybackRate(rate)}
-                className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                  playbackRate === rate
+                className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${playbackRate === rate
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#d4d4d8]"
-                }`}
+                  }`}
               >
                 {rate}x
               </button>
@@ -414,9 +407,8 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
               <button
                 type="button"
                 onClick={() => setLoopEnabled((v) => !v)}
-                className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${
-                  loopEnabled ? "bg-[#111111] text-white border-[#111111]" : "bg-white border-[#d4d4d8]"
-                }`}
+                className={`px-2 py-1 text-xs font-mono-academic border min-h-[34px] cursor-pointer ${loopEnabled ? "bg-[#111111] text-white border-[#111111]" : "bg-white border-[#d4d4d8]"
+                  }`}
               >
                 {loopEnabled ? "Đang lặp" : "Tắt"}
               </button>
@@ -446,7 +438,7 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
               Bản chép lời tương tác (Nhấp từng dòng để tua video)
             </h4>
             <span className="font-mono-academic text-[11px] text-[#52525b]">
-              WebVTT 3 lớp · {transcriptRows.length} phân đoạn
+              Phụ đề 3 lớp · {transcriptRows.length} phân đoạn
             </span>
           </div>
           <div className="max-h-60 overflow-y-auto divide-y divide-[#e4e4e7]">
@@ -457,14 +449,12 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
                   key={row.id}
                   type="button"
                   onClick={() => seekToSec(row.startSec + 0.05)}
-                  className={`w-full text-left px-4 py-2.5 flex items-start gap-4 transition-colors duration-100 cursor-pointer ${
-                    isActive ? "bg-[#111111] text-white" : "hover:bg-[#fafafa] text-[#111111]"
-                  }`}
+                  className={`w-full text-left px-4 py-2.5 flex items-start gap-4 transition-colors duration-100 cursor-pointer ${isActive ? "bg-[#111111] text-white" : "hover:bg-[#fafafa] text-[#111111]"
+                    }`}
                 >
                   <span
-                    className={`font-mono-academic text-xs shrink-0 pt-1 ${
-                      isActive ? "text-[#d4d4d8]" : "text-[#71717a]"
-                    }`}
+                    className={`font-mono-academic text-xs shrink-0 pt-1 ${isActive ? "text-[#d4d4d8]" : "text-[#71717a]"
+                      }`}
                   >
                     {formatTime(row.startSec)}
                   </span>
@@ -474,18 +464,16 @@ export const LessonVideoPlayer: React.FC<Props> = ({ lesson }) => {
                     )}
                     {showRoman && (
                       <p
-                        className={`font-mono-academic text-xs ${
-                          isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
-                        }`}
+                        className={`font-mono-academic text-xs ${isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
+                          }`}
                       >
                         {row.ro}
                       </p>
                     )}
                     {showVietnamese && (
                       <p
-                        className={`text-xs ${
-                          isActive ? "text-[#a1a1aa]" : "text-[#3f3f46]"
-                        }`}
+                        className={`text-xs ${isActive ? "text-[#a1a1aa]" : "text-[#3f3f46]"
+                          }`}
                       >
                         {row.vi}
                       </p>

@@ -36,7 +36,7 @@ const BLOCKS: StudyBlock[] = [
     numeral: "II",
     title: "Bài giảng Video & Ngữ pháp",
     durationSec: 20 * 60,
-    description: "Xem video bài giảng Remotion, ghi nhớ công thức trọng tâm và giải trọn bộ 8 bài tập biến cách.",
+    description: "Xem video bài giảng khẩu hình, ghi nhớ công thức trọng tâm và giải trọn bộ 8 bài tập biến cách.",
     route: "/lessons",
     routeLabel: "Mở Phòng học 48 bài",
   },
@@ -306,22 +306,22 @@ export const TimerPage: React.FC = () => {
           {/* Commit Study Day Box */}
           <div className="border-2 border-[#111111] bg-[#fafafa] p-5 space-y-3">
             <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
-              HOÀN TẤT BUỔI HỌC HÔM NAY · ĐÃ ĐẠT {progress.completedDays.length}/90 NGÀY
+              HOÀN TẤT BUỔI HỌC HÔM NAY · ĐÃ ĐẠT {progress.completedDays.length}/180 NGÀY
             </p>
             <p className="text-sm text-[#3f3f46]">
               Khi hoàn thành đủ 4 khung (hoặc kết thúc buổi học tập trung hôm nay), nhấn nút bên dưới
-              để tự động ghi nhận +1 ngày trên Lưới kỷ luật 90 ngày.
+              để tự động ghi nhận +1 ngày trên Biểu đồ kỷ luật 180 ngày.
             </p>
             <button
               type="button"
               onClick={handleCommitSession}
               className="btn-ink w-full py-3.5 text-xs font-mono-academic uppercase tracking-widest min-h-[48px] cursor-pointer"
             >
-              Chốt buổi học hôm nay (+1 ngày trên Lưới 90 ngày)
+              Chốt buổi học hôm nay (+1 ngày trên Lộ trình 180 ngày)
             </button>
             {committedDay !== null && (
               <p className="font-mono-academic text-xs text-[#111111] border-t border-[#d4d4d8] pt-2">
-                Đã chốt thành công Ngày {committedDay}/90. Tiếp tục giữ vững nhịp độ ngày mai.
+                Đã chốt thành công Ngày {committedDay}/180. Tiếp tục giữ vững nhịp độ ngày mai.
               </p>
             )}
           </div>

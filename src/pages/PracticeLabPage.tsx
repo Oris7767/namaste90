@@ -243,11 +243,10 @@ export const PracticeLabPage: React.FC = () => {
               key={key}
               type="button"
               onClick={() => switchTab(key)}
-              className={`px-4 py-3 text-xs sm:text-sm font-mono-academic uppercase tracking-wider border-2 flex items-center justify-center gap-2 cursor-pointer transition-colors ${
-                active
+              className={`px-4 py-3 text-xs sm:text-sm font-mono-academic uppercase tracking-wider border-2 flex items-center justify-center gap-2 cursor-pointer transition-colors ${active
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-              }`}
+                }`}
             >
               <Icon className="w-4 h-4 shrink-0" />
               <span>{label}</span>
@@ -337,11 +336,10 @@ export const PracticeLabPage: React.FC = () => {
                     key={r}
                     type="button"
                     onClick={() => setNumRange(r)}
-                    className={`px-3 py-1.5 text-xs font-mono-academic border cursor-pointer ${
-                      numRange === r
+                    className={`px-3 py-1.5 text-xs font-mono-academic border cursor-pointer ${numRange === r
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8]"
-                    }`}
+                      }`}
                   >
                     {r === "all" ? "Tất cả (101)" : r}
                   </button>
@@ -357,11 +355,10 @@ export const PracticeLabPage: React.FC = () => {
                     key={item.value}
                     type="button"
                     onClick={() => handlePlay(item.audioUrl)}
-                    className={`p-3 border text-left transition-colors cursor-pointer ${
-                      isPlaying
+                    className={`p-3 border text-left transition-colors cursor-pointer ${isPlaying
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                    }`}
+                      }`}
                   >
                     <div className="flex items-center justify-between font-mono-academic text-xs">
                       <span className="font-bold">{item.value}</span>
@@ -461,11 +458,10 @@ export const PracticeLabPage: React.FC = () => {
                       setSelectedClockId(c.id);
                       handlePlay(c.audioUrl);
                     }}
-                    className={`py-1.5 text-xs font-mono-academic border cursor-pointer ${
-                      c.id === activeClock.id
+                    className={`py-1.5 text-xs font-mono-academic border cursor-pointer ${c.id === activeClock.id
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                    }`}
+                      }`}
                   >
                     {c.timeLabel}
                   </button>
@@ -558,11 +554,10 @@ export const PracticeLabPage: React.FC = () => {
                   key={String(val)}
                   type="button"
                   onClick={() => setFsiTrack(val)}
-                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${
-                    fsiTrack === val
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${fsiTrack === val
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8]"
-                  }`}
+                    }`}
                 >
                   {lbl}
                 </button>
@@ -576,11 +571,10 @@ export const PracticeLabPage: React.FC = () => {
                   key={u.id}
                   type="button"
                   onClick={() => setSelectedFsiId(u.id)}
-                  className={`w-full text-left p-3 border cursor-pointer transition-colors ${
-                    active
+                  className={`w-full text-left p-3 border cursor-pointer transition-colors ${active
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <div className="flex items-center justify-between text-[11px] font-mono-academic uppercase">
                     <span>FSI {String(u.number).padStart(2, "0")} · Chặng {u.phase}</span>
@@ -602,11 +596,10 @@ export const PracticeLabPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleDrillComplete(activeFsi.id)}
-                  className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${
-                    isFsiDone
+                  className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${isFsiDone
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>{isFsiDone ? "Đã luyện xong" : "Đánh dấu đã luyện"}</span>
@@ -698,7 +691,7 @@ export const PracticeLabPage: React.FC = () => {
                   >
                     <div>
                       <p className="font-mono-academic text-[11px] uppercase text-[#52525b]">
-                        {ln.speaker} ({ln.voice === "female" ? "Giọng nữ Swara" : "Giọng nam Madhur"})
+                        {ln.speaker} ({ln.voice === "female" ? "Giọng nữ" : "Giọng nam"})
                       </p>
                       <p className="font-devanagari text-xl font-semibold mt-0.5">{ln.hi}</p>
                       {!progress.hideRomanization && (
@@ -741,11 +734,10 @@ export const PracticeLabPage: React.FC = () => {
                   key={String(val)}
                   type="button"
                   onClick={() => setCpTrack(val)}
-                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${
-                    cpTrack === val
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${cpTrack === val
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8]"
-                  }`}
+                    }`}
                 >
                   {lbl}
                 </button>
@@ -763,11 +755,10 @@ export const PracticeLabPage: React.FC = () => {
                     setCpAnswers({});
                     setCpSubmitted(false);
                   }}
-                  className={`w-full text-left p-3.5 border cursor-pointer transition-colors ${
-                    active
+                  className={`w-full text-left p-3.5 border cursor-pointer transition-colors ${active
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <div className="flex items-center justify-between text-[11px] font-mono-academic uppercase">
                     <span>Chặng {cp.phase} · Ngày {cp.day}</span>
@@ -901,7 +892,7 @@ export const PracticeLabPage: React.FC = () => {
                     Điểm: {cpScore}/{activeCp.questions.length} (
                     {Math.round((cpScore / activeCp.questions.length) * 100)}%) —{" "}
                     {Math.round((cpScore / activeCp.questions.length) * 100) >=
-                    activeCp.passScorePercent
+                      activeCp.passScorePercent
                       ? "ĐẠT CHUẨN"
                       : "CHƯA ĐẠT"}
                   </div>

@@ -127,7 +127,7 @@ export const DashboardPage: React.FC = () => {
               Lộ trình trọn bộ 180 ngày (Tập I: A0→A2 · Tập II: A2→B1) gồm 12 chặng, {LESSONS.length} bài giảng chuyên sâu
               (288 mẫu câu, 384 bài tập), {READINGS.length} bài đọc hiểu văn hóa phân cấp, {COMMUNICATION_SCENARIOS.length} tình huống giao tiếp thực tế,
               bảng số 0–100 &amp; đồng hồ Ấn Độ, {FSI_DRILLS.length} bài khoan phản xạ FSI, {CHECKPOINTS.length} kỳ thi chặng và {VOCAB_CARDS.length} thẻ SM-2
-              với 100% âm thanh bản xứ Swara &amp; Madhur Neural.
+              với 100% âm thanh phát âm chuẩn bản xứ.
             </p>
           </div>
 
@@ -224,11 +224,10 @@ export const DashboardPage: React.FC = () => {
                   setActiveTrackGrid(1);
                   if (inspectedDay > 90) setInspectedDay(1);
                 }}
-                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${
-                  activeTrackGrid === 1
+                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${activeTrackGrid === 1
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#111111] hover:bg-[#fafafa]"
-                }`}
+                  }`}
               >
                 Tập I (1–90)
               </button>
@@ -238,11 +237,10 @@ export const DashboardPage: React.FC = () => {
                   setActiveTrackGrid(2);
                   if (inspectedDay <= 90) setInspectedDay(91);
                 }}
-                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${
-                  activeTrackGrid === 2
+                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${activeTrackGrid === 2
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#111111] hover:bg-[#fafafa]"
-                }`}
+                  }`}
               >
                 Tập II (91–180)
               </button>
@@ -260,12 +258,11 @@ export const DashboardPage: React.FC = () => {
                   type="button"
                   onClick={() => setInspectedDay(day)}
                   title={`Ngày ${day}: ${DAILY_PLAN_180[day - 1]?.title ?? ""}`}
-                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${
-                    inspectedDay === day
+                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${inspectedDay === day
                       ? "ring-2 ring-offset-1 ring-[#111111] " +
-                        (done
-                          ? "bg-[#111111] text-white border-[#111111] font-bold"
-                          : "bg-[#f4f4f2] text-[#111111] border-[#111111] font-bold")
+                      (done
+                        ? "bg-[#111111] text-white border-[#111111] font-bold"
+                        : "bg-[#f4f4f2] text-[#111111] border-[#111111] font-bold")
                       : done
                         ? "bg-[#111111] text-white border-[#111111] font-semibold"
                         : isMilestone
@@ -273,7 +270,7 @@ export const DashboardPage: React.FC = () => {
                           : isSunday
                             ? "bg-white text-[#111111] border-[#111111]"
                             : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
-                  }`}
+                    }`}
                 >
                   <span>{day}</span>
                   {isSunday && !done && (
@@ -304,11 +301,10 @@ export const DashboardPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleDay(inspectedPlan.day)}
-                  className={`px-3.5 py-2 text-xs font-mono-academic uppercase border min-h-[38px] cursor-pointer shrink-0 ${
-                    progress.completedDays.includes(inspectedPlan.day)
+                  className={`px-3.5 py-2 text-xs font-mono-academic uppercase border min-h-[38px] cursor-pointer shrink-0 ${progress.completedDays.includes(inspectedPlan.day)
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
-                  }`}
+                    }`}
                 >
                   {progress.completedDays.includes(inspectedPlan.day)
                     ? "Đã chốt Ngày " + inspectedPlan.day
@@ -346,7 +342,7 @@ export const DashboardPage: React.FC = () => {
           {/* Sunday Speaking Checkpoint */}
           <div className="border-2 border-[#111111] bg-[#fafafa] p-5 space-y-3">
             <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
-              CHỐT SỔ CHỦ NHẬT · 12 TUẦN
+              CHỐT SỔ CHỦ NHẬT · ĐỊNH KỲ
             </p>
             <h3 className="font-serif-academic text-xl font-semibold">
               Thu âm bài nói 2 phút định kỳ
@@ -388,13 +384,13 @@ export const DashboardPage: React.FC = () => {
             </button>
           </div>
 
-          {/* Local Backup & Restore (Netlify Static Friendly) */}
+          {/* Local Backup & Restore */}
           <div className="border border-[#d4d4d8] bg-white p-5 space-y-3">
             <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
               LƯU TRỮ DỮ LIỆU CÁ NHÂN
             </p>
             <p className="text-xs text-[#3f3f46]">
-              Tiến độ 90 ngày và trạng thái thẻ SM-2 tự động lưu bền vững trên trình duyệt. Bạn có thể
+              Tiến độ 180 ngày và trạng thái thẻ SM-2 tự động lưu bền vững trên trình duyệt. Bạn có thể
               xuất/nhập tệp JSON để đồng bộ giữa các thiết bị.
             </p>
             <div className="flex gap-2">
@@ -451,11 +447,10 @@ export const DashboardPage: React.FC = () => {
                 key={String(val)}
                 type="button"
                 onClick={() => setSyllabusTrack(val)}
-                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${
-                  syllabusTrack === val
+                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border cursor-pointer ${syllabusTrack === val
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                }`}
+                  }`}
               >
                 {lbl}
               </button>
@@ -503,8 +498,8 @@ export const DashboardPage: React.FC = () => {
                         <div className="flex items-start gap-3 min-w-0">
                           <span
                             className={`w-6 h-6 shrink-0 border flex items-center justify-center font-mono-academic text-[11px] mt-0.5 ${completed
-                                ? "bg-[#111111] text-white border-[#111111]"
-                                : "border-[#111111] text-[#111111]"
+                              ? "bg-[#111111] text-white border-[#111111]"
+                              : "border-[#111111] text-[#111111]"
                               }`}
                           >
                             {completed ? <Check className="w-3.5 h-3.5" /> : lesson.number}
@@ -548,7 +543,7 @@ export const DashboardPage: React.FC = () => {
               Chuyên Mục Giao Tiếp Thực Tế (8 Tình Huống · 80 Mẫu Câu)
             </h2>
             <p className="text-sm text-[#52525b] mt-1">
-              Giao tiếp thường ngày, Sân bay, Đi chợ mặc cả, Trường học, Nhà hàng, Giao thông, Khách sạn và Y tế — đầy đủ Audio 2 tốc độ &amp; Video khẩu hình Remotion.
+              Giao tiếp thường ngày, Sân bay, Đi chợ mặc cả, Trường học, Nhà hàng, Giao thông, Khách sạn và Y tế — đầy đủ Audio 2 tốc độ &amp; Video mô phỏng khẩu hình.
             </p>
           </div>
           <Link
