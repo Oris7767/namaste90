@@ -114,8 +114,8 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     setProgress((prev) => {
       const set = new Set(prev.completedDays);
       let next = 1;
-      while (next <= 90 && set.has(next)) next++;
-      if (next > 90) next = 90;
+      while (next <= 180 && set.has(next)) next++;
+      if (next > 180) next = 180;
       addedDay = next;
       set.add(next);
       const nextDays = Array.from(set).sort((a, b) => a - b);
@@ -226,7 +226,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const currentDayNumber = useMemo(() => {
     if (progress.completedDays.length === 0) return 1;
     const maxDay = Math.max(...progress.completedDays);
-    return Math.min(90, maxDay + 1);
+    return Math.min(180, maxDay + 1);
   }, [progress.completedDays]);
 
   const isPastDay21 = progress.completedDays.length >= 21 || currentDayNumber >= 21;

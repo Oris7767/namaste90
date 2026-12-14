@@ -1,6 +1,6 @@
 /**
  * Batch Remotion MP4 Renderer for Namaste 90
- * Supports: 24 Lessons (l1..l24), 8 Communication Scenarios (comm_<slug>), 8 Readings (reading_<slug>)
+ * Supports: 48 Lessons (l1..l48), 8 Communication Scenarios (comm_<slug>), 16 Readings (reading_<slug>)
  * Usage:
  *   node scripts/render_remotion_videos.mjs l1 l12 comm_market reading_diwali
  *   node scripts/render_remotion_videos.mjs reading_all
@@ -34,13 +34,21 @@ const READING_IDS = [
   "reading_kala_niketan",
   "reading_dhobi_kasur",
   "reading_shakuntala",
+  "reading_seth_ji_ka_naukar",
+  "reading_agra_taj_mahal",
+  "reading_delhi_station_haridwar",
+  "reading_bhoot_aur_mahabhoot",
+  "reading_jaipur_gulabi_shahar",
+  "reading_fatehpur_sikri",
+  "reading_lucknow_eid",
+  "reading_akashvani_samachar",
 ];
 
 const args = process.argv.slice(2);
 let targets = args.length ? args : ["l1"];
 
 if (targets.includes("all")) {
-  targets = [...Array.from({ length: 24 }, (_, i) => `l${i + 1}`), ...COMM_IDS, ...READING_IDS];
+  targets = [...Array.from({ length: 48 }, (_, i) => `l${i + 1}`), ...COMM_IDS, ...READING_IDS];
 } else if (targets.includes("comm_all")) {
   targets = COMM_IDS;
 } else if (targets.includes("reading_all")) {

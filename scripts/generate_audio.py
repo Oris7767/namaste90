@@ -97,6 +97,9 @@ def url_to_path(url: str) -> Path:
 async def generate_all():
     dev = json.loads((CONTENT_DIR / "devanagari.json").read_text(encoding="utf-8"))
     lessons = json.loads((CONTENT_DIR / "curriculum_24.json").read_text(encoding="utf-8"))
+    t2_path = CONTENT_DIR / "curriculum_track2.json"
+    if t2_path.exists():
+        lessons = lessons + json.loads(t2_path.read_text(encoding="utf-8"))
     vocab = json.loads((CONTENT_DIR / "vocab_core_1000.json").read_text(encoding="utf-8"))
 
     tasks = []
@@ -208,6 +211,12 @@ async def generate_all():
         "/media/audio/checkpoints/cp6_l1.mp3": ("तीन महीने पहले मैंने हिंदी सीखना शुरू किया।", VOICE_MALE, "-6%"),
         "/media/audio/checkpoints/cp6_l2.mp3": ("अगले साल मैं भारत की यात्रा करूँगा।", VOICE_FEMALE, "-6%"),
     }
+    t2_cp_path = ROOT / "scripts" / "track2_checkpoint_audio.json"
+    if t2_cp_path.exists():
+        t2_cp_map = json.loads(t2_cp_path.read_text(encoding="utf-8"))
+        for idx, (cid, txt) in enumerate(t2_cp_map.items()):
+            v = VOICE_MALE if idx % 2 == 0 else VOICE_FEMALE
+            checkpoint_listening_texts[f"/media/audio/checkpoints/{cid}.mp3"] = (txt, v, "-6%")
     for url, (text, voice, rate) in checkpoint_listening_texts.items():
         tasks.append(synth(text, url_to_path(url), voice, rate))
 
@@ -389,7 +398,9 @@ async def generate_all():
                     r_parts.append(gap_550)
             concat_mp3(r_parts, full_dest)
 
-    print("All audio tracks (24 lessons, 8 scenarios, 8 readings, numbers 0-100, 12 FSI units, checkpoints, 562 vocab) ready.")
+    print(
+        f"All audio tracks ({len(lessons)} lessons, {len(comm_scenarios)} scenarios, {len(readings)} readings, numbers 0-100, {len(fsi_units)} FSI units, checkpoints, {len(vocab)} vocab) ready."
+    )
 
 
 if __name__ == "__main__":

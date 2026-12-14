@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l34_ex1",
+    "hi": "दीवार पर लगी हुई तस्वीर बहुत पुरानी है।",
+    "ro": "dīvār par lagī huī tasvīr bahut purānī hai.",
+    "vi": "Bức tranh treo trên tường đã rất cổ rồi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.95
+  },
+  {
+    "index": 0,
+    "exampleId": "l34_ex1",
+    "hi": "दीवार पर लगी हुई तस्वीर बहुत पुरानी है।",
+    "ro": "dīvār par lagī huī tasvīr bahut purānī hai.",
+    "vi": "Bức tranh treo trên tường đã rất cổ rồi.",
+    "phase": "pause_slow",
+    "startSec": 5.95,
+    "endSec": 12.79
+  },
+  {
+    "index": 0,
+    "exampleId": "l34_ex1",
+    "hi": "दीवार पर लगी हुई तस्वीर बहुत पुरानी है।",
+    "ro": "dīvār par lagī huī tasvīr bahut purānī hai.",
+    "vi": "Bức tranh treo trên tường đã rất cổ rồi.",
+    "phase": "normal",
+    "startSec": 12.79,
+    "endSec": 17.21
+  },
+  {
+    "index": 0,
+    "exampleId": "l34_ex1",
+    "hi": "दीवार पर लगी हुई तस्वीर बहुत पुरानी है।",
+    "ro": "dīvār par lagī huī tasvīr bahut purānī hai.",
+    "vi": "Bức tranh treo trên tường đã rất cổ rồi.",
+    "phase": "pause_normal",
+    "startSec": 17.21,
+    "endSec": 22.07
+  },
+  {
+    "index": 1,
+    "exampleId": "l34_ex2",
+    "hi": "सफ़ेद कुर्ता पहने हुए सज्जन हमारे प्रोफ़ेसर हैं।",
+    "ro": "safed kurtā pahne hue sajjan hamāre profesar haĩ.",
+    "vi": "Vị quý ông đang mặc áo kurta trắng là giáo sư của chúng tôi.",
+    "phase": "slow",
+    "startSec": 22.07,
+    "endSec": 28.79
+  },
+  {
+    "index": 1,
+    "exampleId": "l34_ex2",
+    "hi": "सफ़ेद कुर्ता पहने हुए सज्जन हमारे प्रोफ़ेसर हैं।",
+    "ro": "safed kurtā pahne hue sajjan hamāre profesar haĩ.",
+    "vi": "Vị quý ông đang mặc áo kurta trắng là giáo sư của chúng tôi.",
+    "phase": "pause_slow",
+    "startSec": 28.79,
+    "endSec": 36.52
+  },
+  {
+    "index": 1,
+    "exampleId": "l34_ex2",
+    "hi": "सफ़ेद कुर्ता पहने हुए सज्जन हमारे प्रोफ़ेसर हैं।",
+    "ro": "safed kurtā pahne hue sajjan hamāre profesar haĩ.",
+    "vi": "Vị quý ông đang mặc áo kurta trắng là giáo sư của chúng tôi.",
+    "phase": "normal",
+    "startSec": 36.52,
+    "endSec": 41.51
+  },
+  {
+    "index": 1,
+    "exampleId": "l34_ex2",
+    "hi": "सफ़ेद कुर्ता पहने हुए सज्जन हमारे प्रोफ़ेसर हैं।",
+    "ro": "safed kurtā pahne hue sajjan hamāre profesar haĩ.",
+    "vi": "Vị quý ông đang mặc áo kurta trắng là giáo sư của chúng tôi.",
+    "phase": "pause_normal",
+    "startSec": 41.51,
+    "endSec": 47.0
+  },
+  {
+    "index": 2,
+    "exampleId": "l34_ex3",
+    "hi": "वह हाथ में लालटेन लिए हुए अँधेरे में चला।",
+    "ro": "vah hāth mẽ lālṭen lie hue ãdhere mẽ calā.",
+    "vi": "Tay cầm chiếc đèn lồng, anh ấy bước vào bóng tối.",
+    "phase": "slow",
+    "startSec": 47.0,
+    "endSec": 52.57
+  },
+  {
+    "index": 2,
+    "exampleId": "l34_ex3",
+    "hi": "वह हाथ में लालटेन लिए हुए अँधेरे में चला।",
+    "ro": "vah hāth mẽ lālṭen lie hue ãdhere mẽ calā.",
+    "vi": "Tay cầm chiếc đèn lồng, anh ấy bước vào bóng tối.",
+    "phase": "pause_slow",
+    "startSec": 52.57,
+    "endSec": 58.97
+  },
+  {
+    "index": 2,
+    "exampleId": "l34_ex3",
+    "hi": "वह हाथ में लालटेन लिए हुए अँधेरे में चला।",
+    "ro": "vah hāth mẽ lālṭen lie hue ãdhere mẽ calā.",
+    "vi": "Tay cầm chiếc đèn lồng, anh ấy bước vào bóng tối.",
+    "phase": "normal",
+    "startSec": 58.97,
+    "endSec": 63.1
+  },
+  {
+    "index": 2,
+    "exampleId": "l34_ex3",
+    "hi": "वह हाथ में लालटेन लिए हुए अँधेरे में चला।",
+    "ro": "vah hāth mẽ lālṭen lie hue ãdhere mẽ calā.",
+    "vi": "Tay cầm chiếc đèn lồng, anh ấy bước vào bóng tối.",
+    "phase": "pause_normal",
+    "startSec": 63.1,
+    "endSec": 67.64
+  },
+  {
+    "index": 3,
+    "exampleId": "l34_ex4",
+    "hi": "आजकल हर गाँव में पढ़े-लिखे युवा हैं।",
+    "ro": "ājkal har gā̃v mẽ paṛhe-likhe yuvā haĩ.",
+    "vi": "Ngày nay ở mỗi ngôi làng đều có thanh niên có học thức.",
+    "phase": "slow",
+    "startSec": 67.64,
+    "endSec": 73.18
+  },
+  {
+    "index": 3,
+    "exampleId": "l34_ex4",
+    "hi": "आजकल हर गाँव में पढ़े-लिखे युवा हैं।",
+    "ro": "ājkal har gā̃v mẽ paṛhe-likhe yuvā haĩ.",
+    "vi": "Ngày nay ở mỗi ngôi làng đều có thanh niên có học thức.",
+    "phase": "pause_slow",
+    "startSec": 73.18,
+    "endSec": 79.56
+  },
+  {
+    "index": 3,
+    "exampleId": "l34_ex4",
+    "hi": "आजकल हर गाँव में पढ़े-लिखे युवा हैं।",
+    "ro": "ājkal har gā̃v mẽ paṛhe-likhe yuvā haĩ.",
+    "vi": "Ngày nay ở mỗi ngôi làng đều có thanh niên có học thức.",
+    "phase": "normal",
+    "startSec": 79.56,
+    "endSec": 83.69
+  },
+  {
+    "index": 3,
+    "exampleId": "l34_ex4",
+    "hi": "आजकल हर गाँव में पढ़े-लिखे युवा हैं।",
+    "ro": "ājkal har gā̃v mẽ paṛhe-likhe yuvā haĩ.",
+    "vi": "Ngày nay ở mỗi ngôi làng đều có thanh niên có học thức.",
+    "phase": "pause_normal",
+    "startSec": 83.69,
+    "endSec": 88.23
+  },
+  {
+    "index": 4,
+    "exampleId": "l34_ex5",
+    "hi": "दिल्ली में रह कर भी वह ताज महल नहीं देख सका।",
+    "ro": "dillī mẽ rah kar bhī vah tāj mahal nahī̃ dekh sakā.",
+    "vi": "Dù sống ở Delhi, anh ấy vẫn chưa thể đi thăm Taj Mahal.",
+    "phase": "slow",
+    "startSec": 88.23,
+    "endSec": 94.13
+  },
+  {
+    "index": 4,
+    "exampleId": "l34_ex5",
+    "hi": "दिल्ली में रह कर भी वह ताज महल नहीं देख सका।",
+    "ro": "dillī mẽ rah kar bhī vah tāj mahal nahī̃ dekh sakā.",
+    "vi": "Dù sống ở Delhi, anh ấy vẫn chưa thể đi thăm Taj Mahal.",
+    "phase": "pause_slow",
+    "startSec": 94.13,
+    "endSec": 100.92
+  },
+  {
+    "index": 4,
+    "exampleId": "l34_ex5",
+    "hi": "दिल्ली में रह कर भी वह ताज महल नहीं देख सका।",
+    "ro": "dillī mẽ rah kar bhī vah tāj mahal nahī̃ dekh sakā.",
+    "vi": "Dù sống ở Delhi, anh ấy vẫn chưa thể đi thăm Taj Mahal.",
+    "phase": "normal",
+    "startSec": 100.92,
+    "endSec": 105.31
+  },
+  {
+    "index": 4,
+    "exampleId": "l34_ex5",
+    "hi": "दिल्ली में रह कर भी वह ताज महल नहीं देख सका।",
+    "ro": "dillī mẽ rah kar bhī vah tāj mahal nahī̃ dekh sakā.",
+    "vi": "Dù sống ở Delhi, anh ấy vẫn chưa thể đi thăm Taj Mahal.",
+    "phase": "pause_normal",
+    "startSec": 105.31,
+    "endSec": 110.14
+  },
+  {
+    "index": 5,
+    "exampleId": "l34_ex6",
+    "hi": "मैंने रेडियो पर मैच का आँखों देखा हाल सुना।",
+    "ro": "maĩne reḍiyo par maic kā ā̃khõ dekhā hāl sunā.",
+    "vi": "Tôi đã nghe tường thuật trực tiếp trận đấu trên đài phát thanh.",
+    "phase": "slow",
+    "startSec": 110.14,
+    "endSec": 115.78
+  },
+  {
+    "index": 5,
+    "exampleId": "l34_ex6",
+    "hi": "मैंने रेडियो पर मैच का आँखों देखा हाल सुना।",
+    "ro": "maĩne reḍiyo par maic kā ā̃khõ dekhā hāl sunā.",
+    "vi": "Tôi đã nghe tường thuật trực tiếp trận đấu trên đài phát thanh.",
+    "phase": "pause_slow",
+    "startSec": 115.78,
+    "endSec": 122.27
+  },
+  {
+    "index": 5,
+    "exampleId": "l34_ex6",
+    "hi": "मैंने रेडियो पर मैच का आँखों देखा हाल सुना।",
+    "ro": "maĩne reḍiyo par maic kā ā̃khõ dekhā hāl sunā.",
+    "vi": "Tôi đã nghe tường thuật trực tiếp trận đấu trên đài phát thanh.",
+    "phase": "normal",
+    "startSec": 122.27,
+    "endSec": 126.45
+  },
+  {
+    "index": 5,
+    "exampleId": "l34_ex6",
+    "hi": "मैंने रेडियो पर मैच का आँखों देखा हाल सुना।",
+    "ro": "maĩne reḍiyo par maic kā ā̃khõ dekhā hāl sunā.",
+    "vi": "Tôi đã nghe tường thuật trực tiếp trận đấu trên đài phát thanh.",
+    "phase": "pause_normal",
+    "startSec": 126.45,
+    "endSec": 131.04
+  }
+]

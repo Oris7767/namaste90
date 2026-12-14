@@ -862,5 +862,869 @@
         "explanation": "Câu đọc là 'अगले साल मैं भारत की यात्रा करूँगा।'"
       }
     ]
+  },
+  {
+    "id": "cp7",
+    "phase": 7,
+    "day": 105,
+    "title": "Bài thi Chặng VII: Giả định, Bất định & Nghi thức Bậc cao",
+    "hindiTitle": "सप्तम चरण परीक्षा (दिन १०५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra đại từ bất định (कोई/किसी/कुछ), Thức Giả định (संभावनार्थ), mệnh lệnh siêu lịch sự (-इयेगा), कहना và cảm giác với लगना.",
+    "questions": [
+      {
+        "id": "cp7_q1",
+        "category": "grammar",
+        "prompt": "Chọn dạng đúng của đại từ bất định trước ने: '___ ने यह किताब नहीं देखी।'",
+        "options": [
+          "कोई",
+          "किसी",
+          "कुछ",
+          "किन्हीं"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Trước mọi giới từ kể cả ने, कोई biến sang cách xiên किसी."
+      },
+      {
+        "id": "cp7_q2",
+        "category": "grammar",
+        "prompt": "Tiểu từ phủ định chuẩn mực đi với Thức Giả định (Subjunctive) là:",
+        "options": [
+          "नहीं",
+          "न",
+          "मत",
+          "बिना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Thức giả định chuẩn luôn dùng tiểu từ phủ định न (ví dụ: आप चिंता न करें)."
+      },
+      {
+        "id": "cp7_q3",
+        "category": "listening",
+        "prompt": "Nghe đoạn audio và xác định ý chính người nói muốn nhắc nhở:",
+        "options": [
+          "Hôm qua trời đã mưa rất to",
+          "Có lẽ chiều nay sẽ mưa, đừng quên mang ô",
+          "Hãy mua một chiếc ô mới ngoài chợ",
+          "Hôm nay trời nắng rất gắt"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Audio: शायद आज शाम को बारिश हो, इसलिए छाता ले जाना न भूलें।",
+        "audioUrl": "/media/audio/checkpoints/cp7_l1.mp3"
+      },
+      {
+        "id": "cp7_q4",
+        "category": "grammar",
+        "prompt": "Chọn câu dịch chuẩn: 'Mẹ muốn tôi học tiếng Hindi.'",
+        "options": [
+          "माँ मुझे हिंदी सीखना चाहती हैं।",
+          "माँ चाहती हैं कि मैं हिंदी सीखूँ।",
+          "माँ चाहती हैं कि मैं हिंदी सीखता हूँ।",
+          "माँ चाहती हैं मैं हिंदी सीखा।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Khác chủ ngữ sau चाहना bắt buộc dùng कि + Thức Giả định (सीखूँ)."
+      },
+      {
+        "id": "cp7_q5",
+        "category": "grammar",
+        "prompt": "Dạng giả định ngôi मैं của động từ देना là:",
+        "options": [
+          "देऊँ",
+          "दूँ",
+          "दें",
+          "दूँगा"
+        ],
+        "correctAnswer": 1,
+        "explanation": "देना chia giả định bất quy tắc: दूँ (मैं), दे (वह), दो (तुम), दें (हम/आप/वे)."
+      },
+      {
+        "id": "cp7_q6",
+        "category": "listening",
+        "prompt": "Nghe câu mời siêu lịch sự và chọn mục đích của người nói:",
+        "options": [
+          "Mời ngày mai nhất định ghé nhà vì có chuyện rất quan trọng cần bàn",
+          "Thông báo nhà đã đóng cửa",
+          "Từ chối lời mời đi ăn tối",
+          "Hỏi đường tới sân ga"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: कल हमारे घर ज़रूर आइएगा, मुझे आपसे बहुत ज़रूरी बात करनी है।",
+        "audioUrl": "/media/audio/checkpoints/cp7_l2.mp3"
+      },
+      {
+        "id": "cp7_q7",
+        "category": "grammar",
+        "prompt": "Trong nhóm danh từ cảm giác đi với लगना, từ nào là GIỐNG ĐỰC (chia लगता है)?",
+        "options": [
+          "भूख (đói)",
+          "प्यास (khát)",
+          "ठंड (lạnh)",
+          "डर (sợ hãi)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "भूख, प्यास, ठंड, गर्मी, धूप đều là giống cái; riêng डर là giống đực (मुझे डर लगता है)."
+      },
+      {
+        "id": "cp7_q8",
+        "category": "grammar",
+        "prompt": "Giới từ đúng khi nói 'Tôi đã nói chuyện đó với anh ấy' (dùng कहना) là:",
+        "options": [
+          "उसको कहा",
+          "उससे कहा",
+          "उस पर कहा",
+          "उसमें कहा"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Nói VỚI ai luôn dùng से (उससे कहा); còn उसको X कहा mang nghĩa 'gọi ai là X'."
+      },
+      {
+        "id": "cp7_q9",
+        "category": "reading",
+        "prompt": "Trong truyện *सेठ जी का नौकर*, vì sao ông chủ nổi giận khi Rahim mang giày ra?",
+        "options": [
+          "Vì Rahim làm mất giày",
+          "Vì Rahim đặt cả đôi giày lên chiếc đĩa ăn (रकाबी) mang ra",
+          "Vì giày bị rách",
+          "Vì Rahim đi ngủ quên"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Rahim áp dụng máy móc lời dặn 'đặt mọi thứ lên रकाबी' cho cả đôi giày.",
+        "hindiContext": "रहीम ने जूते झाड़-पोंछ कर एक रकाबी में रखे और ले आया।"
+      },
+      {
+        "id": "cp7_q10",
+        "category": "grammar",
+        "prompt": "Cụm từ 'कोई आठ बजे' mang ý nghĩa nào?",
+        "options": [
+          "Chính xác 8 giờ",
+          "Khoảng chừng 8 giờ",
+          "Không phải 8 giờ",
+          "Sau 8 giờ"
+        ],
+        "correctAnswer": 1,
+        "explanation": "कोई đứng trước con số mang nghĩa ước lượng 'khoảng chừng' (§41)."
+      }
+    ]
+  },
+  {
+    "id": "cp8",
+    "phase": 8,
+    "day": 120,
+    "title": "Bài thi Chặng VIII: Phỏng đoán, 4 thì Hoàn thành & Giới từ Phức",
+    "hindiTitle": "अष्टम चरण परीक्षा (दिन १२०)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra Thì Phỏng đoán (होगा), 4 thì Hoàn thành & ngoại lệ 0-ने, Giới từ Phức (संयुक्त परसर्ग), बिना + V-ए và -कर/करके.",
+    "questions": [
+      {
+        "id": "cp8_q1",
+        "category": "grammar",
+        "prompt": "Câu 'वे अभी सो रहे होंगे' thuộc thì nào?",
+        "options": [
+          "Tương lai đơn",
+          "Phỏng đoán tiếp diễn ('Chắc hẳn giờ họ đang ngủ')",
+          "Quá khứ hoàn thành",
+          "Thức giả định"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Gốc V + रहे होंगे là Progressive Presumptive (§48.3)."
+      },
+      {
+        "id": "cp8_q2",
+        "category": "grammar",
+        "prompt": "Động từ nào sau đây KHÔNG BAO GIỜ nhận tiểu từ tác cách ने ở thì quá khứ?",
+        "options": [
+          "पढ़ना",
+          "लिखना",
+          "लाना (mang đến)",
+          "ख़रीदना"
+        ],
+        "correctAnswer": 2,
+        "explanation": "लाना, बोलना, भूलना, ले जाना là các ngoại lệ 0-ने kinh điển (§40)."
+      },
+      {
+        "id": "cp8_q3",
+        "category": "listening",
+        "prompt": "Nghe đoạn audio và chọn suy luận đúng của người nói:",
+        "options": [
+          "Chắc hẳn đến giờ tàu đã tới ga Delhi rồi, đi nhanh thôi",
+          "Tàu đã bị hủy do mưa lớn",
+          "Hôm qua tàu tới muộn 2 tiếng",
+          "Họ đang ngồi trên tàu đi Agra"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: ट्रेन अब तक दिल्ली स्टेशन पहुँच गई होगी, चलो जल्दी चलें।",
+        "audioUrl": "/media/audio/checkpoints/cp8_l1.mp3"
+      },
+      {
+        "id": "cp8_q4",
+        "category": "grammar",
+        "prompt": "Động từ phức 'इंतज़ार करना' chia quá khứ chuẩn với chủ ngữ 'हमने' là:",
+        "options": [
+          "हमने आपका इंतज़ार की।",
+          "हमने आपका इंतज़ार किया।",
+          "हम आपका इंतज़ार किया।",
+          "हमने आपका इंतज़ार किए।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "इंतज़ार là danh từ giống đực số ít → इंतज़ार किया."
+      },
+      {
+        "id": "cp8_q5",
+        "category": "grammar",
+        "prompt": "Cụm giới từ nào sau đây nối bằng की (nhóm giống cái) thay vì के?",
+        "options": [
+          "के अनुसार",
+          "की वजह से",
+          "के बावजूद",
+          "के दौरान"
+        ],
+        "correctAnswer": 1,
+        "explanation": "वजह, तरफ़, ओर, तरह, जगह thuộc nhóm giống cái đi với की (मेरी वजह से)."
+      },
+      {
+        "id": "cp8_q6",
+        "category": "listening",
+        "prompt": "Nghe câu audio và chọn mô tả chính xác hành động vừa xảy ra:",
+        "options": [
+          "Anh ấy bước ra khỏi phòng mà không nói với tôi lời nào",
+          "Anh ấy vào phòng trò chuyện rất lâu",
+          "Anh ấy đang đợi ngoài cửa",
+          "Anh ấy quên chìa khóa trong phòng"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: वह बिना मुझसे कुछ कहे कमरे से बाहर निकल गया।",
+        "audioUrl": "/media/audio/checkpoints/cp8_l2.mp3"
+      },
+      {
+        "id": "cp8_q7",
+        "category": "grammar",
+        "prompt": "Dạng phân từ liên kết (-कर) ĐÚNG duy nhất của động từ करना là:",
+        "options": [
+          "कर कर",
+          "करके",
+          "किए कर",
+          "करने कर"
+        ],
+        "correctAnswer": 1,
+        "explanation": "करना luôn hợp thành करके (ví dụ: काम करके, बात करके)."
+      },
+      {
+        "id": "cp8_q8",
+        "category": "grammar",
+        "prompt": "Điền dạng đúng sau बिना: 'बिना हाथ-मुँह ___ खाना मत खाओ।' (धोना):",
+        "options": [
+          "धोना",
+          "धोए",
+          "धोता",
+          "धो कर"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau बिना động từ luôn ở dạng phân từ quá khứ bất biến đuôi -ए: धोए."
+      },
+      {
+        "id": "cp8_q9",
+        "category": "reading",
+        "prompt": "Trong bài đọc *दिल्ली स्टेशन का कुली और हरिद्वार*, cụm 'सारे पाप धुल जाएँगे' có nghĩa là gì?",
+        "options": [
+          "Mọi tội lỗi sẽ được gột rửa sạch",
+          "Mọi hành lý sẽ được mang lên tàu",
+          "Tất cả đền thờ sẽ mở cửa",
+          "Sông Hằng sẽ cạn nước"
+        ],
+        "correctAnswer": 0,
+        "explanation": "पाप (tội lỗi) + धुल जाएँगे (sẽ được rửa sạch — nội động từ धुलना).",
+        "hindiContext": "लोगों का विश्वास है कि गंगा में नहाने से सारे पाप धुल जाएँगे।"
+      },
+      {
+        "id": "cp8_q10",
+        "category": "grammar",
+        "prompt": "Trong câu có trợ động từ सकना ở quá khứ ('Anh ấy đã có thể đọc sách'), viết đúng là:",
+        "options": [
+          "उसने किताब पढ़ सका।",
+          "वह किताब पढ़ सका।",
+          "उसको किताब पढ़ सका।",
+          "वह किताब पढ़ा सका।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "सकना, पाना, चुकना luôn loại bỏ tiểu từ ने → वह किताब पढ़ सका."
+      }
+    ]
+  },
+  {
+    "id": "cp9",
+    "phase": 9,
+    "day": 135,
+    "title": "Bài thi Chặng IX: Phân từ, Động từ Sắc thái & Nội/Ngoại động",
+    "hindiTitle": "नवम चरण परीक्षा (दिन १३५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra Phân từ Hiện tại (-ता हुआ, -ते हुए, -ते ही), Phân từ Quá khứ trạng thái (बैठा हुआ), Động từ sắc thái (उठना, पड़ना, बैठना, डालना) và cặp Nội/Ngoại động.",
+    "questions": [
+      {
+        "id": "cp9_q1",
+        "category": "grammar",
+        "prompt": "Dịch chuẩn: 'Cô ấy vừa cười vừa nói' (phân từ trạng ngữ đồng thời):",
+        "options": [
+          "वह हँसती हुई बोली।",
+          "वह हँसते हुए बोली।",
+          "वह हँसी हुई बोली।",
+          "वह हँसनेवाली बोली।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Phân từ hiện tại làm trạng ngữ bổ nghĩa cho động từ luôn cố định ở dạng -ते हुए (bất biến)."
+      },
+      {
+        "id": "cp9_q2",
+        "category": "grammar",
+        "prompt": "Cấu trúc 'घर पहुँचते ही' có nghĩa là:",
+        "options": [
+          "Trước khi về đến nhà",
+          "Ngay khi vừa về đến nhà",
+          "Đang đi bộ về nhà",
+          "Không muốn về nhà"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Gốc V + ते ही diễn tả hành động kế tiếp ngay lập tức."
+      },
+      {
+        "id": "cp9_q3",
+        "category": "listening",
+        "prompt": "Nghe đoạn audio và chọn chi tiết đúng về cô gái:",
+        "options": [
+          "Cô gái mặc sari đỏ vừa hát vừa bước lên sân khấu",
+          "Cô gái mặc váy trắng đang ngồi đọc sách",
+          "Cô gái đang khóc ngoài cửa",
+          "Cô gái đang mua sari đỏ ngoài chợ"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: लाल साड़ी पहने हुए लड़की गीत गाते हुए मंच पर आई।",
+        "audioUrl": "/media/audio/checkpoints/cp9_l1.mp3"
+      },
+      {
+        "id": "cp9_q4",
+        "category": "grammar",
+        "prompt": "Vì sao 'वह कुर्सी पर बैठा हुआ है' dùng phân từ quá khứ बैठा thay vì बैठता?",
+        "options": [
+          "Vì động từ tư thế (बैठना, सोना, पहनना) dùng phân từ quá khứ để chỉ trạng thái đang duy trì",
+          "Vì là thì quá khứ xa",
+          "Vì là câu bị động",
+          "Vì कुर्सी là giống cái"
+        ],
+        "correctAnswer": 0,
+        "explanation": "बैठ रहा है = đang hạ người ngồi xuống; बैठा हुआ है = đang ở trạng thái ngồi yên (§51.4)."
+      },
+      {
+        "id": "cp9_q5",
+        "category": "grammar",
+        "prompt": "Động từ sắc thái (Explicator) nào diễn tả hành động lỡ dại, nông nổi đáng tiếc?",
+        "options": [
+          "पड़ना",
+          "बैठना",
+          "डालना",
+          "रखना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "कर बैठना, बोल बैठना, छोड़ बैठना mang sắc thái lỡ dại, hối tiếc (§53)."
+      },
+      {
+        "id": "cp9_q6",
+        "category": "listening",
+        "prompt": "Nghe câu audio về Jaipur và xác định mặt hàng được nhắc đến:",
+        "options": [
+          "Đồ đồng thau (पीतल के बर्तन)",
+          "Trà đen Darjeeling",
+          "Đá cẩm thạch trắng",
+          "Sách cổ Sanskrit"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: जयपुर के पुराने बाज़ार में पीतल के बर्तन बहुत बिकते हैं।",
+        "audioUrl": "/media/audio/checkpoints/cp9_l2.mp3"
+      },
+      {
+        "id": "cp9_q7",
+        "category": "grammar",
+        "prompt": "Vì sao câu 'वह ग़लत काम कर बैठा' KHÔNG dùng tiểu từ ने?",
+        "options": [
+          "Vì động từ sắc thái đứng cuối (बैठना) là nội động từ (I)",
+          "Vì काम là giống cái",
+          "Vì là câu phủ định",
+          "Vì là thì hiện tại"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Động từ ghép chỉ nhận ने khi cả hai động từ đều thuộc nhóm NE."
+      },
+      {
+        "id": "cp9_q8",
+        "category": "grammar",
+        "prompt": "Cặp Nội động (I) → Ngoại động (NE) nào sau đây chính xác?",
+        "options": [
+          "खुलना → खोलना",
+          "बिकना → बिकवाना",
+          "तोड़ना → टूटना",
+          "काटना → कटना"
+        ],
+        "correctAnswer": 0,
+        "explanation": "खुलना (tự mở/được mở) → खोलना (mở). Các cặp 3 và 4 bị đảo ngược chiều."
+      },
+      {
+        "id": "cp9_q9",
+        "category": "reading",
+        "prompt": "Trong truyện *भूत और महाभूत*, chú khỉ đã hét gì khiến cả bầy ma bỏ chạy?",
+        "options": [
+          "Chú khỉ tự xưng là Đại Ma (महाभूत) đến cắt mũi bầy ma",
+          "Chú khỉ gọi cảnh sát tới",
+          "Chú khỉ đốt lửa đốt ngôi nhà",
+          "Chú khỉ mời bầy ma ăn sữa chua"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Đoạn 3: मैं महाभूत हूँ! आज मैं तुम्हारी नाक काटने आया हूँ!",
+        "hindiContext": "यह देख कर सारे भूत घबरा उठे और चिल्लाते हुए भाग गए— 'भागो, महाभूत आ गया है!'"
+      },
+      {
+        "id": "cp9_q10",
+        "category": "grammar",
+        "prompt": "Khi phủ định câu động từ ghép 'उसने दरवाज़ा खोल दिया', tiếng Hindi tự nhiên nhất là:",
+        "options": [
+          "उसने दरवाज़ा नहीं खोल दिया।",
+          "उसने दरवाज़ा नहीं खोला।",
+          "वह दरवाज़ा नहीं खोला।",
+          "उसने दरवाज़ा न खोला गया।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Trong câu phủ định thông thường, tiếng Hindi lược bỏ động từ sắc thái và giữ động từ đơn खोला."
+      }
+    ]
+  },
+  {
+    "id": "cp10",
+    "phase": 10,
+    "day": 150,
+    "title": "Bài thi Chặng X: Sai khiến 2 tầng, वाला & होना Tĩnh–Động",
+    "hindiTitle": "दशम चरण परीक्षा (दिन १५०)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra động từ sai khiến trực tiếp (-आना/-लाना), gián tiếp (-वाना + से), trợ động từ वाला ('sắp sửa'), khung से/हुए và đối lập होना tĩnh–động.",
+    "questions": [
+      {
+        "id": "cp10_q1",
+        "category": "grammar",
+        "prompt": "Dạng sai khiến trực tiếp của 'खाना' (ăn → mời/đút ăn) là:",
+        "options": [
+          "खाआना",
+          "खिलाना",
+          "खुलवाना",
+          "खवाना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "खाना rút ngắn nguyên âm và chèn -ल- tạo thành खिलाना."
+      },
+      {
+        "id": "cp10_q2",
+        "category": "grammar",
+        "prompt": "Trong cấu trúc sai khiến gián tiếp (-वाना), giới từ đánh dấu người trực tiếp làm việc là:",
+        "options": [
+          "को",
+          "से",
+          "पर",
+          "में"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tác nhân trung gian đi với से (ví dụ: धोबी से कपड़े धुलवाना, कुली से सामान उठवाना)."
+      },
+      {
+        "id": "cp10_q3",
+        "category": "listening",
+        "prompt": "Nghe câu lịch sử về Buland Darwaza và chọn cách hiểu chuẩn xác nhất:",
+        "options": [
+          "Vua Akbar đã thuê/giao các nghệ nhân lừng danh xây dựng cổng Buland Darwaza",
+          "Vua Akbar tự tay xếp từng viên gạch xây cổng",
+          "Cổng Buland Darwaza nằm ở Lucknow",
+          "Cổng Buland Darwaza sắp được xây vào năm tới"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: बुलंद दरवाज़ा बादशाह अकबर ने प्रसिद्ध कारीगरों से बनवाया था।",
+        "audioUrl": "/media/audio/checkpoints/cp10_l1.mp3"
+      },
+      {
+        "id": "cp10_q4",
+        "category": "grammar",
+        "prompt": "Bộ ba 3 tầng Nội động → Ngoại động → Sai khiến Gián tiếp nào ĐÚNG?",
+        "options": [
+          "बनना → बनाना → बनवाना",
+          "बनाना → बनना → बनवाना",
+          "धोना → धुलना → धुलवाना",
+          "पढ़ाना → पढ़ना → पढ़वाना"
+        ],
+        "correctAnswer": 0,
+        "explanation": "बनना (tự hình thành) → बनाना (tự làm) → बनवाना (nhờ/thuê làm)."
+      },
+      {
+        "id": "cp10_q5",
+        "category": "grammar",
+        "prompt": "Dịch chuẩn câu 'Chuyến tàu sắp rời bến rồi' (गाड़ी [f.], छूटना):",
+        "options": [
+          "गाड़ी छूटनेवाला है।",
+          "गाड़ी छूटनेवाली है।",
+          "गाड़ी छूटता वाला है।",
+          "गाड़ी छूटी वाली है।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Nguyên mẫu xiên छूटने + वाली hợp giống cái số ít với गाड़ी."
+      },
+      {
+        "id": "cp10_q6",
+        "category": "listening",
+        "prompt": "Nghe đoạn audio và xác định hai thông tin về thời gian và dự định của người nói:",
+        "options": [
+          "Đã tới Ấn Độ được 3 năm và hiện sắp sửa đi Delhi",
+          "Đã rời Ấn Độ 3 tháng trước và đang ở Jaipur",
+          "Sắp tới Ấn Độ trong 3 ngày nữa",
+          "Đã sống ở Delhi 13 năm"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: मुझे भारत आए हुए तीन साल हो गए हैं और मैं अभी दिल्ली जानेवाला हूँ।",
+        "audioUrl": "/media/audio/checkpoints/cp10_l2.mp3"
+      },
+      {
+        "id": "cp10_q7",
+        "category": "grammar",
+        "prompt": "Câu nào dùng đúng thì để diễn tả 'Tôi đã học tiếng Hindi từ năm ngoái đến giờ'?",
+        "options": [
+          "मैं पिछले साल से हिंदी पढ़ रहा हूँ।",
+          "मैंने पिछले साल से हिंदी पढ़ा है।",
+          "मैं पिछले साल से हिंदी पढ़ूँगा।",
+          "मैं पिछले साल से हिंदी पढ़ा था।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tiếng Hindi dùng Hiện tại tiếp diễn + से cho hành động kéo dài từ quá khứ đến hiện tại (§57)."
+      },
+      {
+        "id": "cp10_q8",
+        "category": "grammar",
+        "prompt": "Chọn câu diễn đạt đúng chân lý chung 'Ở sa mạc luôn thiếu nước':",
+        "options": [
+          "रेगिस्तान में पानी की कमी है।",
+          "रेगिस्तान में पानी की कमी होती है।",
+          "रेगिस्तान में पानी की कमी हुई थी।",
+          "रेगिस्तान में पानी की कमी होगी।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quy luật phổ quát đúng mọi lúc dùng होता है / होती है (§58)."
+      },
+      {
+        "id": "cp10_q9",
+        "category": "reading",
+        "prompt": "Trong bài đọc *फ़तहपुर सीकरी*, vì sao Akbar phải rời bỏ kinh đô này sau 15 năm?",
+        "options": [
+          "Vì thiếu nước uống trầm trọng",
+          "Vì bị lũ lụt sông Hằng",
+          "Vì quá lạnh vào mùa đông",
+          "Vì không xây xong cung điện"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Đoạn 2: यहाँ पीने के पानी की भारी कमी हो गई।",
+        "hindiContext": "लेकिन पंद्रह साल बाद ही यहाँ पीने के पानी की भारी कमी हो गई।"
+      },
+      {
+        "id": "cp10_q10",
+        "category": "grammar",
+        "prompt": "Phân biệt 'मुझे उसका नाम मालूम था' và 'मुझे उसका नाम मालूम हुआ':",
+        "options": [
+          "था: tôi vốn đã biết sẵn; हुआ: tôi vừa mới biết ra",
+          "था là tương lai, हुआ là hiện tại",
+          "Hai câu hoàn toàn giống nghĩa",
+          "मालूम हुआ sai ngữ pháp"
+        ],
+        "correctAnswer": 0,
+        "explanation": "होना tĩnh (था) tả trạng thái sẵn có; होना động (हुआ) tả sự chuyển biến nhận thức."
+      }
+    ]
+  },
+  {
+    "id": "cp11",
+    "phase": 11,
+    "day": 165,
+    "title": "Bài thi Chặng XI: Quan hệ, Bị động, Bất lực & Thể Tái diễn",
+    "hindiTitle": "एकादश चरण परीक्षा (दिन १६५)",
+    "passScorePercent": 75,
+    "scopeSummary": "Kiểm tra đại từ quan hệ जो/जिस/जिन्होंने, Thể Bị động (कर्मवाच्य), Bất lực thể chất (मुझसे नहीं...), Tái diễn (-आ करना) và Liên tục (-ता रहना/जाना/आना).",
+    "questions": [
+      {
+        "id": "cp11_q1",
+        "category": "grammar",
+        "prompt": "Dạng tác cách số nhiều / kính trọng của đại từ quan hệ जो (+ ने) là:",
+        "options": [
+          "जिसने",
+          "जिन्होंने",
+          "जिनको",
+          "जोने"
+        ],
+        "correctAnswer": 1,
+        "explanation": "जो (số nhiều/kính trọng) + ने → जिन्होंने."
+      },
+      {
+        "id": "cp11_q2",
+        "category": "grammar",
+        "prompt": "Rút gọn mệnh đề 'जो छात्र हिंदी सीखते हैं' thành cụm định ngữ gọn bằng -नेवाले:",
+        "options": [
+          "हिंदी सीखनेवाले छात्र",
+          "हिंदी सीखते वाले छात्र",
+          "हिंदी सीखे वाले छात्र",
+          "छात्र सीखनेवाले हिंदी"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Nguyên mẫu xiên सीखने + वाले đặt trước danh từ छात्र."
+      },
+      {
+        "id": "cp11_q3",
+        "category": "listening",
+        "prompt": "Nghe đoạn audio về lễ Eid và chọn hai hoạt động được nhắc đến:",
+        "options": [
+          "Nấu chè miến ngọt (सेवइयाँ) và dựng xích đu (झूले)",
+          "Thả diều và đốt pháo",
+          "Chơi cờ Pachisi và đi tàu hỏa",
+          "Tắm sông Hằng và mua đồng thau"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: ईद के अवसर पर घरों में सेवइयाँ पकाई जाती हैं और झूले लगाए जाते हैं।",
+        "audioUrl": "/media/audio/checkpoints/cp11_l1.mp3"
+      },
+      {
+        "id": "cp11_q4",
+        "category": "grammar",
+        "prompt": "Khi đối tượng trong câu bị động mang को ('मेम साहब को...'), động từ chia thế nào?",
+        "options": [
+          "Luôn khóa ở giống đực số ít (बुलाया गया)",
+          "Chia theo giống cái (बुलाई गई)",
+          "Chia số nhiều (बुलाए गए)",
+          "Bỏ trợ động từ जाना"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Luật khóa को trong bị động: मेम साहब को बुलाया गया (§60.1)."
+      },
+      {
+        "id": "cp11_q5",
+        "category": "grammar",
+        "prompt": "Tác nhân trang trọng trong câu bị động báo chí ('bởi Thủ tướng') dùng giới từ nào?",
+        "options": [
+          "के द्वारा",
+          "के बिना",
+          "के मारे",
+          "के अलावा"
+        ],
+        "correctAnswer": 0,
+        "explanation": "प्रधानमंत्री के द्वारा là chuẩn mực nêu tác nhân bị động trang trọng."
+      },
+      {
+        "id": "cp11_q6",
+        "category": "listening",
+        "prompt": "Nghe câu audio và cho biết vì sao đêm qua người nói không ngủ được:",
+        "options": [
+          "Vì trời nóng nên không tài nào ngủ nổi (गर्मी के कारण)",
+          "Vì phải đi tàu suốt đêm",
+          "Vì hàng xóm mở nhạc to",
+          "Vì uống quá nhiều cà phê"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: गर्मी के कारण कल रात मुझसे ठीक से सोया नहीं गया।",
+        "audioUrl": "/media/audio/checkpoints/cp11_l2.mp3"
+      },
+      {
+        "id": "cp11_q7",
+        "category": "grammar",
+        "prompt": "Trong cấu trúc Tái diễn (-आ करना), động từ जाना biến đổi thành dạng nào?",
+        "options": [
+          "गया करना",
+          "जाया करना",
+          "जाता करना",
+          "गए करना"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ngoại lệ vàng: cả bị động lẫn tái diễn đều dùng जाया (आया-जाया करते थे)."
+      },
+      {
+        "id": "cp11_q8",
+        "category": "grammar",
+        "prompt": "Chọn câu đúng cho chủ ngữ nữ nói 'Tôi vẫn thường nói tiếng Hindi':",
+        "options": [
+          "मैं हिंदी बोली करती हूँ।",
+          "मैं हिंदी बोला करती हूँ।",
+          "मैं हिंदी बोलती करती हूँ।",
+          "मैंने हिंदी बोला करती हूँ।"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Phân từ đầu tiên trong -आ करना luôn cố định ở dạng nam số ít (बोला); chỉ करना chia thành करती हूँ."
+      },
+      {
+        "id": "cp11_q9",
+        "category": "reading",
+        "prompt": "Trong bài đọc *लखनऊ और ईद*, nghi thức 'ईद मिलना' là hành động nào?",
+        "options": [
+          "Mọi người ôm chầm lấy nhau chúc mừng sau lễ cầu nguyện",
+          "Đọc báo buổi sáng",
+          "Xây dựng cung điện mới",
+          "Mặc cả xe kéo ở ga"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Đoạn 4: नमाज़ के बाद सब लोग ख़ुशी से गले मिलते हैं— इसे 'ईद मिलना' कहा जाता है।",
+        "hindiContext": "नमाज़ के बाद सब लोग ख़ुशी से गले मिलते हैं— इसे 'ईद मिलना' कहा जाता है।"
+      },
+      {
+        "id": "cp11_q10",
+        "category": "grammar",
+        "prompt": "Cấu trúc 'हम दस साल से इसी घर में रहते आए हैं' (-ता आना) nhấn mạnh điều gì?",
+        "options": [
+          "Sự việc đã kéo dài liên tục từ quá khứ cho tới tận hiện tại",
+          "Hành động sắp sửa bắt đầu",
+          "Sự bất lực thể chất",
+          "Điều kiện không có thật"
+        ],
+        "correctAnswer": 0,
+        "explanation": "V-ता आना (§62.3) diễn tả truyền thống hoặc hành động duy trì liên tục suốt thời gian dài tới nay."
+      }
+    ]
+  },
+  {
+    "id": "cp12",
+    "phase": 12,
+    "day": 180,
+    "title": "Kỳ thi Tốt nghiệp Chặng XII (Ngày 180): Đánh giá Toàn diện B1",
+    "hindiTitle": "द्वादश चरण — बी-१ स्नातक परीक्षा (दिन १८०)",
+    "passScorePercent": 75,
+    "scopeSummary": "Tổng kết toàn bộ lộ trình 180 ngày (Tập I + II): -ने देना / -ने लगना, 5 nghĩa của लगना, Giả định Không có thật (अगर पढ़ता), Ma trận 17 dạng động từ & Báo chí B1.",
+    "questions": [
+      {
+        "id": "cp12_q1",
+        "category": "grammar",
+        "prompt": "Cặp câu quá khứ nào ĐÚNG cả về tiểu từ ने với -ने देना và -ने लगना?",
+        "options": [
+          "उसने मुझे जाने दिया / वह काम करने लगा",
+          "वह मुझे जाने दिया / उसने काम करने लगा",
+          "उसने मुझे जाने दिया / उसने काम करने लगा",
+          "वह मुझे जाने दिया / वह काम करने लगा"
+        ],
+        "correctAnswer": 0,
+        "explanation": "देना là ngoại động từ (cần ने); लगना là nội động từ (không dùng ने)."
+      },
+      {
+        "id": "cp12_q2",
+        "category": "grammar",
+        "prompt": "Cấu trúc đúng để nói 'Đi từ Delhi đến Agra mất 3 tiếng' là:",
+        "options": [
+          "दिल्ली से आगरा जाने में तीन घंटे लगते हैं।",
+          "दिल्ली से आगरा जाने को तीन घंटे लगते हैं।",
+          "दिल्ली से आगरा जाने पर तीन घंटे लगते हैं।",
+          "दिल्ली से आगरा जा कर तीन घंटे लगते हैं।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Nghĩa 4 của लगना (tiêu tốn thời gian/tiền bạc) luôn đi với [V-ने में]."
+      },
+      {
+        "id": "cp12_q3",
+        "category": "listening",
+        "prompt": "Nghe câu điều kiện không có thật và chọn ý nghĩa chính xác:",
+        "options": [
+          "Nếu tôi học hành chăm chỉ thì đã không bao giờ trượt kỳ thi",
+          "Ngày mai tôi sẽ học chăm để thi đỗ",
+          "Tôi đang học bài cho kỳ thi tuần tới",
+          "Tôi đã thi đỗ điểm cao nhất lớp"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: अगर मैं ख़ूब पढ़ता, तो परीक्षा में कभी फ़ेल न होता।",
+        "audioUrl": "/media/audio/checkpoints/cp12_l1.mp3"
+      },
+      {
+        "id": "cp12_q4",
+        "category": "grammar",
+        "prompt": "Trong câu điều kiện không có thật đơn ('अगर समय मिलता, तो मैं आता'), lỗi sai phổ biến nhất của người học là gì?",
+        "options": [
+          "Thêm thừa trợ động từ 'था' vào cuối câu",
+          "Dùng tiểu từ phủ định न",
+          "Chia phân từ theo giống chủ ngữ",
+          "Dùng liên từ अगर... तो"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Giả định không có thật đơn TUYỆT ĐỐI bỏ trợ động từ है/था ở cả hai vế (§65)."
+      },
+      {
+        "id": "cp12_q5",
+        "category": "grammar",
+        "prompt": "Câu 'काश कि मुझे और समय मिला होता!' thể hiện sắc thái nào?",
+        "options": [
+          "Nỗi tiếc nuối sâu sắc về một điều không xảy ra trong quá khứ ('Giá như tôi đã có thêm thời gian!')",
+          "Lời mời lịch sự tương lai",
+          "Mệnh lệnh khẩn cấp",
+          "Chân lý khoa học"
+        ],
+        "correctAnswer": 0,
+        "explanation": "काश कि + Phân từ quá khứ + होता diễn tả sự nuối tiếc trái thực tế quá khứ."
+      },
+      {
+        "id": "cp12_q6",
+        "category": "listening",
+        "prompt": "Nghe đoạn mở đầu bản tin Akashvani Delhi và chọn dự báo thời tiết đúng:",
+        "options": [
+          "Hôm nay có khả năng xảy ra mưa nhẹ (हल्की वर्षा)",
+          "Hôm nay có tuyết rơi dày",
+          "Nhiệt độ lên tới 50 độ C",
+          "Trời nắng gắt không một gợn mây"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Audio: यह आकाशवाणी का दिल्ली केंद्र है, मौसम विभाग के अनुसार आज हल्की वर्षा होगी।",
+        "audioUrl": "/media/audio/checkpoints/cp12_l2.mp3"
+      },
+      {
+        "id": "cp12_q7",
+        "category": "grammar",
+        "prompt": "Dạng 'वह किताब पढ़ रहा होगा' nằm ở ô nào trong Ma trận 17 dạng động từ Hindi?",
+        "options": [
+          "Thể Tiếp diễn × Cột Phỏng đoán (Progressive Presumptive)",
+          "Thể Hoàn thành × Cột Giả định",
+          "Thể Thường xuyên × Cột Quá khứ",
+          "Thể Bị động × Cột Hiện tại"
+        ],
+        "correctAnswer": 0,
+        "explanation": "रहा là phân từ tiếp diễn, होगा là trợ động từ phỏng đoán."
+      },
+      {
+        "id": "cp12_q8",
+        "category": "grammar",
+        "prompt": "Cặp từ đồng nghĩa [Đời sống / Urdu ↔ Báo chí / Sanskrit] nào sau đây ĐÚNG?",
+        "options": [
+          "इजाज़त ↔ आज्ञा (sự cho phép)",
+          "किताब ↔ समाचार",
+          "वक़्त ↔ तापमान",
+          "ख़िलाफ़ ↔ अनुसार"
+        ],
+        "correctAnswer": 0,
+        "explanation": "इजाज़त (Urdu) tương đương với आज्ञा (Sanskrit) — cả hai đều giống cái."
+      },
+      {
+        "id": "cp12_q9",
+        "category": "reading",
+        "prompt": "Trong bài đọc *आकाशवाणी दिल्ली*, cụm 'छात्र-विनिमय कार्यक्रम' có nghĩa là gì?",
+        "options": [
+          "Chương trình trao đổi sinh viên",
+          "Kỳ thi thể thao toàn quốc",
+          "Bản tin dự báo thời tiết",
+          "Lễ hội ẩm thực đường phố"
+        ],
+        "correctAnswer": 0,
+        "explanation": "छात्र (sinh viên) + विनिमय (trao đổi) + कार्यक्रम (chương trình).",
+        "hindiContext": "दोनों देशों के विश्वविद्यालयों के बीच छात्र-विनिमय कार्यक्रम बढ़ाने का प्रस्ताव स्वीकार किया गया।"
+      },
+      {
+        "id": "cp12_q10",
+        "category": "grammar",
+        "prompt": "Trong 5 nghĩa của लगना, câu 'यह पुरानी हवेली महल-सी लगती है' dùng nghĩa nào?",
+        "options": [
+          "Nghĩa 3: Có vẻ như / Trông giống như",
+          "Nghĩa 1: Cảm giác đói khát",
+          "Nghĩa 4: Tốn thời gian",
+          "Nghĩa 5: Bắt đầu làm gì"
+        ],
+        "correctAnswer": 0,
+        "explanation": "महल-सी लगती है = trông có vẻ như một cung điện (§64.3)."
+      }
+    ]
   }
 ]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l48_ex1",
+    "hi": "मौसम विभाग के अनुसार राजधानी में हल्की वर्षा होने की संभावना है।",
+    "ro": "mausam vibhāg ke anusār rājdhānī mẽ halkī varṣā hone kī sambhāvnā hai.",
+    "vi": "Theo cơ quan khí tượng, thủ đô có khả năng có mưa nhẹ.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 8.42
+  },
+  {
+    "index": 0,
+    "exampleId": "l48_ex1",
+    "hi": "मौसम विभाग के अनुसार राजधानी में हल्की वर्षा होने की संभावना है।",
+    "ro": "mausam vibhāg ke anusār rājdhānī mẽ halkī varṣā hone kī sambhāvnā hai.",
+    "vi": "Theo cơ quan khí tượng, thủ đô có khả năng có mưa nhẹ.",
+    "phase": "pause_slow",
+    "startSec": 8.42,
+    "endSec": 18.11
+  },
+  {
+    "index": 0,
+    "exampleId": "l48_ex1",
+    "hi": "मौसम विभाग के अनुसार राजधानी में हल्की वर्षा होने की संभावना है।",
+    "ro": "mausam vibhāg ke anusār rājdhānī mẽ halkī varṣā hone kī sambhāvnā hai.",
+    "vi": "Theo cơ quan khí tượng, thủ đô có khả năng có mưa nhẹ.",
+    "phase": "normal",
+    "startSec": 18.11,
+    "endSec": 24.35
+  },
+  {
+    "index": 0,
+    "exampleId": "l48_ex1",
+    "hi": "मौसम विभाग के अनुसार राजधानी में हल्की वर्षा होने की संभावना है।",
+    "ro": "mausam vibhāg ke anusār rājdhānī mẽ halkī varṣā hone kī sambhāvnā hai.",
+    "vi": "Theo cơ quan khí tượng, thủ đô có khả năng có mưa nhẹ.",
+    "phase": "pause_normal",
+    "startSec": 24.35,
+    "endSec": 31.21
+  },
+  {
+    "index": 1,
+    "exampleId": "l48_ex2",
+    "hi": "विदेश मंत्रियों की बैठक में अनेक महत्वपूर्ण निर्णय लिए गए।",
+    "ro": "videś mantriyõ kī baiṭhak mẽ anek mahatvapūrṇa nirṇay lie gae.",
+    "vi": "Tại hội nghị bộ trưởng ngoại giao, nhiều quyết định quan trọng đã được thông qua.",
+    "phase": "slow",
+    "startSec": 31.21,
+    "endSec": 38.22
+  },
+  {
+    "index": 1,
+    "exampleId": "l48_ex2",
+    "hi": "विदेश मंत्रियों की बैठक में अनेक महत्वपूर्ण निर्णय लिए गए।",
+    "ro": "videś mantriyõ kī baiṭhak mẽ anek mahatvapūrṇa nirṇay lie gae.",
+    "vi": "Tại hội nghị bộ trưởng ngoại giao, nhiều quyết định quan trọng đã được thông qua.",
+    "phase": "pause_slow",
+    "startSec": 38.22,
+    "endSec": 46.28
+  },
+  {
+    "index": 1,
+    "exampleId": "l48_ex2",
+    "hi": "विदेश मंत्रियों की बैठक में अनेक महत्वपूर्ण निर्णय लिए गए।",
+    "ro": "videś mantriyõ kī baiṭhak mẽ anek mahatvapūrṇa nirṇay lie gae.",
+    "vi": "Tại hội nghị bộ trưởng ngoại giao, nhiều quyết định quan trọng đã được thông qua.",
+    "phase": "normal",
+    "startSec": 46.28,
+    "endSec": 51.49
+  },
+  {
+    "index": 1,
+    "exampleId": "l48_ex2",
+    "hi": "विदेश मंत्रियों की बैठक में अनेक महत्वपूर्ण निर्णय लिए गए।",
+    "ro": "videś mantriyõ kī baiṭhak mẽ anek mahatvapūrṇa nirṇay lie gae.",
+    "vi": "Tại hội nghị bộ trưởng ngoại giao, nhiều quyết định quan trọng đã được thông qua.",
+    "phase": "pause_normal",
+    "startSec": 51.49,
+    "endSec": 57.22
+  },
+  {
+    "index": 2,
+    "exampleId": "l48_ex3",
+    "hi": "सौ अस्सी दिनों के अभ्यास के बाद अब मैं हिंदी अख़बार पढ़ सकता हूँ।",
+    "ro": "sau assī dinõ ke abhyās ke bād ab maĩ hindī akhbār paṛh saktā hū̃.",
+    "vi": "Sau 180 ngày rèn luyện, giờ đây tôi đã có thể đọc báo tiếng Hindi.",
+    "phase": "slow",
+    "startSec": 57.22,
+    "endSec": 65.09
+  },
+  {
+    "index": 2,
+    "exampleId": "l48_ex3",
+    "hi": "सौ अस्सी दिनों के अभ्यास के बाद अब मैं हिंदी अख़बार पढ़ सकता हूँ।",
+    "ro": "sau assī dinõ ke abhyās ke bād ab maĩ hindī akhbār paṛh saktā hū̃.",
+    "vi": "Sau 180 ngày rèn luyện, giờ đây tôi đã có thể đọc báo tiếng Hindi.",
+    "phase": "pause_slow",
+    "startSec": 65.09,
+    "endSec": 74.14
+  },
+  {
+    "index": 2,
+    "exampleId": "l48_ex3",
+    "hi": "सौ अस्सी दिनों के अभ्यास के बाद अब मैं हिंदी अख़बार पढ़ सकता हूँ।",
+    "ro": "sau assī dinõ ke abhyās ke bād ab maĩ hindī akhbār paṛh saktā hū̃.",
+    "vi": "Sau 180 ngày rèn luyện, giờ đây tôi đã có thể đọc báo tiếng Hindi.",
+    "phase": "normal",
+    "startSec": 74.14,
+    "endSec": 79.97
+  },
+  {
+    "index": 2,
+    "exampleId": "l48_ex3",
+    "hi": "सौ अस्सी दिनों के अभ्यास के बाद अब मैं हिंदी अख़बार पढ़ सकता हूँ।",
+    "ro": "sau assī dinõ ke abhyās ke bād ab maĩ hindī akhbār paṛh saktā hū̃.",
+    "vi": "Sau 180 ngày rèn luyện, giờ đây tôi đã có thể đọc báo tiếng Hindi.",
+    "phase": "pause_normal",
+    "startSec": 79.97,
+    "endSec": 86.39
+  },
+  {
+    "index": 3,
+    "exampleId": "l48_ex4",
+    "hi": "यदि हम प्रतिदिन अभ्यास करते रहें, तो भाषा सहज होती जाती है।",
+    "ro": "yadi ham pratidin abhyās karte rahẽ, to bhāṣā sahaj hotī jātī hai.",
+    "vi": "Nếu chúng ta tiếp tục luyện tập mỗi ngày thì ngôn ngữ sẽ dần trở nên tự nhiên.",
+    "phase": "slow",
+    "startSec": 86.39,
+    "endSec": 94.58
+  },
+  {
+    "index": 3,
+    "exampleId": "l48_ex4",
+    "hi": "यदि हम प्रतिदिन अभ्यास करते रहें, तो भाषा सहज होती जाती है।",
+    "ro": "yadi ham pratidin abhyās karte rahẽ, to bhāṣā sahaj hotī jātī hai.",
+    "vi": "Nếu chúng ta tiếp tục luyện tập mỗi ngày thì ngôn ngữ sẽ dần trở nên tự nhiên.",
+    "phase": "pause_slow",
+    "startSec": 94.58,
+    "endSec": 103.99
+  },
+  {
+    "index": 3,
+    "exampleId": "l48_ex4",
+    "hi": "यदि हम प्रतिदिन अभ्यास करते रहें, तो भाषा सहज होती जाती है।",
+    "ro": "yadi ham pratidin abhyās karte rahẽ, to bhāṣā sahaj hotī jātī hai.",
+    "vi": "Nếu chúng ta tiếp tục luyện tập mỗi ngày thì ngôn ngữ sẽ dần trở nên tự nhiên.",
+    "phase": "normal",
+    "startSec": 103.99,
+    "endSec": 110.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l48_ex4",
+    "hi": "यदि हम प्रतिदिन अभ्यास करते रहें, तो भाषा सहज होती जाती है।",
+    "ro": "yadi ham pratidin abhyās karte rahẽ, to bhāṣā sahaj hotī jātī hai.",
+    "vi": "Nếu chúng ta tiếp tục luyện tập mỗi ngày thì ngôn ngữ sẽ dần trở nên tự nhiên.",
+    "phase": "pause_normal",
+    "startSec": 110.06,
+    "endSec": 116.74
+  },
+  {
+    "index": 4,
+    "exampleId": "l48_ex5",
+    "hi": "भारतीय क्रिकेट टीम जीत कर स्वदेश लौट आई।",
+    "ro": "bhārtīya krikeṭ ṭīm jīt kar svadeś lauṭ āī.",
+    "vi": "Đội tuyển cricket Ấn Độ đã giành chiến thắng và trở về nước.",
+    "phase": "slow",
+    "startSec": 116.74,
+    "endSec": 122.48
+  },
+  {
+    "index": 4,
+    "exampleId": "l48_ex5",
+    "hi": "भारतीय क्रिकेट टीम जीत कर स्वदेश लौट आई।",
+    "ro": "bhārtīya krikeṭ ṭīm jīt kar svadeś lauṭ āī.",
+    "vi": "Đội tuyển cricket Ấn Độ đã giành chiến thắng và trở về nước.",
+    "phase": "pause_slow",
+    "startSec": 122.48,
+    "endSec": 129.08
+  },
+  {
+    "index": 4,
+    "exampleId": "l48_ex5",
+    "hi": "भारतीय क्रिकेट टीम जीत कर स्वदेश लौट आई।",
+    "ro": "bhārtīya krikeṭ ṭīm jīt kar svadeś lauṭ āī.",
+    "vi": "Đội tuyển cricket Ấn Độ đã giành chiến thắng và trở về nước.",
+    "phase": "normal",
+    "startSec": 129.08,
+    "endSec": 133.32
+  },
+  {
+    "index": 4,
+    "exampleId": "l48_ex5",
+    "hi": "भारतीय क्रिकेट टीम जीत कर स्वदेश लौट आई।",
+    "ro": "bhārtīya krikeṭ ṭīm jīt kar svadeś lauṭ āī.",
+    "vi": "Đội tuyển cricket Ấn Độ đã giành chiến thắng và trở về nước.",
+    "phase": "pause_normal",
+    "startSec": 133.32,
+    "endSec": 137.99
+  },
+  {
+    "index": 5,
+    "exampleId": "l48_ex6",
+    "hi": "भाषा केवल शब्दों का समूह नहीं, बल्कि सोचने की नई दृष्टि होती है।",
+    "ro": "bhāṣā keval śabdõ kā samūh nahī̃, balki socne kī naī dṛṣṭi hotī hai.",
+    "vi": "Ngôn ngữ không chỉ là tập hợp từ vựng, mà là một góc nhìn tư duy mới.",
+    "phase": "slow",
+    "startSec": 137.99,
+    "endSec": 146.75
+  },
+  {
+    "index": 5,
+    "exampleId": "l48_ex6",
+    "hi": "भाषा केवल शब्दों का समूह नहीं, बल्कि सोचने की नई दृष्टि होती है।",
+    "ro": "bhāṣā keval śabdõ kā samūh nahī̃, balki socne kī naī dṛṣṭi hotī hai.",
+    "vi": "Ngôn ngữ không chỉ là tập hợp từ vựng, mà là một góc nhìn tư duy mới.",
+    "phase": "pause_slow",
+    "startSec": 146.75,
+    "endSec": 156.82
+  },
+  {
+    "index": 5,
+    "exampleId": "l48_ex6",
+    "hi": "भाषा केवल शब्दों का समूह नहीं, बल्कि सोचने की नई दृष्टि होती है।",
+    "ro": "bhāṣā keval śabdõ kā samūh nahī̃, balki socne kī naī dṛṣṭi hotī hai.",
+    "vi": "Ngôn ngữ không chỉ là tập hợp từ vựng, mà là một góc nhìn tư duy mới.",
+    "phase": "normal",
+    "startSec": 156.82,
+    "endSec": 163.33
+  },
+  {
+    "index": 5,
+    "exampleId": "l48_ex6",
+    "hi": "भाषा केवल शब्दों का समूह नहीं, बल्कि सोचने की नई दृष्टि होती है।",
+    "ro": "bhāṣā keval śabdõ kā samūh nahī̃, balki socne kī naī dṛṣṭi hotī hai.",
+    "vi": "Ngôn ngữ không chỉ là tập hợp từ vựng, mà là một góc nhìn tư duy mới.",
+    "phase": "pause_normal",
+    "startSec": 163.33,
+    "endSec": 170.48
+  }
+]

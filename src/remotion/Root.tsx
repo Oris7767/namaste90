@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import curriculumRaw from "../../content/curriculum_24.json";
+import curriculumTrack2Raw from "../../content/curriculum_track2.json";
 import commRaw from "../../content/communication_scenarios.json";
 import readingsRaw from "../../content/readings.json";
 import type { CommunicationScenario, Lesson, ReadingPassage } from "../types/curriculum";
@@ -20,7 +21,10 @@ import {
   getReadingDurationFrames,
 } from "./ReadingLectureVideo";
 
-const lessons = curriculumRaw as Lesson[];
+const lessons = [
+  ...(curriculumRaw as Lesson[]),
+  ...(curriculumTrack2Raw as Lesson[]),
+];
 const scenarios = commRaw as CommunicationScenario[];
 const readings = readingsRaw as ReadingPassage[];
 

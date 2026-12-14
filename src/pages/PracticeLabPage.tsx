@@ -111,12 +111,30 @@ export const PracticeLabPage: React.FC = () => {
   const [selectedClockId, setSelectedClockId] = useState(NUMBERS_TIME.clockExamples[3].id);
 
   // FSI tab state
+  const [fsiTrack, setFsiTrack] = useState<"all" | 1 | 2>("all");
   const [selectedFsiId, setSelectedFsiId] = useState(FSI_DRILLS[0].id);
 
   // Checkpoint tab state
+  const [cpTrack, setCpTrack] = useState<"all" | 1 | 2>("all");
   const [selectedCpId, setSelectedCpId] = useState(CHECKPOINTS[0].id);
   const [cpAnswers, setCpAnswers] = useState<Record<string, number>>({});
   const [cpSubmitted, setCpSubmitted] = useState(false);
+
+  const visibleFsi = useMemo(
+    () =>
+      fsiTrack === "all"
+        ? FSI_DRILLS
+        : FSI_DRILLS.filter((u) => (fsiTrack === 1 ? u.phase <= 6 : u.phase >= 7)),
+    [fsiTrack]
+  );
+
+  const visibleCheckpoints = useMemo(
+    () =>
+      cpTrack === "all"
+        ? CHECKPOINTS
+        : CHECKPOINTS.filter((c) => (cpTrack === 1 ? c.phase <= 6 : c.phase >= 7)),
+    [cpTrack]
+  );
 
   useEffect(() => {
     const paramTab = searchParams.get("tab") as LabTab | null;
@@ -202,10 +220,10 @@ export const PracticeLabPage: React.FC = () => {
           Phòng Thí Nghiệm Ngôn Ngữ Học · UT Austin &amp; FSI Active Introduction
         </p>
         <h1 className="font-serif-academic text-3xl sm:text-4xl font-bold mt-1">
-          Luyện Số đếm, Đồng hồ, Phản xạ FSI &amp; 6 Bài thi Chặng
+          Luyện Số đếm, Đồng hồ, {FSI_DRILLS.length} Bài FSI &amp; {CHECKPOINTS.length} Kỳ thi Chặng
         </h1>
         <p className="text-sm text-[#3f3f46] mt-2 max-w-3xl">
-          Bốn công cụ chuyên sâu giải quyết toàn bộ các điểm nghẽn thực tế của người học tiếng Hindi: bảng số bất quy tắc 0–100, cách xem giờ Ấn Độ (सवा/डेढ़/ढाई/साढ़े/पौने), 12 bài khoan phản xạ FSI và 6 bài kiểm tra đánh giá từng chặng 15 ngày.
+          Bốn công cụ chuyên sâu cho toàn bộ lộ trình 180 ngày (Tập I &amp; II): bảng số bất quy tắc 0–100, cách xem giờ Ấn Độ (सवा/डेढ़/ढाई/साढ़े/पौने), {FSI_DRILLS.length} bài khoan phản xạ FSI (từ Chào hỏi đến Giả định, Sai khiến, Bị động &amp; Phân từ) và {CHECKPOINTS.length} bài thi đánh giá từng chặng 15 ngày.
         </p>
       </section>
 
@@ -215,8 +233,8 @@ export const PracticeLabPage: React.FC = () => {
           [
             ["numbers", "I. Số đếm 0–100", Hash],
             ["clock", "II. Đồng hồ & Phân số", Clock],
-            ["fsi", "III. 12 Bài FSI", Repeat],
-            ["checkpoints", "IV. 6 Bài thi Chặng", Award],
+            ["fsi", `III. ${FSI_DRILLS.length} Bài FSI`, Repeat],
+            ["checkpoints", `IV. ${CHECKPOINTS.length} Bài thi Chặng`, Award],
           ] as const
         ).map(([key, label, Icon]) => {
           const active = tab === key;
@@ -225,11 +243,10 @@ export const PracticeLabPage: React.FC = () => {
               key={key}
               type="button"
               onClick={() => switchTab(key)}
-              className={`px-4 py-3 text-xs sm:text-sm font-mono-academic uppercase tracking-wider border-2 flex items-center justify-center gap-2 cursor-pointer transition-colors ${
-                active
+              className={`px-4 py-3 text-xs sm:text-sm font-mono-academic uppercase tracking-wider border-2 flex items-center justify-center gap-2 cursor-pointer transition-colors ${active
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-              }`}
+                }`}
             >
               <Icon className="w-4 h-4 shrink-0" />
               <span>{label}</span>
@@ -319,11 +336,10 @@ export const PracticeLabPage: React.FC = () => {
                     key={r}
                     type="button"
                     onClick={() => setNumRange(r)}
-                    className={`px-3 py-1.5 text-xs font-mono-academic border cursor-pointer ${
-                      numRange === r
+                    className={`px-3 py-1.5 text-xs font-mono-academic border cursor-pointer ${numRange === r
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8]"
-                    }`}
+                      }`}
                   >
                     {r === "all" ? "Tất cả (101)" : r}
                   </button>
@@ -339,11 +355,10 @@ export const PracticeLabPage: React.FC = () => {
                     key={item.value}
                     type="button"
                     onClick={() => handlePlay(item.audioUrl)}
-                    className={`p-3 border text-left transition-colors cursor-pointer ${
-                      isPlaying
+                    className={`p-3 border text-left transition-colors cursor-pointer ${isPlaying
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                    }`}
+                      }`}
                   >
                     <div className="flex items-center justify-between font-mono-academic text-xs">
                       <span className="font-bold">{item.value}</span>
@@ -443,11 +458,10 @@ export const PracticeLabPage: React.FC = () => {
                       setSelectedClockId(c.id);
                       handlePlay(c.audioUrl);
                     }}
-                    className={`py-1.5 text-xs font-mono-academic border cursor-pointer ${
-                      c.id === activeClock.id
+                    className={`py-1.5 text-xs font-mono-academic border cursor-pointer ${c.id === activeClock.id
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                    }`}
+                      }`}
                   >
                     {c.timeLabel}
                   </button>
@@ -526,9 +540,30 @@ export const PracticeLabPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <aside className="lg:col-span-4 space-y-1.5">
             <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b] mb-2">
-              12 Bài Phản xạ FSI ({(progress.completedDrills ?? []).length}/12 hoàn thành)
+              {FSI_DRILLS.length} Bài Phản xạ FSI ({(progress.completedDrills ?? []).length}/{FSI_DRILLS.length} hoàn thành)
             </p>
-            {FSI_DRILLS.map((u) => {
+            <div className="grid grid-cols-3 gap-1 mb-2">
+              {(
+                [
+                  ["all", "Tất cả"],
+                  [1, "Tập I (1–12)"],
+                  [2, "Tập II (13–20)"],
+                ] as const
+              ).map(([val, lbl]) => (
+                <button
+                  key={String(val)}
+                  type="button"
+                  onClick={() => setFsiTrack(val)}
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${fsiTrack === val
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-[#d4d4d8]"
+                    }`}
+                >
+                  {lbl}
+                </button>
+              ))}
+            </div>
+            {visibleFsi.map((u) => {
               const active = u.id === activeFsi.id;
               const done = (progress.completedDrills ?? []).includes(u.id);
               return (
@@ -536,11 +571,10 @@ export const PracticeLabPage: React.FC = () => {
                   key={u.id}
                   type="button"
                   onClick={() => setSelectedFsiId(u.id)}
-                  className={`w-full text-left p-3 border cursor-pointer transition-colors ${
-                    active
+                  className={`w-full text-left p-3 border cursor-pointer transition-colors ${active
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <div className="flex items-center justify-between text-[11px] font-mono-academic uppercase">
                     <span>FSI {String(u.number).padStart(2, "0")} · Chặng {u.phase}</span>
@@ -562,11 +596,10 @@ export const PracticeLabPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleDrillComplete(activeFsi.id)}
-                  className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${
-                    isFsiDone
+                  className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${isFsiDone
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>{isFsiDone ? "Đã luyện xong" : "Đánh dấu đã luyện"}</span>
@@ -687,9 +720,30 @@ export const PracticeLabPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <aside className="lg:col-span-4 space-y-2">
             <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b] mb-2">
-              6 Kỳ thi Đánh giá Chặng (Mốc đạt: 75%)
+              {CHECKPOINTS.length} Kỳ thi Đánh giá Chặng (Ngày 15–180 · Mốc đạt: 75%)
             </p>
-            {CHECKPOINTS.map((cp) => {
+            <div className="grid grid-cols-3 gap-1 mb-2">
+              {(
+                [
+                  ["all", "Tất cả (12)"],
+                  [1, "Tập I (C1–C6)"],
+                  [2, "Tập II (C7–C12)"],
+                ] as const
+              ).map(([val, lbl]) => (
+                <button
+                  key={String(val)}
+                  type="button"
+                  onClick={() => setCpTrack(val)}
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${cpTrack === val
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-[#d4d4d8]"
+                    }`}
+                >
+                  {lbl}
+                </button>
+              ))}
+            </div>
+            {visibleCheckpoints.map((cp) => {
               const active = cp.id === activeCp.id;
               const rec = (progress.checkpointScores ?? {})[cp.id];
               return (
@@ -701,11 +755,10 @@ export const PracticeLabPage: React.FC = () => {
                     setCpAnswers({});
                     setCpSubmitted(false);
                   }}
-                  className={`w-full text-left p-3.5 border cursor-pointer transition-colors ${
-                    active
+                  className={`w-full text-left p-3.5 border cursor-pointer transition-colors ${active
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                  }`}
+                    }`}
                 >
                   <div className="flex items-center justify-between text-[11px] font-mono-academic uppercase">
                     <span>Chặng {cp.phase} · Ngày {cp.day}</span>
@@ -839,7 +892,7 @@ export const PracticeLabPage: React.FC = () => {
                     Điểm: {cpScore}/{activeCp.questions.length} (
                     {Math.round((cpScore / activeCp.questions.length) * 100)}%) —{" "}
                     {Math.round((cpScore / activeCp.questions.length) * 100) >=
-                    activeCp.passScorePercent
+                      activeCp.passScorePercent
                       ? "ĐẠT CHUẨN"
                       : "CHƯA ĐẠT"}
                   </div>

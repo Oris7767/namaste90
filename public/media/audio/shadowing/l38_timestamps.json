@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l38_ex1",
+    "hi": "बुलंद दरवाज़ा बादशाह अकबर ने बनवाया था।",
+    "ro": "buland darvāzā bādśāh akbar ne banvāyā thā.",
+    "vi": "Cổng Buland Darwaza được Hoàng đế Akbar cho xây dựng.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.74
+  },
+  {
+    "index": 0,
+    "exampleId": "l38_ex1",
+    "hi": "बुलंद दरवाज़ा बादशाह अकबर ने बनवाया था।",
+    "ro": "buland darvāzā bādśāh akbar ne banvāyā thā.",
+    "vi": "Cổng Buland Darwaza được Hoàng đế Akbar cho xây dựng.",
+    "phase": "pause_slow",
+    "startSec": 5.74,
+    "endSec": 12.34
+  },
+  {
+    "index": 0,
+    "exampleId": "l38_ex1",
+    "hi": "बुलंद दरवाज़ा बादशाह अकबर ने बनवाया था।",
+    "ro": "buland darvāzā bādśāh akbar ne banvāyā thā.",
+    "vi": "Cổng Buland Darwaza được Hoàng đế Akbar cho xây dựng.",
+    "phase": "normal",
+    "startSec": 12.34,
+    "endSec": 16.58
+  },
+  {
+    "index": 0,
+    "exampleId": "l38_ex1",
+    "hi": "बुलंद दरवाज़ा बादशाह अकबर ने बनवाया था।",
+    "ro": "buland darvāzā bādśāh akbar ne banvāyā thā.",
+    "vi": "Cổng Buland Darwaza được Hoàng đế Akbar cho xây dựng.",
+    "phase": "pause_normal",
+    "startSec": 16.58,
+    "endSec": 21.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l38_ex2",
+    "hi": "विदेशी यात्री कुलियों से भारी सामान उठवाते हैं।",
+    "ro": "videśī yātrī kuliyõ se bhārī sāmān uṭhvāte haĩ.",
+    "vi": "Du khách nước ngoài thuê phu khuân vác mang hành lý nặng.",
+    "phase": "slow",
+    "startSec": 21.25,
+    "endSec": 27.95
+  },
+  {
+    "index": 1,
+    "exampleId": "l38_ex2",
+    "hi": "विदेशी यात्री कुलियों से भारी सामान उठवाते हैं।",
+    "ro": "videśī yātrī kuliyõ se bhārī sāmān uṭhvāte haĩ.",
+    "vi": "Du khách nước ngoài thuê phu khuân vác mang hành lý nặng.",
+    "phase": "pause_slow",
+    "startSec": 27.95,
+    "endSec": 35.65
+  },
+  {
+    "index": 1,
+    "exampleId": "l38_ex2",
+    "hi": "विदेशी यात्री कुलियों से भारी सामान उठवाते हैं।",
+    "ro": "videśī yātrī kuliyõ se bhārī sāmān uṭhvāte haĩ.",
+    "vi": "Du khách nước ngoài thuê phu khuân vác mang hành lý nặng.",
+    "phase": "normal",
+    "startSec": 35.65,
+    "endSec": 40.62
+  },
+  {
+    "index": 1,
+    "exampleId": "l38_ex2",
+    "hi": "विदेशी यात्री कुलियों से भारी सामान उठवाते हैं।",
+    "ro": "videśī yātrī kuliyõ se bhārī sāmān uṭhvāte haĩ.",
+    "vi": "Du khách nước ngoài thuê phu khuân vác mang hành lý nặng.",
+    "phase": "pause_normal",
+    "startSec": 40.62,
+    "endSec": 46.08
+  },
+  {
+    "index": 2,
+    "exampleId": "l38_ex3",
+    "hi": "मैंने कल नाई से अपने बाल कटवाए।",
+    "ro": "maĩne kal nāī se apne bāl kaṭvāe.",
+    "vi": "Hôm qua tôi đã đi tiệm cho thợ cắt tóc cắt tóc.",
+    "phase": "slow",
+    "startSec": 46.08,
+    "endSec": 50.93
+  },
+  {
+    "index": 2,
+    "exampleId": "l38_ex3",
+    "hi": "मैंने कल नाई से अपने बाल कटवाए।",
+    "ro": "maĩne kal nāī se apne bāl kaṭvāe.",
+    "vi": "Hôm qua tôi đã đi tiệm cho thợ cắt tóc cắt tóc.",
+    "phase": "pause_slow",
+    "startSec": 50.93,
+    "endSec": 56.51
+  },
+  {
+    "index": 2,
+    "exampleId": "l38_ex3",
+    "hi": "मैंने कल नाई से अपने बाल कटवाए।",
+    "ro": "maĩne kal nāī se apne bāl kaṭvāe.",
+    "vi": "Hôm qua tôi đã đi tiệm cho thợ cắt tóc cắt tóc.",
+    "phase": "normal",
+    "startSec": 56.51,
+    "endSec": 60.11
+  },
+  {
+    "index": 2,
+    "exampleId": "l38_ex3",
+    "hi": "मैंने कल नाई से अपने बाल कटवाए।",
+    "ro": "maĩne kal nāī se apne bāl kaṭvāe.",
+    "vi": "Hôm qua tôi đã đi tiệm cho thợ cắt tóc cắt tóc.",
+    "phase": "pause_normal",
+    "startSec": 60.11,
+    "endSec": 64.07
+  },
+  {
+    "index": 3,
+    "exampleId": "l38_ex4",
+    "hi": "मेम साहब ने बैरे से टैक्सी बुलवाई।",
+    "ro": "mem sāhab ne baire se ṭaiksī bulvāī.",
+    "vi": "Bà chủ đã bảo người phục vụ gọi giúp một chiếc taxi.",
+    "phase": "slow",
+    "startSec": 64.07,
+    "endSec": 68.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l38_ex4",
+    "hi": "मेम साहब ने बैरे से टैक्सी बुलवाई।",
+    "ro": "mem sāhab ne baire se ṭaiksī bulvāī.",
+    "vi": "Bà chủ đã bảo người phục vụ gọi giúp một chiếc taxi.",
+    "phase": "pause_slow",
+    "startSec": 68.94,
+    "endSec": 74.54
+  },
+  {
+    "index": 3,
+    "exampleId": "l38_ex4",
+    "hi": "मेम साहब ने बैरे से टैक्सी बुलवाई।",
+    "ro": "mem sāhab ne baire se ṭaiksī bulvāī.",
+    "vi": "Bà chủ đã bảo người phục vụ gọi giúp một chiếc taxi.",
+    "phase": "normal",
+    "startSec": 74.54,
+    "endSec": 78.16
+  },
+  {
+    "index": 3,
+    "exampleId": "l38_ex4",
+    "hi": "मेम साहब ने बैरे से टैक्सी बुलवाई।",
+    "ro": "mem sāhab ne baire se ṭaiksī bulvāī.",
+    "vi": "Bà chủ đã bảo người phục vụ gọi giúp một chiếc taxi.",
+    "phase": "pause_normal",
+    "startSec": 78.16,
+    "endSec": 82.15
+  },
+  {
+    "index": 4,
+    "exampleId": "l38_ex5",
+    "hi": "कृपया मिस्त्री से यह पंखा ठीक करवा दीजिए।",
+    "ro": "kṛpayā mistrī se yah paṅkhā ṭhīk karvā dījie.",
+    "vi": "Xin hãy nhờ thợ sửa giúp chiếc quạt này.",
+    "phase": "slow",
+    "startSec": 82.15,
+    "endSec": 87.74
+  },
+  {
+    "index": 4,
+    "exampleId": "l38_ex5",
+    "hi": "कृपया मिस्त्री से यह पंखा ठीक करवा दीजिए।",
+    "ro": "kṛpayā mistrī se yah paṅkhā ṭhīk karvā dījie.",
+    "vi": "Xin hãy nhờ thợ sửa giúp chiếc quạt này.",
+    "phase": "pause_slow",
+    "startSec": 87.74,
+    "endSec": 94.17
+  },
+  {
+    "index": 4,
+    "exampleId": "l38_ex5",
+    "hi": "कृपया मिस्त्री से यह पंखा ठीक करवा दीजिए।",
+    "ro": "kṛpayā mistrī se yah paṅkhā ṭhīk karvā dījie.",
+    "vi": "Xin hãy nhờ thợ sửa giúp chiếc quạt này.",
+    "phase": "normal",
+    "startSec": 94.17,
+    "endSec": 98.33
+  },
+  {
+    "index": 4,
+    "exampleId": "l38_ex5",
+    "hi": "कृपया मिस्त्री से यह पंखा ठीक करवा दीजिए।",
+    "ro": "kṛpayā mistrī se yah paṅkhā ṭhīk karvā dījie.",
+    "vi": "Xin hãy nhờ thợ sửa giúp chiếc quạt này.",
+    "phase": "pause_normal",
+    "startSec": 98.33,
+    "endSec": 102.9
+  },
+  {
+    "index": 5,
+    "exampleId": "l38_ex6",
+    "hi": "उन्होंने अपने वकील से नया समझौता लिखवाया।",
+    "ro": "unhõne apne vakīl se nayā samjhautā likhvāyā.",
+    "vi": "Ông ấy đã nhờ luật sư của mình soạn thảo bản thỏa thuận mới.",
+    "phase": "slow",
+    "startSec": 102.9,
+    "endSec": 108.56
+  },
+  {
+    "index": 5,
+    "exampleId": "l38_ex6",
+    "hi": "उन्होंने अपने वकील से नया समझौता लिखवाया।",
+    "ro": "unhõne apne vakīl se nayā samjhautā likhvāyā.",
+    "vi": "Ông ấy đã nhờ luật sư của mình soạn thảo bản thỏa thuận mới.",
+    "phase": "pause_slow",
+    "startSec": 108.56,
+    "endSec": 115.07
+  },
+  {
+    "index": 5,
+    "exampleId": "l38_ex6",
+    "hi": "उन्होंने अपने वकील से नया समझौता लिखवाया।",
+    "ro": "unhõne apne vakīl se nayā samjhautā likhvāyā.",
+    "vi": "Ông ấy đã nhờ luật sư của mình soạn thảo bản thỏa thuận mới.",
+    "phase": "normal",
+    "startSec": 115.07,
+    "endSec": 119.27
+  },
+  {
+    "index": 5,
+    "exampleId": "l38_ex6",
+    "hi": "उन्होंने अपने वकील से नया समझौता लिखवाया।",
+    "ro": "unhõne apne vakīl se nayā samjhautā likhvāyā.",
+    "vi": "Ông ấy đã nhờ luật sư của mình soạn thảo bản thỏa thuận mới.",
+    "phase": "pause_normal",
+    "startSec": 119.27,
+    "endSec": 123.89
+  }
+]

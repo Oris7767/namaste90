@@ -11,7 +11,7 @@ type GrammarTagFilter = "all" | "ne" | "ko" | "intransitive" | "pairs";
 
 export const FlashcardsPage: React.FC = () => {
   const { progress, srsMap, reviewVocab } = useProgress();
-  const [phaseFilter, setPhaseFilter] = useState<number | "all">("all");
+  const [phaseFilter, setPhaseFilter] = useState<number | "all" | "t1" | "t2">("all");
   const [categoryFilter, setCategoryFilter] = useState<string>("all");
   const [tagFilter, setTagFilter] = useState<GrammarTagFilter>("all");
   const [statusFilter, setStatusFilter] = useState<StatusFilter>("due");
@@ -27,7 +27,9 @@ export const FlashcardsPage: React.FC = () => {
 
   const filteredCards = useMemo(() => {
     return VOCAB_CARDS.filter((c) => {
-      if (phaseFilter !== "all" && c.phase !== phaseFilter) return false;
+      if (phaseFilter === "t1" && c.phase > 6) return false;
+      if (phaseFilter === "t2" && c.phase <= 6) return false;
+      if (typeof phaseFilter === "number" && c.phase !== phaseFilter) return false;
       if (categoryFilter !== "all" && c.category !== categoryFilter) return false;
       if (tagFilter === "ne" && !c.takesNe) return false;
       if (tagFilter === "ko" && !c.takesKo) return false;
@@ -77,22 +79,20 @@ export const FlashcardsPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setViewMode("review")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "review"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "review"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Ôn thẻ SM-2
           </button>
           <button
             type="button"
             onClick={() => setViewMode("glossary")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "glossary"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "glossary"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Bảng từ điển ({VOCAB_CARDS.length})
           </button>
@@ -107,17 +107,21 @@ export const FlashcardsPage: React.FC = () => {
             value={phaseFilter}
             onChange={(e) => {
               const v = e.target.value;
-              setPhaseFilter(v === "all" ? "all" : Number(v));
+              setPhaseFilter(
+                v === "all" || v === "t1" || v === "t2" ? v : Number(v)
+              );
               setCursor(0);
               setFlipped(false);
             }}
             aria-label="Lọc theo Chặng"
             className="border border-[#111111] bg-white px-3 py-2 text-xs font-mono-academic min-h-[40px]"
           >
-            <option value="all">Tất cả Chặng (1–6)</option>
-            {[1, 2, 3, 4, 5, 6].map((p) => (
+            <option value="all">Tất cả 12 Chặng (Tập I &amp; II)</option>
+            <option value="t1">Tập I (Chặng 1–6 · A0→A2)</option>
+            <option value="t2">Tập II (Chặng 7–12 · A2→B1)</option>
+            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((p) => (
               <option key={p} value={p}>
-                Chặng {p}
+                Chặng {p} ({p <= 6 ? "Tập I" : "Tập II"})
               </option>
             ))}
           </select>

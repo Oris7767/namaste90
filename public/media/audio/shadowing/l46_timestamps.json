@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l46_ex1",
+    "hi": "इस ऐतिहासिक इमारत को बनाने में बीस साल लगे थे।",
+    "ro": "is aitihāsik imārat ko banāne mẽ bīs sāl lage the.",
+    "vi": "Để xây dựng công trình lịch sử này đã mất hai mươi năm.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.34
+  },
+  {
+    "index": 0,
+    "exampleId": "l46_ex1",
+    "hi": "इस ऐतिहासिक इमारत को बनाने में बीस साल लगे थे।",
+    "ro": "is aitihāsik imārat ko banāne mẽ bīs sāl lage the.",
+    "vi": "Để xây dựng công trình lịch sử này đã mất hai mươi năm.",
+    "phase": "pause_slow",
+    "startSec": 6.34,
+    "endSec": 13.63
+  },
+  {
+    "index": 0,
+    "exampleId": "l46_ex1",
+    "hi": "इस ऐतिहासिक इमारत को बनाने में बीस साल लगे थे।",
+    "ro": "is aitihāsik imārat ko banāne mẽ bīs sāl lage the.",
+    "vi": "Để xây dựng công trình lịch sử này đã mất hai mươi năm.",
+    "phase": "normal",
+    "startSec": 13.63,
+    "endSec": 18.33
+  },
+  {
+    "index": 0,
+    "exampleId": "l46_ex1",
+    "hi": "इस ऐतिहासिक इमारत को बनाने में बीस साल लगे थे।",
+    "ro": "is aitihāsik imārat ko banāne mẽ bīs sāl lage the.",
+    "vi": "Để xây dựng công trình lịch sử này đã mất hai mươi năm.",
+    "phase": "pause_normal",
+    "startSec": 18.33,
+    "endSec": 23.5
+  },
+  {
+    "index": 1,
+    "exampleId": "l46_ex2",
+    "hi": "रहीम अपने मालिक का काम बहुत जी लगा कर करता था।",
+    "ro": "rahīm apne mālik kā kām bahut jī lagā kar kartā thā.",
+    "vi": "Rahim làm công việc cho chủ nhân vô cùng tận tụy.",
+    "phase": "slow",
+    "startSec": 23.5,
+    "endSec": 29.74
+  },
+  {
+    "index": 1,
+    "exampleId": "l46_ex2",
+    "hi": "रहीम अपने मालिक का काम बहुत जी लगा कर करता था।",
+    "ro": "rahīm apne mālik kā kām bahut jī lagā kar kartā thā.",
+    "vi": "Rahim làm công việc cho chủ nhân vô cùng tận tụy.",
+    "phase": "pause_slow",
+    "startSec": 29.74,
+    "endSec": 36.92
+  },
+  {
+    "index": 1,
+    "exampleId": "l46_ex2",
+    "hi": "रहीम अपने मालिक का काम बहुत जी लगा कर करता था।",
+    "ro": "rahīm apne mālik kā kām bahut jī lagā kar kartā thā.",
+    "vi": "Rahim làm công việc cho chủ nhân vô cùng tận tụy.",
+    "phase": "normal",
+    "startSec": 36.92,
+    "endSec": 41.55
+  },
+  {
+    "index": 1,
+    "exampleId": "l46_ex2",
+    "hi": "रहीम अपने मालिक का काम बहुत जी लगा कर करता था।",
+    "ro": "rahīm apne mālik kā kām bahut jī lagā kar kartā thā.",
+    "vi": "Rahim làm công việc cho chủ nhân vô cùng tận tụy.",
+    "phase": "pause_normal",
+    "startSec": 41.55,
+    "endSec": 46.65
+  },
+  {
+    "index": 2,
+    "exampleId": "l46_ex3",
+    "hi": "मुझे यह नया उपन्यास बहुत रोचक लगा।",
+    "ro": "mujhe yah nayā upanyās bahut rocak lagā.",
+    "vi": "Tôi thấy cuốn tiểu thuyết mới này rất lôi cuốn.",
+    "phase": "slow",
+    "startSec": 46.65,
+    "endSec": 51.84
+  },
+  {
+    "index": 2,
+    "exampleId": "l46_ex3",
+    "hi": "मुझे यह नया उपन्यास बहुत रोचक लगा।",
+    "ro": "mujhe yah nayā upanyās bahut rocak lagā.",
+    "vi": "Tôi thấy cuốn tiểu thuyết mới này rất lôi cuốn.",
+    "phase": "pause_slow",
+    "startSec": 51.84,
+    "endSec": 57.8
+  },
+  {
+    "index": 2,
+    "exampleId": "l46_ex3",
+    "hi": "मुझे यह नया उपन्यास बहुत रोचक लगा।",
+    "ro": "mujhe yah nayā upanyās bahut rocak lagā.",
+    "vi": "Tôi thấy cuốn tiểu thuyết mới này rất lôi cuốn.",
+    "phase": "normal",
+    "startSec": 57.8,
+    "endSec": 61.64
+  },
+  {
+    "index": 2,
+    "exampleId": "l46_ex3",
+    "hi": "मुझे यह नया उपन्यास बहुत रोचक लगा।",
+    "ro": "mujhe yah nayā upanyās bahut rocak lagā.",
+    "vi": "Tôi thấy cuốn tiểu thuyết mới này rất lôi cuốn.",
+    "phase": "pause_normal",
+    "startSec": 61.64,
+    "endSec": 65.86
+  },
+  {
+    "index": 3,
+    "exampleId": "l46_ex4",
+    "hi": "पुलिस ने दो दिन में चोर का पता लगा लिया।",
+    "ro": "pulis ne do din mẽ cor kā patā lagā liyā.",
+    "vi": "Cảnh sát đã điều tra ra tung tích tên trộm trong hai ngày.",
+    "phase": "slow",
+    "startSec": 65.86,
+    "endSec": 70.92
+  },
+  {
+    "index": 3,
+    "exampleId": "l46_ex4",
+    "hi": "पुलिस ने दो दिन में चोर का पता लगा लिया।",
+    "ro": "pulis ne do din mẽ cor kā patā lagā liyā.",
+    "vi": "Cảnh sát đã điều tra ra tung tích tên trộm trong hai ngày.",
+    "phase": "pause_slow",
+    "startSec": 70.92,
+    "endSec": 76.74
+  },
+  {
+    "index": 3,
+    "exampleId": "l46_ex4",
+    "hi": "पुलिस ने दो दिन में चोर का पता लगा लिया।",
+    "ro": "pulis ne do din mẽ cor kā patā lagā liyā.",
+    "vi": "Cảnh sát đã điều tra ra tung tích tên trộm trong hai ngày.",
+    "phase": "normal",
+    "startSec": 76.74,
+    "endSec": 80.51
+  },
+  {
+    "index": 3,
+    "exampleId": "l46_ex4",
+    "hi": "पुलिस ने दो दिन में चोर का पता लगा लिया।",
+    "ro": "pulis ne do din mẽ cor kā patā lagā liyā.",
+    "vi": "Cảnh sát đã điều tra ra tung tích tên trộm trong hai ngày.",
+    "phase": "pause_normal",
+    "startSec": 80.51,
+    "endSec": 84.65
+  },
+  {
+    "index": 4,
+    "exampleId": "l46_ex5",
+    "hi": "डाकघर से लिफ़ाफ़े पर टिकट लगवा लीजिए।",
+    "ro": "ḍākghar se lifāfe par ṭikaṭ lagvā lījie.",
+    "vi": "Hãy ra bưu điện nhờ dán tem lên phong bì nhé.",
+    "phase": "slow",
+    "startSec": 84.65,
+    "endSec": 89.86
+  },
+  {
+    "index": 4,
+    "exampleId": "l46_ex5",
+    "hi": "डाकघर से लिफ़ाफ़े पर टिकट लगवा लीजिए।",
+    "ro": "ḍākghar se lifāfe par ṭikaṭ lagvā lījie.",
+    "vi": "Hãy ra bưu điện nhờ dán tem lên phong bì nhé.",
+    "phase": "pause_slow",
+    "startSec": 89.86,
+    "endSec": 95.85
+  },
+  {
+    "index": 4,
+    "exampleId": "l46_ex5",
+    "hi": "डाकघर से लिफ़ाफ़े पर टिकट लगवा लीजिए।",
+    "ro": "ḍākghar se lifāfe par ṭikaṭ lagvā lījie.",
+    "vi": "Hãy ra bưu điện nhờ dán tem lên phong bì nhé.",
+    "phase": "normal",
+    "startSec": 95.85,
+    "endSec": 99.71
+  },
+  {
+    "index": 4,
+    "exampleId": "l46_ex5",
+    "hi": "डाकघर से लिफ़ाफ़े पर टिकट लगवा लीजिए।",
+    "ro": "ḍākghar se lifāfe par ṭikaṭ lagvā lījie.",
+    "vi": "Hãy ra bưu điện nhờ dán tem lên phong bì nhé.",
+    "phase": "pause_normal",
+    "startSec": 99.71,
+    "endSec": 103.96
+  },
+  {
+    "index": 5,
+    "exampleId": "l46_ex6",
+    "hi": "मुझे लगता है कि हम सही रास्ते पर जा रहे हैं।",
+    "ro": "mujhe lagtā hai ki ham sahī rāste par jā rahe haĩ.",
+    "vi": "Tôi có cảm giác rằng chúng ta đang đi đúng hướng.",
+    "phase": "slow",
+    "startSec": 103.96,
+    "endSec": 110.44
+  },
+  {
+    "index": 5,
+    "exampleId": "l46_ex6",
+    "hi": "मुझे लगता है कि हम सही रास्ते पर जा रहे हैं।",
+    "ro": "mujhe lagtā hai ki ham sahī rāste par jā rahe haĩ.",
+    "vi": "Tôi có cảm giác rằng chúng ta đang đi đúng hướng.",
+    "phase": "pause_slow",
+    "startSec": 110.44,
+    "endSec": 117.89
+  },
+  {
+    "index": 5,
+    "exampleId": "l46_ex6",
+    "hi": "मुझे लगता है कि हम सही रास्ते पर जा रहे हैं।",
+    "ro": "mujhe lagtā hai ki ham sahī rāste par jā rahe haĩ.",
+    "vi": "Tôi có cảm giác rằng chúng ta đang đi đúng hướng.",
+    "phase": "normal",
+    "startSec": 117.89,
+    "endSec": 122.69
+  },
+  {
+    "index": 5,
+    "exampleId": "l46_ex6",
+    "hi": "मुझे लगता है कि हम सही रास्ते पर जा रहे हैं।",
+    "ro": "mujhe lagtā hai ki ham sahī rāste par jā rahe haĩ.",
+    "vi": "Tôi có cảm giác rằng chúng ta đang đi đúng hướng.",
+    "phase": "pause_normal",
+    "startSec": 122.69,
+    "endSec": 127.97
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l26_ex1",
+    "hi": "आओ, पहले रुपये गिन लें।",
+    "ro": "āo, pahle rupaye gin lẽ.",
+    "vi": "Nào, trước tiên chúng ta hãy đếm tiền đi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.94
+  },
+  {
+    "index": 0,
+    "exampleId": "l26_ex1",
+    "hi": "आओ, पहले रुपये गिन लें।",
+    "ro": "āo, pahle rupaye gin lẽ.",
+    "vi": "Nào, trước tiên chúng ta hãy đếm tiền đi.",
+    "phase": "pause_slow",
+    "startSec": 3.94,
+    "endSec": 8.47
+  },
+  {
+    "index": 0,
+    "exampleId": "l26_ex1",
+    "hi": "आओ, पहले रुपये गिन लें।",
+    "ro": "āo, pahle rupaye gin lẽ.",
+    "vi": "Nào, trước tiên chúng ta hãy đếm tiền đi.",
+    "phase": "normal",
+    "startSec": 8.47,
+    "endSec": 11.39
+  },
+  {
+    "index": 0,
+    "exampleId": "l26_ex1",
+    "hi": "आओ, पहले रुपये गिन लें।",
+    "ro": "āo, pahle rupaye gin lẽ.",
+    "vi": "Nào, trước tiên chúng ta hãy đếm tiền đi.",
+    "phase": "pause_normal",
+    "startSec": 11.39,
+    "endSec": 14.61
+  },
+  {
+    "index": 1,
+    "exampleId": "l26_ex2",
+    "hi": "मैं यह सामान किस डिब्बे में रख दूँ?",
+    "ro": "maĩ yah sāmān kis ḍibbe mẽ rakh dū̃?",
+    "vi": "Tôi nên đặt hành lý này vào toa nào ạ?",
+    "phase": "slow",
+    "startSec": 14.61,
+    "endSec": 19.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l26_ex2",
+    "hi": "मैं यह सामान किस डिब्बे में रख दूँ?",
+    "ro": "maĩ yah sāmān kis ḍibbe mẽ rakh dū̃?",
+    "vi": "Tôi nên đặt hành lý này vào toa nào ạ?",
+    "phase": "pause_slow",
+    "startSec": 19.25,
+    "endSec": 24.58
+  },
+  {
+    "index": 1,
+    "exampleId": "l26_ex2",
+    "hi": "मैं यह सामान किस डिब्बे में रख दूँ?",
+    "ro": "maĩ yah sāmān kis ḍibbe mẽ rakh dū̃?",
+    "vi": "Tôi nên đặt hành lý này vào toa nào ạ?",
+    "phase": "normal",
+    "startSec": 24.58,
+    "endSec": 28.01
+  },
+  {
+    "index": 1,
+    "exampleId": "l26_ex2",
+    "hi": "मैं यह सामान किस डिब्बे में रख दूँ?",
+    "ro": "maĩ yah sāmān kis ḍibbe mẽ rakh dū̃?",
+    "vi": "Tôi nên đặt hành lý này vào toa nào ạ?",
+    "phase": "pause_normal",
+    "startSec": 28.01,
+    "endSec": 31.79
+  },
+  {
+    "index": 2,
+    "exampleId": "l26_ex3",
+    "hi": "आप कल सुबह दफ़्तर में न आएँ।",
+    "ro": "āp kal subah daftar mẽ na āẽ.",
+    "vi": "Sáng mai ngài đừng đến văn phòng nhé.",
+    "phase": "slow",
+    "startSec": 31.79,
+    "endSec": 36.08
+  },
+  {
+    "index": 2,
+    "exampleId": "l26_ex3",
+    "hi": "आप कल सुबह दफ़्तर में न आएँ।",
+    "ro": "āp kal subah daftar mẽ na āẽ.",
+    "vi": "Sáng mai ngài đừng đến văn phòng nhé.",
+    "phase": "pause_slow",
+    "startSec": 36.08,
+    "endSec": 41.02
+  },
+  {
+    "index": 2,
+    "exampleId": "l26_ex3",
+    "hi": "आप कल सुबह दफ़्तर में न आएँ।",
+    "ro": "āp kal subah daftar mẽ na āẽ.",
+    "vi": "Sáng mai ngài đừng đến văn phòng nhé.",
+    "phase": "normal",
+    "startSec": 41.02,
+    "endSec": 44.22
+  },
+  {
+    "index": 2,
+    "exampleId": "l26_ex3",
+    "hi": "आप कल सुबह दफ़्तर में न आएँ।",
+    "ro": "āp kal subah daftar mẽ na āẽ.",
+    "vi": "Sáng mai ngài đừng đến văn phòng nhé.",
+    "phase": "pause_normal",
+    "startSec": 44.22,
+    "endSec": 47.73
+  },
+  {
+    "index": 3,
+    "exampleId": "l26_ex4",
+    "hi": "अब बहुत देर हो गई, चलो घर चलें।",
+    "ro": "ab bahut der ho gaī, calo ghar calẽ.",
+    "vi": "Bây giờ muộn lắm rồi, chúng ta về nhà thôi.",
+    "phase": "slow",
+    "startSec": 47.73,
+    "endSec": 52.72
+  },
+  {
+    "index": 3,
+    "exampleId": "l26_ex4",
+    "hi": "अब बहुत देर हो गई, चलो घर चलें।",
+    "ro": "ab bahut der ho gaī, calo ghar calẽ.",
+    "vi": "Bây giờ muộn lắm rồi, chúng ta về nhà thôi.",
+    "phase": "pause_slow",
+    "startSec": 52.72,
+    "endSec": 58.46
+  },
+  {
+    "index": 3,
+    "exampleId": "l26_ex4",
+    "hi": "अब बहुत देर हो गई, चलो घर चलें।",
+    "ro": "ab bahut der ho gaī, calo ghar calẽ.",
+    "vi": "Bây giờ muộn lắm rồi, chúng ta về nhà thôi.",
+    "phase": "normal",
+    "startSec": 58.46,
+    "endSec": 62.18
+  },
+  {
+    "index": 3,
+    "exampleId": "l26_ex4",
+    "hi": "अब बहुत देर हो गई, चलो घर चलें।",
+    "ro": "ab bahut der ho gaī, calo ghar calẽ.",
+    "vi": "Bây giờ muộn lắm rồi, chúng ta về nhà thôi.",
+    "phase": "pause_normal",
+    "startSec": 62.18,
+    "endSec": 66.27
+  },
+  {
+    "index": 4,
+    "exampleId": "l26_ex5",
+    "hi": "तुम थोड़ी देर यहीं बैठो और चाय लो।",
+    "ro": "tum thoṛī der yahī̃ baiṭho aur cāy lo.",
+    "vi": "Bạn cứ ngồi ngay đây một lát và dùng trà đi.",
+    "phase": "slow",
+    "startSec": 66.27,
+    "endSec": 71.31
+  },
+  {
+    "index": 4,
+    "exampleId": "l26_ex5",
+    "hi": "तुम थोड़ी देर यहीं बैठो और चाय लो।",
+    "ro": "tum thoṛī der yahī̃ baiṭho aur cāy lo.",
+    "vi": "Bạn cứ ngồi ngay đây một lát và dùng trà đi.",
+    "phase": "pause_slow",
+    "startSec": 71.31,
+    "endSec": 77.11
+  },
+  {
+    "index": 4,
+    "exampleId": "l26_ex5",
+    "hi": "तुम थोड़ी देर यहीं बैठो और चाय लो।",
+    "ro": "tum thoṛī der yahī̃ baiṭho aur cāy lo.",
+    "vi": "Bạn cứ ngồi ngay đây một lát và dùng trà đi.",
+    "phase": "normal",
+    "startSec": 77.11,
+    "endSec": 80.85
+  },
+  {
+    "index": 4,
+    "exampleId": "l26_ex5",
+    "hi": "तुम थोड़ी देर यहीं बैठो और चाय लो।",
+    "ro": "tum thoṛī der yahī̃ baiṭho aur cāy lo.",
+    "vi": "Bạn cứ ngồi ngay đây một lát và dùng trà đi.",
+    "phase": "pause_normal",
+    "startSec": 80.85,
+    "endSec": 84.97
+  },
+  {
+    "index": 5,
+    "exampleId": "l26_ex6",
+    "hi": "दवा समय पर लेना न भूलें।",
+    "ro": "davā samay par lenā na bhūlẽ.",
+    "vi": "Xin đừng quên uống thuốc đúng giờ.",
+    "phase": "slow",
+    "startSec": 84.97,
+    "endSec": 89.2
+  },
+  {
+    "index": 5,
+    "exampleId": "l26_ex6",
+    "hi": "दवा समय पर लेना न भूलें।",
+    "ro": "davā samay par lenā na bhūlẽ.",
+    "vi": "Xin đừng quên uống thuốc đúng giờ.",
+    "phase": "pause_slow",
+    "startSec": 89.2,
+    "endSec": 94.06
+  },
+  {
+    "index": 5,
+    "exampleId": "l26_ex6",
+    "hi": "दवा समय पर लेना न भूलें।",
+    "ro": "davā samay par lenā na bhūlẽ.",
+    "vi": "Xin đừng quên uống thuốc đúng giờ.",
+    "phase": "normal",
+    "startSec": 94.06,
+    "endSec": 97.2
+  },
+  {
+    "index": 5,
+    "exampleId": "l26_ex6",
+    "hi": "दवा समय पर लेना न भूलें।",
+    "ro": "davā samay par lenā na bhūlẽ.",
+    "vi": "Xin đừng quên uống thuốc đúng giờ.",
+    "phase": "pause_normal",
+    "startSec": 97.2,
+    "endSec": 100.66
+  }
+]

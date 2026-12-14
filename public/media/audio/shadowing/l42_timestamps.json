@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l42_ex1",
+    "hi": "उत्तर भारत में हिंदी के साथ-साथ उर्दू भी बोली जाती है।",
+    "ro": "uttar bhārat mẽ hindī ke sāth-sāth urdū bhī bolī jātī hai.",
+    "vi": "Ở miền Bắc Ấn Độ, tiếng Urdu cũng được nói song song với tiếng Hindi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 7.32
+  },
+  {
+    "index": 0,
+    "exampleId": "l42_ex1",
+    "hi": "उत्तर भारत में हिंदी के साथ-साथ उर्दू भी बोली जाती है।",
+    "ro": "uttar bhārat mẽ hindī ke sāth-sāth urdū bhī bolī jātī hai.",
+    "vi": "Ở miền Bắc Ấn Độ, tiếng Urdu cũng được nói song song với tiếng Hindi.",
+    "phase": "pause_slow",
+    "startSec": 7.32,
+    "endSec": 15.74
+  },
+  {
+    "index": 0,
+    "exampleId": "l42_ex1",
+    "hi": "उत्तर भारत में हिंदी के साथ-साथ उर्दू भी बोली जाती है।",
+    "ro": "uttar bhārat mẽ hindī ke sāth-sāth urdū bhī bolī jātī hai.",
+    "vi": "Ở miền Bắc Ấn Độ, tiếng Urdu cũng được nói song song với tiếng Hindi.",
+    "phase": "normal",
+    "startSec": 15.74,
+    "endSec": 21.16
+  },
+  {
+    "index": 0,
+    "exampleId": "l42_ex1",
+    "hi": "उत्तर भारत में हिंदी के साथ-साथ उर्दू भी बोली जाती है।",
+    "ro": "uttar bhārat mẽ hindī ke sāth-sāth urdū bhī bolī jātī hai.",
+    "vi": "Ở miền Bắc Ấn Độ, tiếng Urdu cũng được nói song song với tiếng Hindi.",
+    "phase": "pause_normal",
+    "startSec": 21.16,
+    "endSec": 27.13
+  },
+  {
+    "index": 1,
+    "exampleId": "l42_ex2",
+    "hi": "लखनऊ में नमाज़ के बाद गले मिलना 'ईद मिलना' कहा जाता है।",
+    "ro": "lakhnaū mẽ namāz ke bād gale milnā 'īd milnā' kahā jātā hai.",
+    "vi": "Ở Lucknow, việc ôm nhau sau lễ cầu nguyện được gọi là 'Eid Milna'.",
+    "phase": "slow",
+    "startSec": 27.13,
+    "endSec": 34.62
+  },
+  {
+    "index": 1,
+    "exampleId": "l42_ex2",
+    "hi": "लखनऊ में नमाज़ के बाद गले मिलना 'ईद मिलना' कहा जाता है।",
+    "ro": "lakhnaū mẽ namāz ke bād gale milnā 'īd milnā' kahā jātā hai.",
+    "vi": "Ở Lucknow, việc ôm nhau sau lễ cầu nguyện được gọi là 'Eid Milna'.",
+    "phase": "pause_slow",
+    "startSec": 34.62,
+    "endSec": 43.23
+  },
+  {
+    "index": 1,
+    "exampleId": "l42_ex2",
+    "hi": "लखनऊ में नमाज़ के बाद गले मिलना 'ईद मिलना' कहा जाता है।",
+    "ro": "lakhnaū mẽ namāz ke bād gale milnā 'īd milnā' kahā jātā hai.",
+    "vi": "Ở Lucknow, việc ôm nhau sau lễ cầu nguyện được gọi là 'Eid Milna'.",
+    "phase": "normal",
+    "startSec": 43.23,
+    "endSec": 48.78
+  },
+  {
+    "index": 1,
+    "exampleId": "l42_ex2",
+    "hi": "लखनऊ में नमाज़ के बाद गले मिलना 'ईद मिलना' कहा जाता है।",
+    "ro": "lakhnaū mẽ namāz ke bād gale milnā 'īd milnā' kahā jātā hai.",
+    "vi": "Ở Lucknow, việc ôm nhau sau lễ cầu nguyện được gọi là 'Eid Milna'.",
+    "phase": "pause_normal",
+    "startSec": 48.78,
+    "endSec": 54.88
+  },
+  {
+    "index": 2,
+    "exampleId": "l42_ex3",
+    "hi": "प्रधानमंत्री के द्वारा यह प्रस्ताव स्वीकार किया गया।",
+    "ro": "pradhānmantrī ke dvārā yah prastāv svīkār kiyā gayā.",
+    "vi": "Đề xuất này đã được Thủ tướng chấp thuận.",
+    "phase": "slow",
+    "startSec": 54.88,
+    "endSec": 61.0
+  },
+  {
+    "index": 2,
+    "exampleId": "l42_ex3",
+    "hi": "प्रधानमंत्री के द्वारा यह प्रस्ताव स्वीकार किया गया।",
+    "ro": "pradhānmantrī ke dvārā yah prastāv svīkār kiyā gayā.",
+    "vi": "Đề xuất này đã được Thủ tướng chấp thuận.",
+    "phase": "pause_slow",
+    "startSec": 61.0,
+    "endSec": 68.04
+  },
+  {
+    "index": 2,
+    "exampleId": "l42_ex3",
+    "hi": "प्रधानमंत्री के द्वारा यह प्रस्ताव स्वीकार किया गया।",
+    "ro": "pradhānmantrī ke dvārā yah prastāv svīkār kiyā gayā.",
+    "vi": "Đề xuất này đã được Thủ tướng chấp thuận.",
+    "phase": "normal",
+    "startSec": 68.04,
+    "endSec": 72.57
+  },
+  {
+    "index": 2,
+    "exampleId": "l42_ex3",
+    "hi": "प्रधानमंत्री के द्वारा यह प्रस्ताव स्वीकार किया गया।",
+    "ro": "pradhānmantrī ke dvārā yah prastāv svīkār kiyā gayā.",
+    "vi": "Đề xuất này đã được Thủ tướng chấp thuận.",
+    "phase": "pause_normal",
+    "startSec": 72.57,
+    "endSec": 77.56
+  },
+  {
+    "index": 3,
+    "exampleId": "l42_ex4",
+    "hi": "आगंतुकों को मुख्य द्वार पर बुलाया गया था।",
+    "ro": "āgantukõ ko mukhya dvār par bulāyā gayā thā.",
+    "vi": "Các vị khách đã được mời tới cổng chính (khóa nam số ít vì को).",
+    "phase": "slow",
+    "startSec": 77.56,
+    "endSec": 82.99
+  },
+  {
+    "index": 3,
+    "exampleId": "l42_ex4",
+    "hi": "आगंतुकों को मुख्य द्वार पर बुलाया गया था।",
+    "ro": "āgantukõ ko mukhya dvār par bulāyā gayā thā.",
+    "vi": "Các vị khách đã được mời tới cổng chính (khóa nam số ít vì को).",
+    "phase": "pause_slow",
+    "startSec": 82.99,
+    "endSec": 89.23
+  },
+  {
+    "index": 3,
+    "exampleId": "l42_ex4",
+    "hi": "आगंतुकों को मुख्य द्वार पर बुलाया गया था।",
+    "ro": "āgantukõ ko mukhya dvār par bulāyā gayā thā.",
+    "vi": "Các vị khách đã được mời tới cổng chính (khóa nam số ít vì को).",
+    "phase": "normal",
+    "startSec": 89.23,
+    "endSec": 93.26
+  },
+  {
+    "index": 3,
+    "exampleId": "l42_ex4",
+    "hi": "आगंतुकों को मुख्य द्वार पर बुलाया गया था।",
+    "ro": "āgantukõ ko mukhya dvār par bulāyā gayā thā.",
+    "vi": "Các vị khách đã được mời tới cổng chính (khóa nam số ít vì को).",
+    "phase": "pause_normal",
+    "startSec": 93.26,
+    "endSec": 97.7
+  },
+  {
+    "index": 4,
+    "exampleId": "l42_ex5",
+    "hi": "यह कठिन समस्या बातचीत से सुलझाई जा सकती है।",
+    "ro": "yah kaṭhin samasyā bātcīt se suljhāī jā saktī hai.",
+    "vi": "Vấn đề hóc búa này có thể được giải quyết bằng đối thoại.",
+    "phase": "slow",
+    "startSec": 97.7,
+    "endSec": 104.39
+  },
+  {
+    "index": 4,
+    "exampleId": "l42_ex5",
+    "hi": "यह कठिन समस्या बातचीत से सुलझाई जा सकती है।",
+    "ro": "yah kaṭhin samasyā bātcīt se suljhāī jā saktī hai.",
+    "vi": "Vấn đề hóc búa này có thể được giải quyết bằng đối thoại.",
+    "phase": "pause_slow",
+    "startSec": 104.39,
+    "endSec": 112.09
+  },
+  {
+    "index": 4,
+    "exampleId": "l42_ex5",
+    "hi": "यह कठिन समस्या बातचीत से सुलझाई जा सकती है।",
+    "ro": "yah kaṭhin samasyā bātcīt se suljhāī jā saktī hai.",
+    "vi": "Vấn đề hóc búa này có thể được giải quyết bằng đối thoại.",
+    "phase": "normal",
+    "startSec": 112.09,
+    "endSec": 117.06
+  },
+  {
+    "index": 4,
+    "exampleId": "l42_ex5",
+    "hi": "यह कठिन समस्या बातचीत से सुलझाई जा सकती है।",
+    "ro": "yah kaṭhin samasyā bātcīt se suljhāī jā saktī hai.",
+    "vi": "Vấn đề hóc búa này có thể được giải quyết bằng đối thoại.",
+    "phase": "pause_normal",
+    "startSec": 117.06,
+    "endSec": 122.52
+  },
+  {
+    "index": 5,
+    "exampleId": "l42_ex6",
+    "hi": "अतिथियों के आने से पहले सब कमरे सजा दिए जाएँगे।",
+    "ro": "atithiyõ ke āne se pahle sab kamre sajā die jāẽge.",
+    "vi": "Trước khi khách đến, tất cả các phòng sẽ được trang trí xong.",
+    "phase": "slow",
+    "startSec": 122.52,
+    "endSec": 128.81
+  },
+  {
+    "index": 5,
+    "exampleId": "l42_ex6",
+    "hi": "अतिथियों के आने से पहले सब कमरे सजा दिए जाएँगे।",
+    "ro": "atithiyõ ke āne se pahle sab kamre sajā die jāẽge.",
+    "vi": "Trước khi khách đến, tất cả các phòng sẽ được trang trí xong.",
+    "phase": "pause_slow",
+    "startSec": 128.81,
+    "endSec": 136.04
+  },
+  {
+    "index": 5,
+    "exampleId": "l42_ex6",
+    "hi": "अतिथियों के आने से पहले सब कमरे सजा दिए जाएँगे।",
+    "ro": "atithiyõ ke āne se pahle sab kamre sajā die jāẽge.",
+    "vi": "Trước khi khách đến, tất cả các phòng sẽ được trang trí xong.",
+    "phase": "normal",
+    "startSec": 136.04,
+    "endSec": 140.7
+  },
+  {
+    "index": 5,
+    "exampleId": "l42_ex6",
+    "hi": "अतिथियों के आने से पहले सब कमरे सजा दिए जाएँगे।",
+    "ro": "atithiyõ ke āne se pahle sab kamre sajā die jāẽge.",
+    "vi": "Trước khi khách đến, tất cả các phòng sẽ được trang trí xong.",
+    "phase": "pause_normal",
+    "startSec": 140.7,
+    "endSec": 145.82
+  }
+]

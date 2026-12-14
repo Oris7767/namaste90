@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l37_ex1",
+    "hi": "क्या आप मुझे यह नियम फिर से समझाएँगे?",
+    "ro": "kyā āp mujhe yah niyam phir se samjhāẽge?",
+    "vi": "Ngài có thể giải thích lại cho tôi quy tắc này không?",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.21
+  },
+  {
+    "index": 0,
+    "exampleId": "l37_ex1",
+    "hi": "क्या आप मुझे यह नियम फिर से समझाएँगे?",
+    "ro": "kyā āp mujhe yah niyam phir se samjhāẽge?",
+    "vi": "Ngài có thể giải thích lại cho tôi quy tắc này không?",
+    "phase": "pause_slow",
+    "startSec": 5.21,
+    "endSec": 11.2
+  },
+  {
+    "index": 0,
+    "exampleId": "l37_ex1",
+    "hi": "क्या आप मुझे यह नियम फिर से समझाएँगे?",
+    "ro": "kyā āp mujhe yah niyam phir se samjhāẽge?",
+    "vi": "Ngài có thể giải thích lại cho tôi quy tắc này không?",
+    "phase": "normal",
+    "startSec": 11.2,
+    "endSec": 15.06
+  },
+  {
+    "index": 0,
+    "exampleId": "l37_ex1",
+    "hi": "क्या आप मुझे यह नियम फिर से समझाएँगे?",
+    "ro": "kyā āp mujhe yah niyam phir se samjhāẽge?",
+    "vi": "Ngài có thể giải thích lại cho tôi quy tắc này không?",
+    "phase": "pause_normal",
+    "startSec": 15.06,
+    "endSec": 19.31
+  },
+  {
+    "index": 1,
+    "exampleId": "l37_ex2",
+    "hi": "दुकानदार ने ग्राहकों को नई साड़ियाँ दिखाईं।",
+    "ro": "dukāndār ne grāhakõ ko naī sāṛiyā̃ dikhāī̃.",
+    "vi": "Chủ tiệm đã cho khách hàng xem những chiếc sari mới.",
+    "phase": "slow",
+    "startSec": 19.31,
+    "endSec": 24.93
+  },
+  {
+    "index": 1,
+    "exampleId": "l37_ex2",
+    "hi": "दुकानदार ने ग्राहकों को नई साड़ियाँ दिखाईं।",
+    "ro": "dukāndār ne grāhakõ ko naī sāṛiyā̃ dikhāī̃.",
+    "vi": "Chủ tiệm đã cho khách hàng xem những chiếc sari mới.",
+    "phase": "pause_slow",
+    "startSec": 24.93,
+    "endSec": 31.39
+  },
+  {
+    "index": 1,
+    "exampleId": "l37_ex2",
+    "hi": "दुकानदार ने ग्राहकों को नई साड़ियाँ दिखाईं।",
+    "ro": "dukāndār ne grāhakõ ko naī sāṛiyā̃ dikhāī̃.",
+    "vi": "Chủ tiệm đã cho khách hàng xem những chiếc sari mới.",
+    "phase": "normal",
+    "startSec": 31.39,
+    "endSec": 35.54
+  },
+  {
+    "index": 1,
+    "exampleId": "l37_ex2",
+    "hi": "दुकानदार ने ग्राहकों को नई साड़ियाँ दिखाईं।",
+    "ro": "dukāndār ne grāhakõ ko naī sāṛiyā̃ dikhāī̃.",
+    "vi": "Chủ tiệm đã cho khách hàng xem những chiếc sari mới.",
+    "phase": "pause_normal",
+    "startSec": 35.54,
+    "endSec": 40.11
+  },
+  {
+    "index": 2,
+    "exampleId": "l37_ex3",
+    "hi": "प्रोफ़ेसर शर्मा विश्वविद्यालय में हिंदी पढ़ाते हैं।",
+    "ro": "profesar śarmā viśvavidyālay mẽ hindī paṛhāte haĩ.",
+    "vi": "Giáo sư Sharma giảng dạy tiếng Hindi tại trường đại học.",
+    "phase": "slow",
+    "startSec": 40.11,
+    "endSec": 46.25
+  },
+  {
+    "index": 2,
+    "exampleId": "l37_ex3",
+    "hi": "प्रोफ़ेसर शर्मा विश्वविद्यालय में हिंदी पढ़ाते हैं।",
+    "ro": "profesar śarmā viśvavidyālay mẽ hindī paṛhāte haĩ.",
+    "vi": "Giáo sư Sharma giảng dạy tiếng Hindi tại trường đại học.",
+    "phase": "pause_slow",
+    "startSec": 46.25,
+    "endSec": 53.32
+  },
+  {
+    "index": 2,
+    "exampleId": "l37_ex3",
+    "hi": "प्रोफ़ेसर शर्मा विश्वविद्यालय में हिंदी पढ़ाते हैं।",
+    "ro": "profesar śarmā viśvavidyālay mẽ hindī paṛhāte haĩ.",
+    "vi": "Giáo sư Sharma giảng dạy tiếng Hindi tại trường đại học.",
+    "phase": "normal",
+    "startSec": 53.32,
+    "endSec": 57.88
+  },
+  {
+    "index": 2,
+    "exampleId": "l37_ex3",
+    "hi": "प्रोफ़ेसर शर्मा विश्वविद्यालय में हिंदी पढ़ाते हैं।",
+    "ro": "profesar śarmā viśvavidyālay mẽ hindī paṛhāte haĩ.",
+    "vi": "Giáo sư Sharma giảng dạy tiếng Hindi tại trường đại học.",
+    "phase": "pause_normal",
+    "startSec": 57.88,
+    "endSec": 62.9
+  },
+  {
+    "index": 3,
+    "exampleId": "l37_ex4",
+    "hi": "उसने मुझे तबला बजाना सिखाया था।",
+    "ro": "usne mujhe tablā bajānā sikhāyā thā.",
+    "vi": "Anh ấy đã từng dạy tôi cách chơi trống tabla.",
+    "phase": "slow",
+    "startSec": 62.9,
+    "endSec": 67.7
+  },
+  {
+    "index": 3,
+    "exampleId": "l37_ex4",
+    "hi": "उसने मुझे तबला बजाना सिखाया था।",
+    "ro": "usne mujhe tablā bajānā sikhāyā thā.",
+    "vi": "Anh ấy đã từng dạy tôi cách chơi trống tabla.",
+    "phase": "pause_slow",
+    "startSec": 67.7,
+    "endSec": 73.22
+  },
+  {
+    "index": 3,
+    "exampleId": "l37_ex4",
+    "hi": "उसने मुझे तबला बजाना सिखाया था।",
+    "ro": "usne mujhe tablā bajānā sikhāyā thā.",
+    "vi": "Anh ấy đã từng dạy tôi cách chơi trống tabla.",
+    "phase": "normal",
+    "startSec": 73.22,
+    "endSec": 76.78
+  },
+  {
+    "index": 3,
+    "exampleId": "l37_ex4",
+    "hi": "उसने मुझे तबला बजाना सिखाया था।",
+    "ro": "usne mujhe tablā bajānā sikhāyā thā.",
+    "vi": "Anh ấy đã từng dạy tôi cách chơi trống tabla.",
+    "phase": "pause_normal",
+    "startSec": 76.78,
+    "endSec": 80.69
+  },
+  {
+    "index": 4,
+    "exampleId": "l37_ex5",
+    "hi": "चाची ने हमें जयपुर की मशहूर मिठाई खिलाई।",
+    "ro": "cācī ne hamẽ jaypur kī maśhūr miṭhāī khilāī.",
+    "vi": "Cô đã đãi chúng tôi món bánh ngọt nổi tiếng của Jaipur.",
+    "phase": "slow",
+    "startSec": 80.69,
+    "endSec": 86.93
+  },
+  {
+    "index": 4,
+    "exampleId": "l37_ex5",
+    "hi": "चाची ने हमें जयपुर की मशहूर मिठाई खिलाई।",
+    "ro": "cācī ne hamẽ jaypur kī maśhūr miṭhāī khilāī.",
+    "vi": "Cô đã đãi chúng tôi món bánh ngọt nổi tiếng của Jaipur.",
+    "phase": "pause_slow",
+    "startSec": 86.93,
+    "endSec": 94.11
+  },
+  {
+    "index": 4,
+    "exampleId": "l37_ex5",
+    "hi": "चाची ने हमें जयपुर की मशहूर मिठाई खिलाई।",
+    "ro": "cācī ne hamẽ jaypur kī maśhūr miṭhāī khilāī.",
+    "vi": "Cô đã đãi chúng tôi món bánh ngọt nổi tiếng của Jaipur.",
+    "phase": "normal",
+    "startSec": 94.11,
+    "endSec": 98.74
+  },
+  {
+    "index": 4,
+    "exampleId": "l37_ex5",
+    "hi": "चाची ने हमें जयपुर की मशहूर मिठाई खिलाई।",
+    "ro": "cācī ne hamẽ jaypur kī maśhūr miṭhāī khilāī.",
+    "vi": "Cô đã đãi chúng tôi món bánh ngọt nổi tiếng của Jaipur.",
+    "phase": "pause_normal",
+    "startSec": 98.74,
+    "endSec": 103.84
+  },
+  {
+    "index": 5,
+    "exampleId": "l37_ex6",
+    "hi": "डॉक्टर ने मरीज़ को गरम पानी पिलाने को कहा।",
+    "ro": "ḍŏkṭar ne marīz ko garam pānī pilāne ko kahā.",
+    "vi": "Bác sĩ dặn hãy cho bệnh nhân uống nước ấm.",
+    "phase": "slow",
+    "startSec": 103.84,
+    "endSec": 109.33
+  },
+  {
+    "index": 5,
+    "exampleId": "l37_ex6",
+    "hi": "डॉक्टर ने मरीज़ को गरम पानी पिलाने को कहा।",
+    "ro": "ḍŏkṭar ne marīz ko garam pānī pilāne ko kahā.",
+    "vi": "Bác sĩ dặn hãy cho bệnh nhân uống nước ấm.",
+    "phase": "pause_slow",
+    "startSec": 109.33,
+    "endSec": 115.65
+  },
+  {
+    "index": 5,
+    "exampleId": "l37_ex6",
+    "hi": "डॉक्टर ने मरीज़ को गरम पानी पिलाने को कहा।",
+    "ro": "ḍŏkṭar ne marīz ko garam pānī pilāne ko kahā.",
+    "vi": "Bác sĩ dặn hãy cho bệnh nhân uống nước ấm.",
+    "phase": "normal",
+    "startSec": 115.65,
+    "endSec": 119.73
+  },
+  {
+    "index": 5,
+    "exampleId": "l37_ex6",
+    "hi": "डॉक्टर ने मरीज़ को गरम पानी पिलाने को कहा।",
+    "ro": "ḍŏkṭar ne marīz ko garam pānī pilāne ko kahā.",
+    "vi": "Bác sĩ dặn hãy cho bệnh nhân uống nước ấm.",
+    "phase": "pause_normal",
+    "startSec": 119.73,
+    "endSec": 124.22
+  }
+]

@@ -25,10 +25,19 @@ export const ReadingsPage: React.FC = () => {
     return READINGS[0];
   }, [id]);
 
+  const [trackFilter, setTrackFilter] = useState<"all" | 1 | 2>("all");
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [showVietnamese, setShowVietnamese] = useState(true);
   const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
   const [quizSubmitted, setQuizSubmitted] = useState(false);
+
+  const visibleReadings = useMemo(
+    () =>
+      trackFilter === "all"
+        ? READINGS
+        : READINGS.filter((r) => (trackFilter === 1 ? r.phase <= 6 : r.phase >= 7)),
+    [trackFilter]
+  );
 
   useEffect(() => {
     setQuizAnswers({});
@@ -73,13 +82,13 @@ export const ReadingsPage: React.FC = () => {
       <section className="border-b-2 border-[#111111] pb-5 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <p className="font-mono-academic text-xs uppercase tracking-widest text-[#52525b]">
-            Tập I · Thư viện Đọc hiểu Phân cấp (UT Austin &amp; MSU Basic Hindi)
+            Tập I &amp; Tập II · Thư viện Đọc hiểu Phân cấp (UT Austin Part 1 &amp; 2 · MSU Basic Hindi)
           </p>
           <h1 className="font-serif-academic text-3xl sm:text-4xl font-bold mt-1">
-            8 Bài đọc Văn hóa &amp; Truyện kể (A0+ → A1+/A2)
+            {READINGS.length} Bài đọc Văn hóa &amp; Truyện kể (A0+ → B1)
           </h1>
           <p className="text-sm text-[#3f3f46] mt-2 max-w-2xl">
-            Luyện đọc trực tiếp chữ Devanagari từ đời sống hằng ngày, khu chợ Aligarh–Mathura, lễ hội Diwali cho đến truyền thuyết cổ điển Shakuntala — kèm audio từng đoạn, video khẩu hình và bài kiểm tra hiểu sâu.
+            Luyện đọc trực tiếp chữ Devanagari từ đời sống hằng ngày, khu chợ Aligarh–Mathura, Diwali, Shakuntala (Tập I) cho đến Agra, Haridwar, Bhoot aur Mahabhoot, Jaipur, Fatehpur Sikri, Lucknow–Eid và Bản tin Đài Akashvani (Tập II).
           </p>
         </div>
         <div className="font-mono-academic text-xs border border-[#111111] px-3 py-2 bg-[#fafafa]">
@@ -90,10 +99,33 @@ export const ReadingsPage: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left Catalog */}
         <aside className="lg:col-span-4 space-y-2">
-          <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b] mb-2">
-            Mục lục 8 bài đọc phân cấp
-          </p>
-          {READINGS.map((rd) => {
+          <div className="space-y-2 mb-3">
+            <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+              Mục lục {READINGS.length} bài đọc phân cấp
+            </p>
+            <div className="grid grid-cols-3 gap-1">
+              {(
+                [
+                  ["all", "Tất cả (16)"],
+                  [1, "Tập I (1–8)"],
+                  [2, "Tập II (9–16)"],
+                ] as const
+              ).map(([val, lbl]) => (
+                <button
+                  key={String(val)}
+                  type="button"
+                  onClick={() => setTrackFilter(val)}
+                  className={`px-2 py-1.5 text-[11px] font-mono-academic uppercase border cursor-pointer ${trackFilter === val
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-[#d4d4d8]"
+                    }`}
+                >
+                  {lbl}
+                </button>
+              ))}
+            </div>
+          </div>
+          {visibleReadings.map((rd) => {
             const active = rd.id === activeReading.id;
             const done = (progress.completedReadings ?? []).includes(rd.id);
             return (
@@ -101,15 +133,14 @@ export const ReadingsPage: React.FC = () => {
                 key={rd.id}
                 type="button"
                 onClick={() => navigate(`/readings/${rd.id}`)}
-                className={`w-full text-left p-3.5 border transition-colors cursor-pointer ${
-                  active
+                className={`w-full text-left p-3.5 border transition-colors cursor-pointer ${active
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                }`}
+                  }`}
               >
                 <div className="flex items-center justify-between gap-2 text-[11px] font-mono-academic uppercase">
                   <span>
-                    Bài đọc 0{rd.number} · Chặng {rd.phase} · {rd.level}
+                    Bài đọc {String(rd.number).padStart(2, "0")} · C{rd.phase} · {rd.level}
                   </span>
                   {done && <Check className="w-3.5 h-3.5 shrink-0" />}
                 </div>
@@ -133,11 +164,10 @@ export const ReadingsPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => toggleReadingComplete(activeReading.id)}
-                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${
-                  isCompleted
+                className={`px-3 py-1.5 text-xs font-mono-academic uppercase border flex items-center gap-1.5 cursor-pointer ${isCompleted
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                }`}
+                  }`}
               >
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 <span>{isCompleted ? "Đã hoàn thành bài đọc" : "Đánh dấu hoàn thành"}</span>
@@ -215,9 +245,8 @@ export const ReadingsPage: React.FC = () => {
                 return (
                   <article
                     key={p.id}
-                    className={`border p-5 transition-colors ${
-                      isPlaying ? "border-2 border-[#111111] bg-[#fafafa]" : "border-[#d4d4d8] bg-white"
-                    }`}
+                    className={`border p-5 transition-colors ${isPlaying ? "border-2 border-[#111111] bg-[#fafafa]" : "border-[#d4d4d8] bg-white"
+                      }`}
                   >
                     <div className="flex items-center justify-between gap-2 mb-3">
                       <span className="font-mono-academic text-xs uppercase tracking-widest text-[#52525b]">
@@ -227,11 +256,10 @@ export const ReadingsPage: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => handlePlay(p.audioUrl, 1.0)}
-                          className={`px-3 py-1 text-xs font-mono-academic border flex items-center gap-1.5 cursor-pointer ${
-                            isPlaying
+                          className={`px-3 py-1 text-xs font-mono-academic border flex items-center gap-1.5 cursor-pointer ${isPlaying
                               ? "bg-[#111111] text-white border-[#111111]"
                               : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                          }`}
+                            }`}
                         >
                           <Volume2 className="w-3.5 h-3.5" />
                           <span>{isPlaying ? "Đang phát..." : "Nghe đoạn"}</span>

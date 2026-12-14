@@ -36,6 +36,9 @@ def write_vtt(path: Path, cues: list[tuple[float, float, str]]):
 
 def main():
     lessons = json.loads((CONTENT_DIR / "curriculum_24.json").read_text(encoding="utf-8"))
+    t2_path = CONTENT_DIR / "curriculum_track2.json"
+    if t2_path.exists():
+        lessons = lessons + json.loads(t2_path.read_text(encoding="utf-8"))
     for lesson in lessons:
         lid = lesson["id"]
         cues_hi = []

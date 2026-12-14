@@ -48,7 +48,7 @@ export const AppShell: React.FC = () => {
                 नमस्ते ९०
               </span>
               <span className="hidden md:inline-block text-[11px] font-mono-academic uppercase tracking-widest border border-[#111111] px-1.5 py-0.5 text-[#111111]">
-                Ngày {String(currentDayNumber).padStart(2, "0")}/90
+                Ngày {String(currentDayNumber).padStart(2, "0")}/180
               </span>
             </NavLink>
 
@@ -78,8 +78,8 @@ export const AppShell: React.FC = () => {
                 onClick={() => setHideRomanization(!progress.hideRomanization)}
                 title="Bật hoặc ẩn phiên âm Latinh toàn ứng dụng (khuyến nghị ẩn sau Ngày 21)"
                 className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-2 transition-colors duration-150 cursor-pointer ${progress.hideRomanization
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
                   }`}
               >
                 {progress.hideRomanization ? (
@@ -164,7 +164,7 @@ export const AppShell: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-[#52525b]">
           <div>
             <p className="font-serif-academic text-sm font-semibold text-[#111111]">
-              Namaste 90 — Giáo trình tiếng Hindi học thuật cho người Việt (A0 → A1+/A2)
+              Namaste 90 — Giáo trình tiếng Hindi học thuật 180 ngày cho người Việt (A0 → B1 · Tập I &amp; Tập II)
             </p>
             <p className="mt-1">
               Hệ thống học liệu tổng hợp từ các giáo trình chuẩn học thuật: UT Austin (First Year Hindi Course), FSI (Hindi Active Introduction), Michigan State University (Basic Hindi), Rupert Snell (SOAS) và Usha R. Jain (UC Berkeley).

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l25_ex1",
+    "hi": "दरवाज़े पर कोई इंतज़ार कर रहा है।",
+    "ro": "darvāze par koī intazār kar rahā hai.",
+    "vi": "Ở ngoài cửa có ai đó đang đợi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.75
+  },
+  {
+    "index": 0,
+    "exampleId": "l25_ex1",
+    "hi": "दरवाज़े पर कोई इंतज़ार कर रहा है।",
+    "ro": "darvāze par koī intazār kar rahā hai.",
+    "vi": "Ở ngoài cửa có ai đó đang đợi.",
+    "phase": "pause_slow",
+    "startSec": 4.75,
+    "endSec": 10.21
+  },
+  {
+    "index": 0,
+    "exampleId": "l25_ex1",
+    "hi": "दरवाज़े पर कोई इंतज़ार कर रहा है।",
+    "ro": "darvāze par koī intazār kar rahā hai.",
+    "vi": "Ở ngoài cửa có ai đó đang đợi.",
+    "phase": "normal",
+    "startSec": 10.21,
+    "endSec": 13.74
+  },
+  {
+    "index": 0,
+    "exampleId": "l25_ex1",
+    "hi": "दरवाज़े पर कोई इंतज़ार कर रहा है।",
+    "ro": "darvāze par koī intazār kar rahā hai.",
+    "vi": "Ở ngoài cửa có ai đó đang đợi.",
+    "phase": "pause_normal",
+    "startSec": 13.74,
+    "endSec": 17.62
+  },
+  {
+    "index": 1,
+    "exampleId": "l25_ex2",
+    "hi": "किसी ने मेरी किताब नहीं देखी।",
+    "ro": "kisī ne merī kitāb nahī̃ dekhī.",
+    "vi": "Không có ai nhìn thấy quyển sách của tôi.",
+    "phase": "slow",
+    "startSec": 17.62,
+    "endSec": 21.99
+  },
+  {
+    "index": 1,
+    "exampleId": "l25_ex2",
+    "hi": "किसी ने मेरी किताब नहीं देखी।",
+    "ro": "kisī ne merī kitāb nahī̃ dekhī.",
+    "vi": "Không có ai nhìn thấy quyển sách của tôi.",
+    "phase": "pause_slow",
+    "startSec": 21.99,
+    "endSec": 27.01
+  },
+  {
+    "index": 1,
+    "exampleId": "l25_ex2",
+    "hi": "किसी ने मेरी किताब नहीं देखी।",
+    "ro": "kisī ne merī kitāb nahī̃ dekhī.",
+    "vi": "Không có ai nhìn thấy quyển sách của tôi.",
+    "phase": "normal",
+    "startSec": 27.01,
+    "endSec": 30.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l25_ex2",
+    "hi": "किसी ने मेरी किताब नहीं देखी।",
+    "ro": "kisī ne merī kitāb nahī̃ dekhī.",
+    "vi": "Không có ai nhìn thấy quyển sách của tôi.",
+    "phase": "pause_normal",
+    "startSec": 30.25,
+    "endSec": 33.81
+  },
+  {
+    "index": 2,
+    "exampleId": "l25_ex3",
+    "hi": "क्या आपके पास कुछ और चाय है?",
+    "ro": "kyā āpke pās kuch aur cāy hai?",
+    "vi": "Ngài có thêm một chút trà nữa không?",
+    "phase": "slow",
+    "startSec": 33.81,
+    "endSec": 38.13
+  },
+  {
+    "index": 2,
+    "exampleId": "l25_ex3",
+    "hi": "क्या आपके पास कुछ और चाय है?",
+    "ro": "kyā āpke pās kuch aur cāy hai?",
+    "vi": "Ngài có thêm một chút trà nữa không?",
+    "phase": "pause_slow",
+    "startSec": 38.13,
+    "endSec": 43.1
+  },
+  {
+    "index": 2,
+    "exampleId": "l25_ex3",
+    "hi": "क्या आपके पास कुछ और चाय है?",
+    "ro": "kyā āpke pās kuch aur cāy hai?",
+    "vi": "Ngài có thêm một chút trà nữa không?",
+    "phase": "normal",
+    "startSec": 43.1,
+    "endSec": 46.31
+  },
+  {
+    "index": 2,
+    "exampleId": "l25_ex3",
+    "hi": "क्या आपके पास कुछ और चाय है?",
+    "ro": "kyā āpke pās kuch aur cāy hai?",
+    "vi": "Ngài có thêm một chút trà nữa không?",
+    "phase": "pause_normal",
+    "startSec": 46.31,
+    "endSec": 49.85
+  },
+  {
+    "index": 3,
+    "exampleId": "l25_ex4",
+    "hi": "मैं किसी सस्ते होटल में ठहरूँगा।",
+    "ro": "maĩ kisī saste hoṭal mẽ ṭhahrū̃gā.",
+    "vi": "Tôi sẽ nghỉ lại ở một khách sạn giá rẻ nào đó.",
+    "phase": "slow",
+    "startSec": 49.85,
+    "endSec": 54.39
+  },
+  {
+    "index": 3,
+    "exampleId": "l25_ex4",
+    "hi": "मैं किसी सस्ते होटल में ठहरूँगा।",
+    "ro": "maĩ kisī saste hoṭal mẽ ṭhahrū̃gā.",
+    "vi": "Tôi sẽ nghỉ lại ở một khách sạn giá rẻ nào đó.",
+    "phase": "pause_slow",
+    "startSec": 54.39,
+    "endSec": 59.61
+  },
+  {
+    "index": 3,
+    "exampleId": "l25_ex4",
+    "hi": "मैं किसी सस्ते होटल में ठहरूँगा।",
+    "ro": "maĩ kisī saste hoṭal mẽ ṭhahrū̃gā.",
+    "vi": "Tôi sẽ nghỉ lại ở một khách sạn giá rẻ nào đó.",
+    "phase": "normal",
+    "startSec": 59.61,
+    "endSec": 62.99
+  },
+  {
+    "index": 3,
+    "exampleId": "l25_ex4",
+    "hi": "मैं किसी सस्ते होटल में ठहरूँगा।",
+    "ro": "maĩ kisī saste hoṭal mẽ ṭhahrū̃gā.",
+    "vi": "Tôi sẽ nghỉ lại ở một khách sạn giá rẻ nào đó.",
+    "phase": "pause_normal",
+    "startSec": 62.99,
+    "endSec": 66.71
+  },
+  {
+    "index": 4,
+    "exampleId": "l25_ex5",
+    "hi": "उसे कोई न कोई रास्ता मिल जाएगा।",
+    "ro": "use koī na koī rāstā mil jāegā.",
+    "vi": "Anh ấy nhất định sẽ tìm thấy một con đường nào đó.",
+    "phase": "slow",
+    "startSec": 66.71,
+    "endSec": 71.47
+  },
+  {
+    "index": 4,
+    "exampleId": "l25_ex5",
+    "hi": "उसे कोई न कोई रास्ता मिल जाएगा।",
+    "ro": "use koī na koī rāstā mil jāegā.",
+    "vi": "Anh ấy nhất định sẽ tìm thấy một con đường nào đó.",
+    "phase": "pause_slow",
+    "startSec": 71.47,
+    "endSec": 76.93
+  },
+  {
+    "index": 4,
+    "exampleId": "l25_ex5",
+    "hi": "उसे कोई न कोई रास्ता मिल जाएगा।",
+    "ro": "use koī na koī rāstā mil jāegā.",
+    "vi": "Anh ấy nhất định sẽ tìm thấy một con đường nào đó.",
+    "phase": "normal",
+    "startSec": 76.93,
+    "endSec": 80.45
+  },
+  {
+    "index": 4,
+    "exampleId": "l25_ex5",
+    "hi": "उसे कोई न कोई रास्ता मिल जाएगा।",
+    "ro": "use koī na koī rāstā mil jāegā.",
+    "vi": "Anh ấy nhất định sẽ tìm thấy một con đường nào đó.",
+    "phase": "pause_normal",
+    "startSec": 80.45,
+    "endSec": 84.33
+  },
+  {
+    "index": 5,
+    "exampleId": "l25_ex6",
+    "hi": "यह पाठ कुछ कठिन है लेकिन रोचक है।",
+    "ro": "yah pāṭh kuch kaṭhin hai lekin rocak hai.",
+    "vi": "Bài học này hơi khó nhưng thú vị.",
+    "phase": "slow",
+    "startSec": 84.33,
+    "endSec": 89.3
+  },
+  {
+    "index": 5,
+    "exampleId": "l25_ex6",
+    "hi": "यह पाठ कुछ कठिन है लेकिन रोचक है।",
+    "ro": "yah pāṭh kuch kaṭhin hai lekin rocak hai.",
+    "vi": "Bài học này hơi khó nhưng thú vị.",
+    "phase": "pause_slow",
+    "startSec": 89.3,
+    "endSec": 95.01
+  },
+  {
+    "index": 5,
+    "exampleId": "l25_ex6",
+    "hi": "यह पाठ कुछ कठिन है लेकिन रोचक है।",
+    "ro": "yah pāṭh kuch kaṭhin hai lekin rocak hai.",
+    "vi": "Bài học này hơi khó nhưng thú vị.",
+    "phase": "normal",
+    "startSec": 95.01,
+    "endSec": 98.71
+  },
+  {
+    "index": 5,
+    "exampleId": "l25_ex6",
+    "hi": "यह पाठ कुछ कठिन है लेकिन रोचक है।",
+    "ro": "yah pāṭh kuch kaṭhin hai lekin rocak hai.",
+    "vi": "Bài học này hơi khó nhưng thú vị.",
+    "phase": "pause_normal",
+    "startSec": 98.71,
+    "endSec": 102.78
+  }
+]

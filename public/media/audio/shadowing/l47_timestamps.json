@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l47_ex1",
+    "hi": "अगर मैं ख़ूब पढ़ता, तो परीक्षा में फ़ेल न होता।",
+    "ro": "agar maĩ khūb paṛhtā, to parīkṣā mẽ fel na hotā.",
+    "vi": "Nếu tôi học hành chăm chỉ thì đã không trượt kỳ thi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.05
+  },
+  {
+    "index": 0,
+    "exampleId": "l47_ex1",
+    "hi": "अगर मैं ख़ूब पढ़ता, तो परीक्षा में फ़ेल न होता।",
+    "ro": "agar maĩ khūb paṛhtā, to parīkṣā mẽ fel na hotā.",
+    "vi": "Nếu tôi học hành chăm chỉ thì đã không trượt kỳ thi.",
+    "phase": "pause_slow",
+    "startSec": 6.05,
+    "endSec": 13.01
+  },
+  {
+    "index": 0,
+    "exampleId": "l47_ex1",
+    "hi": "अगर मैं ख़ूब पढ़ता, तो परीक्षा में फ़ेल न होता।",
+    "ro": "agar maĩ khūb paṛhtā, to parīkṣā mẽ fel na hotā.",
+    "vi": "Nếu tôi học hành chăm chỉ thì đã không trượt kỳ thi.",
+    "phase": "normal",
+    "startSec": 13.01,
+    "endSec": 17.5
+  },
+  {
+    "index": 0,
+    "exampleId": "l47_ex1",
+    "hi": "अगर मैं ख़ूब पढ़ता, तो परीक्षा में फ़ेल न होता।",
+    "ro": "agar maĩ khūb paṛhtā, to parīkṣā mẽ fel na hotā.",
+    "vi": "Nếu tôi học hành chăm chỉ thì đã không trượt kỳ thi.",
+    "phase": "pause_normal",
+    "startSec": 17.5,
+    "endSec": 22.44
+  },
+  {
+    "index": 1,
+    "exampleId": "l47_ex2",
+    "hi": "यदि आज छुट्टी होती, तो हम पहाड़ों पर जाते।",
+    "ro": "yadi āj chuṭṭī hotī, to ham pahāṛõ par jāte.",
+    "vi": "Giá như hôm nay là ngày nghỉ thì chúng tôi đã lên núi chơi.",
+    "phase": "slow",
+    "startSec": 22.44,
+    "endSec": 28.56
+  },
+  {
+    "index": 1,
+    "exampleId": "l47_ex2",
+    "hi": "यदि आज छुट्टी होती, तो हम पहाड़ों पर जाते।",
+    "ro": "yadi āj chuṭṭī hotī, to ham pahāṛõ par jāte.",
+    "vi": "Giá như hôm nay là ngày nghỉ thì chúng tôi đã lên núi chơi.",
+    "phase": "pause_slow",
+    "startSec": 28.56,
+    "endSec": 35.6
+  },
+  {
+    "index": 1,
+    "exampleId": "l47_ex2",
+    "hi": "यदि आज छुट्टी होती, तो हम पहाड़ों पर जाते।",
+    "ro": "yadi āj chuṭṭī hotī, to ham pahāṛõ par jāte.",
+    "vi": "Giá như hôm nay là ngày nghỉ thì chúng tôi đã lên núi chơi.",
+    "phase": "normal",
+    "startSec": 35.6,
+    "endSec": 40.13
+  },
+  {
+    "index": 1,
+    "exampleId": "l47_ex2",
+    "hi": "यदि आज छुट्टी होती, तो हम पहाड़ों पर जाते।",
+    "ro": "yadi āj chuṭṭī hotī, to ham pahāṛõ par jāte.",
+    "vi": "Giá như hôm nay là ngày nghỉ thì chúng tôi đã lên núi chơi.",
+    "phase": "pause_normal",
+    "startSec": 40.13,
+    "endSec": 45.12
+  },
+  {
+    "index": 2,
+    "exampleId": "l47_ex3",
+    "hi": "अगर गाड़ी समय पर आई होती, तो हम देर से न पहुँचते।",
+    "ro": "agar gāṛī samay par āī hotī, to ham der se na pahũcte.",
+    "vi": "Giá như tàu đến đúng giờ thì chúng tôi đã chẳng đến muộn.",
+    "phase": "slow",
+    "startSec": 45.12,
+    "endSec": 52.23
+  },
+  {
+    "index": 2,
+    "exampleId": "l47_ex3",
+    "hi": "अगर गाड़ी समय पर आई होती, तो हम देर से न पहुँचते।",
+    "ro": "agar gāṛī samay par āī hotī, to ham der se na pahũcte.",
+    "vi": "Giá như tàu đến đúng giờ thì chúng tôi đã chẳng đến muộn.",
+    "phase": "pause_slow",
+    "startSec": 52.23,
+    "endSec": 60.4
+  },
+  {
+    "index": 2,
+    "exampleId": "l47_ex3",
+    "hi": "अगर गाड़ी समय पर आई होती, तो हम देर से न पहुँचते।",
+    "ro": "agar gāṛī samay par āī hotī, to ham der se na pahũcte.",
+    "vi": "Giá như tàu đến đúng giờ thì chúng tôi đã chẳng đến muộn.",
+    "phase": "normal",
+    "startSec": 60.4,
+    "endSec": 65.68
+  },
+  {
+    "index": 2,
+    "exampleId": "l47_ex3",
+    "hi": "अगर गाड़ी समय पर आई होती, तो हम देर से न पहुँचते।",
+    "ro": "agar gāṛī samay par āī hotī, to ham der se na pahũcte.",
+    "vi": "Giá như tàu đến đúng giờ thì chúng tôi đã chẳng đến muộn.",
+    "phase": "pause_normal",
+    "startSec": 65.68,
+    "endSec": 71.49
+  },
+  {
+    "index": 3,
+    "exampleId": "l47_ex4",
+    "hi": "काश कि मुझे उस समय किसी ने सही सलाह दी होती!",
+    "ro": "kāś ki mujhe us samay kisī ne sahī salāh dī hotī!",
+    "vi": "Giá như hồi đó có ai đó cho tôi một lời khuyên đúng đắn!",
+    "phase": "slow",
+    "startSec": 71.49,
+    "endSec": 77.51
+  },
+  {
+    "index": 3,
+    "exampleId": "l47_ex4",
+    "hi": "काश कि मुझे उस समय किसी ने सही सलाह दी होती!",
+    "ro": "kāś ki mujhe us samay kisī ne sahī salāh dī hotī!",
+    "vi": "Giá như hồi đó có ai đó cho tôi một lời khuyên đúng đắn!",
+    "phase": "pause_slow",
+    "startSec": 77.51,
+    "endSec": 84.44
+  },
+  {
+    "index": 3,
+    "exampleId": "l47_ex4",
+    "hi": "काश कि मुझे उस समय किसी ने सही सलाह दी होती!",
+    "ro": "kāś ki mujhe us samay kisī ne sahī salāh dī hotī!",
+    "vi": "Giá như hồi đó có ai đó cho tôi một lời khuyên đúng đắn!",
+    "phase": "normal",
+    "startSec": 84.44,
+    "endSec": 88.9
+  },
+  {
+    "index": 3,
+    "exampleId": "l47_ex4",
+    "hi": "काश कि मुझे उस समय किसी ने सही सलाह दी होती!",
+    "ro": "kāś ki mujhe us samay kisī ne sahī salāh dī hotī!",
+    "vi": "Giá như hồi đó có ai đó cho tôi một lời khuyên đúng đắn!",
+    "phase": "pause_normal",
+    "startSec": 88.9,
+    "endSec": 93.81
+  },
+  {
+    "index": 4,
+    "exampleId": "l47_ex5",
+    "hi": "अगर आप हिंदी न जानते, तो यह उपन्यास कैसे पढ़ते?",
+    "ro": "agar āp hindī na jānte, to yah upanyās kaise paṛhte?",
+    "vi": "Nếu ngài không biết tiếng Hindi thì làm sao đọc được tiểu thuyết này?",
+    "phase": "slow",
+    "startSec": 93.81,
+    "endSec": 100.39
+  },
+  {
+    "index": 4,
+    "exampleId": "l47_ex5",
+    "hi": "अगर आप हिंदी न जानते, तो यह उपन्यास कैसे पढ़ते?",
+    "ro": "agar āp hindī na jānte, to yah upanyās kaise paṛhte?",
+    "vi": "Nếu ngài không biết tiếng Hindi thì làm sao đọc được tiểu thuyết này?",
+    "phase": "pause_slow",
+    "startSec": 100.39,
+    "endSec": 107.95
+  },
+  {
+    "index": 4,
+    "exampleId": "l47_ex5",
+    "hi": "अगर आप हिंदी न जानते, तो यह उपन्यास कैसे पढ़ते?",
+    "ro": "agar āp hindī na jānte, to yah upanyās kaise paṛhte?",
+    "vi": "Nếu ngài không biết tiếng Hindi thì làm sao đọc được tiểu thuyết này?",
+    "phase": "normal",
+    "startSec": 107.95,
+    "endSec": 112.85
+  },
+  {
+    "index": 4,
+    "exampleId": "l47_ex5",
+    "hi": "अगर आप हिंदी न जानते, तो यह उपन्यास कैसे पढ़ते?",
+    "ro": "agar āp hindī na jānte, to yah upanyās kaise paṛhte?",
+    "vi": "Nếu ngài không biết tiếng Hindi thì làm sao đọc được tiểu thuyết này?",
+    "phase": "pause_normal",
+    "startSec": 112.85,
+    "endSec": 118.24
+  },
+  {
+    "index": 5,
+    "exampleId": "l47_ex6",
+    "hi": "मैं चाहता था कि वह उस दिन वहाँ न गया होता।",
+    "ro": "maĩ cāhtā thā ki vah us din vahā̃ na gayā hotā.",
+    "vi": "Tôi đã ước sao ngày hôm đó anh ấy đừng tới đó.",
+    "phase": "slow",
+    "startSec": 118.24,
+    "endSec": 123.73
+  },
+  {
+    "index": 5,
+    "exampleId": "l47_ex6",
+    "hi": "मैं चाहता था कि वह उस दिन वहाँ न गया होता।",
+    "ro": "maĩ cāhtā thā ki vah us din vahā̃ na gayā hotā.",
+    "vi": "Tôi đã ước sao ngày hôm đó anh ấy đừng tới đó.",
+    "phase": "pause_slow",
+    "startSec": 123.73,
+    "endSec": 130.05
+  },
+  {
+    "index": 5,
+    "exampleId": "l47_ex6",
+    "hi": "मैं चाहता था कि वह उस दिन वहाँ न गया होता।",
+    "ro": "maĩ cāhtā thā ki vah us din vahā̃ na gayā hotā.",
+    "vi": "Tôi đã ước sao ngày hôm đó anh ấy đừng tới đó.",
+    "phase": "normal",
+    "startSec": 130.05,
+    "endSec": 134.13
+  },
+  {
+    "index": 5,
+    "exampleId": "l47_ex6",
+    "hi": "मैं चाहता था कि वह उस दिन वहाँ न गया होता।",
+    "ro": "maĩ cāhtā thā ki vah us din vahā̃ na gayā hotā.",
+    "vi": "Tôi đã ước sao ngày hôm đó anh ấy đừng tới đó.",
+    "phase": "pause_normal",
+    "startSec": 134.13,
+    "endSec": 138.62
+  }
+]

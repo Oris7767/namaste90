@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l39_ex1",
+    "hi": "मैं अभी प्रोफ़ेसर से मिलनेवाला हूँ।",
+    "ro": "maĩ abhī profesar se milnevālā hū̃.",
+    "vi": "Ngay bây giờ tôi sắp đi gặp giáo sư.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.18
+  },
+  {
+    "index": 0,
+    "exampleId": "l39_ex1",
+    "hi": "मैं अभी प्रोफ़ेसर से मिलनेवाला हूँ।",
+    "ro": "maĩ abhī profesar se milnevālā hū̃.",
+    "vi": "Ngay bây giờ tôi sắp đi gặp giáo sư.",
+    "phase": "pause_slow",
+    "startSec": 5.18,
+    "endSec": 11.14
+  },
+  {
+    "index": 0,
+    "exampleId": "l39_ex1",
+    "hi": "मैं अभी प्रोफ़ेसर से मिलनेवाला हूँ।",
+    "ro": "maĩ abhī profesar se milnevālā hū̃.",
+    "vi": "Ngay bây giờ tôi sắp đi gặp giáo sư.",
+    "phase": "normal",
+    "startSec": 11.14,
+    "endSec": 14.98
+  },
+  {
+    "index": 0,
+    "exampleId": "l39_ex1",
+    "hi": "मैं अभी प्रोफ़ेसर से मिलनेवाला हूँ।",
+    "ro": "maĩ abhī profesar se milnevālā hū̃.",
+    "vi": "Ngay bây giờ tôi sắp đi gặp giáo sư.",
+    "phase": "pause_normal",
+    "startSec": 14.98,
+    "endSec": 19.2
+  },
+  {
+    "index": 1,
+    "exampleId": "l39_ex2",
+    "hi": "लगता है कि अभी तेज़ बारिश होनेवाली है।",
+    "ro": "lagtā hai ki abhī tez bāriś honevālī hai.",
+    "vi": "Có vẻ như ngay lúc này trời sắp đổ mưa to.",
+    "phase": "slow",
+    "startSec": 19.2,
+    "endSec": 24.63
+  },
+  {
+    "index": 1,
+    "exampleId": "l39_ex2",
+    "hi": "लगता है कि अभी तेज़ बारिश होनेवाली है।",
+    "ro": "lagtā hai ki abhī tez bāriś honevālī hai.",
+    "vi": "Có vẻ như ngay lúc này trời sắp đổ mưa to.",
+    "phase": "pause_slow",
+    "startSec": 24.63,
+    "endSec": 30.87
+  },
+  {
+    "index": 1,
+    "exampleId": "l39_ex2",
+    "hi": "लगता है कि अभी तेज़ बारिश होनेवाली है।",
+    "ro": "lagtā hai ki abhī tez bāriś honevālī hai.",
+    "vi": "Có vẻ như ngay lúc này trời sắp đổ mưa to.",
+    "phase": "normal",
+    "startSec": 30.87,
+    "endSec": 34.9
+  },
+  {
+    "index": 1,
+    "exampleId": "l39_ex2",
+    "hi": "लगता है कि अभी तेज़ बारिश होनेवाली है।",
+    "ro": "lagtā hai ki abhī tez bāriś honevālī hai.",
+    "vi": "Có vẻ như ngay lúc này trời sắp đổ mưa to.",
+    "phase": "pause_normal",
+    "startSec": 34.9,
+    "endSec": 39.34
+  },
+  {
+    "index": 2,
+    "exampleId": "l39_ex3",
+    "hi": "मैं पिछले सोमवार से इस पुस्तक को पढ़ रहा हूँ।",
+    "ro": "maĩ pichle somvār se is pustak ko paṛh rahā hū̃.",
+    "vi": "Tôi đã đọc quyển sách này từ thứ Hai tuần trước đến giờ.",
+    "phase": "slow",
+    "startSec": 39.34,
+    "endSec": 45.41
+  },
+  {
+    "index": 2,
+    "exampleId": "l39_ex3",
+    "hi": "मैं पिछले सोमवार से इस पुस्तक को पढ़ रहा हूँ।",
+    "ro": "maĩ pichle somvār se is pustak ko paṛh rahā hū̃.",
+    "vi": "Tôi đã đọc quyển sách này từ thứ Hai tuần trước đến giờ.",
+    "phase": "pause_slow",
+    "startSec": 45.41,
+    "endSec": 52.39
+  },
+  {
+    "index": 2,
+    "exampleId": "l39_ex3",
+    "hi": "मैं पिछले सोमवार से इस पुस्तक को पढ़ रहा हूँ।",
+    "ro": "maĩ pichle somvār se is pustak ko paṛh rahā hū̃.",
+    "vi": "Tôi đã đọc quyển sách này từ thứ Hai tuần trước đến giờ.",
+    "phase": "normal",
+    "startSec": 52.39,
+    "endSec": 56.9
+  },
+  {
+    "index": 2,
+    "exampleId": "l39_ex3",
+    "hi": "मैं पिछले सोमवार से इस पुस्तक को पढ़ रहा हूँ।",
+    "ro": "maĩ pichle somvār se is pustak ko paṛh rahā hū̃.",
+    "vi": "Tôi đã đọc quyển sách này từ thứ Hai tuần trước đến giờ.",
+    "phase": "pause_normal",
+    "startSec": 56.9,
+    "endSec": 61.86
+  },
+  {
+    "index": 3,
+    "exampleId": "l39_ex4",
+    "hi": "आदमी को हिंदुस्तान में पहुँचे दो साल हो गए।",
+    "ro": "ādmī ko hindustān mẽ pahũce do sāl ho gae.",
+    "vi": "Người đàn ông đó đã tới Ấn Độ được hai năm rồi.",
+    "phase": "slow",
+    "startSec": 61.86,
+    "endSec": 67.41
+  },
+  {
+    "index": 3,
+    "exampleId": "l39_ex4",
+    "hi": "आदमी को हिंदुस्तान में पहुँचे दो साल हो गए।",
+    "ro": "ādmī ko hindustān mẽ pahũce do sāl ho gae.",
+    "vi": "Người đàn ông đó đã tới Ấn Độ được hai năm rồi.",
+    "phase": "pause_slow",
+    "startSec": 67.41,
+    "endSec": 73.79
+  },
+  {
+    "index": 3,
+    "exampleId": "l39_ex4",
+    "hi": "आदमी को हिंदुस्तान में पहुँचे दो साल हो गए।",
+    "ro": "ādmī ko hindustān mẽ pahũce do sāl ho gae.",
+    "vi": "Người đàn ông đó đã tới Ấn Độ được hai năm rồi.",
+    "phase": "normal",
+    "startSec": 73.79,
+    "endSec": 77.89
+  },
+  {
+    "index": 3,
+    "exampleId": "l39_ex4",
+    "hi": "आदमी को हिंदुस्तान में पहुँचे दो साल हो गए।",
+    "ro": "ādmī ko hindustān mẽ pahũce do sāl ho gae.",
+    "vi": "Người đàn ông đó đã tới Ấn Độ được hai năm rồi.",
+    "phase": "pause_normal",
+    "startSec": 77.89,
+    "endSec": 82.4
+  },
+  {
+    "index": 4,
+    "exampleId": "l39_ex5",
+    "hi": "अभी कुछ ही देर हुई वह दफ़्तर से निकला।",
+    "ro": "abhī kuch hī der huī vah daftar se niklā.",
+    "vi": "Anh ấy mới rời văn phòng cách đây chỉ một lát thôi.",
+    "phase": "slow",
+    "startSec": 82.4,
+    "endSec": 87.66
+  },
+  {
+    "index": 4,
+    "exampleId": "l39_ex5",
+    "hi": "अभी कुछ ही देर हुई वह दफ़्तर से निकला।",
+    "ro": "abhī kuch hī der huī vah daftar se niklā.",
+    "vi": "Anh ấy mới rời văn phòng cách đây chỉ một lát thôi.",
+    "phase": "pause_slow",
+    "startSec": 87.66,
+    "endSec": 93.7
+  },
+  {
+    "index": 4,
+    "exampleId": "l39_ex5",
+    "hi": "अभी कुछ ही देर हुई वह दफ़्तर से निकला।",
+    "ro": "abhī kuch hī der huī vah daftar se niklā.",
+    "vi": "Anh ấy mới rời văn phòng cách đây chỉ một lát thôi.",
+    "phase": "normal",
+    "startSec": 93.7,
+    "endSec": 97.61
+  },
+  {
+    "index": 4,
+    "exampleId": "l39_ex5",
+    "hi": "अभी कुछ ही देर हुई वह दफ़्तर से निकला।",
+    "ro": "abhī kuch hī der huī vah daftar se niklā.",
+    "vi": "Anh ấy mới rời văn phòng cách đây chỉ một lát thôi.",
+    "phase": "pause_normal",
+    "startSec": 97.61,
+    "endSec": 101.91
+  },
+  {
+    "index": 5,
+    "exampleId": "l39_ex6",
+    "hi": "क्या रेलगाड़ी प्लेटफ़ॉर्म पर आनेवाली थी?",
+    "ro": "kyā relgāṛī pleṭfŏrm par ānevālī thī?",
+    "vi": "Lúc đó chuyến tàu đã sắp vào sân ga rồi phải không?",
+    "phase": "slow",
+    "startSec": 101.91,
+    "endSec": 106.93
+  },
+  {
+    "index": 5,
+    "exampleId": "l39_ex6",
+    "hi": "क्या रेलगाड़ी प्लेटफ़ॉर्म पर आनेवाली थी?",
+    "ro": "kyā relgāṛī pleṭfŏrm par ānevālī thī?",
+    "vi": "Lúc đó chuyến tàu đã sắp vào sân ga rồi phải không?",
+    "phase": "pause_slow",
+    "startSec": 106.93,
+    "endSec": 112.7
+  },
+  {
+    "index": 5,
+    "exampleId": "l39_ex6",
+    "hi": "क्या रेलगाड़ी प्लेटफ़ॉर्म पर आनेवाली थी?",
+    "ro": "kyā relgāṛī pleṭfŏrm par ānevālī thī?",
+    "vi": "Lúc đó chuyến tàu đã sắp vào sân ga rồi phải không?",
+    "phase": "normal",
+    "startSec": 112.7,
+    "endSec": 116.42
+  },
+  {
+    "index": 5,
+    "exampleId": "l39_ex6",
+    "hi": "क्या रेलगाड़ी प्लेटफ़ॉर्म पर आनेवाली थी?",
+    "ro": "kyā relgāṛī pleṭfŏrm par ānevālī thī?",
+    "vi": "Lúc đó chuyến tàu đã sắp vào sân ga rồi phải không?",
+    "phase": "pause_normal",
+    "startSec": 116.42,
+    "endSec": 120.51
+  }
+]

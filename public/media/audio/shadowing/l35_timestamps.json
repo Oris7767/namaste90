@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l35_ex1",
+    "hi": "अचानक खबर सुन कर वह ज़ोर से रो पड़ी।",
+    "ro": "acānak khabar sun kar vah zor se ro paṛī.",
+    "vi": "Bất ngờ nghe tin, cô ấy bật khóc nức nở.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.14
+  },
+  {
+    "index": 0,
+    "exampleId": "l35_ex1",
+    "hi": "अचानक खबर सुन कर वह ज़ोर से रो पड़ी।",
+    "ro": "acānak khabar sun kar vah zor se ro paṛī.",
+    "vi": "Bất ngờ nghe tin, cô ấy bật khóc nức nở.",
+    "phase": "pause_slow",
+    "startSec": 5.14,
+    "endSec": 11.05
+  },
+  {
+    "index": 0,
+    "exampleId": "l35_ex1",
+    "hi": "अचानक खबर सुन कर वह ज़ोर से रो पड़ी।",
+    "ro": "acānak khabar sun kar vah zor se ro paṛī.",
+    "vi": "Bất ngờ nghe tin, cô ấy bật khóc nức nở.",
+    "phase": "normal",
+    "startSec": 11.05,
+    "endSec": 14.86
+  },
+  {
+    "index": 0,
+    "exampleId": "l35_ex1",
+    "hi": "अचानक खबर सुन कर वह ज़ोर से रो पड़ी।",
+    "ro": "acānak khabar sun kar vah zor se ro paṛī.",
+    "vi": "Bất ngờ nghe tin, cô ấy bật khóc nức nở.",
+    "phase": "pause_normal",
+    "startSec": 14.86,
+    "endSec": 19.06
+  },
+  {
+    "index": 1,
+    "exampleId": "l35_ex2",
+    "hi": "रहीम की बात सुन कर सेठ जी चौंक उठे।",
+    "ro": "rahīm kī bāt sun kar seṭh jī caũk uṭhe.",
+    "vi": "Nghe lời Rahim nói, ông chủ giật bắn mình.",
+    "phase": "slow",
+    "startSec": 19.06,
+    "endSec": 24.34
+  },
+  {
+    "index": 1,
+    "exampleId": "l35_ex2",
+    "hi": "रहीम की बात सुन कर सेठ जी चौंक उठे।",
+    "ro": "rahīm kī bāt sun kar seṭh jī caũk uṭhe.",
+    "vi": "Nghe lời Rahim nói, ông chủ giật bắn mình.",
+    "phase": "pause_slow",
+    "startSec": 24.34,
+    "endSec": 30.41
+  },
+  {
+    "index": 1,
+    "exampleId": "l35_ex2",
+    "hi": "रहीम की बात सुन कर सेठ जी चौंक उठे।",
+    "ro": "rahīm kī bāt sun kar seṭh jī caũk uṭhe.",
+    "vi": "Nghe lời Rahim nói, ông chủ giật bắn mình.",
+    "phase": "normal",
+    "startSec": 30.41,
+    "endSec": 34.32
+  },
+  {
+    "index": 1,
+    "exampleId": "l35_ex2",
+    "hi": "रहीम की बात सुन कर सेठ जी चौंक उठे।",
+    "ro": "rahīm kī bāt sun kar seṭh jī caũk uṭhe.",
+    "vi": "Nghe lời Rahim nói, ông chủ giật bắn mình.",
+    "phase": "pause_normal",
+    "startSec": 34.32,
+    "endSec": 38.62
+  },
+  {
+    "index": 2,
+    "exampleId": "l35_ex3",
+    "hi": "उफ़! मैं अपना बटुआ ट्रेन में ही भूल बैठा।",
+    "ro": "uf! maĩ apnā baṭuā ṭren mẽ hī bhūl baiṭhā.",
+    "vi": "Trời ơi! Tôi lỡ để quên ví tiền ngay trên tàu mất rồi.",
+    "phase": "slow",
+    "startSec": 38.62,
+    "endSec": 45.66
+  },
+  {
+    "index": 2,
+    "exampleId": "l35_ex3",
+    "hi": "उफ़! मैं अपना बटुआ ट्रेन में ही भूल बैठा।",
+    "ro": "uf! maĩ apnā baṭuā ṭren mẽ hī bhūl baiṭhā.",
+    "vi": "Trời ơi! Tôi lỡ để quên ví tiền ngay trên tàu mất rồi.",
+    "phase": "pause_slow",
+    "startSec": 45.66,
+    "endSec": 53.75
+  },
+  {
+    "index": 2,
+    "exampleId": "l35_ex3",
+    "hi": "उफ़! मैं अपना बटुआ ट्रेन में ही भूल बैठा।",
+    "ro": "uf! maĩ apnā baṭuā ṭren mẽ hī bhūl baiṭhā.",
+    "vi": "Trời ơi! Tôi lỡ để quên ví tiền ngay trên tàu mất rồi.",
+    "phase": "normal",
+    "startSec": 53.75,
+    "endSec": 58.95
+  },
+  {
+    "index": 2,
+    "exampleId": "l35_ex3",
+    "hi": "उफ़! मैं अपना बटुआ ट्रेन में ही भूल बैठा।",
+    "ro": "uf! maĩ apnā baṭuā ṭren mẽ hī bhūl baiṭhā.",
+    "vi": "Trời ơi! Tôi lỡ để quên ví tiền ngay trên tàu mất rồi.",
+    "phase": "pause_normal",
+    "startSec": 58.95,
+    "endSec": 64.68
+  },
+  {
+    "index": 3,
+    "exampleId": "l35_ex4",
+    "hi": "उसने एक सप्ताह में सारी किताबें पढ़ डालीं।",
+    "ro": "usne ek saptāh mẽ sārī kitābẽ paṛh ḍālī̃.",
+    "vi": "Anh ấy đã đọc ngấu nghiến hết sạch đống sách trong một tuần.",
+    "phase": "slow",
+    "startSec": 64.68,
+    "endSec": 70.66
+  },
+  {
+    "index": 3,
+    "exampleId": "l35_ex4",
+    "hi": "उसने एक सप्ताह में सारी किताबें पढ़ डालीं।",
+    "ro": "usne ek saptāh mẽ sārī kitābẽ paṛh ḍālī̃.",
+    "vi": "Anh ấy đã đọc ngấu nghiến hết sạch đống sách trong một tuần.",
+    "phase": "pause_slow",
+    "startSec": 70.66,
+    "endSec": 77.53
+  },
+  {
+    "index": 3,
+    "exampleId": "l35_ex4",
+    "hi": "उसने एक सप्ताह में सारी किताबें पढ़ डालीं।",
+    "ro": "usne ek saptāh mẽ sārī kitābẽ paṛh ḍālī̃.",
+    "vi": "Anh ấy đã đọc ngấu nghiến hết sạch đống sách trong một tuần.",
+    "phase": "normal",
+    "startSec": 77.53,
+    "endSec": 81.97
+  },
+  {
+    "index": 3,
+    "exampleId": "l35_ex4",
+    "hi": "उसने एक सप्ताह में सारी किताबें पढ़ डालीं।",
+    "ro": "usne ek saptāh mẽ sārī kitābẽ paṛh ḍālī̃.",
+    "vi": "Anh ấy đã đọc ngấu nghiến hết sạch đống sách trong một tuần.",
+    "phase": "pause_normal",
+    "startSec": 81.97,
+    "endSec": 86.85
+  },
+  {
+    "index": 4,
+    "exampleId": "l35_ex5",
+    "hi": "कृपया यह पत्र ज़ोर से पढ़ दीजिए।",
+    "ro": "kṛpayā yah patra zor se paṛh dījie.",
+    "vi": "Xin hãy đọc to bức thư này lên giúp (hướng ra người nghe).",
+    "phase": "slow",
+    "startSec": 86.85,
+    "endSec": 91.72
+  },
+  {
+    "index": 4,
+    "exampleId": "l35_ex5",
+    "hi": "कृपया यह पत्र ज़ोर से पढ़ दीजिए।",
+    "ro": "kṛpayā yah patra zor se paṛh dījie.",
+    "vi": "Xin hãy đọc to bức thư này lên giúp (hướng ra người nghe).",
+    "phase": "pause_slow",
+    "startSec": 91.72,
+    "endSec": 97.32
+  },
+  {
+    "index": 4,
+    "exampleId": "l35_ex5",
+    "hi": "कृपया यह पत्र ज़ोर से पढ़ दीजिए।",
+    "ro": "kṛpayā yah patra zor se paṛh dījie.",
+    "vi": "Xin hãy đọc to bức thư này lên giúp (hướng ra người nghe).",
+    "phase": "normal",
+    "startSec": 97.32,
+    "endSec": 100.92
+  },
+  {
+    "index": 4,
+    "exampleId": "l35_ex5",
+    "hi": "कृपया यह पत्र ज़ोर से पढ़ दीजिए।",
+    "ro": "kṛpayā yah patra zor se paṛh dījie.",
+    "vi": "Xin hãy đọc to bức thư này lên giúp (hướng ra người nghe).",
+    "phase": "pause_normal",
+    "startSec": 100.92,
+    "endSec": 104.88
+  },
+  {
+    "index": 5,
+    "exampleId": "l35_ex6",
+    "hi": "मैंने यह ख़बर किसी को नहीं बताई।",
+    "ro": "maĩne yah khabar kisī ko nahī̃ batāī.",
+    "vi": "Tôi đã không kể tin này cho ai cả (lược bỏ sắc thái trong phủ định).",
+    "phase": "slow",
+    "startSec": 104.88,
+    "endSec": 109.63
+  },
+  {
+    "index": 5,
+    "exampleId": "l35_ex6",
+    "hi": "मैंने यह ख़बर किसी को नहीं बताई।",
+    "ro": "maĩne yah khabar kisī ko nahī̃ batāī.",
+    "vi": "Tôi đã không kể tin này cho ai cả (lược bỏ sắc thái trong phủ định).",
+    "phase": "pause_slow",
+    "startSec": 109.63,
+    "endSec": 115.09
+  },
+  {
+    "index": 5,
+    "exampleId": "l35_ex6",
+    "hi": "मैंने यह ख़बर किसी को नहीं बताई।",
+    "ro": "maĩne yah khabar kisī ko nahī̃ batāī.",
+    "vi": "Tôi đã không kể tin này cho ai cả (lược bỏ sắc thái trong phủ định).",
+    "phase": "normal",
+    "startSec": 115.09,
+    "endSec": 118.62
+  },
+  {
+    "index": 5,
+    "exampleId": "l35_ex6",
+    "hi": "मैंने यह ख़बर किसी को नहीं बताई।",
+    "ro": "maĩne yah khabar kisī ko nahī̃ batāī.",
+    "vi": "Tôi đã không kể tin này cho ai cả (lược bỏ sắc thái trong phủ định).",
+    "phase": "pause_normal",
+    "startSec": 118.62,
+    "endSec": 122.5
+  }
+]

@@ -1,0 +1,6298 @@
+[
+  {
+    "day": 1,
+    "phase": 1,
+    "week": 1,
+    "title": "Bài 1 (Phần 1): 13 Nguyên âm & Shirorekha",
+    "type": "lesson",
+    "focusSummary": "Học 13 nguyên âm độc lập, phân biệt ngắn/dài và luyện viết thanh ngang Shirorekha.",
+    "vocabBatch": [
+      1,
+      6
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#1–#6)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 1",
+        "linkTo": "/lessons/l1"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l1"
+  },
+  {
+    "day": 2,
+    "phase": 1,
+    "week": 1,
+    "title": "Bài 1 (Phần 2): Shadowing & Phân biệt trường độ",
+    "type": "lesson",
+    "focusSummary": "Luyện nghe cặp tối thiểu nguyên âm ngắn/dài và hoàn thành 8 bài tập Bài 1.",
+    "vocabBatch": [
+      7,
+      12
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#7–#12)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 1",
+        "linkTo": "/lessons/l1"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l1"
+  },
+  {
+    "day": 3,
+    "phase": 1,
+    "week": 1,
+    "title": "Thực hành chữ viết & Số đếm 0–10",
+    "type": "drill",
+    "focusSummary": "Gõ/viết 13 nguyên âm, học chữ số Devanagari ०–१० và làm quen Phòng thí nghiệm Số đếm.",
+    "vocabBatch": [
+      13,
+      18
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#13–#18)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi1"
+  },
+  {
+    "day": 4,
+    "phase": 1,
+    "week": 1,
+    "title": "Bài 2 (Phần 1): Dấu phụ Matras quanh phụ âm",
+    "type": "lesson",
+    "focusSummary": "Gắn 10 dấu Matra lên phụ âm trụ (Barahkhadi) và xử lý ngoại lệ रु / रू.",
+    "vocabBatch": [
+      19,
+      24
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#19–#24)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 2",
+        "linkTo": "/lessons/l2"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l2"
+  },
+  {
+    "day": 5,
+    "phase": 1,
+    "week": 1,
+    "title": "Bài 2 (Phần 2): Ghép vần & Đọc câu ngắn",
+    "type": "lesson",
+    "focusSummary": "Luyện đọc nhanh chữ ghép Matra không nhìn phiên âm và hoàn thành bài tập Bài 2.",
+    "vocabBatch": [
+      25,
+      30
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#25–#30)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 2",
+        "linkTo": "/lessons/l2"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l2"
+  },
+  {
+    "day": 6,
+    "phase": 1,
+    "week": 1,
+    "title": "Giao tiếp 1: Chào hỏi & Nghi thức xã giao",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu xã giao chuẩn mực và hội thoại chào hỏi Namaste / Aap kaise hain.",
+    "vocabBatch": [
+      31,
+      36
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#31–#36)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/daily"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "daily"
+  },
+  {
+    "day": 7,
+    "phase": 1,
+    "week": 1,
+    "title": "Tổng kết Tuần 1 & Thu âm 1 phút",
+    "type": "review",
+    "focusSummary": "Ôn SM-2 40 từ đầu tiên, tự thu âm bảng nguyên âm và 5 câu chào hỏi cơ bản.",
+    "vocabBatch": [
+      37,
+      42
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#37–#42)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi1"
+  },
+  {
+    "day": 8,
+    "phase": 1,
+    "week": 2,
+    "title": "Bài 3 (Phần 1): 4 nhóm Phụ âm bật hơi",
+    "type": "lesson",
+    "focusSummary": "Tách bạch không bật hơi vs. bật hơi (क–ख, प–फ) và hữu thanh bật hơi (घ, ध, भ).",
+    "vocabBatch": [
+      43,
+      48
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#43–#48)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 3",
+        "linkTo": "/lessons/l3"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l3"
+  },
+  {
+    "day": 9,
+    "phase": 1,
+    "week": 2,
+    "title": "Bài 3 (Phần 2): Âm răng (त/द) vs. Uốn lưỡi (ट/ड)",
+    "type": "lesson",
+    "focusSummary": "Luyện 10 cặp tối thiểu ngữ âm trên Phòng Devanagari và hoàn thành bài tập Bài 3.",
+    "vocabBatch": [
+      49,
+      54
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#49–#54)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 3",
+        "linkTo": "/lessons/l3"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l3"
+  },
+  {
+    "day": 10,
+    "phase": 1,
+    "week": 2,
+    "title": "Phản xạ FSI 1: Nghi thức Chào hỏi & Backwards Buildup",
+    "type": "drill",
+    "focusSummary": "Luyện kỹ thuật đọc ngược từ cuối câu (Backwards Buildup) của giáo trình FSI.",
+    "vocabBatch": [
+      55,
+      60
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#55–#60)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi1"
+  },
+  {
+    "day": 11,
+    "phase": 1,
+    "week": 2,
+    "title": "Bài 4 (Phần 1): Quy tắc lược Schwa cuối và giữa từ",
+    "type": "lesson",
+    "focusSummary": "Nắm quy tắc lược âm 'a' ngầm để đọc tự nhiên như người bản xứ (कमरा = kamrā).",
+    "vocabBatch": [
+      61,
+      66
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#61–#66)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 4",
+        "linkTo": "/lessons/l4"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l4"
+  },
+  {
+    "day": 12,
+    "phase": 1,
+    "week": 2,
+    "title": "Bài 4 (Phần 2): Dấu Nukta (क़, ख़, ज़, फ़) & Âm vỗ ड़/ढ़",
+    "type": "lesson",
+    "focusSummary": "Đọc chuẩn lớp từ mượn Ba Tư–Ả Rập thông dụng (बाज़ार, साफ़, बड़ा, पढ़ना).",
+    "vocabBatch": [
+      67,
+      72
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#67–#72)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 4",
+        "linkTo": "/lessons/l4"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l4"
+  },
+  {
+    "day": 13,
+    "phase": 1,
+    "week": 2,
+    "title": "Luyện Số đếm 11–30 & Ôn bảng Devanagari",
+    "type": "drill",
+    "focusSummary": "Mở rộng phản xạ nghe số đếm 0–30 và rà toàn bộ 33 phụ âm trên Phòng Devanagari.",
+    "vocabBatch": [
+      73,
+      78
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#73–#78)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi2"
+  },
+  {
+    "day": 14,
+    "phase": 1,
+    "week": 2,
+    "title": "Tổng ôn Chặng I & Thu âm kiểm tra phát âm",
+    "type": "review",
+    "focusSummary": "Đọc to 20 từ tối thiểu (bật hơi/uốn lưỡi/Nukta) và tự đối chiếu âm thanh mẫu.",
+    "vocabBatch": [
+      79,
+      84
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#79–#84)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 4",
+        "linkTo": "/lessons/l4"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l4"
+  },
+  {
+    "day": 15,
+    "phase": 1,
+    "week": 3,
+    "title": "Kỳ thi Chặng I: Ngữ âm & Chữ Devanagari",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Chặng I (đạt >= 75%) trước khi bước sang Hệ ngữ pháp SOV.",
+    "vocabBatch": [
+      85,
+      90
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#85–#90)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 1 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Luyện viết Devanagari & nghe cặp tối thiểu",
+        "linkTo": "/devanagari"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp1"
+  },
+  {
+    "day": 16,
+    "phase": 2,
+    "week": 3,
+    "title": "Bài 5 (Phần 1): Phụ âm ghép & Dấu Halant (्)",
+    "type": "lesson",
+    "focusSummary": "Giải mã 4 dạng ghép phụ âm, chữ ghép đặc biệt क्ष, त्र, ज्ञ, श्र và phụ âm kép.",
+    "vocabBatch": [
+      91,
+      96
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#91–#96)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 5",
+        "linkTo": "/lessons/l5"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l5"
+  },
+  {
+    "day": 17,
+    "phase": 2,
+    "week": 3,
+    "title": "Bài 5 (Phần 2): 4 dạng ghép chữ र & Bài tập đọc",
+    "type": "lesson",
+    "focusSummary": "Phân biệt Reph (धर्म) với Rakar (प्रेम) và hoàn thành 8 bài tập Bài 5.",
+    "vocabBatch": [
+      97,
+      102
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#97–#102)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 5",
+        "linkTo": "/lessons/l5"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l5"
+  },
+  {
+    "day": 18,
+    "phase": 2,
+    "week": 3,
+    "title": "Phản xạ FSI 2: Địa lý, Quốc gia & Giới thiệu bản thân",
+    "type": "drill",
+    "focusSummary": "Luyện thay thế danh từ địa danh và quốc tịch với tốc độ phản xạ dưới 3 giây.",
+    "vocabBatch": [
+      103,
+      108
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#103–#108)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi2"
+  },
+  {
+    "day": 19,
+    "phase": 2,
+    "week": 3,
+    "title": "Bài 6 (Phần 1): Trật tự SOV & Động từ होना",
+    "type": "lesson",
+    "focusSummary": "Lập trình lại tư duy câu SOV (Chủ–Tân–Động) và chia होना (हूँ/है/हो/हैं).",
+    "vocabBatch": [
+      109,
+      114
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#109–#114)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 6",
+        "linkTo": "/lessons/l6"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l6"
+  },
+  {
+    "day": 20,
+    "phase": 2,
+    "week": 3,
+    "title": "Bài 6 (Phần 2): Đại từ chỉ định यह/वह/ये/वे",
+    "type": "lesson",
+    "focusSummary": "Thực hành bài tập chuyển đổi ngôi và hoàn thành Shadowing Bài 6.",
+    "vocabBatch": [
+      115,
+      120
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#115–#120)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 6",
+        "linkTo": "/lessons/l6"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l6"
+  },
+  {
+    "day": 21,
+    "phase": 2,
+    "week": 3,
+    "title": "Mốc Ngày 21: Tắt Phiên âm Latinh & Đọc hiểu 1",
+    "type": "reading",
+    "focusSummary": "Kích hoạt chế độ Ẩn phiên âm và chinh phục Bài đọc 1: 'मेरी दिनचर्या' (Nhịp sống hằng ngày).",
+    "vocabBatch": [
+      121,
+      126
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#121–#126)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 1",
+        "linkTo": "/readings/r1"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r1"
+  },
+  {
+    "day": 22,
+    "phase": 2,
+    "week": 4,
+    "title": "Bài 7 (Phần 1): 3 bậc kính ngữ तू / तुम / आप",
+    "type": "lesson",
+    "focusSummary": "Dùng chuẩn bậc kính ngữ, hậu tố जी và cách đặt câu hỏi với tiểu từ क्या.",
+    "vocabBatch": [
+      127,
+      132
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#127–#132)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 7",
+        "linkTo": "/lessons/l7"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l7"
+  },
+  {
+    "day": 23,
+    "phase": 2,
+    "week": 4,
+    "title": "Bài 7 (Phần 2): Phép lịch sự Ấn Độ & Số nhiều kính trọng",
+    "type": "lesson",
+    "focusSummary": "Phân biệt 'क्या यह...' vs 'यह क्या है' và hoàn thành 8 bài tập Bài 7.",
+    "vocabBatch": [
+      133,
+      138
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#133–#138)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 7",
+        "linkTo": "/lessons/l7"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l7"
+  },
+  {
+    "day": 24,
+    "phase": 2,
+    "week": 4,
+    "title": "Giao tiếp 4: Trường học, Lớp học & Học thuật",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu giao tiếp học thuật với thầy cô, bạn học và xem video khẩu hình.",
+    "vocabBatch": [
+      139,
+      144
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#139–#144)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/school"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "school"
+  },
+  {
+    "day": 25,
+    "phase": 2,
+    "week": 4,
+    "title": "Phản xạ FSI 3: Hỏi tuổi, ngày tháng & thứ trong tuần",
+    "type": "drill",
+    "focusSummary": "Luyện phản xạ hỏi đáp ngày sinh, thứ ngày (सोमवार को) và số đếm 31–50.",
+    "vocabBatch": [
+      145,
+      150
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#145–#150)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi3"
+  },
+  {
+    "day": 26,
+    "phase": 2,
+    "week": 4,
+    "title": "Bài 8 (Phần 1): Giống đực/cái (Pulling/Striling)",
+    "type": "lesson",
+    "focusSummary": "Nhận diện giống danh từ [m.]/[f.], quy tắc số nhiều và nhóm ngoại lệ राजा/पिता.",
+    "vocabBatch": [
+      151,
+      156
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#151–#156)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 8",
+        "linkTo": "/lessons/l8"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l8"
+  },
+  {
+    "day": 27,
+    "phase": 2,
+    "week": 4,
+    "title": "Bài 8 (Phần 2): Tính từ biến hình (-आ) vs. bất biến",
+    "type": "lesson",
+    "focusSummary": "Hòa hợp tính từ với danh từ số ít/nhiều và hoàn thành bài tập chuyển đổi Bài 8.",
+    "vocabBatch": [
+      157,
+      162
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#157–#162)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 8",
+        "linkTo": "/lessons/l8"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l8"
+  },
+  {
+    "day": 28,
+    "phase": 2,
+    "week": 4,
+    "title": "Đọc hiểu 2: 'फलवाला' — Hàng trái cây chợ Aligarh",
+    "type": "reading",
+    "focusSummary": "Đọc văn bản gốc UT Austin Part 1, nghe audio từng đoạn và làm bài trắc nghiệm đọc hiểu.",
+    "vocabBatch": [
+      163,
+      168
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#163–#168)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 2",
+        "linkTo": "/readings/r2"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r2"
+  },
+  {
+    "day": 29,
+    "phase": 2,
+    "week": 5,
+    "title": "Phản xạ FSI 4: Mô tả đồ vật & Thu âm Tuần 4",
+    "type": "drill",
+    "focusSummary": "Luyện FSI Unit 4 (giống & tính từ) và thu âm đoạn giới thiệu bản thân 2 phút.",
+    "vocabBatch": [
+      169,
+      174
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#169–#174)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi4"
+  },
+  {
+    "day": 30,
+    "phase": 2,
+    "week": 5,
+    "title": "Kỳ thi Chặng II: SOV, Kính ngữ & Hệ Danh–Tính từ",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Chặng II (Ngày 30) kiểm tra toàn bộ ngữ pháp cơ bản và đọc hiểu A0+.",
+    "vocabBatch": [
+      175,
+      180
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#175–#180)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 2 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp2"
+  },
+  {
+    "day": 31,
+    "phase": 3,
+    "week": 5,
+    "title": "Bài 9 (Phần 1): Thì Hiện tại đơn (-ता / -ती / -ते)",
+    "type": "lesson",
+    "focusSummary": "Chia động từ chỉ thói quen hằng ngày và khớp giống–số với chủ ngữ.",
+    "vocabBatch": [
+      181,
+      186
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#181–#186)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 9",
+        "linkTo": "/lessons/l9"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l9"
+  },
+  {
+    "day": 32,
+    "phase": 3,
+    "week": 5,
+    "title": "Bài 9 (Phần 2): Phủ định & Câu vô nhân xưng",
+    "type": "lesson",
+    "focusSummary": "Luyện mẫu 'भारत में हिन्दी बोलते हैं' và hoàn thành 8 bài tập Bài 9.",
+    "vocabBatch": [
+      187,
+      192
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#187–#192)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 9",
+        "linkTo": "/lessons/l9"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l9"
+  },
+  {
+    "day": 33,
+    "phase": 3,
+    "week": 5,
+    "title": "Phản xạ FSI 6: Lịch trình sinh hoạt từ sáng đến tối",
+    "type": "drill",
+    "focusSummary": "Thực hành chuỗi hội thoại FSI Lesson 23 về giờ giấc thức dậy, làm việc và nghỉ ngơi.",
+    "vocabBatch": [
+      193,
+      198
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#193–#198)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi6"
+  },
+  {
+    "day": 34,
+    "phase": 3,
+    "week": 5,
+    "title": "Thực hành Đồng hồ & Phân số Ấn Độ (Phần 1)",
+    "type": "drill",
+    "focusSummary": "Học cách xem giờ tròn, giờ rưỡi và 4 mốc đặc biệt: सवा, डेढ़, ढाई, साढ़े, पौने.",
+    "vocabBatch": [
+      199,
+      204
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#199–#204)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi6"
+  },
+  {
+    "day": 35,
+    "phase": 3,
+    "week": 5,
+    "title": "Bài 10 (Phần 1): Hiện tại tiếp diễn (रहा/रही/रहे)",
+    "type": "lesson",
+    "focusSummary": "Diễn tả hành động đang xảy ra ngay tại thời điểm nói và Shadowing Bài 10.",
+    "vocabBatch": [
+      205,
+      210
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#205–#210)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 10",
+        "linkTo": "/lessons/l10"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l10"
+  },
+  {
+    "day": 36,
+    "phase": 3,
+    "week": 6,
+    "title": "Bài 10 (Phần 2): Tiếp diễn vs. Trạng thái tĩnh (बैठा/खड़ा)",
+    "type": "lesson",
+    "focusSummary": "Phân biệt rõ 'đang ngồi xuống' với 'đang ở tư thế ngồi' theo UT Austin §24.",
+    "vocabBatch": [
+      211,
+      216
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#211–#216)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 10",
+        "linkTo": "/lessons/l10"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l10"
+  },
+  {
+    "day": 37,
+    "phase": 3,
+    "week": 6,
+    "title": "Đọc hiểu 3: 'मिठाईवाला' — Tiệm bánh ngọt Mathura",
+    "type": "reading",
+    "focusSummary": "Đọc hội thoại mua bánh truyền thống (पेड़े, रसगुल्ले), phân số nửa cân và trả giá.",
+    "vocabBatch": [
+      217,
+      222
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#217–#222)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 3",
+        "linkTo": "/readings/r3"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r3"
+  },
+  {
+    "day": 38,
+    "phase": 3,
+    "week": 6,
+    "title": "Giao tiếp 3: Đi chợ, Mua sắm & Mặc cả giá",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu mặc cả giá thực tế, từ vựng cân đo và đối thoại 2 người tại chợ.",
+    "vocabBatch": [
+      223,
+      228
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#223–#228)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/market"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "market"
+  },
+  {
+    "day": 39,
+    "phase": 3,
+    "week": 6,
+    "title": "Bài 11 (Phần 1): Giới từ sau (में, पर, से, को, का/के/की)",
+    "type": "lesson",
+    "focusSummary": "Hiểu cơ chế đặt giới từ sau danh từ và bước đầu biến đổi Cách xiên số ít.",
+    "vocabBatch": [
+      229,
+      234
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#229–#234)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 11",
+        "linkTo": "/lessons/l11"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l11"
+  },
+  {
+    "day": 40,
+    "phase": 3,
+    "week": 6,
+    "title": "Bài 11 (Phần 2): Cách xiên số nhiều (-ओं) & So sánh hơn",
+    "type": "lesson",
+    "focusSummary": "Luyện biến đổi Cách xiên số nhiều, mẫu so sánh 'X से बड़ा' và động từ đi với से.",
+    "vocabBatch": [
+      235,
+      240
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#235–#240)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 11",
+        "linkTo": "/lessons/l11"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l11"
+  },
+  {
+    "day": 41,
+    "phase": 3,
+    "week": 6,
+    "title": "Phản xạ FSI 5: So sánh & Định vị không gian",
+    "type": "drill",
+    "focusSummary": "Phản xạ nhanh các mẫu so sánh hơn/nhất và giới từ phức (के ऊपर, के सामने, के पास).",
+    "vocabBatch": [
+      241,
+      246
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#241–#246)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi5"
+  },
+  {
+    "day": 42,
+    "phase": 3,
+    "week": 6,
+    "title": "Đọc hiểu 4: 'इलाहाबाद की सड़क' — Phố Allahabad",
+    "type": "reading",
+    "focusSummary": "Bài đọc tả cảnh đường phố Bắc Ấn (UT Austin Part 1) củng cố trạng thái tĩnh & giới từ.",
+    "vocabBatch": [
+      247,
+      252
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#247–#252)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 4",
+        "linkTo": "/readings/r4"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r4"
+  },
+  {
+    "day": 43,
+    "phase": 3,
+    "week": 7,
+    "title": "Bài 12 (Phần 1): Mệnh lệnh lịch sự (-इए) & 4 bất quy tắc",
+    "type": "lesson",
+    "focusSummary": "Thuộc lòng कीजिये, लीजिये, दीजिये, पीजिये và cách nói đừng làm (मत / न).",
+    "vocabBatch": [
+      253,
+      258
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#253–#258)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 12",
+        "linkTo": "/lessons/l12"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l12"
+  },
+  {
+    "day": 44,
+    "phase": 3,
+    "week": 7,
+    "title": "Bài 12 (Phần 2): Mệnh lệnh nguyên thể (-ना) & Giao tiếp 5",
+    "type": "communication",
+    "focusSummary": "Kết hợp mệnh lệnh Bài 12 với tình huống Nhà hàng & Quán trà (gọi món, tính tiền).",
+    "vocabBatch": [
+      259,
+      264
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#259–#264)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 12",
+        "linkTo": "/lessons/l12"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/restaurant"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l12",
+    "scenarioSlug": "restaurant"
+  },
+  {
+    "day": 45,
+    "phase": 3,
+    "week": 7,
+    "title": "Kỳ thi Chặng III: Thì Hiện tại, Cách xiên & Mệnh lệnh",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Chặng III (Ngày 45 — nửa chặng đường Namaste 90!).",
+    "vocabBatch": [
+      265,
+      270
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#265–#270)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 3 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp3"
+  },
+  {
+    "day": 46,
+    "phase": 4,
+    "week": 7,
+    "title": "Bài 13 (Phần 1): Thì Tương lai đơn (-ऊँगा / -एगा / -एँगे)",
+    "type": "lesson",
+    "focusSummary": "Học bảng chia tương lai 4 ngôi và quy tắc rút gọn của होना, लेना, देना.",
+    "vocabBatch": [
+      271,
+      276
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#271–#276)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 13",
+        "linkTo": "/lessons/l13"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l13"
+  },
+  {
+    "day": 47,
+    "phase": 4,
+    "week": 7,
+    "title": "Bài 13 (Phần 2): Kế hoạch du lịch & Mẫu thời gian लगना",
+    "type": "lesson",
+    "focusSummary": "Thực hành diễn đạt thời lượng di chuyển bằng लगना và hoàn thành 8 bài tập Bài 13.",
+    "vocabBatch": [
+      277,
+      282
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#277–#282)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 13",
+        "linkTo": "/lessons/l13"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l13"
+  },
+  {
+    "day": 48,
+    "phase": 4,
+    "week": 7,
+    "title": "Phản xạ FSI 8: Thời gian di chuyển & Giá vé với लगना",
+    "type": "drill",
+    "focusSummary": "Luyện hội thoại FSI Lesson 25 hỏi mất bao lâu và hết bao nhiêu tiền vé.",
+    "vocabBatch": [
+      283,
+      288
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#283–#288)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi8"
+  },
+  {
+    "day": 49,
+    "phase": 4,
+    "week": 7,
+    "title": "Giao tiếp 2: Sân bay, Thủ tục nhập cảnh & Hành lý",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu tại sân bay Ấn Độ, xem video khẩu hình và hoàn thành bài nghe hiểu.",
+    "vocabBatch": [
+      289,
+      294
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#289–#294)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/airport"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "airport"
+  },
+  {
+    "day": 50,
+    "phase": 4,
+    "week": 8,
+    "title": "Bài 14 (Phần 1): 3 mẫu Sở hữu (के पास vs. का vs. को)",
+    "type": "lesson",
+    "focusSummary": "Phân loại dứt khoát sở hữu đồ vật, người thân/cơ thể và cảm giác/bệnh lý.",
+    "vocabBatch": [
+      295,
+      300
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#295–#300)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 14",
+        "linkTo": "/lessons/l14"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l14"
+  },
+  {
+    "day": 51,
+    "phase": 4,
+    "week": 8,
+    "title": "Bài 14 (Phần 2): Đại từ phản thân अपना & Bài tập",
+    "type": "lesson",
+    "focusSummary": "Làm chủ quy tắc thay thế मेरा/उसका thành अपना khi trùng chủ ngữ (UT Austin §36).",
+    "vocabBatch": [
+      301,
+      306
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#301–#306)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 14",
+        "linkTo": "/lessons/l14"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l14"
+  },
+  {
+    "day": 52,
+    "phase": 4,
+    "week": 8,
+    "title": "Thực hành Số đếm 51–100 & Hệ लाख / करोड़",
+    "type": "drill",
+    "focusSummary": "Chinh phục nửa sau bảng số bất quy tắc 51–100 và bài tập nghe chép số tiền Rupee.",
+    "vocabBatch": [
+      307,
+      312
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#307–#312)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi7"
+  },
+  {
+    "day": 53,
+    "phase": 4,
+    "week": 8,
+    "title": "Đọc hiểu 5: 'दीवाली' — Lễ hội Ánh sáng Ấn Độ",
+    "type": "reading",
+    "focusSummary": "Đọc văn bản văn hóa Diwali (UT Austin Part 1), xem Video Bài đọc Remotion và làm quiz.",
+    "vocabBatch": [
+      313,
+      318
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#313–#318)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 5",
+        "linkTo": "/readings/r5"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r5"
+  },
+  {
+    "day": 54,
+    "phase": 4,
+    "week": 8,
+    "title": "Bài 15 (Phần 1): Chủ ngữ को với पसंद / चाहिये / मालूम",
+    "type": "lesson",
+    "focusSummary": "Nắm tư duy động từ chia theo vật trải nghiệm thay vì người nói.",
+    "vocabBatch": [
+      319,
+      324
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#319–#324)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 15",
+        "linkTo": "/lessons/l15"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l15"
+  },
+  {
+    "day": 55,
+    "phase": 4,
+    "week": 8,
+    "title": "Bài 15 (Phần 2): Kỹ năng (आना) & Tìm thấy/Bán (मिलना)",
+    "type": "lesson",
+    "focusSummary": "Luyện phản xạ nói kỹ năng (मुझे हिंदी आती है) và hỏi chỗ bán hàng (कहाँ मिलती है).",
+    "vocabBatch": [
+      325,
+      330
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#325–#330)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 15",
+        "linkTo": "/lessons/l15"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l15"
+  },
+  {
+    "day": 56,
+    "phase": 4,
+    "week": 8,
+    "title": "Phản xạ FSI 9 & 10: मिलना và चाहिये trong đời sống",
+    "type": "drill",
+    "focusSummary": "Thực hành hai bộ mẫu FSI Lesson 29–31 về mua sắm, nhu cầu và lời khuyên.",
+    "vocabBatch": [
+      331,
+      336
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#331–#336)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi9"
+  },
+  {
+    "day": 57,
+    "phase": 4,
+    "week": 9,
+    "title": "Giao tiếp 6: Hỏi đường, Tàu hỏa & Xe Auto-Rickshaw",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu bắt xe, chỉ hướng, hỏi giờ tàu và thực hành hội thoại đường phố.",
+    "vocabBatch": [
+      337,
+      342
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#337–#342)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/transport"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "transport"
+  },
+  {
+    "day": 58,
+    "phase": 4,
+    "week": 9,
+    "title": "Bài 16 (Phần 1): Khuyết thiếu सकना & चाहना",
+    "type": "lesson",
+    "focusSummary": "Phân biệt cấu trúc gốc + सकना (có thể) với nguyên thể + चाहना (muốn làm).",
+    "vocabBatch": [
+      343,
+      348
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#343–#348)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 16",
+        "linkTo": "/lessons/l16"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l16"
+  },
+  {
+    "day": 59,
+    "phase": 4,
+    "week": 9,
+    "title": "Bài 16 (Phần 2): Bộ ba Cưỡng bức होना / पड़ना / चाहिये",
+    "type": "reading",
+    "focusSummary": "Hoàn thiện Bài 16 và đọc Bài đọc 6: 'कला निकेतन' (Cửa hiệu Sari cưới New Delhi).",
+    "vocabBatch": [
+      349,
+      354
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#349–#354)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 16",
+        "linkTo": "/lessons/l16"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 6",
+        "linkTo": "/readings/r6"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l16",
+    "readingId": "r6"
+  },
+  {
+    "day": 60,
+    "phase": 4,
+    "week": 9,
+    "title": "Kỳ thi Chặng IV: Tương lai, Sở hữu & Chủ ngữ को",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Chặng IV (Ngày 60) kiểm tra tương lai, giờ giấc và cấu trúc को.",
+    "vocabBatch": [
+      355,
+      360
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#355–#360)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 4 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp4"
+  },
+  {
+    "day": 61,
+    "phase": 5,
+    "week": 9,
+    "title": "Bài 17 (Phần 1): Quá khứ của होना (था/थी/थे/थीं)",
+    "type": "lesson",
+    "focusSummary": "Chia 4 dạng quá khứ chuẩn giống–số và miêu tả bối cảnh quá khứ.",
+    "vocabBatch": [
+      361,
+      366
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#361–#366)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 17",
+        "linkTo": "/lessons/l17"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l17"
+  },
+  {
+    "day": 62,
+    "phase": 5,
+    "week": 9,
+    "title": "Bài 17 (Phần 2): Quá khứ tiếp diễn & Thói quen quá khứ",
+    "type": "lesson",
+    "focusSummary": "Phân biệt '-ता था' (used to) với '-रहा था' và hoàn thành 8 bài tập Bài 17.",
+    "vocabBatch": [
+      367,
+      372
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#367–#372)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 17",
+        "linkTo": "/lessons/l17"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l17"
+  },
+  {
+    "day": 63,
+    "phase": 5,
+    "week": 9,
+    "title": "Phản xạ FSI 7: Thời tiết, Mùa màng & Hồi ức",
+    "type": "drill",
+    "focusSummary": "Luyện FSI Lesson 24 (mùa mưa/hè/đông tại Ấn Độ) kết hợp thì quá khứ bối cảnh.",
+    "vocabBatch": [
+      373,
+      378
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#373–#378)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi7"
+  },
+  {
+    "day": 64,
+    "phase": 5,
+    "week": 10,
+    "title": "Giao tiếp 7: Khách sạn, Đặt phòng & Lưu trú",
+    "type": "communication",
+    "focusSummary": "Thực hành đặt phòng, yêu cầu tiện nghi, báo sự cố phòng và thanh toán khách sạn.",
+    "vocabBatch": [
+      379,
+      384
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#379–#384)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/hotel"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "hotel"
+  },
+  {
+    "day": 65,
+    "phase": 5,
+    "week": 10,
+    "title": "Bài 18 (Phần 1): Quá khứ đơn Nội động từ (Không ने)",
+    "type": "lesson",
+    "focusSummary": "Chia quá khứ hoàn thành cho nội động từ và thuộc dạng bất quy tắc गया/गई/गये.",
+    "vocabBatch": [
+      385,
+      390
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#385–#390)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 18",
+        "linkTo": "/lessons/l18"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l18"
+  },
+  {
+    "day": 66,
+    "phase": 5,
+    "week": 10,
+    "title": "Bài 18 (Phần 2): Quá khứ hoàn thành (गया था) & Ngoại lệ लाना",
+    "type": "lesson",
+    "focusSummary": "Phân biệt Quá khứ đơn vs. Quá khứ hoàn thành và ghi nhớ hai ngoại lệ लाना/भूलना.",
+    "vocabBatch": [
+      391,
+      396
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#391–#396)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 18",
+        "linkTo": "/lessons/l18"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l18"
+  },
+  {
+    "day": 67,
+    "phase": 5,
+    "week": 10,
+    "title": "Phản xạ FSI 10: Lời khuyên hiện tại & quá khứ (चाहिये था)",
+    "type": "drill",
+    "focusSummary": "Thực hành mẫu khuyên nhủ và tiếc nuối quá khứ (आपको आना चाहिये था).",
+    "vocabBatch": [
+      397,
+      402
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#397–#402)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi10"
+  },
+  {
+    "day": 68,
+    "phase": 5,
+    "week": 10,
+    "title": "Đọc hiểu 7: 'इसमें धोबी का क्या कसूर!' — Chuyện anh thợ giặt",
+    "type": "reading",
+    "focusSummary": "Đọc truyện vui UT Austin Part 1 về chiếc váy bị co rút, nghe audio và làm bài tập đọc hiểu.",
+    "vocabBatch": [
+      403,
+      408
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#403–#408)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 7",
+        "linkTo": "/readings/r7"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r7"
+  },
+  {
+    "day": 69,
+    "phase": 5,
+    "week": 10,
+    "title": "Bài 19 (Phần 1): Cửa ải Tác cách ने (Ergative Case)",
+    "type": "lesson",
+    "focusSummary": "Hiểu bản chất chủ ngữ + ने và quy tắc động từ chia theo TÂN NGỮ trực tiếp.",
+    "vocabBatch": [
+      409,
+      414
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#409–#414)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 19",
+        "linkTo": "/lessons/l19"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l19"
+  },
+  {
+    "day": 70,
+    "phase": 5,
+    "week": 10,
+    "title": "Bài 19 (Phần 2): 4 bất quy tắc किया/लिया/दिया/पिया & Khóa को",
+    "type": "lesson",
+    "focusSummary": "Luyện luật khóa mặc định (-आ) khi tân ngữ có को và hoàn thành 8 bài tập Bài 19.",
+    "vocabBatch": [
+      415,
+      420
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#415–#420)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 19",
+        "linkTo": "/lessons/l19"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l19"
+  },
+  {
+    "day": 71,
+    "phase": 5,
+    "week": 11,
+    "title": "Phản xạ FSI 12: Khoan sâu Tác cách ने (FSI Lesson 42–44)",
+    "type": "drill",
+    "focusSummary": "Luyện phản xạ bật ra tức thì मैंने/उसने/उन्होंने cùng đúng giống–số của tân ngữ.",
+    "vocabBatch": [
+      421,
+      426
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#421–#426)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi12"
+  },
+  {
+    "day": 72,
+    "phase": 5,
+    "week": 11,
+    "title": "Giao tiếp 8: Y tế, Hiệu thuốc & Tình huống khẩn cấp",
+    "type": "communication",
+    "focusSummary": "Học 12 mẫu câu mô tả triệu chứng, khám bác sĩ và mua thuốc tại Ấn Độ.",
+    "vocabBatch": [
+      427,
+      432
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#427–#432)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/health"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "health"
+  },
+  {
+    "day": 73,
+    "phase": 5,
+    "week": 11,
+    "title": "Bài 20 (Phần 1): Động từ ghép bản xứ (लेना, देना, जाना)",
+    "type": "lesson",
+    "focusSummary": "Nắm sắc thái hướng vào mình (लेना), hướng ra ngoài (देना) và hoàn tất (जाना).",
+    "vocabBatch": [
+      433,
+      438
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#433–#438)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 20",
+        "linkTo": "/lessons/l20"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l20"
+  },
+  {
+    "day": 74,
+    "phase": 5,
+    "week": 11,
+    "title": "Bài 20 (Phần 2): Động từ चुकना (đã xong) & Tổng ôn Quá khứ",
+    "type": "lesson",
+    "focusSummary": "Phân biệt khi nào động từ ghép có/không có ने và ôn tập SM-2 cụm động từ [N]/[I].",
+    "vocabBatch": [
+      439,
+      444
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#439–#444)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 20",
+        "linkTo": "/lessons/l20"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l20"
+  },
+  {
+    "day": 75,
+    "phase": 5,
+    "week": 11,
+    "title": "Kỳ thi Chặng V: Hệ Quá khứ, Tác cách ने & Động từ ghép",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Chặng V (Ngày 75) — vượt qua cửa ải khó nhất tiếng Hindi sơ–trung cấp.",
+    "vocabBatch": [
+      445,
+      450
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#445–#450)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 5 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp5"
+  },
+  {
+    "day": 76,
+    "phase": 6,
+    "week": 11,
+    "title": "Bài 21 (Phần 1): Liên từ nguyên nhân & tương phản",
+    "type": "lesson",
+    "focusSummary": "Nối lập luận mượt mà với क्योंकि, इसलिए, लेकिन và lời nói gián tiếp giữ nguyên ngôi với कि.",
+    "vocabBatch": [
+      451,
+      456
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#451–#456)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 21",
+        "linkTo": "/lessons/l21"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l21"
+  },
+  {
+    "day": 77,
+    "phase": 6,
+    "week": 11,
+    "title": "Bài 21 (Phần 2): Động từ kết hợp với करना (का/की + N + करना)",
+    "type": "lesson",
+    "focusSummary": "Luyện các cụm học thuật như का इंतज़ार करना, की मदद करना, की कोशिश करना.",
+    "vocabBatch": [
+      457,
+      462
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#457–#462)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 21",
+        "linkTo": "/lessons/l21"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l21"
+  },
+  {
+    "day": 78,
+    "phase": 6,
+    "week": 12,
+    "title": "Phản xạ FSI 11: Dự định tương lai & Hẹn hò công việc",
+    "type": "drill",
+    "focusSummary": "Luyện FSI Lesson 34–35 nối câu điều kiện và kế hoạch tuần tới.",
+    "vocabBatch": [
+      463,
+      468
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#463–#468)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi11"
+  },
+  {
+    "day": 79,
+    "phase": 6,
+    "week": 12,
+    "title": "Ôn tập Từ vựng song sinh Hindi–Urdu (SM-2)",
+    "type": "review",
+    "focusSummary": "Luyện thẻ SM-2 phân biệt sắc thái từ cặp Hindi (Sanskrit) vs. Urdu (Ba Tư) như समय/वक़्त, मित्र/दोस्त.",
+    "vocabBatch": [
+      469,
+      474
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#469–#474)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 21",
+        "linkTo": "/lessons/l21"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l21"
+  },
+  {
+    "day": 80,
+    "phase": 6,
+    "week": 12,
+    "title": "Bài 22 (Phần 1): Cặp liên từ đối xứng अगर...तो & जब...तब",
+    "type": "lesson",
+    "focusSummary": "Dựng câu điều kiện và câu mệnh đề thời gian chuẩn cấu trúc đối xứng.",
+    "vocabBatch": [
+      475,
+      480
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#475–#480)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 22",
+        "linkTo": "/lessons/l22"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l22"
+  },
+  {
+    "day": 81,
+    "phase": 6,
+    "week": 12,
+    "title": "Bài 22 (Phần 2): Mệnh đề quan hệ जो...वह & जिस/जिन",
+    "type": "lesson",
+    "focusSummary": "Thực hành đặt mệnh đề जो lên trước và biến đổi cách xiên जिस/जिन.",
+    "vocabBatch": [
+      481,
+      486
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#481–#486)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 22",
+        "linkTo": "/lessons/l22"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l22"
+  },
+  {
+    "day": 82,
+    "phase": 6,
+    "week": 12,
+    "title": "Đọc hiểu 8: 'राजा दुष्यन्त और शकुन्तला' — Truyền thuyết Chiếc nhẫn",
+    "type": "reading",
+    "focusSummary": "Đọc truyện cổ điển cuối Tập I (A1+/A2), tổng hợp quá khứ, ने và câu phức.",
+    "vocabBatch": [
+      487,
+      492
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#487–#492)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 8",
+        "linkTo": "/readings/r8"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r8"
+  },
+  {
+    "day": 83,
+    "phase": 6,
+    "week": 12,
+    "title": "Phân tích văn bản & Thu âm tóm tắt truyện Shakuntala",
+    "type": "review",
+    "focusSummary": "Tự kể lại cốt truyện Shakuntala bằng tiếng Hindi trong 90 giây trên Phòng Thu âm.",
+    "vocabBatch": [
+      493,
+      498
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#493–#498)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Đọc hiểu có Audio & Quiz Bài đọc 8",
+        "linkTo": "/readings/r8"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r8"
+  },
+  {
+    "day": 84,
+    "phase": 6,
+    "week": 12,
+    "title": "Bài 23 (Phần 1): Hậu tố đa năng -वाला/-वाली/-वाले",
+    "type": "lesson",
+    "focusSummary": "Sử dụng thành thạo 3 sắc thái của -वाला: nghề nghiệp, đặc điểm và hành động sắp xảy ra.",
+    "vocabBatch": [
+      499,
+      504
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#499–#504)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 23",
+        "linkTo": "/lessons/l23"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l23"
+  },
+  {
+    "day": 85,
+    "phase": 6,
+    "week": 13,
+    "title": "Bài 23 (Phần 2): Khẩu ngữ quán trà & Từ đệm tự nhiên",
+    "type": "lesson",
+    "focusSummary": "Luyện ngữ điệu từ đệm अच्छा, अरे, तो, न để giao tiếp tự nhiên tại Ấn Độ.",
+    "vocabBatch": [
+      505,
+      510
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#505–#510)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 23",
+        "linkTo": "/lessons/l23"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l23"
+  },
+  {
+    "day": 86,
+    "phase": 6,
+    "week": 13,
+    "title": "Ôn tập tổng hợp 8 Tình huống Giao tiếp Thực chiến",
+    "type": "communication",
+    "focusSummary": "Rà lại các mẫu câu cốt lõi từ sân bay, chợ, nhà hàng đến y tế không cần nhìn phiên âm.",
+    "vocabBatch": [
+      511,
+      516
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#511–#516)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện 12 mẫu câu & Hội thoại 2 vai",
+        "linkTo": "/communication/daily"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "scenarioSlug": "daily"
+  },
+  {
+    "day": 87,
+    "phase": 6,
+    "week": 13,
+    "title": "Tổng rà Phòng thí nghiệm: Số đếm 0–100 & Đồng hồ Ấn Độ",
+    "type": "drill",
+    "focusSummary": "Làm bài kiểm tra nghe số 0–100 và đọc giờ giấc सवा/साढ़े/पौने đạt độ chính xác >= 90%.",
+    "vocabBatch": [
+      515,
+      520
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#515–#520)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện phản xạ FSI / Số đếm & Giờ giấc",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi12"
+  },
+  {
+    "day": 88,
+    "phase": 6,
+    "week": 13,
+    "title": "Bài 24 (Phần 1): Tổng ôn 3 hệ thì & 4 lỗi người Việt hay gặp",
+    "type": "lesson",
+    "focusSummary": "Hệ thống hóa toàn bộ ngữ pháp Tập I (Ngày 1–90) và hoàn thành 8 bài tập tổng hợp.",
+    "vocabBatch": [
+      515,
+      520
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#515–#520)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 24",
+        "linkTo": "/lessons/l24"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l24"
+  },
+  {
+    "day": 89,
+    "phase": 6,
+    "week": 13,
+    "title": "Bài 24 (Phần 2): Diễn tập & Thu âm Bài nói Tốt nghiệp 5 phút",
+    "type": "review",
+    "focusSummary": "Lập dàn ý quá khứ–hiện tại–tương lai và thu âm hoàn chỉnh bài nói tốt nghiệp trên Phòng Thu âm.",
+    "vocabBatch": [
+      515,
+      520
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#515–#520)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Khẩu hình & Bài tập Bài 24",
+        "linkTo": "/lessons/l24"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l24"
+  },
+  {
+    "day": 90,
+    "phase": 6,
+    "week": 13,
+    "title": "Kỳ thi Tốt nghiệp Chặng VI (Ngày 90) & Mở Tập II",
+    "type": "checkpoint",
+    "focusSummary": "Hoàn thành Bài thi Tổng kết Ngày 90 (A1+/A2), xuất bản sao lưu JSON và chuẩn bị lộ trình Tập II.",
+    "vocabBatch": [
+      515,
+      520
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ mới (#515–#520)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Làm Bài thi Chặng 6 (đạt >= 75%)",
+        "linkTo": "/practice?tab=checkpoints"
+      },
+      {
+        "minutes": 10,
+        "label": "Shadowing không nhìn phiên âm (Phiên 60 phút)",
+        "linkTo": "/timer"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 3–5 câu & kiểm âm chuẩn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp6"
+  },
+  {
+    "day": 91,
+    "phase": 7,
+    "week": 13,
+    "title": "Bài 25: Đại từ & Tính từ Bất định (कुछ / कोई / किसी) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L25.",
+    "vocabBatch": [
+      563,
+      566
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#563–#566)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L25",
+        "linkTo": "/lessons/l25"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L25 (tắt phiên âm)",
+        "linkTo": "/lessons/l25"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l25"
+  },
+  {
+    "day": 92,
+    "phase": 7,
+    "week": 14,
+    "title": "Bài 25: Đại từ & Tính từ Bất định (कुछ / कोई / किसी) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L25.",
+    "vocabBatch": [
+      567,
+      570
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#567–#570)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L25",
+        "linkTo": "/lessons/l25"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l25"
+  },
+  {
+    "day": 93,
+    "phase": 7,
+    "week": 14,
+    "title": "FSI Bài 41: Phản xạ Thức Giả định & Lời đề nghị (M–C Phase)",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      571,
+      574
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#571–#574)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI13",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L25",
+        "linkTo": "/lessons/l25"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi13"
+  },
+  {
+    "day": 94,
+    "phase": 7,
+    "week": 14,
+    "title": "Bài 26: Thức Giả định — Cấu tạo, Phủ định न & Đề nghị (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L26.",
+    "vocabBatch": [
+      575,
+      578
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#575–#578)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L26",
+        "linkTo": "/lessons/l26"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L26 (tắt phiên âm)",
+        "linkTo": "/lessons/l26"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l26"
+  },
+  {
+    "day": 95,
+    "phase": 7,
+    "week": 14,
+    "title": "Bài 26: Thức Giả định — Cấu tạo, Phủ định न & Đề nghị (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L26.",
+    "vocabBatch": [
+      579,
+      582
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#579–#582)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L26",
+        "linkTo": "/lessons/l26"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l26"
+  },
+  {
+    "day": 96,
+    "phase": 7,
+    "week": 14,
+    "title": "Đọc B1 #9: सेठ जी का नौकर (Người hầu của ông chủ giàu)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      583,
+      586
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#583–#586)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R9",
+        "linkTo": "/readings/seth_ji_ka_naukar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/seth_ji_ka_naukar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r9"
+  },
+  {
+    "day": 97,
+    "phase": 7,
+    "week": 14,
+    "title": "Bài 27: Giả định trong Ước muốn (कि), Điều kiện & Nghi ngờ (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L27.",
+    "vocabBatch": [
+      587,
+      590
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#587–#590)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L27",
+        "linkTo": "/lessons/l27"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L27 (tắt phiên âm)",
+        "linkTo": "/lessons/l27"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l27"
+  },
+  {
+    "day": 98,
+    "phase": 7,
+    "week": 14,
+    "title": "Bài 27: Giả định trong Ước muốn (कि), Điều kiện & Nghi ngờ (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L27.",
+    "vocabBatch": [
+      591,
+      594
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#591–#594)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L27",
+        "linkTo": "/lessons/l27"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l27"
+  },
+  {
+    "day": 99,
+    "phase": 7,
+    "week": 15,
+    "title": "Luyện nói nâng cao: Đặt phòng, Khiếu nại lịch sự (-इयेगा) & Kể chuyện",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      595,
+      598
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#595–#598)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_hotel"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng VII",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_hotel"
+  },
+  {
+    "day": 100,
+    "phase": 7,
+    "week": 15,
+    "title": "Bài 28: Mệnh lệnh Siêu lịch sự (-इयेगा), कहना & Cảm giác लगना (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L28.",
+    "vocabBatch": [
+      599,
+      602
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#599–#602)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L28",
+        "linkTo": "/lessons/l28"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L28 (tắt phiên âm)",
+        "linkTo": "/lessons/l28"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l28"
+  },
+  {
+    "day": 101,
+    "phase": 7,
+    "week": 15,
+    "title": "Bài 28: Mệnh lệnh Siêu lịch sự (-इयेगा), कहना & Cảm giác लगना (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L28.",
+    "vocabBatch": [
+      603,
+      606
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#603–#606)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L28",
+        "linkTo": "/lessons/l28"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l28"
+  },
+  {
+    "day": 102,
+    "phase": 7,
+    "week": 15,
+    "title": "Luyện Phản xạ Ngữ pháp Chặng VII (L27–L28)",
+    "type": "drill",
+    "focusSummary": "Rèn chuyển đổi câu tốc độ cao, luyện nghe chậm–nhanh và khắc phục triệt để các ngoại lệ của Chặng VII.",
+    "vocabBatch": [
+      607,
+      610
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#607–#610)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện lại FSI FSI13 & Phòng thí nghiệm",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing toàn bộ câu mẫu L28",
+        "linkTo": "/lessons/l28"
+      },
+      {
+        "minutes": 10,
+        "label": "Thu âm trả lời 5 câu hỏi nhanh",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi13"
+  },
+  {
+    "day": 103,
+    "phase": 7,
+    "week": 15,
+    "title": "Đọc B1 #10: आगरा और ताज महल (Agra, Taj Mahal & Trả giá xe kéo)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu sâu bài đọc văn hóa–lịch sử thứ hai của Chặng VII, đối chiếu văn phong Hindi–Urdu và trả lời trắc nghiệm.",
+    "vocabBatch": [
+      611,
+      614
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#611–#614)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R10",
+        "linkTo": "/readings/agra_taj_mahal"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi chép cụm từ cố định & giới từ phức",
+        "linkTo": "/readings/agra_taj_mahal"
+      },
+      {
+        "minutes": 10,
+        "label": "Kể lại câu chuyện bằng lời của chính bạn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r10"
+  },
+  {
+    "day": 104,
+    "phase": 7,
+    "week": 15,
+    "title": "Tổng ôn Hệ thống Chặng VII (L25–L28)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng VII và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      615,
+      618
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng VII (#615–#618)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L25–L28",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng VII",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 105,
+    "phase": 7,
+    "week": 15,
+    "title": "Bài thi Chặng VII (Ngày 105): Giả định, Bất định & Nghi thức Bậc cao",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng VII (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      619,
+      622
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#619–#622)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng VII (CP7)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng VII",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp7"
+  },
+  {
+    "day": 106,
+    "phase": 8,
+    "week": 16,
+    "title": "Bài 29: Thì Phỏng đoán (होगा / -ता होगा / -रहा होगा) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L29.",
+    "vocabBatch": [
+      623,
+      626
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#623–#626)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L29",
+        "linkTo": "/lessons/l29"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L29 (tắt phiên âm)",
+        "linkTo": "/lessons/l29"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l29"
+  },
+  {
+    "day": 107,
+    "phase": 8,
+    "week": 16,
+    "title": "Bài 29: Thì Phỏng đoán (होगा / -ता होगा / -रहा होगा) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L29.",
+    "vocabBatch": [
+      627,
+      630
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#627–#630)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L29",
+        "linkTo": "/lessons/l29"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l29"
+  },
+  {
+    "day": 108,
+    "phase": 8,
+    "week": 16,
+    "title": "FSI Bài 47: Phản xạ Thì Phỏng đoán Đơn, Tiếp diễn & Hoàn thành",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      631,
+      634
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#631–#634)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI14",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L29",
+        "linkTo": "/lessons/l29"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi14"
+  },
+  {
+    "day": 109,
+    "phase": 8,
+    "week": 16,
+    "title": "Bài 30: Hệ thống 4 thì Hoàn thành & Ngoại lệ 0-ने (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L30.",
+    "vocabBatch": [
+      635,
+      638
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#635–#638)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L30",
+        "linkTo": "/lessons/l30"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L30 (tắt phiên âm)",
+        "linkTo": "/lessons/l30"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l30"
+  },
+  {
+    "day": 110,
+    "phase": 8,
+    "week": 16,
+    "title": "Bài 30: Hệ thống 4 thì Hoàn thành & Ngoại lệ 0-ने (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L30.",
+    "vocabBatch": [
+      639,
+      642
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#639–#642)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L30",
+        "linkTo": "/lessons/l30"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l30"
+  },
+  {
+    "day": 111,
+    "phase": 8,
+    "week": 16,
+    "title": "Đọc B1 #11: दिल्ली स्टेशन का कुली और हरिद्वार (Ga Delhi & Thánh địa Haridwar)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      643,
+      646
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#643–#646)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R11",
+        "linkTo": "/readings/delhi_station_haridwar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/delhi_station_haridwar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r11"
+  },
+  {
+    "day": 112,
+    "phase": 8,
+    "week": 16,
+    "title": "Bài 31: Giới từ Phức (संयुक्त परसर्ग) & Trạng từ (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L31.",
+    "vocabBatch": [
+      647,
+      650
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#647–#650)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L31",
+        "linkTo": "/lessons/l31"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L31 (tắt phiên âm)",
+        "linkTo": "/lessons/l31"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l31"
+  },
+  {
+    "day": 113,
+    "phase": 8,
+    "week": 17,
+    "title": "Bài 31: Giới từ Phức (संयुक्त परसर्ग) & Trạng từ (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L31.",
+    "vocabBatch": [
+      651,
+      654
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#651–#654)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L31",
+        "linkTo": "/lessons/l31"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l31"
+  },
+  {
+    "day": 114,
+    "phase": 8,
+    "week": 17,
+    "title": "Luyện nói nâng cao: Thương lượng nhà ga, hỏi lộ trình với -कर & बिना",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      655,
+      658
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#655–#658)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_transport"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng VIII",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_transport"
+  },
+  {
+    "day": 115,
+    "phase": 8,
+    "week": 17,
+    "title": "Bài 32: Cấu trúc बिना + Phân từ Quá khứ & Liên kết -कर (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L32.",
+    "vocabBatch": [
+      659,
+      662
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#659–#662)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L32",
+        "linkTo": "/lessons/l32"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L32 (tắt phiên âm)",
+        "linkTo": "/lessons/l32"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l32"
+  },
+  {
+    "day": 116,
+    "phase": 8,
+    "week": 17,
+    "title": "Bài 32: Cấu trúc बिना + Phân từ Quá khứ & Liên kết -कर (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L32.",
+    "vocabBatch": [
+      663,
+      666
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#663–#666)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L32",
+        "linkTo": "/lessons/l32"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l32"
+  },
+  {
+    "day": 117,
+    "phase": 8,
+    "week": 17,
+    "title": "FSI Tập II: Phản xạ Chuỗi hành động -कर & बिना + Phân từ Quá khứ",
+    "type": "drill",
+    "focusSummary": "Tăng tốc phản xạ nói không dịch thầm qua bài tập M-Phase & C-Phase nâng cao của Chặng VIII.",
+    "vocabBatch": [
+      667,
+      670
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#667–#670)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI19",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn bài tập khó nhất của L31 & L32",
+        "linkTo": "/lessons/l32"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm & đối chiếu nhịp điệu bản xứ",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi19"
+  },
+  {
+    "day": 118,
+    "phase": 8,
+    "week": 17,
+    "title": "Nghe chép Chính tả & Phân tích Văn bản B1 (R11)",
+    "type": "review",
+    "focusSummary": "Nghe lại toàn bộ bài đọc B1 Chặng VIII ở tốc độ bản xứ, chép chính tả đoạn trọng tâm và luyện đọc diễn cảm.",
+    "vocabBatch": [
+      671,
+      674
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#671–#674)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Nghe chép & Shadowing bài đọc R11",
+        "linkTo": "/readings/delhi_station_haridwar"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn hệ số đếm, phân số & giờ giấc nâng cao",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Đọc to ghi âm trọn bài đọc không nhìn phiên âm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r11"
+  },
+  {
+    "day": 119,
+    "phase": 8,
+    "week": 17,
+    "title": "Tổng ôn Hệ thống Chặng VIII (L29–L32)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng VIII và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      675,
+      678
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng VIII (#675–#678)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L29–L32",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng VIII",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 120,
+    "phase": 8,
+    "week": 18,
+    "title": "Bài thi Chặng VIII (Ngày 120): Phỏng đoán, 4 thì Hoàn thành & Giới từ Phức",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng VIII (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      679,
+      682
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#679–#682)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng VIII (CP8)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng VIII",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp8"
+  },
+  {
+    "day": 121,
+    "phase": 9,
+    "week": 18,
+    "title": "Bài 33: Phân từ Hiện tại (-ता हुआ, -ते हुए, -ते-ते) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L33.",
+    "vocabBatch": [
+      683,
+      686
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#683–#686)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L33",
+        "linkTo": "/lessons/l33"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L33 (tắt phiên âm)",
+        "linkTo": "/lessons/l33"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l33"
+  },
+  {
+    "day": 122,
+    "phase": 9,
+    "week": 18,
+    "title": "Bài 33: Phân từ Hiện tại (-ता हुआ, -ते हुए, -ते-ते) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L33.",
+    "vocabBatch": [
+      687,
+      690
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#687–#690)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L33",
+        "linkTo": "/lessons/l33"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l33"
+  },
+  {
+    "day": 123,
+    "phase": 9,
+    "week": 18,
+    "title": "FSI Bài 51: Phản xạ Phân từ Hiện tại (-ते हुए) & Quá khứ Trạng thái",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      691,
+      694
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#691–#694)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI18",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L33",
+        "linkTo": "/lessons/l33"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi18"
+  },
+  {
+    "day": 124,
+    "phase": 9,
+    "week": 18,
+    "title": "Bài 34: Phân từ Quá khứ (बैठा हुआ, पढ़ा-लिखा) & 6 Sắc thái -कर (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L34.",
+    "vocabBatch": [
+      695,
+      698
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#695–#698)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L34",
+        "linkTo": "/lessons/l34"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L34 (tắt phiên âm)",
+        "linkTo": "/lessons/l34"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l34"
+  },
+  {
+    "day": 125,
+    "phase": 9,
+    "week": 18,
+    "title": "Bài 34: Phân từ Quá khứ (बैठा हुआ, पढ़ा-लिखा) & 6 Sắc thái -कर (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L34.",
+    "vocabBatch": [
+      699,
+      702
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#699–#702)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L34",
+        "linkTo": "/lessons/l34"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l34"
+  },
+  {
+    "day": 126,
+    "phase": 9,
+    "week": 18,
+    "title": "Đọc B1 #12: भूत और महाभूत (Truyện dân gian Hồn ma và Đại ma)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      703,
+      706
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#703–#706)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R12",
+        "linkTo": "/readings/bhoot_aur_mahabhoot"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/bhoot_aur_mahabhoot"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r12"
+  },
+  {
+    "day": 127,
+    "phase": 9,
+    "week": 19,
+    "title": "Bài 35: Động từ Sắc thái Nâng cao (उठना, पड़ना, बैठना, डालना) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L35.",
+    "vocabBatch": [
+      707,
+      710
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#707–#710)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L35",
+        "linkTo": "/lessons/l35"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L35 (tắt phiên âm)",
+        "linkTo": "/lessons/l35"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l35"
+  },
+  {
+    "day": 128,
+    "phase": 9,
+    "week": 19,
+    "title": "Bài 35: Động từ Sắc thái Nâng cao (उठना, पड़ना, बैठना, डालना) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L35.",
+    "vocabBatch": [
+      711,
+      714
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#711–#714)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L35",
+        "linkTo": "/lessons/l35"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l35"
+  },
+  {
+    "day": 129,
+    "phase": 9,
+    "week": 19,
+    "title": "Luyện nói nâng cao: Miêu tả hàng thủ công Jaipur bằng Phân từ & Nội động",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      715,
+      718
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#715–#718)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_market"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng IX",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_market"
+  },
+  {
+    "day": 130,
+    "phase": 9,
+    "week": 19,
+    "title": "Bài 36: Cặp Nội động – Ngoại động Đối xứng (खुलना/खोलना, बिकना/बेचना) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L36.",
+    "vocabBatch": [
+      719,
+      722
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#719–#722)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L36",
+        "linkTo": "/lessons/l36"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L36 (tắt phiên âm)",
+        "linkTo": "/lessons/l36"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l36"
+  },
+  {
+    "day": 131,
+    "phase": 9,
+    "week": 19,
+    "title": "Bài 36: Cặp Nội động – Ngoại động Đối xứng (खुलना/खोलना, बिकना/बेचना) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L36.",
+    "vocabBatch": [
+      723,
+      726
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#723–#726)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L36",
+        "linkTo": "/lessons/l36"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l36"
+  },
+  {
+    "day": 132,
+    "phase": 9,
+    "week": 19,
+    "title": "Luyện Phản xạ Ngữ pháp Chặng IX (L35–L36)",
+    "type": "drill",
+    "focusSummary": "Rèn chuyển đổi câu tốc độ cao, luyện nghe chậm–nhanh và khắc phục triệt để các ngoại lệ của Chặng IX.",
+    "vocabBatch": [
+      727,
+      730
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#727–#730)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện lại FSI FSI18 & Phòng thí nghiệm",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing toàn bộ câu mẫu L36",
+        "linkTo": "/lessons/l36"
+      },
+      {
+        "minutes": 10,
+        "label": "Thu âm trả lời 5 câu hỏi nhanh",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi18"
+  },
+  {
+    "day": 133,
+    "phase": 9,
+    "week": 19,
+    "title": "Đọc B1 #13: जयपुर — गुलाबी शहर (Jaipur Thành phố Hồng & Hawa Mahal)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu sâu bài đọc văn hóa–lịch sử thứ hai của Chặng IX, đối chiếu văn phong Hindi–Urdu và trả lời trắc nghiệm.",
+    "vocabBatch": [
+      731,
+      734
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#731–#734)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R13",
+        "linkTo": "/readings/jaipur_gulabi_shahar"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi chép cụm từ cố định & giới từ phức",
+        "linkTo": "/readings/jaipur_gulabi_shahar"
+      },
+      {
+        "minutes": 10,
+        "label": "Kể lại câu chuyện bằng lời của chính bạn",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r13"
+  },
+  {
+    "day": 134,
+    "phase": 9,
+    "week": 20,
+    "title": "Tổng ôn Hệ thống Chặng IX (L33–L36)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng IX và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      735,
+      738
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng IX (#735–#738)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L33–L36",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng IX",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 135,
+    "phase": 9,
+    "week": 20,
+    "title": "Bài thi Chặng IX (Ngày 135): Phân từ, Động từ Sắc thái & Nội/Ngoại động",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng IX (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      739,
+      742
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#739–#742)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng IX (CP9)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng IX",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp9"
+  },
+  {
+    "day": 136,
+    "phase": 10,
+    "week": 20,
+    "title": "Bài 37: Động từ Sai khiến Trực tiếp (समझाना, दिखाना, खिलाना, पिलाना) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L37.",
+    "vocabBatch": [
+      743,
+      746
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#743–#746)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L37",
+        "linkTo": "/lessons/l37"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L37 (tắt phiên âm)",
+        "linkTo": "/lessons/l37"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l37"
+  },
+  {
+    "day": 137,
+    "phase": 10,
+    "week": 20,
+    "title": "Bài 37: Động từ Sai khiến Trực tiếp (समझाना, दिखाना, खिलाना, पिलाना) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L37.",
+    "vocabBatch": [
+      747,
+      750
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#747–#750)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L37",
+        "linkTo": "/lessons/l37"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l37"
+  },
+  {
+    "day": 138,
+    "phase": 10,
+    "week": 20,
+    "title": "FSI Bài 49: Phản xạ Hệ 3 tầng Nội động – Ngoại động – Sai khiến (-वाना)",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      751,
+      754
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#751–#754)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI16",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L37",
+        "linkTo": "/lessons/l37"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi16"
+  },
+  {
+    "day": 139,
+    "phase": 10,
+    "week": 20,
+    "title": "Bài 38: Động từ Sai khiến Gián tiếp (-वाना) & Tác nhân से (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L38.",
+    "vocabBatch": [
+      755,
+      758
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#755–#758)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L38",
+        "linkTo": "/lessons/l38"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L38 (tắt phiên âm)",
+        "linkTo": "/lessons/l38"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l38"
+  },
+  {
+    "day": 140,
+    "phase": 10,
+    "week": 20,
+    "title": "Bài 38: Động từ Sai khiến Gián tiếp (-वाना) & Tác nhân से (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L38.",
+    "vocabBatch": [
+      759,
+      762
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#759–#762)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L38",
+        "linkTo": "/lessons/l38"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l38"
+  },
+  {
+    "day": 141,
+    "phase": 10,
+    "week": 21,
+    "title": "Đọc B1 #14: फ़तहपुर सीकरी — अकबर की राजधानी (Kinh đô của Hoàng đế Akbar)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      763,
+      766
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#763–#766)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R14",
+        "linkTo": "/readings/fatehpur_sikri"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/fatehpur_sikri"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r14"
+  },
+  {
+    "day": 142,
+    "phase": 10,
+    "week": 21,
+    "title": "Bài 39: Trợ động từ वाला ('Sắp sửa') & Khung Thời gian से / हुए (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L39.",
+    "vocabBatch": [
+      767,
+      770
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#767–#770)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L39",
+        "linkTo": "/lessons/l39"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L39 (tắt phiên âm)",
+        "linkTo": "/lessons/l39"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l39"
+  },
+  {
+    "day": 143,
+    "phase": 10,
+    "week": 21,
+    "title": "Bài 39: Trợ động từ वाला ('Sắp sửa') & Khung Thời gian से / हुए (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L39.",
+    "vocabBatch": [
+      771,
+      774
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#771–#774)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L39",
+        "linkTo": "/lessons/l39"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l39"
+  },
+  {
+    "day": 144,
+    "phase": 10,
+    "week": 21,
+    "title": "Luyện nói nâng cao: Lịch trình sắp khởi hành (-नेवाला) & Nhờ dịch vụ (-वाना)",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      775,
+      778
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#775–#778)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_airport"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng X",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_airport"
+  },
+  {
+    "day": 145,
+    "phase": 10,
+    "week": 21,
+    "title": "Bài 40: Đối lập होना Tĩnh (था) vs. Động (हुआ) & Chân lý (होता है) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L40.",
+    "vocabBatch": [
+      779,
+      782
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#779–#782)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L40",
+        "linkTo": "/lessons/l40"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L40 (tắt phiên âm)",
+        "linkTo": "/lessons/l40"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l40"
+  },
+  {
+    "day": 146,
+    "phase": 10,
+    "week": 21,
+    "title": "Bài 40: Đối lập होना Tĩnh (था) vs. Động (हुआ) & Chân lý (होता है) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L40.",
+    "vocabBatch": [
+      783,
+      786
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#783–#786)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L40",
+        "linkTo": "/lessons/l40"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l40"
+  },
+  {
+    "day": 147,
+    "phase": 10,
+    "week": 21,
+    "title": "Luyện Phản xạ Ngữ pháp Chặng X (L39–L40)",
+    "type": "drill",
+    "focusSummary": "Rèn chuyển đổi câu tốc độ cao, luyện nghe chậm–nhanh và khắc phục triệt để các ngoại lệ của Chặng X.",
+    "vocabBatch": [
+      787,
+      790
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#787–#790)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện lại FSI FSI16 & Phòng thí nghiệm",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing toàn bộ câu mẫu L40",
+        "linkTo": "/lessons/l40"
+      },
+      {
+        "minutes": 10,
+        "label": "Thu âm trả lời 5 câu hỏi nhanh",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi16"
+  },
+  {
+    "day": 148,
+    "phase": 10,
+    "week": 22,
+    "title": "Nghe chép Chính tả & Phân tích Văn bản B1 (R14)",
+    "type": "review",
+    "focusSummary": "Nghe lại toàn bộ bài đọc B1 Chặng X ở tốc độ bản xứ, chép chính tả đoạn trọng tâm và luyện đọc diễn cảm.",
+    "vocabBatch": [
+      791,
+      794
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#791–#794)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Nghe chép & Shadowing bài đọc R14",
+        "linkTo": "/readings/fatehpur_sikri"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn hệ số đếm, phân số & giờ giấc nâng cao",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Đọc to ghi âm trọn bài đọc không nhìn phiên âm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r14"
+  },
+  {
+    "day": 149,
+    "phase": 10,
+    "week": 22,
+    "title": "Tổng ôn Hệ thống Chặng X (L37–L40)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng X và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      795,
+      798
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng X (#795–#798)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L37–L40",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng X",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 150,
+    "phase": 10,
+    "week": 22,
+    "title": "Bài thi Chặng X (Ngày 150): Sai khiến 2 tầng, वाला & होना Tĩnh–Động",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng X (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      799,
+      802
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#799–#802)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng X (CP10)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng X",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp10"
+  },
+  {
+    "day": 151,
+    "phase": 11,
+    "week": 22,
+    "title": "Bài 41: Mệnh đề Quan hệ Nâng cao (जिस/जिन/जिन्होंने) & Rút gọn -नेवाला (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L41.",
+    "vocabBatch": [
+      803,
+      806
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#803–#806)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L41",
+        "linkTo": "/lessons/l41"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L41 (tắt phiên âm)",
+        "linkTo": "/lessons/l41"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l41"
+  },
+  {
+    "day": 152,
+    "phase": 11,
+    "week": 22,
+    "title": "Bài 41: Mệnh đề Quan hệ Nâng cao (जिस/जिन/जिन्होंने) & Rút gọn -नेवाला (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L41.",
+    "vocabBatch": [
+      807,
+      810
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#807–#810)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L41",
+        "linkTo": "/lessons/l41"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l41"
+  },
+  {
+    "day": 153,
+    "phase": 11,
+    "week": 22,
+    "title": "FSI Bài 50: Phản xạ Thể Bị động & Bất lực Thể chất (मुझसे नहीं...)",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      811,
+      814
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#811–#814)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI17",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L41",
+        "linkTo": "/lessons/l41"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi17"
+  },
+  {
+    "day": 154,
+    "phase": 11,
+    "week": 22,
+    "title": "Bài 42: Thể Bị động (कर्मवाच्य) & Tác nhân trang trọng के द्वारा (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L42.",
+    "vocabBatch": [
+      815,
+      818
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#815–#818)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L42",
+        "linkTo": "/lessons/l42"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L42 (tắt phiên âm)",
+        "linkTo": "/lessons/l42"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l42"
+  },
+  {
+    "day": 155,
+    "phase": 11,
+    "week": 23,
+    "title": "Bài 42: Thể Bị động (कर्मवाच्य) & Tác nhân trang trọng के द्वारा (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L42.",
+    "vocabBatch": [
+      819,
+      822
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#819–#822)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L42",
+        "linkTo": "/lessons/l42"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l42"
+  },
+  {
+    "day": 156,
+    "phase": 11,
+    "week": 23,
+    "title": "Đọc B1 #15: लखनऊ और ईद का त्योहार (Lucknow, Imambara & Lễ hội Eid)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      823,
+      826
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#823–#826)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R15",
+        "linkTo": "/readings/lucknow_eid"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/lucknow_eid"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r15"
+  },
+  {
+    "day": 157,
+    "phase": 11,
+    "week": 23,
+    "title": "Bài 43: Cấu trúc Bất lực Thể chất/Tâm lý (मुझसे नहीं किया जाता) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L43.",
+    "vocabBatch": [
+      827,
+      830
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#827–#830)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L43",
+        "linkTo": "/lessons/l43"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L43 (tắt phiên âm)",
+        "linkTo": "/lessons/l43"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l43"
+  },
+  {
+    "day": 158,
+    "phase": 11,
+    "week": 23,
+    "title": "Bài 43: Cấu trúc Bất lực Thể chất/Tâm lý (मुझसे नहीं किया जाता) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L43.",
+    "vocabBatch": [
+      831,
+      834
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#831–#834)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L43",
+        "linkTo": "/lessons/l43"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l43"
+  },
+  {
+    "day": 159,
+    "phase": 11,
+    "week": 23,
+    "title": "Luyện nói nâng cao: Từ chối khéo bằng mẫu Bất lực & Kể phong tục bằng Bị động",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      835,
+      838
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#835–#838)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_restaurant"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng XI",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_restaurant"
+  },
+  {
+    "day": 160,
+    "phase": 11,
+    "week": 23,
+    "title": "Bài 44: Thể Tái diễn (-आ करना) & Liên tục (-ता रहना / जाना / आना) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L44.",
+    "vocabBatch": [
+      839,
+      842
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#839–#842)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L44",
+        "linkTo": "/lessons/l44"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L44 (tắt phiên âm)",
+        "linkTo": "/lessons/l44"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l44"
+  },
+  {
+    "day": 161,
+    "phase": 11,
+    "week": 23,
+    "title": "Bài 44: Thể Tái diễn (-आ करना) & Liên tục (-ता रहना / जाना / आना) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L44.",
+    "vocabBatch": [
+      843,
+      846
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#843–#846)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L44",
+        "linkTo": "/lessons/l44"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l44"
+  },
+  {
+    "day": 162,
+    "phase": 11,
+    "week": 24,
+    "title": "FSI Tập II: Phản xạ Thể Tái diễn (जाया करना) & Cho phép (-ने देना)",
+    "type": "drill",
+    "focusSummary": "Tăng tốc phản xạ nói không dịch thầm qua bài tập M-Phase & C-Phase nâng cao của Chặng XI.",
+    "vocabBatch": [
+      847,
+      850
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#847–#850)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI20",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn bài tập khó nhất của L43 & L44",
+        "linkTo": "/lessons/l44"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm & đối chiếu nhịp điệu bản xứ",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi20"
+  },
+  {
+    "day": 163,
+    "phase": 11,
+    "week": 24,
+    "title": "Nghe chép Chính tả & Phân tích Văn bản B1 (R15)",
+    "type": "review",
+    "focusSummary": "Nghe lại toàn bộ bài đọc B1 Chặng XI ở tốc độ bản xứ, chép chính tả đoạn trọng tâm và luyện đọc diễn cảm.",
+    "vocabBatch": [
+      851,
+      854
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#851–#854)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Nghe chép & Shadowing bài đọc R15",
+        "linkTo": "/readings/lucknow_eid"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn hệ số đếm, phân số & giờ giấc nâng cao",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Đọc to ghi âm trọn bài đọc không nhìn phiên âm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r15"
+  },
+  {
+    "day": 164,
+    "phase": 11,
+    "week": 24,
+    "title": "Tổng ôn Hệ thống Chặng XI (L41–L44)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng XI và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      855,
+      858
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng XI (#855–#858)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L41–L44",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng XI",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 165,
+    "phase": 11,
+    "week": 24,
+    "title": "Bài thi Chặng XI (Ngày 165): Quan hệ, Bị động, Bất lực & Thể Tái diễn",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng XI (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      859,
+      862
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#859–#862)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng XI (CP11)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng XI",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp11"
+  },
+  {
+    "day": 166,
+    "phase": 12,
+    "week": 24,
+    "title": "Bài 45: Cấu trúc Cho phép (-ने देना) & Khởi phát (-ने लगना) (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L45.",
+    "vocabBatch": [
+      863,
+      866
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#863–#866)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L45",
+        "linkTo": "/lessons/l45"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L45 (tắt phiên âm)",
+        "linkTo": "/lessons/l45"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l45"
+  },
+  {
+    "day": 167,
+    "phase": 12,
+    "week": 24,
+    "title": "Bài 45: Cấu trúc Cho phép (-ने देना) & Khởi phát (-ने लगना) (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L45.",
+    "vocabBatch": [
+      867,
+      870
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#867–#870)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L45",
+        "linkTo": "/lessons/l45"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l45"
+  },
+  {
+    "day": 168,
+    "phase": 12,
+    "week": 24,
+    "title": "FSI Bài 48: Phản xạ Điều kiện Không có thật & Cảm thán काश कि",
+    "type": "drill",
+    "focusSummary": "Luyện xây câu ngược (Backwards Buildup), khuôn thay thế M-Phase và đối thoại ứng dụng C-Phase chuẩn FSI.",
+    "vocabBatch": [
+      871,
+      874
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#871–#874)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành tổ hợp FSI FSI15",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh Pattern Drill L45",
+        "linkTo": "/lessons/l45"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm đối thoại C-Phase & tự chấm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi15"
+  },
+  {
+    "day": 169,
+    "phase": 12,
+    "week": 25,
+    "title": "Bài 46: Toàn tập 5 Nghĩa cốt lõi của लगना (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L46.",
+    "vocabBatch": [
+      875,
+      878
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#875–#878)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L46",
+        "linkTo": "/lessons/l46"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L46 (tắt phiên âm)",
+        "linkTo": "/lessons/l46"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l46"
+  },
+  {
+    "day": 170,
+    "phase": 12,
+    "week": 25,
+    "title": "Bài 46: Toàn tập 5 Nghĩa cốt lõi của लगना (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L46.",
+    "vocabBatch": [
+      879,
+      882
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#879–#882)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L46",
+        "linkTo": "/lessons/l46"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l46"
+  },
+  {
+    "day": 171,
+    "phase": 12,
+    "week": 25,
+    "title": "Đọc B1 #16: आकाशवाणी दिल्ली — विश्व समाचार व मौसम (Bản tin Đài Phát thanh Ấn Độ)",
+    "type": "reading",
+    "focusSummary": "Đọc hiểu văn bản nguyên bản UT Austin Part 2 không phiên âm, nghe bản thu toàn bài và làm 4 câu hỏi đọc hiểu.",
+    "vocabBatch": [
+      883,
+      886
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#883–#886)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Đọc hiểu & xem Video B1 R16",
+        "linkTo": "/readings/akashvani_samachar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tra cứu chú giải từ vựng & sắc thái văn hóa",
+        "linkTo": "/readings/akashvani_samachar"
+      },
+      {
+        "minutes": 10,
+        "label": "Tóm tắt nội dung bài đọc bằng miệng (2 phút)",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r16"
+  },
+  {
+    "day": 172,
+    "phase": 12,
+    "week": 25,
+    "title": "Bài 47: Thức Giả định Không có thật (अगर पढ़ता, तो...) & काश कि (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L47.",
+    "vocabBatch": [
+      887,
+      890
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#887–#890)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L47",
+        "linkTo": "/lessons/l47"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L47 (tắt phiên âm)",
+        "linkTo": "/lessons/l47"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l47"
+  },
+  {
+    "day": 173,
+    "phase": 12,
+    "week": 25,
+    "title": "Bài 47: Thức Giả định Không có thật (अगर पढ़ता, तो...) & काश कि (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L47.",
+    "vocabBatch": [
+      891,
+      894
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#891–#894)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L47",
+        "linkTo": "/lessons/l47"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l47"
+  },
+  {
+    "day": 174,
+    "phase": 12,
+    "week": 25,
+    "title": "Diễn thuyết Tốt nghiệp B1 (10 phút): Trình bày quan điểm không nhìn phiên âm",
+    "type": "communication",
+    "focusSummary": "Áp dụng trực tiếp cấu trúc ngữ pháp Tập II vào tình huống giao tiếp thực chiến với video khẩu hình và ghi âm đối thoại.",
+    "vocabBatch": [
+      895,
+      898
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#895–#898)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Luyện hội thoại & mở rộng mẫu câu B1",
+        "linkTo": "/communication/comm_health"
+      },
+      {
+        "minutes": 15,
+        "label": "Thu âm độc thoại 3–5 phút tích hợp ngữ pháp Chặng XII",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Bấm giờ ôn tổng hợp 60 phút",
+        "linkTo": "/timer"
+      }
+    ],
+    "scenarioSlug": "comm_health"
+  },
+  {
+    "day": 175,
+    "phase": 12,
+    "week": 25,
+    "title": "Bài 48: Tổng hợp Ma trận 17 dạng Động từ, Báo chí & Diễn thuyết B1 (Phần 1)",
+    "type": "lesson",
+    "focusSummary": "Xem video khẩu hình, đọc lý thuyết học thuật và luyện 6 câu mẫu + Pattern Drill của L48.",
+    "vocabBatch": [
+      899,
+      902
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#899–#902)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Học Video, Lý thuyết & Pattern Drill L48",
+        "linkTo": "/lessons/l48"
+      },
+      {
+        "minutes": 15,
+        "label": "Shadowing chậm → chuẩn L48 (tắt phiên âm)",
+        "linkTo": "/lessons/l48"
+      },
+      {
+        "minutes": 10,
+        "label": "Tự thu âm 5 câu ứng dụng chuẩn B1",
+        "linkTo": "/speaking"
+      }
+    ],
+    "lessonId": "l48"
+  },
+  {
+    "day": 176,
+    "phase": 12,
+    "week": 26,
+    "title": "Bài 48: Tổng hợp Ma trận 17 dạng Động từ, Báo chí & Diễn thuyết B1 (Phần 2: Bài tập & Ứng dụng)",
+    "type": "lesson",
+    "focusSummary": "Hoàn thành trọn bộ 8 bài tập đa dạng (nghe chép, biến đổi, sắp xếp) và tự đặt câu mở rộng cho L48.",
+    "vocabBatch": [
+      903,
+      906
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#903–#906)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Hoàn thành 8 bài tập chuyên sâu L48",
+        "linkTo": "/lessons/l48"
+      },
+      {
+        "minutes": 15,
+        "label": "Luyện phản xạ nói không nhìn phiên âm",
+        "linkTo": "/speaking"
+      },
+      {
+        "minutes": 10,
+        "label": "Tổng kết lỗi sai vào sổ tay ngữ pháp",
+        "linkTo": "/timer"
+      }
+    ],
+    "lessonId": "l48"
+  },
+  {
+    "day": 177,
+    "phase": 12,
+    "week": 26,
+    "title": "Luyện Phản xạ Ngữ pháp Chặng XII (L47–L48)",
+    "type": "drill",
+    "focusSummary": "Rèn chuyển đổi câu tốc độ cao, luyện nghe chậm–nhanh và khắc phục triệt để các ngoại lệ của Chặng XII.",
+    "vocabBatch": [
+      907,
+      910
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#907–#910)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Luyện lại FSI FSI15 & Phòng thí nghiệm",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 20,
+        "label": "Shadowing toàn bộ câu mẫu L48",
+        "linkTo": "/lessons/l48"
+      },
+      {
+        "minutes": 10,
+        "label": "Thu âm trả lời 5 câu hỏi nhanh",
+        "linkTo": "/speaking"
+      }
+    ],
+    "drillId": "fsi15"
+  },
+  {
+    "day": 178,
+    "phase": 12,
+    "week": 26,
+    "title": "Nghe chép Chính tả & Phân tích Văn bản B1 (R16)",
+    "type": "review",
+    "focusSummary": "Nghe lại toàn bộ bài đọc B1 Chặng XII ở tốc độ bản xứ, chép chính tả đoạn trọng tâm và luyện đọc diễn cảm.",
+    "vocabBatch": [
+      911,
+      914
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Ôn SM-2 & nạp từ B1 (#911–#914)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 25,
+        "label": "Nghe chép & Shadowing bài đọc R16",
+        "linkTo": "/readings/akashvani_samachar"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn hệ số đếm, phân số & giờ giấc nâng cao",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Đọc to ghi âm trọn bài đọc không nhìn phiên âm",
+        "linkTo": "/speaking"
+      }
+    ],
+    "readingId": "r16"
+  },
+  {
+    "day": 179,
+    "phase": 12,
+    "week": 26,
+    "title": "Tổng ôn Hệ thống Chặng XII (L45–L48)",
+    "type": "review",
+    "focusSummary": "Hệ thống hóa toàn bộ công thức, ngoại lệ, bảng từ vựng Chặng XII và kiểm tra lại mọi câu sai trước ngày thi.",
+    "vocabBatch": [
+      915,
+      918
+    ],
+    "tasks": [
+      {
+        "minutes": 15,
+        "label": "Ôn sạch hàng đợi SM-2 toàn Chặng XII (#915–#918)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 20,
+        "label": "Tổng ôn 4 bài học L45–L48",
+        "linkTo": "/lessons"
+      },
+      {
+        "minutes": 15,
+        "label": "Ôn nhanh FSI & Ghi chú so sánh Việt–Hindi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Chuẩn bị tâm thế cho Bài thi Chặng XII",
+        "linkTo": "/timer"
+      }
+    ]
+  },
+  {
+    "day": 180,
+    "phase": 12,
+    "week": 26,
+    "title": "Kỳ thi Tốt nghiệp Chặng XII (Ngày 180): Đánh giá Toàn diện B1 (Tập I + II)",
+    "type": "checkpoint",
+    "focusSummary": "Làm Bài thi Kiểm tra Chặng XII (10 câu tổng hợp Nghe – Ngữ pháp – Đọc hiểu, chuẩn đạt >= 75%) và xuất bản sao lưu JSON.",
+    "vocabBatch": [
+      919,
+      922
+    ],
+    "tasks": [
+      {
+        "minutes": 10,
+        "label": "Khởi động nhanh SM-2 (#919–#922)",
+        "linkTo": "/flashcards"
+      },
+      {
+        "minutes": 30,
+        "label": "Thi Bài kiểm tra Chặng XII (CP12)",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Rà soát giải thích chi tiết từng câu hỏi",
+        "linkTo": "/practice"
+      },
+      {
+        "minutes": 10,
+        "label": "Ghi âm bài nói tổng kết Chặng XII",
+        "linkTo": "/speaking"
+      }
+    ],
+    "checkpointId": "cp12"
+  }
+]

@@ -1190,5 +1190,925 @@
         "audioUrl": "/media/audio/fsi/fsi12_c3.mp3"
       }
     ]
+  },
+  {
+    "id": "fsi13",
+    "number": 13,
+    "phase": 7,
+    "fsiLessonRef": "FSI Lesson 41 & UT Austin §47 — Subjunctive Mood Drills",
+    "title": "Phản xạ Thức Giả định, Lời đề nghị & Phủ định न",
+    "hindiTitle": "संभावनार्थ अभ्यास (FSI ४१)",
+    "grammarFocus": "Chuyển nhanh từ câu trần thuật sang lời đề nghị (आओ...करें), xin phép ngôi 1 (क्या मैं...लूँ?) và câu ước muốn sau चाहना कि + Thức Giả định.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi13_bb1",
+        "step": 1,
+        "hi": "बात करें।",
+        "ro": "bāt karẽ.",
+        "vi": "...nói chuyện nhé.",
+        "audioUrl": "/media/audio/fsi/fsi13_bb1.mp3"
+      },
+      {
+        "id": "fsi13_bb2",
+        "step": 2,
+        "hi": "हिंदी में बात करें।",
+        "ro": "hindī mẽ bāt karẽ.",
+        "vi": "...nói chuyện bằng tiếng Hindi.",
+        "audioUrl": "/media/audio/fsi/fsi13_bb2.mp3"
+      },
+      {
+        "id": "fsi13_bb3",
+        "step": 3,
+        "hi": "कि हम हिंदी में बात करें।",
+        "ro": "ki ham hindī mẽ bāt karẽ.",
+        "vi": "...rằng chúng ta nói tiếng Hindi.",
+        "audioUrl": "/media/audio/fsi/fsi13_bb3.mp3"
+      },
+      {
+        "id": "fsi13_bb4",
+        "step": 4,
+        "hi": "मैं चाहता हूँ कि हम हिंदी में बात करें।",
+        "ro": "maĩ cāhtā hū̃ ki ham hindī mẽ bāt karẽ.",
+        "vi": "Tôi muốn chúng ta trò chuyện bằng tiếng Hindi.",
+        "audioUrl": "/media/audio/fsi/fsi13_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi13_m1",
+        "hi": "क्या मैं खिड़की खोल दूँ?",
+        "ro": "kyā maĩ khiṛkī khol dū̃?",
+        "vi": "Tôi mở cửa sổ ra nhé?",
+        "slotHighlight": "खोल दूँ (xin phép ngôi 1)",
+        "audioUrl": "/media/audio/fsi/fsi13_m1.mp3"
+      },
+      {
+        "id": "fsi13_m2",
+        "hi": "आओ, पहले कुछ चाय पी लें।",
+        "ro": "āo, pahle kuch cāy pī lẽ.",
+        "vi": "Nào, trước tiên uống chút trà nhé.",
+        "slotHighlight": "पी लें (rủ rê ngôi हम)",
+        "audioUrl": "/media/audio/fsi/fsi13_m2.mp3"
+      },
+      {
+        "id": "fsi13_m3",
+        "hi": "कृपया आज शाम देर से न आएँ।",
+        "ro": "kṛpayā āj śām der se na āẽ.",
+        "vi": "Chiều nay xin đừng đến muộn nhé.",
+        "slotHighlight": "न आएँ (phủ định न)",
+        "audioUrl": "/media/audio/fsi/fsi13_m3.mp3"
+      },
+      {
+        "id": "fsi13_m4",
+        "hi": "अगर समय मिले, तो ज़रूर फ़ोन करें।",
+        "ro": "agar samay mile, to zarūr fon karẽ.",
+        "vi": "Nếu có thời gian, xin nhất định gọi điện nhé.",
+        "slotHighlight": "मिले... करें (điều kiện)",
+        "audioUrl": "/media/audio/fsi/fsi13_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi13_c1",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "क्या मैं आपका सामान ऊपर रख दूँ?",
+        "ro": "kyā maĩ āpkā sāmān ūpar rakh dū̃?",
+        "vi": "Tôi đặt hành lý của ngài lên trên nhé?",
+        "audioUrl": "/media/audio/fsi/fsi13_c1.mp3"
+      },
+      {
+        "id": "fsi13_c2",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "जी, धन्यवाद! और आप यहीं बैठ कर थोड़ा आराम करें।",
+        "ro": "jī, dhanyavād! aur āp yahī̃ baiṭh kar thoṛā ārām karẽ.",
+        "vi": "Vâng, cảm ơn! Và ngài hãy ngồi ngay đây nghỉ một lát nhé.",
+        "audioUrl": "/media/audio/fsi/fsi13_c2.mp3"
+      },
+      {
+        "id": "fsi13_c3",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "मैं चाहता हूँ कि शाम को हम बाज़ार चलें।",
+        "ro": "maĩ cāhtā hū̃ ki śām ko ham bāzār calẽ.",
+        "vi": "Tôi muốn chiều nay chúng ta cùng đi dạo chợ.",
+        "audioUrl": "/media/audio/fsi/fsi13_c3.mp3"
+      },
+      {
+        "id": "fsi13_c4",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "बिलकुल! शायद शाम तक मौसम भी ठंडा हो जाए।",
+        "ro": "bilkul! śāyad śām tak mausam bhī ṭhaṇḍā ho jāe.",
+        "vi": "Chắc chắn rồi! Có lẽ tới chiều trời cũng sẽ mát mẻ hơn.",
+        "audioUrl": "/media/audio/fsi/fsi13_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi14",
+    "number": 14,
+    "phase": 8,
+    "fsiLessonRef": "FSI Lesson 47 & UT Austin §48 — Presumptive Mood Drills",
+    "title": "Phản xạ Thì Phỏng đoán (होगा / -ता होगा / -रहा होगा / -आ होगा)",
+    "hindiTitle": "संदिग्ध काल अभ्यास (FSI ४७)",
+    "grammarFocus": "Bật phản xạ suy đoán logic ở cả 4 trục: phỏng đoán hiện tại, thói quen, tiếp diễn và hoàn thành quá khứ.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi14_bb1",
+        "step": 1,
+        "hi": "पहुँच गई होगी।",
+        "ro": "pahũc gaī hogī.",
+        "vi": "...chắc đã tới rồi.",
+        "audioUrl": "/media/audio/fsi/fsi14_bb1.mp3"
+      },
+      {
+        "id": "fsi14_bb2",
+        "step": 2,
+        "hi": "स्टेशन पहुँच गई होगी।",
+        "ro": "sṭeśan pahũc gaī hogī.",
+        "vi": "...chắc đã tới nhà ga rồi.",
+        "audioUrl": "/media/audio/fsi/fsi14_bb2.mp3"
+      },
+      {
+        "id": "fsi14_bb3",
+        "step": 3,
+        "hi": "अब तक स्टेशन पहुँच गई होगी।",
+        "ro": "ab tak sṭeśan pahũc gaī hogī.",
+        "vi": "...đến giờ chắc đã tới ga rồi.",
+        "audioUrl": "/media/audio/fsi/fsi14_bb3.mp3"
+      },
+      {
+        "id": "fsi14_bb4",
+        "step": 4,
+        "hi": "गाड़ी अब तक स्टेशन पहुँच गई होगी।",
+        "ro": "gāṛī ab tak sṭeśan pahũc gaī hogī.",
+        "vi": "Đến giờ chắc hẳn tàu đã tới nhà ga rồi.",
+        "audioUrl": "/media/audio/fsi/fsi14_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi14_m1",
+        "hi": "दुकान इस समय खुली होगी।",
+        "ro": "dukān is samay khulī hogī.",
+        "vi": "Giờ này chắc hẳn cửa hàng đang mở.",
+        "slotHighlight": "खुली होगी (đơn)",
+        "audioUrl": "/media/audio/fsi/fsi14_m1.mp3"
+      },
+      {
+        "id": "fsi14_m2",
+        "hi": "वे रोज़ सुबह योग करते होंगे।",
+        "ro": "ve roz subah yog karte hõge.",
+        "vi": "Chắc hẳn họ tập yoga mỗi sáng.",
+        "slotHighlight": "करते होंगे (thói quen)",
+        "audioUrl": "/media/audio/fsi/fsi14_m2.mp3"
+      },
+      {
+        "id": "fsi14_m3",
+        "hi": "माँ अभी रसोई में खाना बना रही होंगी।",
+        "ro": "mā̃ abhī rasoī mẽ khānā banā rahī hõgī.",
+        "vi": "Lúc này chắc mẹ đang nấu ăn trong bếp.",
+        "slotHighlight": "बना रही होंगी (tiếp diễn)",
+        "audioUrl": "/media/audio/fsi/fsi14_m3.mp3"
+      },
+      {
+        "id": "fsi14_m4",
+        "hi": "आपने यह प्रसिद्ध कहानी पढ़ी होगी।",
+        "ro": "āpne yah prasiddh kahānī paṛhī hogī.",
+        "vi": "Chắc hẳn ngài đã từng đọc câu chuyện nổi tiếng này.",
+        "slotHighlight": "पढ़ी होगी (hoàn thành)",
+        "audioUrl": "/media/audio/fsi/fsi14_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi14_c1",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "इतनी रात हो गई, क्या होटल खुला होगा?",
+        "ro": "itnī rāt ho gaī, kyā hoṭal khulā hogā?",
+        "vi": "Khuya thế này rồi, liệu khách sạn có còn mở cửa không?",
+        "audioUrl": "/media/audio/fsi/fsi14_c1.mp3"
+      },
+      {
+        "id": "fsi14_c2",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "हाँ, बड़ा होटल है, रिसेप्शन पर कोई न कोई बैठा होगा।",
+        "ro": "hā̃, baṛā hoṭal hai, risepśan par koī na koī baiṭhā hogā.",
+        "vi": "Có chứ, khách sạn lớn mà, chắc chắn có ai đó đang trực ở lễ tân.",
+        "audioUrl": "/media/audio/fsi/fsi14_c2.mp3"
+      },
+      {
+        "id": "fsi14_c3",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "और हमारे मित्र क्या कर रहे होंगे?",
+        "ro": "aur hamāre mitra kyā kar rahe hõge?",
+        "vi": "Còn các bạn của chúng ta giờ này chắc đang làm gì nhỉ?",
+        "audioUrl": "/media/audio/fsi/fsi14_c3.mp3"
+      },
+      {
+        "id": "fsi14_c4",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "वे स्टेशन पर हमारा इंतज़ार कर रहे होंगे, चलो जल्दी चलें!",
+        "ro": "ve sṭeśan par hamārā intazār kar rahe hõge, calo jaldī calẽ!",
+        "vi": "Chắc hẳn họ đang đợi chúng ta ở nhà ga đấy, đi nhanh thôi!",
+        "audioUrl": "/media/audio/fsi/fsi14_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi15",
+    "number": 15,
+    "phase": 12,
+    "fsiLessonRef": "FSI Lesson 48 & UT Austin §65 — Contrafactual / Hypothetical",
+    "title": "Phản xạ Điều kiện Không có thật (अगर V-ता, तो...) & काश कि",
+    "hindiTitle": "काल्पनिक शर्त अभ्यास (FSI ४८)",
+    "grammarFocus": "Rèn phản xạ bỏ hoàn toàn trợ động từ है/था trong câu điều kiện trái thực tế và dùng -आ होता cho tiếc nuối quá khứ.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi15_bb1",
+        "step": 1,
+        "hi": "फ़ेल न होता।",
+        "ro": "fel na hotā.",
+        "vi": "...thì đã không trượt.",
+        "audioUrl": "/media/audio/fsi/fsi15_bb1.mp3"
+      },
+      {
+        "id": "fsi15_bb2",
+        "step": 2,
+        "hi": "परीक्षा में फ़ेल न होता।",
+        "ro": "parīkṣā mẽ fel na hotā.",
+        "vi": "...thì đã không trượt kỳ thi.",
+        "audioUrl": "/media/audio/fsi/fsi15_bb2.mp3"
+      },
+      {
+        "id": "fsi15_bb3",
+        "step": 3,
+        "hi": "तो मैं परीक्षा में फ़ेल न होता।",
+        "ro": "to maĩ parīkṣā mẽ fel na hotā.",
+        "vi": "...thì tôi đã không trượt kỳ thi.",
+        "audioUrl": "/media/audio/fsi/fsi15_bb3.mp3"
+      },
+      {
+        "id": "fsi15_bb4",
+        "step": 4,
+        "hi": "अगर मैं ख़ूब पढ़ता, तो मैं परीक्षा में फ़ेल न होता।",
+        "ro": "agar maĩ khūb paṛhtā, to maĩ parīkṣā mẽ fel na hotā.",
+        "vi": "Nếu tôi học chăm chỉ thì tôi đã không trượt kỳ thi.",
+        "audioUrl": "/media/audio/fsi/fsi15_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi15_m1",
+        "hi": "अगर मेरे पास समय होता, तो मैं लखनऊ जाता।",
+        "ro": "agar mere pās samay hotā, to maĩ lakhnaū jātā.",
+        "vi": "Nếu tôi có thời gian thì tôi đã đi Lucknow.",
+        "slotHighlight": "होता... जाता (đơn)",
+        "audioUrl": "/media/audio/fsi/fsi15_m1.mp3"
+      },
+      {
+        "id": "fsi15_m2",
+        "hi": "अगर बारिश न होती, तो हम पैदल चलते।",
+        "ro": "agar bāriś na hotī, to ham paidal calte.",
+        "vi": "Nếu trời không mưa thì chúng tôi đã đi bộ.",
+        "slotHighlight": "न होती... चलते (phủ định न)",
+        "audioUrl": "/media/audio/fsi/fsi15_m2.mp3"
+      },
+      {
+        "id": "fsi15_m3",
+        "hi": "अगर आपने पहले बताया होता, तो मैं आ गया होता।",
+        "ro": "agar āpne pahle batāyā hotā, to maĩ ā gayā hotā.",
+        "vi": "Giá như ngài báo sớm hơn thì tôi đã tới rồi.",
+        "slotHighlight": "बताया होता (hoàn thành)",
+        "audioUrl": "/media/audio/fsi/fsi15_m3.mp3"
+      },
+      {
+        "id": "fsi15_m4",
+        "hi": "काश कि मैं भी वह नाटक देख पाता!",
+        "ro": "kāś ki maĩ bhī vah nāṭak dekh pātā!",
+        "vi": "Ước gì tôi cũng xem được vở kịch đó!",
+        "slotHighlight": "काश कि... पाता (nuối tiếc)",
+        "audioUrl": "/media/audio/fsi/fsi15_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi15_c1",
+        "speaker": "Sinh viên A",
+        "voice": "male",
+        "hi": "क्या तुम कल शाम की गोष्ठी में गए थे?",
+        "ro": "kyā tum kal śām kī goṣṭhī mẽ gae the?",
+        "vi": "Chiều qua bạn có đi dự buổi tọa đàm không?",
+        "audioUrl": "/media/audio/fsi/fsi15_c1.mp3"
+      },
+      {
+        "id": "fsi15_c2",
+        "speaker": "Sinh viên B",
+        "voice": "female",
+        "hi": "नहीं, अगर मुझे बुख़ार न होता, तो मैं ज़रूर जाती।",
+        "ro": "nahī̃, agar mujhe bukhār na hotā, to maĩ zarūr jātī.",
+        "vi": "Không, giá như không bị sốt thì chắc chắn tôi đã đi rồi.",
+        "audioUrl": "/media/audio/fsi/fsi15_c2.mp3"
+      },
+      {
+        "id": "fsi15_c3",
+        "speaker": "Sinh viên A",
+        "voice": "male",
+        "hi": "बहुत अच्छा भाषण था! अगर तुम आई होतीं, तो तुम्हें बहुत पसंद आता।",
+        "ro": "bahut acchā bhāṣaṇ thā! agar tum āī hotī̃, to tumhẽ bahut pasand ātā.",
+        "vi": "Bài diễn thuyết hay lắm! Giá như bạn đến thì hẳn bạn sẽ rất thích.",
+        "audioUrl": "/media/audio/fsi/fsi15_c3.mp3"
+      },
+      {
+        "id": "fsi15_c4",
+        "speaker": "Sinh viên B",
+        "voice": "female",
+        "hi": "काश कि मैंने उसकी रिकॉर्डिंग मँगवा ली होती!",
+        "ro": "kāś ki maĩne uskī rikŏrḍiṅg mãgvā lī hotī!",
+        "vi": "Ước gì tôi đã nhờ xin bản ghi âm buổi đó!",
+        "audioUrl": "/media/audio/fsi/fsi15_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi16",
+    "number": 16,
+    "phase": 10,
+    "fsiLessonRef": "FSI Lesson 49 & UT Austin §54–§55 — Three-Tier Causative Drills",
+    "title": "Phản xạ Hệ 3 tầng Nội động – Ngoại động – Sai khiến (-वाना)",
+    "hindiTitle": "प्रेरणार्थक क्रिया अभ्यास (FSI ४९)",
+    "grammarFocus": "Chuyển đổi tốc độ cao giữa 3 tầng tác động (बनना→बनाना→बनवाना; धुलना→धोना→धुलवाना) và đặt đúng giới từ से cho tác nhân trung gian.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi16_bb1",
+        "step": 1,
+        "hi": "बनवाया था।",
+        "ro": "banvāyā thā.",
+        "vi": "...đã cho xây dựng.",
+        "audioUrl": "/media/audio/fsi/fsi16_bb1.mp3"
+      },
+      {
+        "id": "fsi16_bb2",
+        "step": 2,
+        "hi": "बुलंद दरवाज़ा बनवाया था।",
+        "ro": "buland darvāzā banvāyā thā.",
+        "vi": "...đã cho xây cổng Buland Darwaza.",
+        "audioUrl": "/media/audio/fsi/fsi16_bb2.mp3"
+      },
+      {
+        "id": "fsi16_bb3",
+        "step": 3,
+        "hi": "अकबर ने बुलंद दरवाज़ा बनवाया था।",
+        "ro": "akbar ne buland darvāzā banvāyā thā.",
+        "vi": "...vua Akbar đã cho xây cổng Buland Darwaza.",
+        "audioUrl": "/media/audio/fsi/fsi16_bb3.mp3"
+      },
+      {
+        "id": "fsi16_bb4",
+        "step": 4,
+        "hi": "फ़तहपुर सीकरी में अकबर ने बुलंद दरवाज़ा बनवाया था।",
+        "ro": "fatehpur sīkrī mẽ akbar ne buland darvāzā banvāyā thā.",
+        "vi": "Tại Fatehpur Sikri, Hoàng đế Akbar đã cho xây cổng Buland Darwaza.",
+        "audioUrl": "/media/audio/fsi/fsi16_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi16_m1",
+        "hi": "कपड़े धुल गए — धोबी ने धोए — मैंने धोबी से धुलवाए।",
+        "ro": "kapṛe dhul gae — dhobī ne dhoe — maĩne dhobī se dhulvāe.",
+        "vi": "Quần áo sạch — Thợ giặt đã giặt — Tôi nhờ thợ giặt giặt.",
+        "slotHighlight": "धुलना → धोना → धुलवाना",
+        "audioUrl": "/media/audio/fsi/fsi16_m1.mp3"
+      },
+      {
+        "id": "fsi16_m2",
+        "hi": "अध्यापक ने छात्रों को यह नियम समझाया।",
+        "ro": "adhyāpak ne chātrõ ko yah niyam samjhāyā.",
+        "vi": "Thầy giáo đã giải thích quy tắc này cho sinh viên.",
+        "slotHighlight": "समझाना (sai khiến bậc 1)",
+        "audioUrl": "/media/audio/fsi/fsi16_m2.mp3"
+      },
+      {
+        "id": "fsi16_m3",
+        "hi": "यात्रियों ने कुली से भारी बक्से उठवाए।",
+        "ro": "yātriyõ ne kulī se bhārī bakse uṭhvāe.",
+        "vi": "Hành khách đã thuê phu khuân những chiếc rương nặng.",
+        "slotHighlight": "कुली से उठवाना (bậc 2)",
+        "audioUrl": "/media/audio/fsi/fsi16_m3.mp3"
+      },
+      {
+        "id": "fsi16_m4",
+        "hi": "मैंने दरज़ी से एक नया कुर्ता सिलवाया है।",
+        "ro": "maĩne darzī se ek nayā kurtā silvāyā hai.",
+        "vi": "Tôi đã đặt thợ may may một chiếc áo kurta mới.",
+        "slotHighlight": "दरज़ी से सिलवाना (bậc 2)",
+        "audioUrl": "/media/audio/fsi/fsi16_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi16_c1",
+        "speaker": "Du khách",
+        "voice": "female",
+        "hi": "यह शानदार महल किसने बनवाया था?",
+        "ro": "yah śāndār mahal kisne banvāyā thā?",
+        "vi": "Cung điện lộng lẫy này do ai cho xây dựng thế?",
+        "audioUrl": "/media/audio/fsi/fsi16_c1.mp3"
+      },
+      {
+        "id": "fsi16_c2",
+        "speaker": "Hướng dẫn viên",
+        "voice": "male",
+        "hi": "इसे राजा सवाई प्रताप सिंह ने प्रसिद्ध कारीगरों से बनवाया था।",
+        "ro": "ise rājā savāī pratāp siṃh ne prasiddh kārīgarõ se banvāyā thā.",
+        "vi": "Nó được vua Sawai Pratap Singh giao cho các nghệ nhân lừng danh xây dựng.",
+        "audioUrl": "/media/audio/fsi/fsi16_c2.mp3"
+      },
+      {
+        "id": "fsi16_c3",
+        "speaker": "Du khách",
+        "voice": "female",
+        "hi": "क्या आप हमें अंदर के झरोखे भी दिखाएँगे?",
+        "ro": "kyā āp hamẽ andar ke jharokhe bhī dikhāẽge?",
+        "vi": "Anh có thể cho chúng tôi xem cả những ô cửa lưới bên trong không?",
+        "audioUrl": "/media/audio/fsi/fsi16_c3.mp3"
+      },
+      {
+        "id": "fsi16_c4",
+        "speaker": "Hướng dẫn viên",
+        "voice": "male",
+        "hi": "जी ज़रूर! पहले मैं गाइड बुक से सारा इतिहास समझाता हूँ।",
+        "ro": "jī zarūr! pahle maĩ gāiḍ buk se sārā itihās samjhātā hū̃.",
+        "vi": "Vâng chắc chắn rồi! Trước hết tôi xin giảng giải toàn bộ lịch sử từ sách hướng dẫn.",
+        "audioUrl": "/media/audio/fsi/fsi16_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi17",
+    "number": 17,
+    "phase": 11,
+    "fsiLessonRef": "FSI Lesson 50 & UT Austin §60 — Passive Voice & Physical Inability",
+    "title": "Phản xạ Thể Bị động (V-आ जाना) & Bất lực Thể chất (मुझसे नहीं...)",
+    "hindiTitle": "कर्मवाच्य और असमर्थता अभ्यास (FSI ५०)",
+    "grammarFocus": "Luyện nhanh chuyển đổi Chủ động → Bị động, khóa nam số ít khi có को và phản xạ mẫu bất lực मुझसे नहीं चला/खाया जाता.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi17_bb1",
+        "step": 1,
+        "hi": "नहीं चला जाता।",
+        "ro": "nahī̃ calā jātā.",
+        "vi": "...không đi bộ nổi.",
+        "audioUrl": "/media/audio/fsi/fsi17_bb1.mp3"
+      },
+      {
+        "id": "fsi17_bb2",
+        "step": 2,
+        "hi": "इतनी दूर नहीं चला जाता।",
+        "ro": "itnī dūr nahī̃ calā jātā.",
+        "vi": "...không đi bộ xa thế nổi.",
+        "audioUrl": "/media/audio/fsi/fsi17_bb2.mp3"
+      },
+      {
+        "id": "fsi17_bb3",
+        "step": 3,
+        "hi": "अब मुझसे इतनी दूर नहीं चला जाता।",
+        "ro": "ab mujhse itnī dūr nahī̃ calā jātā.",
+        "vi": "...giờ tôi không đi xa thế nổi.",
+        "audioUrl": "/media/audio/fsi/fsi17_bb3.mp3"
+      },
+      {
+        "id": "fsi17_bb4",
+        "step": 4,
+        "hi": "इस तेज़ धूप में अब मुझसे इतनी दूर नहीं चला जाता।",
+        "ro": "is tez dhūp mẽ ab mujhse itnī dūr nahī̃ calā jātā.",
+        "vi": "Dưới nắng gắt thế này giờ tôi không thể đi bộ xa đến thế nổi.",
+        "audioUrl": "/media/audio/fsi/fsi17_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi17_m1",
+        "hi": "यहाँ हिंदी और उर्दू दोनों बोली जाती हैं।",
+        "ro": "yahā̃ hindī aur urdū donõ bolī jātī haĩ.",
+        "vi": "Ở đây cả tiếng Hindi lẫn Urdu đều được nói.",
+        "slotHighlight": "बोली जाती हैं (bị động hiện tại)",
+        "audioUrl": "/media/audio/fsi/fsi17_m1.mp3"
+      },
+      {
+        "id": "fsi17_m2",
+        "hi": "मेहमानों को मुख्य हॉल में बुलाया गया।",
+        "ro": "mehmānõ ko mukhya hŏl mẽ bulāyā gayā.",
+        "vi": "Các vị khách đã được mời vào đại sảnh.",
+        "slotHighlight": "बुलाया गया (khóa को)",
+        "audioUrl": "/media/audio/fsi/fsi17_m2.mp3"
+      },
+      {
+        "id": "fsi17_m3",
+        "hi": "मुझसे इतना तीखा खाना नहीं खाया जाता।",
+        "ro": "mujhse itnā tīkhā khānā nahī̃ khāyā jātā.",
+        "vi": "Tôi không ăn nổi thức ăn cay đến thế này.",
+        "slotHighlight": "मुझसे... नहीं खाया जाता (bất lực)",
+        "audioUrl": "/media/audio/fsi/fsi17_m3.mp3"
+      },
+      {
+        "id": "fsi17_m4",
+        "hi": "थकान के मारे उससे और नहीं बैठा गया।",
+        "ro": "thakān ke māre usse aur nahī̃ baiṭhā gayā.",
+        "vi": "Vì mệt quá nên anh ấy không ngồi thêm nổi nữa.",
+        "slotHighlight": "नहीं बैठा गया (nội động bất lực)",
+        "audioUrl": "/media/audio/fsi/fsi17_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi17_c1",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "अरे, एक लड्डू और लीजिए न!",
+        "ro": "are, ek laḍḍū aur lījie na!",
+        "vi": "Ôi, ngài dùng thêm một chiếc bánh laddu nữa đi!",
+        "audioUrl": "/media/audio/fsi/fsi17_c1.mp3"
+      },
+      {
+        "id": "fsi17_c2",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "माफ़ कीजिए, बहुत स्वादिष्ट है पर अब मुझसे और नहीं खाया जाएगा।",
+        "ro": "māf kījie, bahut svādiṣṭ hai par ab mujhse aur nahī̃ khāyā jāegā.",
+        "vi": "Xin thứ lỗi, ngon tuyệt nhưng giờ tôi thực sự không ăn nổi thêm nữa ạ.",
+        "audioUrl": "/media/audio/fsi/fsi17_c2.mp3"
+      },
+      {
+        "id": "fsi17_c3",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "अच्छा, यह मिठाई लखनऊ के मशहूर हलवाई के यहाँ बनाई जाती है।",
+        "ro": "acchā, yah miṭhāī lakhnaū ke maśhūr halvāī ke yahā̃ banāī jātī hai.",
+        "vi": "Vậy à, loại bánh này được làm ở tiệm bánh lừng danh nhất Lucknow đấy.",
+        "audioUrl": "/media/audio/fsi/fsi17_c3.mp3"
+      },
+      {
+        "id": "fsi17_c4",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "तब तो इसे घर ले जाने के लिए पैक करवा लिया जाए!",
+        "ro": "tab to ise ghar le jāne ke lie paik karvā liyā jāe!",
+        "vi": "Thế thì xin gói lại để mang về nhà thưởng thức nhé!",
+        "audioUrl": "/media/audio/fsi/fsi17_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi18",
+    "number": 18,
+    "phase": 9,
+    "fsiLessonRef": "FSI Lesson 51 & UT Austin §51 — Present & Past Participle Drills",
+    "title": "Phản xạ Phân từ Hiện tại (-ते हुए / -ते ही) & Quá khứ Trạng thái (बैठा हुआ)",
+    "hindiTitle": "कृदंत अभ्यास (FSI ५१)",
+    "grammarFocus": "Phân biệt tức thì trạng thái đồng thời (-ते हुए), chuỗi tức thời (-ते ही) và trạng thái tư thế/trang phục (बैठा हुआ, पहने हुए).",
+    "backwardsBuildup": [
+      {
+        "id": "fsi18_bb1",
+        "step": 1,
+        "hi": "मेरी बहन है।",
+        "ro": "merī bahan hai.",
+        "vi": "...là em gái tôi.",
+        "audioUrl": "/media/audio/fsi/fsi18_bb1.mp3"
+      },
+      {
+        "id": "fsi18_bb2",
+        "step": 2,
+        "hi": "लड़की मेरी बहन है।",
+        "ro": "laṛkī merī bahan hai.",
+        "vi": "...cô gái là em gái tôi.",
+        "audioUrl": "/media/audio/fsi/fsi18_bb2.mp3"
+      },
+      {
+        "id": "fsi18_bb3",
+        "step": 3,
+        "hi": "साड़ी पहने हुए लड़की मेरी बहन है।",
+        "ro": "sāṛī pahne hue laṛkī merī bahan hai.",
+        "vi": "...cô gái mặc sari là em gái tôi.",
+        "audioUrl": "/media/audio/fsi/fsi18_bb3.mp3"
+      },
+      {
+        "id": "fsi18_bb4",
+        "step": 4,
+        "hi": "नीली साड़ी पहने हुए लड़की मेरी बहन है।",
+        "ro": "nīlī sāṛī pahne hue laṛkī merī bahan hai.",
+        "vi": "Cô gái đang mặc chiếc sari màu xanh lam là em gái tôi.",
+        "audioUrl": "/media/audio/fsi/fsi18_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi18_m1",
+        "hi": "वह मुस्कराते हुए कमरे से बाहर निकली।",
+        "ro": "vah muskarāte hue kamre se bāhar niklī.",
+        "vi": "Cô ấy vừa mỉm cười vừa bước ra khỏi phòng.",
+        "slotHighlight": "मुस्कराते हुए (đồng thời)",
+        "audioUrl": "/media/audio/fsi/fsi18_m1.mp3"
+      },
+      {
+        "id": "fsi18_m2",
+        "hi": "चलते-चलते हम पुराने बाज़ार पहुँच गए।",
+        "ro": "calte-calte ham purāne bāzār pahũc gae.",
+        "vi": "Vừa đi bộ mải miết chúng tôi đã tới khu chợ cổ.",
+        "slotHighlight": "चलते-चलते (láy kéo dài)",
+        "audioUrl": "/media/audio/fsi/fsi18_m2.mp3"
+      },
+      {
+        "id": "fsi18_m3",
+        "hi": "घर पहुँचते ही मुझे फ़ोन कर देना।",
+        "ro": "ghar pahũcte hī mujhe fon kar denā.",
+        "vi": "Vừa về đến nhà là gọi điện ngay cho tôi nhé.",
+        "slotHighlight": "पहुँचते ही (ngay khi)",
+        "audioUrl": "/media/audio/fsi/fsi18_m3.mp3"
+      },
+      {
+        "id": "fsi18_m4",
+        "hi": "मेज़ पर रखी हुई किताब बहुत दुर्लभ है।",
+        "ro": "mez par rakhī huī kitāb bahut durlabh hai.",
+        "vi": "Quyển sách đang đặt trên bàn rất quý hiếm.",
+        "slotHighlight": "रखी हुई (quá khứ bị động)",
+        "audioUrl": "/media/audio/fsi/fsi18_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi18_c1",
+        "speaker": "Người hỏi",
+        "voice": "male",
+        "hi": "क्या आपने चश्मा पहने हुए किसी सज्जन को देखा है?",
+        "ro": "kyā āpne caśmā pahne hue kisī sajjan ko dekhā hai?",
+        "vi": "Anh có thấy vị quý ông nào đang đeo kính đi qua đây không?",
+        "audioUrl": "/media/audio/fsi/fsi18_c1.mp3"
+      },
+      {
+        "id": "fsi18_c2",
+        "speaker": "Nhân viên",
+        "voice": "female",
+        "hi": "जी हाँ, वे अभी अख़बार पढ़ते हुए पुस्तकालय की ओर गए हैं।",
+        "ro": "jī hā̃, ve abhī akhbār paṛhte hue pustakālay kī or gae haĩ.",
+        "vi": "Dạ có, ông ấy vừa cầm báo đọc vừa đi về phía thư viện rồi.",
+        "audioUrl": "/media/audio/fsi/fsi18_c2.mp3"
+      },
+      {
+        "id": "fsi18_c3",
+        "speaker": "Người hỏi",
+        "voice": "male",
+        "hi": "बहुत धन्यवाद! वे खिड़की के पास बैठे हुए होंगे।",
+        "ro": "bahut dhanyavād! ve khiṛkī ke pās baiṭhe hue hõge.",
+        "vi": "Cảm ơn nhiều! Chắc ông ấy đang ngồi gần cửa sổ đấy.",
+        "audioUrl": "/media/audio/fsi/fsi18_c3.mp3"
+      },
+      {
+        "id": "fsi18_c4",
+        "speaker": "Nhân viên",
+        "voice": "female",
+        "hi": "जी, उनसे मिलते ही कृपया यह संदेश दे दीजिएगा।",
+        "ro": "jī, unse milte hī kṛpayā yah sandeś de dījiegā.",
+        "vi": "Vâng, vừa gặp ông ấy xin hãy chuyển giúp lời nhắn này nhé.",
+        "audioUrl": "/media/audio/fsi/fsi18_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi19",
+    "number": 19,
+    "phase": 8,
+    "fsiLessonRef": "UT Austin Part 2 §49.7 & §50 — बिना + V-ए & Conjunctive -कर Drills",
+    "title": "Phản xạ Chuỗi hành động -कर / करके & Cấu trúc बिना + Phân từ Quá khứ",
+    "hindiTitle": "पूर्वकालिक '-कर' और 'बिना' अभ्यास",
+    "grammarFocus": "Tăng tốc nối câu dài bằng -कर/करके và đặt chuẩn dạng bất biến đuôi -ए sau बिना/बग़ैर.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi19_bb1",
+        "step": 1,
+        "hi": "चला गया।",
+        "ro": "calā gayā.",
+        "vi": "...đã bỏ đi mất.",
+        "audioUrl": "/media/audio/fsi/fsi19_bb1.mp3"
+      },
+      {
+        "id": "fsi19_bb2",
+        "step": 2,
+        "hi": "बात किए चला गया।",
+        "ro": "bāt kie calā gayā.",
+        "vi": "...không nói chuyện mà đi mất.",
+        "audioUrl": "/media/audio/fsi/fsi19_bb2.mp3"
+      },
+      {
+        "id": "fsi19_bb3",
+        "step": 3,
+        "hi": "बिना मुझसे बात किए चला गया।",
+        "ro": "binā mujhse bāt kie calā gayā.",
+        "vi": "...đi mất mà không nói với tôi.",
+        "audioUrl": "/media/audio/fsi/fsi19_bb3.mp3"
+      },
+      {
+        "id": "fsi19_bb4",
+        "step": 4,
+        "hi": "वह बिना मुझसे बात किए कमरे से चला गया।",
+        "ro": "vah binā mujhse bāt kie kamre se calā gayā.",
+        "vi": "Anh ấy đã rời khỏi phòng mà không nói chuyện với tôi.",
+        "audioUrl": "/media/audio/fsi/fsi19_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi19_m1",
+        "hi": "हाथ-मुँह धो कर नाश्ता कर लीजिए।",
+        "ro": "hāth-mũh dho kar nāśtā kar lījie.",
+        "vi": "Rửa mặt rửa tay xong rồi hãy ăn sáng nhé.",
+        "slotHighlight": "धो कर (trình tự)",
+        "audioUrl": "/media/audio/fsi/fsi19_m1.mp3"
+      },
+      {
+        "id": "fsi19_m2",
+        "hi": "अपना काम पूरा करके वह घर लौटा।",
+        "ro": "apnā kām pūrā karke vah ghar lauṭā.",
+        "vi": "Làm xong việc của mình, anh ấy trở về nhà.",
+        "slotHighlight": "करके (ngoại lệ करना)",
+        "audioUrl": "/media/audio/fsi/fsi19_m2.mp3"
+      },
+      {
+        "id": "fsi19_m3",
+        "hi": "यह ट्रेन बिना रुके सीधे आगरा जाती है।",
+        "ro": "yah ṭren binā ruke sīdhe āgrā jātī hai.",
+        "vi": "Chuyến tàu này chạy thẳng tới Agra không dừng.",
+        "slotHighlight": "बिना रुके (phân từ -ए)",
+        "audioUrl": "/media/audio/fsi/fsi19_m3.mp3"
+      },
+      {
+        "id": "fsi19_m4",
+        "hi": "बिना सोचे-समझे कोई फ़ैसला न करें।",
+        "ro": "binā soce-samjhe koī faislā na karẽ.",
+        "vi": "Xin đừng quyết định gì mà chưa suy nghĩ kỹ.",
+        "slotHighlight": "बिना सोचे-समझे (thành ngữ)",
+        "audioUrl": "/media/audio/fsi/fsi19_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi19_c1",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "क्या तुम बिना चाय पिए ही दफ़्तर जा रहे हो?",
+        "ro": "kyā tum binā cāy pie hī daftar jā rahe ho?",
+        "vi": "Anh định đến văn phòng mà chưa uống ngụm trà nào à?",
+        "audioUrl": "/media/audio/fsi/fsi19_c1.mp3"
+      },
+      {
+        "id": "fsi19_c2",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "हाँ, आज बहुत देर हो गई, नहा-धो कर सीधे निकलना पड़ा।",
+        "ro": "hā̃, āj bahut der ho gaī, nahā-dho kar sīdhe nikalnā paṛā.",
+        "vi": "Ừ, hôm nay muộn quá, tắm rửa xong là phải đi thẳng luôn.",
+        "audioUrl": "/media/audio/fsi/fsi19_c2.mp3"
+      },
+      {
+        "id": "fsi19_c3",
+        "speaker": "Bạn A",
+        "voice": "female",
+        "hi": "कम से कम थोड़ा फल खा कर जाओ!",
+        "ro": "kam se kam thoṛā phal khā kar jāo!",
+        "vi": "Ít nhất cũng ăn chút hoa quả rồi hãy đi chứ!",
+        "audioUrl": "/media/audio/fsi/fsi19_c3.mp3"
+      },
+      {
+        "id": "fsi19_c4",
+        "speaker": "Bạn B",
+        "voice": "male",
+        "hi": "अच्छा, सेब ले कर रास्ते में खा लूँगा।",
+        "ro": "acchā, seb le kar rāste mẽ khā lū̃gā.",
+        "vi": "Được rồi, anh cầm quả táo đi dọc đường ăn vậy.",
+        "audioUrl": "/media/audio/fsi/fsi19_c4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "fsi20",
+    "number": 20,
+    "phase": 11,
+    "fsiLessonRef": "UT Austin Part 2 §61–§63 — Iterative, Continuous & Permissive Drills",
+    "title": "Phản xạ Thể Tái diễn (जाया करना), Liên tục (-ता रहना) & Cho phép (-ने देना)",
+    "hindiTitle": "अभ्यास, सातत्य और अनुमति अभ्यास",
+    "grammarFocus": "Làm chủ bộ ba cấu trúc giúp lời nói tiếng Hindi đạt độ tự nhiên B1: thói quen quá khứ/hiện tại, kiên trì liên tục và xin/cho phép.",
+    "backwardsBuildup": [
+      {
+        "id": "fsi20_bb1",
+        "step": 1,
+        "hi": "आया-जाया कीजिए।",
+        "ro": "āyā-jāyā kījie.",
+        "vi": "...hãy thường xuyên qua lại nhé.",
+        "audioUrl": "/media/audio/fsi/fsi20_bb1.mp3"
+      },
+      {
+        "id": "fsi20_bb2",
+        "step": 2,
+        "hi": "हमारे घर आया-जाया कीजिए।",
+        "ro": "hamāre ghar āyā-jāyā kījie.",
+        "vi": "...hãy hay ghé nhà chúng tôi nhé.",
+        "audioUrl": "/media/audio/fsi/fsi20_bb2.mp3"
+      },
+      {
+        "id": "fsi20_bb3",
+        "step": 3,
+        "hi": "कभी-कभी हमारे घर आया-जाया कीजिए।",
+        "ro": "kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+        "vi": "...thỉnh thoảng hãy ghé nhà tôi nhé.",
+        "audioUrl": "/media/audio/fsi/fsi20_bb3.mp3"
+      },
+      {
+        "id": "fsi20_bb4",
+        "step": 4,
+        "hi": "जब भी समय मिले, कभी-कभी हमारे घर आया-जाया कीजिए।",
+        "ro": "jab bhī samay mile, kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+        "vi": "Mỗi khi có thời gian, thỉnh thoảng ngài nhớ ghé nhà chúng tôi chơi nhé.",
+        "audioUrl": "/media/audio/fsi/fsi20_bb4.mp3"
+      }
+    ],
+    "mPhasePatterns": [
+      {
+        "id": "fsi20_m1",
+        "hi": "पहले हम हर गर्मी में पहाड़ों पर जाया करते थे।",
+        "ro": "pahle ham har garmī mẽ pahāṛõ par jāyā karte the.",
+        "vi": "Trước đây mỗi mùa hè chúng tôi đều lên núi.",
+        "slotHighlight": "जाया करते थे (जाया!)",
+        "audioUrl": "/media/audio/fsi/fsi20_m1.mp3"
+      },
+      {
+        "id": "fsi20_m2",
+        "hi": "अभ्यास करते रहिए, हिंदी आसान होती जाएगी।",
+        "ro": "abhyās karte rahie, hindī āsān hotī jāegī.",
+        "vi": "Hãy cứ tiếp tục luyện tập, tiếng Hindi sẽ dần dễ lên.",
+        "slotHighlight": "करते रहिए / होती जाएगी",
+        "audioUrl": "/media/audio/fsi/fsi20_m2.mp3"
+      },
+      {
+        "id": "fsi20_m3",
+        "hi": "कृपया मुझे अपनी बात पूरी करने दीजिए।",
+        "ro": "kṛpayā mujhe apnī bāt pūrī karne dījie.",
+        "vi": "Xin hãy cho phép tôi nói hết ý của mình.",
+        "slotHighlight": "करने दीजिए (cho phép)",
+        "audioUrl": "/media/audio/fsi/fsi20_m3.mp3"
+      },
+      {
+        "id": "fsi20_m4",
+        "hi": "बच्चा सुबह से लगातार पढ़ता रहा।",
+        "ro": "baccā subah se lagātār paṛhtā rahā.",
+        "vi": "Cậu bé cứ học bài liên tục từ sáng tới giờ.",
+        "slotHighlight": "पढ़ता रहा (0-ने)",
+        "audioUrl": "/media/audio/fsi/fsi20_m4.mp3"
+      }
+    ],
+    "cPhaseDialogue": [
+      {
+        "id": "fsi20_c1",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "अब काफ़ी समय हो गया, मुझे जाने की इजाज़त दीजिए।",
+        "ro": "ab kāfī samay ho gayā, mujhe jāne kī ijāzat dījie.",
+        "vi": "Cũng khá muộn rồi, xin cho phép tôi cáo từ.",
+        "audioUrl": "/media/audio/fsi/fsi20_c1.mp3"
+      },
+      {
+        "id": "fsi20_c2",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "अरे इतनी जल्दी क्या है, थोड़ी देर और बैठने दीजिए न!",
+        "ro": "are itnī jaldī kyā hai, thoṛī der aur baiṭhne dījie na!",
+        "vi": "Ôi vội gì thế, ở lại ngồi chơi thêm một lát nữa đi!",
+        "audioUrl": "/media/audio/fsi/fsi20_c2.mp3"
+      },
+      {
+        "id": "fsi20_c3",
+        "speaker": "Khách",
+        "voice": "male",
+        "hi": "मेरी आखिरी मेट्रो छूटनेवाली है, फिर कभी ज़रूर आया करूँगा।",
+        "ro": "merī ākhirī meṭro chūṭnevālī hai, phir kabhī zarūr āyā karū̃gā.",
+        "vi": "Chuyến tàu điện cuối cùng của tôi sắp chạy rồi, lần sau nhất định tôi sẽ thường xuyên ghé thăm.",
+        "audioUrl": "/media/audio/fsi/fsi20_c3.mp3"
+      },
+      {
+        "id": "fsi20_c4",
+        "speaker": "Chủ nhà",
+        "voice": "female",
+        "hi": "ठीक है, सुरक्षित जाइएगा और हमसे संपर्क बनाए रखिएगा!",
+        "ro": "ṭhīk hai, surakṣit jāiegā aur hamse sampark banāe rakhiegā!",
+        "vi": "Được rồi, ngài về thượng lộ bình an và nhớ giữ liên lạc thường xuyên nhé!",
+        "audioUrl": "/media/audio/fsi/fsi20_c4.mp3"
+      }
+    ]
   }
 ]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l28_ex1",
+    "hi": "कल शाम को हमारे घर ज़रूर आइएगा।",
+    "ro": "kal śām ko hamāre ghar zarūr āiegā.",
+    "vi": "Chiều mai nhất định ghé nhà chúng tôi chơi nhé.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.8
+  },
+  {
+    "index": 0,
+    "exampleId": "l28_ex1",
+    "hi": "कल शाम को हमारे घर ज़रूर आइएगा।",
+    "ro": "kal śām ko hamāre ghar zarūr āiegā.",
+    "vi": "Chiều mai nhất định ghé nhà chúng tôi chơi nhé.",
+    "phase": "pause_slow",
+    "startSec": 4.8,
+    "endSec": 10.32
+  },
+  {
+    "index": 0,
+    "exampleId": "l28_ex1",
+    "hi": "कल शाम को हमारे घर ज़रूर आइएगा।",
+    "ro": "kal śām ko hamāre ghar zarūr āiegā.",
+    "vi": "Chiều mai nhất định ghé nhà chúng tôi chơi nhé.",
+    "phase": "normal",
+    "startSec": 10.32,
+    "endSec": 13.9
+  },
+  {
+    "index": 0,
+    "exampleId": "l28_ex1",
+    "hi": "कल शाम को हमारे घर ज़रूर आइएगा।",
+    "ro": "kal śām ko hamāre ghar zarūr āiegā.",
+    "vi": "Chiều mai nhất định ghé nhà chúng tôi chơi nhé.",
+    "phase": "pause_normal",
+    "startSec": 13.9,
+    "endSec": 17.83
+  },
+  {
+    "index": 1,
+    "exampleId": "l28_ex2",
+    "hi": "क्षमा कीजिएगा, क्या आप यह दोहराएँगे?",
+    "ro": "kṣamā kījiegā, kyā āp yah dohrāẽge?",
+    "vi": "Xin thứ lỗi, ngài có thể nhắc lại điều này không?",
+    "phase": "slow",
+    "startSec": 17.83,
+    "endSec": 23.08
+  },
+  {
+    "index": 1,
+    "exampleId": "l28_ex2",
+    "hi": "क्षमा कीजिएगा, क्या आप यह दोहराएँगे?",
+    "ro": "kṣamā kījiegā, kyā āp yah dohrāẽge?",
+    "vi": "Xin thứ lỗi, ngài có thể nhắc lại điều này không?",
+    "phase": "pause_slow",
+    "startSec": 23.08,
+    "endSec": 29.12
+  },
+  {
+    "index": 1,
+    "exampleId": "l28_ex2",
+    "hi": "क्षमा कीजिएगा, क्या आप यह दोहराएँगे?",
+    "ro": "kṣamā kījiegā, kyā āp yah dohrāẽge?",
+    "vi": "Xin thứ lỗi, ngài có thể nhắc lại điều này không?",
+    "phase": "normal",
+    "startSec": 29.12,
+    "endSec": 33.03
+  },
+  {
+    "index": 1,
+    "exampleId": "l28_ex2",
+    "hi": "क्षमा कीजिएगा, क्या आप यह दोहराएँगे?",
+    "ro": "kṣamā kījiegā, kyā āp yah dohrāẽge?",
+    "vi": "Xin thứ lỗi, ngài có thể nhắc lại điều này không?",
+    "phase": "pause_normal",
+    "startSec": 33.03,
+    "endSec": 37.33
+  },
+  {
+    "index": 2,
+    "exampleId": "l28_ex3",
+    "hi": "इसे हिंदी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "slow",
+    "startSec": 37.33,
+    "endSec": 41.68
+  },
+  {
+    "index": 2,
+    "exampleId": "l28_ex3",
+    "hi": "इसे हिंदी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "pause_slow",
+    "startSec": 41.68,
+    "endSec": 46.68
+  },
+  {
+    "index": 2,
+    "exampleId": "l28_ex3",
+    "hi": "इसे हिंदी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "normal",
+    "startSec": 46.68,
+    "endSec": 49.92
+  },
+  {
+    "index": 2,
+    "exampleId": "l28_ex3",
+    "hi": "इसे हिंदी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "pause_normal",
+    "startSec": 49.92,
+    "endSec": 53.48
+  },
+  {
+    "index": 3,
+    "exampleId": "l28_ex4",
+    "hi": "अध्यापक ने छात्रों से चुप रहने को कहा।",
+    "ro": "adhyāpak ne chātrõ se cup rahne ko kahā.",
+    "vi": "Thầy giáo đã bảo các sinh viên giữ im lặng.",
+    "phase": "slow",
+    "startSec": 53.48,
+    "endSec": 58.52
+  },
+  {
+    "index": 3,
+    "exampleId": "l28_ex4",
+    "hi": "अध्यापक ने छात्रों से चुप रहने को कहा।",
+    "ro": "adhyāpak ne chātrõ se cup rahne ko kahā.",
+    "vi": "Thầy giáo đã bảo các sinh viên giữ im lặng.",
+    "phase": "pause_slow",
+    "startSec": 58.52,
+    "endSec": 64.32
+  },
+  {
+    "index": 3,
+    "exampleId": "l28_ex4",
+    "hi": "अध्यापक ने छात्रों से चुप रहने को कहा।",
+    "ro": "adhyāpak ne chātrõ se cup rahne ko kahā.",
+    "vi": "Thầy giáo đã bảo các sinh viên giữ im lặng.",
+    "phase": "normal",
+    "startSec": 64.32,
+    "endSec": 68.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l28_ex4",
+    "hi": "अध्यापक ने छात्रों से चुप रहने को कहा।",
+    "ro": "adhyāpak ne chātrõ se cup rahne ko kahā.",
+    "vi": "Thầy giáo đã bảo các sinh viên giữ im lặng.",
+    "phase": "pause_normal",
+    "startSec": 68.06,
+    "endSec": 72.18
+  },
+  {
+    "index": 4,
+    "exampleId": "l28_ex5",
+    "hi": "धूप में चलने से हमें प्यास लगी है।",
+    "ro": "dhūp mẽ calne se hamẽ pyās lagī hai.",
+    "vi": "Vì đi dưới nắng nên chúng tôi thấy khát nước.",
+    "phase": "slow",
+    "startSec": 72.18,
+    "endSec": 77.56
+  },
+  {
+    "index": 4,
+    "exampleId": "l28_ex5",
+    "hi": "धूप में चलने से हमें प्यास लगी है।",
+    "ro": "dhūp mẽ calne se hamẽ pyās lagī hai.",
+    "vi": "Vì đi dưới nắng nên chúng tôi thấy khát nước.",
+    "phase": "pause_slow",
+    "startSec": 77.56,
+    "endSec": 83.74
+  },
+  {
+    "index": 4,
+    "exampleId": "l28_ex5",
+    "hi": "धूप में चलने से हमें प्यास लगी है।",
+    "ro": "dhūp mẽ calne se hamẽ pyās lagī hai.",
+    "vi": "Vì đi dưới nắng nên chúng tôi thấy khát nước.",
+    "phase": "normal",
+    "startSec": 83.74,
+    "endSec": 87.75
+  },
+  {
+    "index": 4,
+    "exampleId": "l28_ex5",
+    "hi": "धूप में चलने से हमें प्यास लगी है।",
+    "ro": "dhūp mẽ calne se hamẽ pyās lagī hai.",
+    "vi": "Vì đi dưới nắng nên chúng tôi thấy khát nước.",
+    "phase": "pause_normal",
+    "startSec": 87.75,
+    "endSec": 92.16
+  },
+  {
+    "index": 5,
+    "exampleId": "l28_ex6",
+    "hi": "उसे अकेले सफ़र करने से डर लगता है।",
+    "ro": "use akele safar karne se ḍar lagtā hai.",
+    "vi": "Anh ấy cảm thấy sợ khi đi du lịch một mình.",
+    "phase": "slow",
+    "startSec": 92.16,
+    "endSec": 97.7
+  },
+  {
+    "index": 5,
+    "exampleId": "l28_ex6",
+    "hi": "उसे अकेले सफ़र करने से डर लगता है।",
+    "ro": "use akele safar karne se ḍar lagtā hai.",
+    "vi": "Anh ấy cảm thấy sợ khi đi du lịch một mình.",
+    "phase": "pause_slow",
+    "startSec": 97.7,
+    "endSec": 104.08
+  },
+  {
+    "index": 5,
+    "exampleId": "l28_ex6",
+    "hi": "उसे अकेले सफ़र करने से डर लगता है।",
+    "ro": "use akele safar karne se ḍar lagtā hai.",
+    "vi": "Anh ấy cảm thấy sợ khi đi du lịch một mình.",
+    "phase": "normal",
+    "startSec": 104.08,
+    "endSec": 108.18
+  },
+  {
+    "index": 5,
+    "exampleId": "l28_ex6",
+    "hi": "उसे अकेले सफ़र करने से डर लगता है।",
+    "ro": "use akele safar karne se ḍar lagtā hai.",
+    "vi": "Anh ấy cảm thấy sợ khi đi du lịch một mình.",
+    "phase": "pause_normal",
+    "startSec": 108.18,
+    "endSec": 112.69
+  }
+]

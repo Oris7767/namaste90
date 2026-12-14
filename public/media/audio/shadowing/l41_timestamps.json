@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l41_ex1",
+    "hi": "फ़र्श पर जो निशान हैं, उन्हें अकबर ने बनवाया था।",
+    "ro": "farś par jo niśān haĩ, unhẽ akbar ne banvāyā thā.",
+    "vi": "Những ô kẻ trên sàn là do Hoàng đế Akbar cho khắc nên.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.17
+  },
+  {
+    "index": 0,
+    "exampleId": "l41_ex1",
+    "hi": "फ़र्श पर जो निशान हैं, उन्हें अकबर ने बनवाया था।",
+    "ro": "farś par jo niśān haĩ, unhẽ akbar ne banvāyā thā.",
+    "vi": "Những ô kẻ trên sàn là do Hoàng đế Akbar cho khắc nên.",
+    "phase": "pause_slow",
+    "startSec": 6.17,
+    "endSec": 13.26
+  },
+  {
+    "index": 0,
+    "exampleId": "l41_ex1",
+    "hi": "फ़र्श पर जो निशान हैं, उन्हें अकबर ने बनवाया था।",
+    "ro": "farś par jo niśān haĩ, unhẽ akbar ne banvāyā thā.",
+    "vi": "Những ô kẻ trên sàn là do Hoàng đế Akbar cho khắc nên.",
+    "phase": "normal",
+    "startSec": 13.26,
+    "endSec": 17.84
+  },
+  {
+    "index": 0,
+    "exampleId": "l41_ex1",
+    "hi": "फ़र्श पर जो निशान हैं, उन्हें अकबर ने बनवाया था।",
+    "ro": "farś par jo niśān haĩ, unhẽ akbar ne banvāyā thā.",
+    "vi": "Những ô kẻ trên sàn là do Hoàng đế Akbar cho khắc nên.",
+    "phase": "pause_normal",
+    "startSec": 17.84,
+    "endSec": 22.88
+  },
+  {
+    "index": 1,
+    "exampleId": "l41_ex2",
+    "hi": "जिन्होंने यह पुल बनाया, वे बड़े इंजीनियर थे।",
+    "ro": "jinhõne yah pul banāyā, ve baṛe iñjīniyar the.",
+    "vi": "Những người đã xây cây cầu này là các kỹ sư tài ba.",
+    "phase": "slow",
+    "startSec": 22.88,
+    "endSec": 29.17
+  },
+  {
+    "index": 1,
+    "exampleId": "l41_ex2",
+    "hi": "जिन्होंने यह पुल बनाया, वे बड़े इंजीनियर थे।",
+    "ro": "jinhõne yah pul banāyā, ve baṛe iñjīniyar the.",
+    "vi": "Những người đã xây cây cầu này là các kỹ sư tài ba.",
+    "phase": "pause_slow",
+    "startSec": 29.17,
+    "endSec": 36.4
+  },
+  {
+    "index": 1,
+    "exampleId": "l41_ex2",
+    "hi": "जिन्होंने यह पुल बनाया, वे बड़े इंजीनियर थे।",
+    "ro": "jinhõne yah pul banāyā, ve baṛe iñjīniyar the.",
+    "vi": "Những người đã xây cây cầu này là các kỹ sư tài ba.",
+    "phase": "normal",
+    "startSec": 36.4,
+    "endSec": 41.06
+  },
+  {
+    "index": 1,
+    "exampleId": "l41_ex2",
+    "hi": "जिन्होंने यह पुल बनाया, वे बड़े इंजीनियर थे।",
+    "ro": "jinhõne yah pul banāyā, ve baṛe iñjīniyar the.",
+    "vi": "Những người đã xây cây cầu này là các kỹ sư tài ba.",
+    "phase": "pause_normal",
+    "startSec": 41.06,
+    "endSec": 46.18
+  },
+  {
+    "index": 2,
+    "exampleId": "l41_ex3",
+    "hi": "जिसे आप ढूँढ रहे हैं, वह पुस्तकालय में बैठा है।",
+    "ro": "jise āp ḍhū̃ḍh rahe haĩ, vah pustakālay mẽ baiṭhā hai.",
+    "vi": "Người mà ngài đang tìm kiếm đang ngồi trong thư viện.",
+    "phase": "slow",
+    "startSec": 46.18,
+    "endSec": 52.63
+  },
+  {
+    "index": 2,
+    "exampleId": "l41_ex3",
+    "hi": "जिसे आप ढूँढ रहे हैं, वह पुस्तकालय में बैठा है।",
+    "ro": "jise āp ḍhū̃ḍh rahe haĩ, vah pustakālay mẽ baiṭhā hai.",
+    "vi": "Người mà ngài đang tìm kiếm đang ngồi trong thư viện.",
+    "phase": "pause_slow",
+    "startSec": 52.63,
+    "endSec": 60.05
+  },
+  {
+    "index": 2,
+    "exampleId": "l41_ex3",
+    "hi": "जिसे आप ढूँढ रहे हैं, वह पुस्तकालय में बैठा है।",
+    "ro": "jise āp ḍhū̃ḍh rahe haĩ, vah pustakālay mẽ baiṭhā hai.",
+    "vi": "Người mà ngài đang tìm kiếm đang ngồi trong thư viện.",
+    "phase": "normal",
+    "startSec": 60.05,
+    "endSec": 64.83
+  },
+  {
+    "index": 2,
+    "exampleId": "l41_ex3",
+    "hi": "जिसे आप ढूँढ रहे हैं, वह पुस्तकालय में बैठा है।",
+    "ro": "jise āp ḍhū̃ḍh rahe haĩ, vah pustakālay mẽ baiṭhā hai.",
+    "vi": "Người mà ngài đang tìm kiếm đang ngồi trong thư viện.",
+    "phase": "pause_normal",
+    "startSec": 64.83,
+    "endSec": 70.08
+  },
+  {
+    "index": 3,
+    "exampleId": "l41_ex4",
+    "hi": "अशोका होटल में काम करनेवाले कर्मचारी बहुत विनम्र हैं।",
+    "ro": "aśokā hoṭal mẽ kām karnevāle karmacārī bahut vinamra haĩ.",
+    "vi": "Các nhân viên làm việc ở khách sạn Ashoka rất lịch sự.",
+    "phase": "slow",
+    "startSec": 70.08,
+    "endSec": 76.61
+  },
+  {
+    "index": 3,
+    "exampleId": "l41_ex4",
+    "hi": "अशोका होटल में काम करनेवाले कर्मचारी बहुत विनम्र हैं।",
+    "ro": "aśokā hoṭal mẽ kām karnevāle karmacārī bahut vinamra haĩ.",
+    "vi": "Các nhân viên làm việc ở khách sạn Ashoka rất lịch sự.",
+    "phase": "pause_slow",
+    "startSec": 76.61,
+    "endSec": 84.12
+  },
+  {
+    "index": 3,
+    "exampleId": "l41_ex4",
+    "hi": "अशोका होटल में काम करनेवाले कर्मचारी बहुत विनम्र हैं।",
+    "ro": "aśokā hoṭal mẽ kām karnevāle karmacārī bahut vinamra haĩ.",
+    "vi": "Các nhân viên làm việc ở khách sạn Ashoka rất lịch sự.",
+    "phase": "normal",
+    "startSec": 84.12,
+    "endSec": 88.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l41_ex4",
+    "hi": "अशोका होटल में काम करनेवाले कर्मचारी बहुत विनम्र हैं।",
+    "ro": "aśokā hoṭal mẽ kām karnevāle karmacārī bahut vinamra haĩ.",
+    "vi": "Các nhân viên làm việc ở khách sạn Ashoka rất lịch sự.",
+    "phase": "pause_normal",
+    "startSec": 88.94,
+    "endSec": 94.25
+  },
+  {
+    "index": 4,
+    "exampleId": "l41_ex5",
+    "hi": "जिस दुकान से मैंने ये जूते ख़रीदे, वह बंद हो गई।",
+    "ro": "jis dukān se maĩne ye jūte kharīde, vah band ho gaī.",
+    "vi": "Cửa hàng mà tôi mua đôi giày này đã đóng cửa rồi.",
+    "phase": "slow",
+    "startSec": 94.25,
+    "endSec": 100.95
+  },
+  {
+    "index": 4,
+    "exampleId": "l41_ex5",
+    "hi": "जिस दुकान से मैंने ये जूते ख़रीदे, वह बंद हो गई।",
+    "ro": "jis dukān se maĩne ye jūte kharīde, vah band ho gaī.",
+    "vi": "Cửa hàng mà tôi mua đôi giày này đã đóng cửa rồi.",
+    "phase": "pause_slow",
+    "startSec": 100.95,
+    "endSec": 108.65
+  },
+  {
+    "index": 4,
+    "exampleId": "l41_ex5",
+    "hi": "जिस दुकान से मैंने ये जूते ख़रीदे, वह बंद हो गई।",
+    "ro": "jis dukān se maĩne ye jūte kharīde, vah band ho gaī.",
+    "vi": "Cửa hàng mà tôi mua đôi giày này đã đóng cửa rồi.",
+    "phase": "normal",
+    "startSec": 108.65,
+    "endSec": 113.61
+  },
+  {
+    "index": 4,
+    "exampleId": "l41_ex5",
+    "hi": "जिस दुकान से मैंने ये जूते ख़रीदे, वह बंद हो गई।",
+    "ro": "jis dukān se maĩne ye jūte kharīde, vah band ho gaī.",
+    "vi": "Cửa hàng mà tôi mua đôi giày này đã đóng cửa rồi.",
+    "phase": "pause_normal",
+    "startSec": 113.61,
+    "endSec": 119.07
+  },
+  {
+    "index": 5,
+    "exampleId": "l41_ex6",
+    "hi": "सुबह जल्दी उठनेवाले लोग अधिक स्वस्थ रहते हैं।",
+    "ro": "subah jaldī uṭhnevāle log adhik svasth rahte haĩ.",
+    "vi": "Những người dậy sớm vào buổi sáng thường khỏe mạnh hơn.",
+    "phase": "slow",
+    "startSec": 119.07,
+    "endSec": 125.12
+  },
+  {
+    "index": 5,
+    "exampleId": "l41_ex6",
+    "hi": "सुबह जल्दी उठनेवाले लोग अधिक स्वस्थ रहते हैं।",
+    "ro": "subah jaldī uṭhnevāle log adhik svasth rahte haĩ.",
+    "vi": "Những người dậy sớm vào buổi sáng thường khỏe mạnh hơn.",
+    "phase": "pause_slow",
+    "startSec": 125.12,
+    "endSec": 132.08
+  },
+  {
+    "index": 5,
+    "exampleId": "l41_ex6",
+    "hi": "सुबह जल्दी उठनेवाले लोग अधिक स्वस्थ रहते हैं।",
+    "ro": "subah jaldī uṭhnevāle log adhik svasth rahte haĩ.",
+    "vi": "Những người dậy sớm vào buổi sáng thường khỏe mạnh hơn.",
+    "phase": "normal",
+    "startSec": 132.08,
+    "endSec": 136.57
+  },
+  {
+    "index": 5,
+    "exampleId": "l41_ex6",
+    "hi": "सुबह जल्दी उठनेवाले लोग अधिक स्वस्थ रहते हैं।",
+    "ro": "subah jaldī uṭhnevāle log adhik svasth rahte haĩ.",
+    "vi": "Những người dậy sớm vào buổi sáng thường khỏe mạnh hơn.",
+    "phase": "pause_normal",
+    "startSec": 136.57,
+    "endSec": 141.51
+  }
+]

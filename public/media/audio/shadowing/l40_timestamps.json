@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l40_ex1",
+    "hi": "राजस्थान के रेगिस्तान में पानी की कमी होती है।",
+    "ro": "rājasthān ke registān mẽ pānī kī kamī hotī hai.",
+    "vi": "Ở sa mạc Rajasthan luôn có sự thiếu hụt nước.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.36
+  },
+  {
+    "index": 0,
+    "exampleId": "l40_ex1",
+    "hi": "राजस्थान के रेगिस्तान में पानी की कमी होती है।",
+    "ro": "rājasthān ke registān mẽ pānī kī kamī hotī hai.",
+    "vi": "Ở sa mạc Rajasthan luôn có sự thiếu hụt nước.",
+    "phase": "pause_slow",
+    "startSec": 6.36,
+    "endSec": 13.67
+  },
+  {
+    "index": 0,
+    "exampleId": "l40_ex1",
+    "hi": "राजस्थान के रेगिस्तान में पानी की कमी होती है।",
+    "ro": "rājasthān ke registān mẽ pānī kī kamī hotī hai.",
+    "vi": "Ở sa mạc Rajasthan luôn có sự thiếu hụt nước.",
+    "phase": "normal",
+    "startSec": 13.67,
+    "endSec": 18.4
+  },
+  {
+    "index": 0,
+    "exampleId": "l40_ex1",
+    "hi": "राजस्थान के रेगिस्तान में पानी की कमी होती है।",
+    "ro": "rājasthān ke registān mẽ pānī kī kamī hotī hai.",
+    "vi": "Ở sa mạc Rajasthan luôn có sự thiếu hụt nước.",
+    "phase": "pause_normal",
+    "startSec": 18.4,
+    "endSec": 23.6
+  },
+  {
+    "index": 1,
+    "exampleId": "l40_ex2",
+    "hi": "फ़तहपुर सीकरी में बाद में पानी की कमी हो गई।",
+    "ro": "fatehpur sīkrī mẽ bād mẽ pānī kī kamī ho gaī.",
+    "vi": "Về sau ở Fatehpur Sikri đã phát sinh tình trạng thiếu nước.",
+    "phase": "slow",
+    "startSec": 23.6,
+    "endSec": 29.02
+  },
+  {
+    "index": 1,
+    "exampleId": "l40_ex2",
+    "hi": "फ़तहपुर सीकरी में बाद में पानी की कमी हो गई।",
+    "ro": "fatehpur sīkrī mẽ bād mẽ pānī kī kamī ho gaī.",
+    "vi": "Về sau ở Fatehpur Sikri đã phát sinh tình trạng thiếu nước.",
+    "phase": "pause_slow",
+    "startSec": 29.02,
+    "endSec": 35.26
+  },
+  {
+    "index": 1,
+    "exampleId": "l40_ex2",
+    "hi": "फ़तहपुर सीकरी में बाद में पानी की कमी हो गई।",
+    "ro": "fatehpur sīkrī mẽ bād mẽ pānī kī kamī ho gaī.",
+    "vi": "Về sau ở Fatehpur Sikri đã phát sinh tình trạng thiếu nước.",
+    "phase": "normal",
+    "startSec": 35.26,
+    "endSec": 39.29
+  },
+  {
+    "index": 1,
+    "exampleId": "l40_ex2",
+    "hi": "फ़तहपुर सीकरी में बाद में पानी की कमी हो गई।",
+    "ro": "fatehpur sīkrī mẽ bād mẽ pānī kī kamī ho gaī.",
+    "vi": "Về sau ở Fatehpur Sikri đã phát sinh tình trạng thiếu nước.",
+    "phase": "pause_normal",
+    "startSec": 39.29,
+    "endSec": 43.73
+  },
+  {
+    "index": 2,
+    "exampleId": "l40_ex3",
+    "hi": "पहले मुझे इस नियम का कारण मालूम नहीं था।",
+    "ro": "pahle mujhe is niyam kā kāraṇ mālūm nahī̃ thā.",
+    "vi": "Trước đây tôi vốn không biết lý do của quy tắc này.",
+    "phase": "slow",
+    "startSec": 43.73,
+    "endSec": 49.11
+  },
+  {
+    "index": 2,
+    "exampleId": "l40_ex3",
+    "hi": "पहले मुझे इस नियम का कारण मालूम नहीं था।",
+    "ro": "pahle mujhe is niyam kā kāraṇ mālūm nahī̃ thā.",
+    "vi": "Trước đây tôi vốn không biết lý do của quy tắc này.",
+    "phase": "pause_slow",
+    "startSec": 49.11,
+    "endSec": 55.29
+  },
+  {
+    "index": 2,
+    "exampleId": "l40_ex3",
+    "hi": "पहले मुझे इस नियम का कारण मालूम नहीं था।",
+    "ro": "pahle mujhe is niyam kā kāraṇ mālūm nahī̃ thā.",
+    "vi": "Trước đây tôi vốn không biết lý do của quy tắc này.",
+    "phase": "normal",
+    "startSec": 55.29,
+    "endSec": 59.27
+  },
+  {
+    "index": 2,
+    "exampleId": "l40_ex3",
+    "hi": "पहले मुझे इस नियम का कारण मालूम नहीं था।",
+    "ro": "pahle mujhe is niyam kā kāraṇ mālūm nahī̃ thā.",
+    "vi": "Trước đây tôi vốn không biết lý do của quy tắc này.",
+    "phase": "pause_normal",
+    "startSec": 59.27,
+    "endSec": 63.65
+  },
+  {
+    "index": 3,
+    "exampleId": "l40_ex4",
+    "hi": "कल व्याख्यान सुन कर मुझे असली कारण मालूम हुआ।",
+    "ro": "kal vyākhyān sun kar mujhe aslī kāraṇ mālūm huā.",
+    "vi": "Hôm qua nghe bài giảng xong tôi mới biết được nguyên nhân thật sự.",
+    "phase": "slow",
+    "startSec": 63.65,
+    "endSec": 69.7
+  },
+  {
+    "index": 3,
+    "exampleId": "l40_ex4",
+    "hi": "कल व्याख्यान सुन कर मुझे असली कारण मालूम हुआ।",
+    "ro": "kal vyākhyān sun kar mujhe aslī kāraṇ mālūm huā.",
+    "vi": "Hôm qua nghe bài giảng xong tôi mới biết được nguyên nhân thật sự.",
+    "phase": "pause_slow",
+    "startSec": 69.7,
+    "endSec": 76.66
+  },
+  {
+    "index": 3,
+    "exampleId": "l40_ex4",
+    "hi": "कल व्याख्यान सुन कर मुझे असली कारण मालूम हुआ।",
+    "ro": "kal vyākhyān sun kar mujhe aslī kāraṇ mālūm huā.",
+    "vi": "Hôm qua nghe bài giảng xong tôi mới biết được nguyên nhân thật sự.",
+    "phase": "normal",
+    "startSec": 76.66,
+    "endSec": 81.15
+  },
+  {
+    "index": 3,
+    "exampleId": "l40_ex4",
+    "hi": "कल व्याख्यान सुन कर मुझे असली कारण मालूम हुआ।",
+    "ro": "kal vyākhyān sun kar mujhe aslī kāraṇ mālūm huā.",
+    "vi": "Hôm qua nghe bài giảng xong tôi mới biết được nguyên nhân thật sự.",
+    "phase": "pause_normal",
+    "startSec": 81.15,
+    "endSec": 86.09
+  },
+  {
+    "index": 4,
+    "exampleId": "l40_ex5",
+    "hi": "यह आम आज बहुत मीठा है।",
+    "ro": "yah ām āj bahut mīṭhā hai.",
+    "vi": "Quả xoài này hôm nay rất ngọt (chỉ riêng quả này lúc này).",
+    "phase": "slow",
+    "startSec": 86.09,
+    "endSec": 91.01
+  },
+  {
+    "index": 4,
+    "exampleId": "l40_ex5",
+    "hi": "यह आम आज बहुत मीठा है।",
+    "ro": "yah ām āj bahut mīṭhā hai.",
+    "vi": "Quả xoài này hôm nay rất ngọt (chỉ riêng quả này lúc này).",
+    "phase": "pause_slow",
+    "startSec": 91.01,
+    "endSec": 96.67
+  },
+  {
+    "index": 4,
+    "exampleId": "l40_ex5",
+    "hi": "यह आम आज बहुत मीठा है।",
+    "ro": "yah ām āj bahut mīṭhā hai.",
+    "vi": "Quả xoài này hôm nay rất ngọt (chỉ riêng quả này lúc này).",
+    "phase": "normal",
+    "startSec": 96.67,
+    "endSec": 100.32
+  },
+  {
+    "index": 4,
+    "exampleId": "l40_ex5",
+    "hi": "यह आम आज बहुत मीठा है।",
+    "ro": "yah ām āj bahut mīṭhā hai.",
+    "vi": "Quả xoài này hôm nay rất ngọt (chỉ riêng quả này lúc này).",
+    "phase": "pause_normal",
+    "startSec": 100.32,
+    "endSec": 104.33
+  },
+  {
+    "index": 5,
+    "exampleId": "l40_ex6",
+    "hi": "रविवार को बाज़ार में बहुत भीड़ होती है।",
+    "ro": "ravivār ko bāzār mẽ bahut bhīṛ hotī hai.",
+    "vi": "Vào ngày Chủ nhật, ở chợ thường rất đông người.",
+    "phase": "slow",
+    "startSec": 104.33,
+    "endSec": 110.09
+  },
+  {
+    "index": 5,
+    "exampleId": "l40_ex6",
+    "hi": "रविवार को बाज़ार में बहुत भीड़ होती है।",
+    "ro": "ravivār ko bāzār mẽ bahut bhīṛ hotī hai.",
+    "vi": "Vào ngày Chủ nhật, ở chợ thường rất đông người.",
+    "phase": "pause_slow",
+    "startSec": 110.09,
+    "endSec": 116.71
+  },
+  {
+    "index": 5,
+    "exampleId": "l40_ex6",
+    "hi": "रविवार को बाज़ार में बहुत भीड़ होती है।",
+    "ro": "ravivār ko bāzār mẽ bahut bhīṛ hotī hai.",
+    "vi": "Vào ngày Chủ nhật, ở chợ thường rất đông người.",
+    "phase": "normal",
+    "startSec": 116.71,
+    "endSec": 120.98
+  },
+  {
+    "index": 5,
+    "exampleId": "l40_ex6",
+    "hi": "रविवार को बाज़ार में बहुत भीड़ होती है।",
+    "ro": "ravivār ko bāzār mẽ bahut bhīṛ hotī hai.",
+    "vi": "Vào ngày Chủ nhật, ở chợ thường rất đông người.",
+    "phase": "pause_normal",
+    "startSec": 120.98,
+    "endSec": 125.68
+  }
+]

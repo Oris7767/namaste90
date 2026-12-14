@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l31_ex1",
+    "hi": "कार्यक्रम के अनुसार बैठक दस बजे शुरू होगी।",
+    "ro": "kāryakram ke anusār baiṭhak das baje śurū hogī.",
+    "vi": "Theo lịch trình, cuộc họp sẽ bắt đầu lúc 10 giờ.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.02
+  },
+  {
+    "index": 0,
+    "exampleId": "l31_ex1",
+    "hi": "कार्यक्रम के अनुसार बैठक दस बजे शुरू होगी।",
+    "ro": "kāryakram ke anusār baiṭhak das baje śurū hogī.",
+    "vi": "Theo lịch trình, cuộc họp sẽ bắt đầu lúc 10 giờ.",
+    "phase": "pause_slow",
+    "startSec": 6.02,
+    "endSec": 12.95
+  },
+  {
+    "index": 0,
+    "exampleId": "l31_ex1",
+    "hi": "कार्यक्रम के अनुसार बैठक दस बजे शुरू होगी।",
+    "ro": "kāryakram ke anusār baiṭhak das baje śurū hogī.",
+    "vi": "Theo lịch trình, cuộc họp sẽ bắt đầu lúc 10 giờ.",
+    "phase": "normal",
+    "startSec": 12.95,
+    "endSec": 17.42
+  },
+  {
+    "index": 0,
+    "exampleId": "l31_ex1",
+    "hi": "कार्यक्रम के अनुसार बैठक दस बजे शुरू होगी।",
+    "ro": "kāryakram ke anusār baiṭhak das baje śurū hogī.",
+    "vi": "Theo lịch trình, cuộc họp sẽ bắt đầu lúc 10 giờ.",
+    "phase": "pause_normal",
+    "startSec": 17.42,
+    "endSec": 22.33
+  },
+  {
+    "index": 1,
+    "exampleId": "l31_ex2",
+    "hi": "गर्मी के मारे किसी का बाहर निकलने का मन नहीं है।",
+    "ro": "garmī ke māre kisī kā bāhar nikalne kā man nahī̃ hai.",
+    "vi": "Vì nóng quá mức nên chẳng ai muốn ra ngoài.",
+    "phase": "slow",
+    "startSec": 22.33,
+    "endSec": 28.5
+  },
+  {
+    "index": 1,
+    "exampleId": "l31_ex2",
+    "hi": "गर्मी के मारे किसी का बाहर निकलने का मन नहीं है।",
+    "ro": "garmī ke māre kisī kā bāhar nikalne kā man nahī̃ hai.",
+    "vi": "Vì nóng quá mức nên chẳng ai muốn ra ngoài.",
+    "phase": "pause_slow",
+    "startSec": 28.5,
+    "endSec": 35.59
+  },
+  {
+    "index": 1,
+    "exampleId": "l31_ex2",
+    "hi": "गर्मी के मारे किसी का बाहर निकलने का मन नहीं है।",
+    "ro": "garmī ke māre kisī kā bāhar nikalne kā man nahī̃ hai.",
+    "vi": "Vì nóng quá mức nên chẳng ai muốn ra ngoài.",
+    "phase": "normal",
+    "startSec": 35.59,
+    "endSec": 40.17
+  },
+  {
+    "index": 1,
+    "exampleId": "l31_ex2",
+    "hi": "गर्मी के मारे किसी का बाहर निकलने का मन नहीं है।",
+    "ro": "garmī ke māre kisī kā bāhar nikalne kā man nahī̃ hai.",
+    "vi": "Vì nóng quá mức nên chẳng ai muốn ra ngoài.",
+    "phase": "pause_normal",
+    "startSec": 40.17,
+    "endSec": 45.21
+  },
+  {
+    "index": 2,
+    "exampleId": "l31_ex3",
+    "hi": "आगरा की तुलना में जयपुर अधिक व्यवस्थित है।",
+    "ro": "āgrā kī tulnā mẽ jaypur adhik vyavasthit hai.",
+    "vi": "So với Agra, Jaipur được quy hoạch gọn gàng hơn.",
+    "phase": "slow",
+    "startSec": 45.21,
+    "endSec": 50.85
+  },
+  {
+    "index": 2,
+    "exampleId": "l31_ex3",
+    "hi": "आगरा की तुलना में जयपुर अधिक व्यवस्थित है।",
+    "ro": "āgrā kī tulnā mẽ jaypur adhik vyavasthit hai.",
+    "vi": "So với Agra, Jaipur được quy hoạch gọn gàng hơn.",
+    "phase": "pause_slow",
+    "startSec": 50.85,
+    "endSec": 57.34
+  },
+  {
+    "index": 2,
+    "exampleId": "l31_ex3",
+    "hi": "आगरा की तुलना में जयपुर अधिक व्यवस्थित है।",
+    "ro": "āgrā kī tulnā mẽ jaypur adhik vyavasthit hai.",
+    "vi": "So với Agra, Jaipur được quy hoạch gọn gàng hơn.",
+    "phase": "normal",
+    "startSec": 57.34,
+    "endSec": 61.52
+  },
+  {
+    "index": 2,
+    "exampleId": "l31_ex3",
+    "hi": "आगरा की तुलना में जयपुर अधिक व्यवस्थित है।",
+    "ro": "āgrā kī tulnā mẽ jaypur adhik vyavasthit hai.",
+    "vi": "So với Agra, Jaipur được quy hoạch gọn gàng hơn.",
+    "phase": "pause_normal",
+    "startSec": 61.52,
+    "endSec": 66.11
+  },
+  {
+    "index": 3,
+    "exampleId": "l31_ex4",
+    "hi": "यात्रा के दौरान हमने कई ऐतिहासिक किले देखे।",
+    "ro": "yātrā ke daurān hamne kaī aitihāsik kile dekhe.",
+    "vi": "Trong suốt chuyến đi, chúng tôi đã thăm nhiều pháo đài lịch sử.",
+    "phase": "slow",
+    "startSec": 66.11,
+    "endSec": 72.18
+  },
+  {
+    "index": 3,
+    "exampleId": "l31_ex4",
+    "hi": "यात्रा के दौरान हमने कई ऐतिहासिक किले देखे।",
+    "ro": "yātrā ke daurān hamne kaī aitihāsik kile dekhe.",
+    "vi": "Trong suốt chuyến đi, chúng tôi đã thăm nhiều pháo đài lịch sử.",
+    "phase": "pause_slow",
+    "startSec": 72.18,
+    "endSec": 79.16
+  },
+  {
+    "index": 3,
+    "exampleId": "l31_ex4",
+    "hi": "यात्रा के दौरान हमने कई ऐतिहासिक किले देखे।",
+    "ro": "yātrā ke daurān hamne kaī aitihāsik kile dekhe.",
+    "vi": "Trong suốt chuyến đi, chúng tôi đã thăm nhiều pháo đài lịch sử.",
+    "phase": "normal",
+    "startSec": 79.16,
+    "endSec": 83.67
+  },
+  {
+    "index": 3,
+    "exampleId": "l31_ex4",
+    "hi": "यात्रा के दौरान हमने कई ऐतिहासिक किले देखे।",
+    "ro": "yātrā ke daurān hamne kaī aitihāsik kile dekhe.",
+    "vi": "Trong suốt chuyến đi, chúng tôi đã thăm nhiều pháo đài lịch sử.",
+    "phase": "pause_normal",
+    "startSec": 83.67,
+    "endSec": 88.63
+  },
+  {
+    "index": 4,
+    "exampleId": "l31_ex5",
+    "hi": "हिंदी के अलावा वह उर्दू और अंग्रेज़ी भी जानती है।",
+    "ro": "hindī ke alāvā vah urdū aur aṅgrezī bhī jāntī hai.",
+    "vi": "Ngoài tiếng Hindi, cô ấy còn biết cả tiếng Urdu và tiếng Anh.",
+    "phase": "slow",
+    "startSec": 88.63,
+    "endSec": 94.82
+  },
+  {
+    "index": 4,
+    "exampleId": "l31_ex5",
+    "hi": "हिंदी के अलावा वह उर्दू और अंग्रेज़ी भी जानती है।",
+    "ro": "hindī ke alāvā vah urdū aur aṅgrezī bhī jāntī hai.",
+    "vi": "Ngoài tiếng Hindi, cô ấy còn biết cả tiếng Urdu và tiếng Anh.",
+    "phase": "pause_slow",
+    "startSec": 94.82,
+    "endSec": 101.94
+  },
+  {
+    "index": 4,
+    "exampleId": "l31_ex5",
+    "hi": "हिंदी के अलावा वह उर्दू और अंग्रेज़ी भी जानती है।",
+    "ro": "hindī ke alāvā vah urdū aur aṅgrezī bhī jāntī hai.",
+    "vi": "Ngoài tiếng Hindi, cô ấy còn biết cả tiếng Urdu và tiếng Anh.",
+    "phase": "normal",
+    "startSec": 101.94,
+    "endSec": 106.55
+  },
+  {
+    "index": 4,
+    "exampleId": "l31_ex5",
+    "hi": "हिंदी के अलावा वह उर्दू और अंग्रेज़ी भी जानती है।",
+    "ro": "hindī ke alāvā vah urdū aur aṅgrezī bhī jāntī hai.",
+    "vi": "Ngoài tiếng Hindi, cô ấy còn biết cả tiếng Urdu và tiếng Anh.",
+    "phase": "pause_normal",
+    "startSec": 106.55,
+    "endSec": 111.62
+  },
+  {
+    "index": 5,
+    "exampleId": "l31_ex6",
+    "hi": "गाड़ी स्टेशन की ओर तेज़ी से बढ़ रही थी।",
+    "ro": "gāṛī sṭeśan kī or tezī se baṛh rahī thī.",
+    "vi": "Chiếc xe đang lao nhanh về phía nhà ga.",
+    "phase": "slow",
+    "startSec": 111.62,
+    "endSec": 117.24
+  },
+  {
+    "index": 5,
+    "exampleId": "l31_ex6",
+    "hi": "गाड़ी स्टेशन की ओर तेज़ी से बढ़ रही थी।",
+    "ro": "gāṛī sṭeśan kī or tezī se baṛh rahī thī.",
+    "vi": "Chiếc xe đang lao nhanh về phía nhà ga.",
+    "phase": "pause_slow",
+    "startSec": 117.24,
+    "endSec": 123.7
+  },
+  {
+    "index": 5,
+    "exampleId": "l31_ex6",
+    "hi": "गाड़ी स्टेशन की ओर तेज़ी से बढ़ रही थी।",
+    "ro": "gāṛī sṭeśan kī or tezī se baṛh rahī thī.",
+    "vi": "Chiếc xe đang lao nhanh về phía nhà ga.",
+    "phase": "normal",
+    "startSec": 123.7,
+    "endSec": 127.87
+  },
+  {
+    "index": 5,
+    "exampleId": "l31_ex6",
+    "hi": "गाड़ी स्टेशन की ओर तेज़ी से बढ़ रही थी।",
+    "ro": "gāṛī sṭeśan kī or tezī se baṛh rahī thī.",
+    "vi": "Chiếc xe đang lao nhanh về phía nhà ga.",
+    "phase": "pause_normal",
+    "startSec": 127.87,
+    "endSec": 132.46
+  }
+]

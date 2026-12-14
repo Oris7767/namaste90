@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l36_ex1",
+    "hi": "यह दुकान सुबह नौ बजे खुलती है।",
+    "ro": "yah dukān subah nau baje khultī hai.",
+    "vi": "Cửa hàng này mở cửa lúc 9 giờ sáng.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.38
+  },
+  {
+    "index": 0,
+    "exampleId": "l36_ex1",
+    "hi": "यह दुकान सुबह नौ बजे खुलती है।",
+    "ro": "yah dukān subah nau baje khultī hai.",
+    "vi": "Cửa hàng này mở cửa lúc 9 giờ sáng.",
+    "phase": "pause_slow",
+    "startSec": 5.38,
+    "endSec": 11.56
+  },
+  {
+    "index": 0,
+    "exampleId": "l36_ex1",
+    "hi": "यह दुकान सुबह नौ बजे खुलती है।",
+    "ro": "yah dukān subah nau baje khultī hai.",
+    "vi": "Cửa hàng này mở cửa lúc 9 giờ sáng.",
+    "phase": "normal",
+    "startSec": 11.56,
+    "endSec": 15.56
+  },
+  {
+    "index": 0,
+    "exampleId": "l36_ex1",
+    "hi": "यह दुकान सुबह नौ बजे खुलती है।",
+    "ro": "yah dukān subah nau baje khultī hai.",
+    "vi": "Cửa hàng này mở cửa lúc 9 giờ sáng.",
+    "phase": "pause_normal",
+    "startSec": 15.56,
+    "endSec": 19.97
+  },
+  {
+    "index": 1,
+    "exampleId": "l36_ex2",
+    "hi": "दुकानदार सुबह नौ बजे दुकान खोलता है।",
+    "ro": "dukāndār subah nau baje dukān kholtā hai.",
+    "vi": "Chủ cửa hàng mở cửa tiệm lúc 9 giờ sáng.",
+    "phase": "slow",
+    "startSec": 19.97,
+    "endSec": 25.85
+  },
+  {
+    "index": 1,
+    "exampleId": "l36_ex2",
+    "hi": "दुकानदार सुबह नौ बजे दुकान खोलता है।",
+    "ro": "dukāndār subah nau baje dukān kholtā hai.",
+    "vi": "Chủ cửa hàng mở cửa tiệm lúc 9 giờ sáng.",
+    "phase": "pause_slow",
+    "startSec": 25.85,
+    "endSec": 32.61
+  },
+  {
+    "index": 1,
+    "exampleId": "l36_ex2",
+    "hi": "दुकानदार सुबह नौ बजे दुकान खोलता है।",
+    "ro": "dukāndār subah nau baje dukān kholtā hai.",
+    "vi": "Chủ cửa hàng mở cửa tiệm lúc 9 giờ sáng.",
+    "phase": "normal",
+    "startSec": 32.61,
+    "endSec": 36.98
+  },
+  {
+    "index": 1,
+    "exampleId": "l36_ex2",
+    "hi": "दुकानदार सुबह नौ बजे दुकान खोलता है।",
+    "ro": "dukāndār subah nau baje dukān kholtā hai.",
+    "vi": "Chủ cửa hàng mở cửa tiệm lúc 9 giờ sáng.",
+    "phase": "pause_normal",
+    "startSec": 36.98,
+    "endSec": 41.78
+  },
+  {
+    "index": 2,
+    "exampleId": "l36_ex3",
+    "hi": "इस बाज़ार में पीतल की सुंदर थालियाँ बिकती हैं।",
+    "ro": "is bāzār mẽ pītal kī sundar thāliyā̃ biktī haĩ.",
+    "vi": "Ở khu chợ này có bán những chiếc mâm đồng thau tuyệt đẹp.",
+    "phase": "slow",
+    "startSec": 41.78,
+    "endSec": 48.26
+  },
+  {
+    "index": 2,
+    "exampleId": "l36_ex3",
+    "hi": "इस बाज़ार में पीतल की सुंदर थालियाँ बिकती हैं।",
+    "ro": "is bāzār mẽ pītal kī sundar thāliyā̃ biktī haĩ.",
+    "vi": "Ở khu chợ này có bán những chiếc mâm đồng thau tuyệt đẹp.",
+    "phase": "pause_slow",
+    "startSec": 48.26,
+    "endSec": 55.71
+  },
+  {
+    "index": 2,
+    "exampleId": "l36_ex3",
+    "hi": "इस बाज़ार में पीतल की सुंदर थालियाँ बिकती हैं।",
+    "ro": "is bāzār mẽ pītal kī sundar thāliyā̃ biktī haĩ.",
+    "vi": "Ở khu chợ này có bán những chiếc mâm đồng thau tuyệt đẹp.",
+    "phase": "normal",
+    "startSec": 55.71,
+    "endSec": 60.51
+  },
+  {
+    "index": 2,
+    "exampleId": "l36_ex3",
+    "hi": "इस बाज़ार में पीतल की सुंदर थालियाँ बिकती हैं।",
+    "ro": "is bāzār mẽ pītal kī sundar thāliyā̃ biktī haĩ.",
+    "vi": "Ở khu chợ này có bán những chiếc mâm đồng thau tuyệt đẹp.",
+    "phase": "pause_normal",
+    "startSec": 60.51,
+    "endSec": 65.79
+  },
+  {
+    "index": 3,
+    "exampleId": "l36_ex4",
+    "hi": "बच्चा सुबह छह बजे जाग गया।",
+    "ro": "baccā subah chah baje jāg gayā.",
+    "vi": "Đứa bé tự thức dậy lúc 6 giờ sáng.",
+    "phase": "slow",
+    "startSec": 65.79,
+    "endSec": 70.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l36_ex4",
+    "hi": "बच्चा सुबह छह बजे जाग गया।",
+    "ro": "baccā subah chah baje jāg gayā.",
+    "vi": "Đứa bé tự thức dậy lúc 6 giờ sáng.",
+    "phase": "pause_slow",
+    "startSec": 70.06,
+    "endSec": 74.97
+  },
+  {
+    "index": 3,
+    "exampleId": "l36_ex4",
+    "hi": "बच्चा सुबह छह बजे जाग गया।",
+    "ro": "baccā subah chah baje jāg gayā.",
+    "vi": "Đứa bé tự thức dậy lúc 6 giờ sáng.",
+    "phase": "normal",
+    "startSec": 74.97,
+    "endSec": 78.14
+  },
+  {
+    "index": 3,
+    "exampleId": "l36_ex4",
+    "hi": "बच्चा सुबह छह बजे जाग गया।",
+    "ro": "baccā subah chah baje jāg gayā.",
+    "vi": "Đứa bé tự thức dậy lúc 6 giờ sáng.",
+    "phase": "pause_normal",
+    "startSec": 78.14,
+    "endSec": 81.62
+  },
+  {
+    "index": 4,
+    "exampleId": "l36_ex5",
+    "hi": "कृपया मुझे कल सुबह पाँच बजे जगा देना।",
+    "ro": "kṛpayā mujhe kal subah pā̃c baje jagā denā.",
+    "vi": "Xin hãy đánh thức tôi lúc 5 giờ sáng mai nhé.",
+    "phase": "slow",
+    "startSec": 81.62,
+    "endSec": 86.9
+  },
+  {
+    "index": 4,
+    "exampleId": "l36_ex5",
+    "hi": "कृपया मुझे कल सुबह पाँच बजे जगा देना।",
+    "ro": "kṛpayā mujhe kal subah pā̃c baje jagā denā.",
+    "vi": "Xin hãy đánh thức tôi lúc 5 giờ sáng mai nhé.",
+    "phase": "pause_slow",
+    "startSec": 86.9,
+    "endSec": 92.97
+  },
+  {
+    "index": 4,
+    "exampleId": "l36_ex5",
+    "hi": "कृपया मुझे कल सुबह पाँच बजे जगा देना।",
+    "ro": "kṛpayā mujhe kal subah pā̃c baje jagā denā.",
+    "vi": "Xin hãy đánh thức tôi lúc 5 giờ sáng mai nhé.",
+    "phase": "normal",
+    "startSec": 92.97,
+    "endSec": 96.88
+  },
+  {
+    "index": 4,
+    "exampleId": "l36_ex5",
+    "hi": "कृपया मुझे कल सुबह पाँच बजे जगा देना।",
+    "ro": "kṛpayā mujhe kal subah pā̃c baje jagā denā.",
+    "vi": "Xin hãy đánh thức tôi lúc 5 giờ sáng mai nhé.",
+    "phase": "pause_normal",
+    "startSec": 96.88,
+    "endSec": 101.18
+  },
+  {
+    "index": 5,
+    "exampleId": "l36_ex6",
+    "hi": "अचानक बिजली कट गई और काम रुक गया।",
+    "ro": "acānak bijlī kaṭ gaī aur kām ruk gayā.",
+    "vi": "Đột nhiên điện bị cắt và công việc bị gián đoạn.",
+    "phase": "slow",
+    "startSec": 101.18,
+    "endSec": 106.42
+  },
+  {
+    "index": 5,
+    "exampleId": "l36_ex6",
+    "hi": "अचानक बिजली कट गई और काम रुक गया।",
+    "ro": "acānak bijlī kaṭ gaī aur kām ruk gayā.",
+    "vi": "Đột nhiên điện bị cắt và công việc bị gián đoạn.",
+    "phase": "pause_slow",
+    "startSec": 106.42,
+    "endSec": 112.44
+  },
+  {
+    "index": 5,
+    "exampleId": "l36_ex6",
+    "hi": "अचानक बिजली कट गई और काम रुक गया।",
+    "ro": "acānak bijlī kaṭ gaī aur kām ruk gayā.",
+    "vi": "Đột nhiên điện bị cắt và công việc bị gián đoạn.",
+    "phase": "normal",
+    "startSec": 112.44,
+    "endSec": 116.32
+  },
+  {
+    "index": 5,
+    "exampleId": "l36_ex6",
+    "hi": "अचानक बिजली कट गई और काम रुक गया।",
+    "ro": "acānak bijlī kaṭ gaī aur kām ruk gayā.",
+    "vi": "Đột nhiên điện bị cắt và công việc bị gián đoạn.",
+    "phase": "pause_normal",
+    "startSec": 116.32,
+    "endSec": 120.6
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l45_ex1",
+    "hi": "अरे, जाने दो, छोटी-सी बात पर गुस्सा मत करो।",
+    "ro": "are, jāne do, choṭī-sī bāt par gussā mat karo.",
+    "vi": "Ôi thôi bỏ qua đi, đừng giận vì chuyện nhỏ nhặt.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.79
+  },
+  {
+    "index": 0,
+    "exampleId": "l45_ex1",
+    "hi": "अरे, जाने दो, छोटी-सी बात पर गुस्सा मत करो।",
+    "ro": "are, jāne do, choṭī-sī bāt par gussā mat karo.",
+    "vi": "Ôi thôi bỏ qua đi, đừng giận vì chuyện nhỏ nhặt.",
+    "phase": "pause_slow",
+    "startSec": 6.79,
+    "endSec": 14.6
+  },
+  {
+    "index": 0,
+    "exampleId": "l45_ex1",
+    "hi": "अरे, जाने दो, छोटी-सी बात पर गुस्सा मत करो।",
+    "ro": "are, jāne do, choṭī-sī bāt par gussā mat karo.",
+    "vi": "Ôi thôi bỏ qua đi, đừng giận vì chuyện nhỏ nhặt.",
+    "phase": "normal",
+    "startSec": 14.6,
+    "endSec": 19.64
+  },
+  {
+    "index": 0,
+    "exampleId": "l45_ex1",
+    "hi": "अरे, जाने दो, छोटी-सी बात पर गुस्सा मत करो।",
+    "ro": "are, jāne do, choṭī-sī bāt par gussā mat karo.",
+    "vi": "Ôi thôi bỏ qua đi, đừng giận vì chuyện nhỏ nhặt.",
+    "phase": "pause_normal",
+    "startSec": 19.64,
+    "endSec": 25.18
+  },
+  {
+    "index": 1,
+    "exampleId": "l45_ex2",
+    "hi": "माता-पिता ने बेटी को विदेश में पढ़ने दिया।",
+    "ro": "mātā-pitā ne beṭī ko videś mẽ paṛhne diyā.",
+    "vi": "Bố mẹ đã cho phép con gái đi du học nước ngoài.",
+    "phase": "slow",
+    "startSec": 25.18,
+    "endSec": 30.32
+  },
+  {
+    "index": 1,
+    "exampleId": "l45_ex2",
+    "hi": "माता-पिता ने बेटी को विदेश में पढ़ने दिया।",
+    "ro": "mātā-pitā ne beṭī ko videś mẽ paṛhne diyā.",
+    "vi": "Bố mẹ đã cho phép con gái đi du học nước ngoài.",
+    "phase": "pause_slow",
+    "startSec": 30.32,
+    "endSec": 36.23
+  },
+  {
+    "index": 1,
+    "exampleId": "l45_ex2",
+    "hi": "माता-पिता ने बेटी को विदेश में पढ़ने दिया।",
+    "ro": "mātā-pitā ne beṭī ko videś mẽ paṛhne diyā.",
+    "vi": "Bố mẹ đã cho phép con gái đi du học nước ngoài.",
+    "phase": "normal",
+    "startSec": 36.23,
+    "endSec": 40.04
+  },
+  {
+    "index": 1,
+    "exampleId": "l45_ex2",
+    "hi": "माता-पिता ने बेटी को विदेश में पढ़ने दिया।",
+    "ro": "mātā-pitā ne beṭī ko videś mẽ paṛhne diyā.",
+    "vi": "Bố mẹ đã cho phép con gái đi du học nước ngoài.",
+    "phase": "pause_normal",
+    "startSec": 40.04,
+    "endSec": 44.24
+  },
+  {
+    "index": 2,
+    "exampleId": "l45_ex3",
+    "hi": "मंच पर आते ही वह आत्मविश्वास से बोलने लगी।",
+    "ro": "mañc par āte hī vah ātmaviśvās se bolne lagī.",
+    "vi": "Vừa bước lên sân khấu, cô ấy bắt đầu phát biểu đầy tự tin.",
+    "phase": "slow",
+    "startSec": 44.24,
+    "endSec": 50.15
+  },
+  {
+    "index": 2,
+    "exampleId": "l45_ex3",
+    "hi": "मंच पर आते ही वह आत्मविश्वास से बोलने लगी।",
+    "ro": "mañc par āte hī vah ātmaviśvās se bolne lagī.",
+    "vi": "Vừa bước lên sân khấu, cô ấy bắt đầu phát biểu đầy tự tin.",
+    "phase": "pause_slow",
+    "startSec": 50.15,
+    "endSec": 56.94
+  },
+  {
+    "index": 2,
+    "exampleId": "l45_ex3",
+    "hi": "मंच पर आते ही वह आत्मविश्वास से बोलने लगी।",
+    "ro": "mañc par āte hī vah ātmaviśvās se bolne lagī.",
+    "vi": "Vừa bước lên sân khấu, cô ấy bắt đầu phát biểu đầy tự tin.",
+    "phase": "normal",
+    "startSec": 56.94,
+    "endSec": 61.33
+  },
+  {
+    "index": 2,
+    "exampleId": "l45_ex3",
+    "hi": "मंच पर आते ही वह आत्मविश्वास से बोलने लगी।",
+    "ro": "mañc par āte hī vah ātmaviśvās se bolne lagī.",
+    "vi": "Vừa bước lên sân khấu, cô ấy bắt đầu phát biểu đầy tự tin.",
+    "phase": "pause_normal",
+    "startSec": 61.33,
+    "endSec": 66.16
+  },
+  {
+    "index": 3,
+    "exampleId": "l45_ex4",
+    "hi": "सुबह के छह बजते ही पक्षी चहचहाने लगे।",
+    "ro": "subah ke chah bajte hī pakṣī cahcahāne lage.",
+    "vi": "Vừa điểm 6 giờ sáng là chim chóc bắt đầu hót líu lo.",
+    "phase": "slow",
+    "startSec": 66.16,
+    "endSec": 71.82
+  },
+  {
+    "index": 3,
+    "exampleId": "l45_ex4",
+    "hi": "सुबह के छह बजते ही पक्षी चहचहाने लगे।",
+    "ro": "subah ke chah bajte hī pakṣī cahcahāne lage.",
+    "vi": "Vừa điểm 6 giờ sáng là chim chóc bắt đầu hót líu lo.",
+    "phase": "pause_slow",
+    "startSec": 71.82,
+    "endSec": 78.33
+  },
+  {
+    "index": 3,
+    "exampleId": "l45_ex4",
+    "hi": "सुबह के छह बजते ही पक्षी चहचहाने लगे।",
+    "ro": "subah ke chah bajte hī pakṣī cahcahāne lage.",
+    "vi": "Vừa điểm 6 giờ sáng là chim chóc bắt đầu hót líu lo.",
+    "phase": "normal",
+    "startSec": 78.33,
+    "endSec": 82.53
+  },
+  {
+    "index": 3,
+    "exampleId": "l45_ex4",
+    "hi": "सुबह के छह बजते ही पक्षी चहचहाने लगे।",
+    "ro": "subah ke chah bajte hī pakṣī cahcahāne lage.",
+    "vi": "Vừa điểm 6 giờ sáng là chim chóc bắt đầu hót líu lo.",
+    "phase": "pause_normal",
+    "startSec": 82.53,
+    "endSec": 87.15
+  },
+  {
+    "index": 4,
+    "exampleId": "l45_ex5",
+    "hi": "अब काफी देर हो गई है, मुझे जाने की इजाज़त दीजिए।",
+    "ro": "ab kāfī der ho gaī hai, mujhe jāne kī ijāzat dījie.",
+    "vi": "Bây giờ đã khá muộn rồi, xin cho phép tôi cáo từ.",
+    "phase": "slow",
+    "startSec": 87.15,
+    "endSec": 93.9
+  },
+  {
+    "index": 4,
+    "exampleId": "l45_ex5",
+    "hi": "अब काफी देर हो गई है, मुझे जाने की इजाज़त दीजिए।",
+    "ro": "ab kāfī der ho gaī hai, mujhe jāne kī ijāzat dījie.",
+    "vi": "Bây giờ đã khá muộn rồi, xin cho phép tôi cáo từ.",
+    "phase": "pause_slow",
+    "startSec": 93.9,
+    "endSec": 101.66
+  },
+  {
+    "index": 4,
+    "exampleId": "l45_ex5",
+    "hi": "अब काफी देर हो गई है, मुझे जाने की इजाज़त दीजिए।",
+    "ro": "ab kāfī der ho gaī hai, mujhe jāne kī ijāzat dījie.",
+    "vi": "Bây giờ đã khá muộn rồi, xin cho phép tôi cáo từ.",
+    "phase": "normal",
+    "startSec": 101.66,
+    "endSec": 106.67
+  },
+  {
+    "index": 4,
+    "exampleId": "l45_ex5",
+    "hi": "अब काफी देर हो गई है, मुझे जाने की इजाज़त दीजिए।",
+    "ro": "ab kāfī der ho gaī hai, mujhe jāne kī ijāzat dījie.",
+    "vi": "Bây giờ đã khá muộn rồi, xin cho phép tôi cáo từ.",
+    "phase": "pause_normal",
+    "startSec": 106.67,
+    "endSec": 112.19
+  },
+  {
+    "index": 5,
+    "exampleId": "l45_ex6",
+    "hi": "रहन दीजिए, मैं यह सामान ख़ुद उठा लूँगा।",
+    "ro": "rahne dījie, maĩ yah sāmān khud uṭhā lū̃gā.",
+    "vi": "Thôi cứ để đấy ạ, tôi sẽ tự nhấc hành lý này.",
+    "phase": "slow",
+    "startSec": 112.19,
+    "endSec": 118.19
+  },
+  {
+    "index": 5,
+    "exampleId": "l45_ex6",
+    "hi": "रहन दीजिए, मैं यह सामान ख़ुद उठा लूँगा।",
+    "ro": "rahne dījie, maĩ yah sāmān khud uṭhā lū̃gā.",
+    "vi": "Thôi cứ để đấy ạ, tôi sẽ tự nhấc hành lý này.",
+    "phase": "pause_slow",
+    "startSec": 118.19,
+    "endSec": 125.09
+  },
+  {
+    "index": 5,
+    "exampleId": "l45_ex6",
+    "hi": "रहन दीजिए, मैं यह सामान ख़ुद उठा लूँगा।",
+    "ro": "rahne dījie, maĩ yah sāmān khud uṭhā lū̃gā.",
+    "vi": "Thôi cứ để đấy ạ, tôi sẽ tự nhấc hành lý này.",
+    "phase": "normal",
+    "startSec": 125.09,
+    "endSec": 129.56
+  },
+  {
+    "index": 5,
+    "exampleId": "l45_ex6",
+    "hi": "रहन दीजिए, मैं यह सामान ख़ुद उठा लूँगा।",
+    "ro": "rahne dījie, maĩ yah sāmān khud uṭhā lū̃gā.",
+    "vi": "Thôi cứ để đấy ạ, tôi sẽ tự nhấc hành lý này.",
+    "phase": "pause_normal",
+    "startSec": 129.56,
+    "endSec": 134.47
+  }
+]

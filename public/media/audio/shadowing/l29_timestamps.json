@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l29_ex1",
+    "hi": "इस समय बैंक खुला होगा।",
+    "ro": "is samay baiṅk khulā hogā.",
+    "vi": "Giờ này chắc hẳn ngân hàng đang mở cửa.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.72
+  },
+  {
+    "index": 0,
+    "exampleId": "l29_ex1",
+    "hi": "इस समय बैंक खुला होगा।",
+    "ro": "is samay baiṅk khulā hogā.",
+    "vi": "Giờ này chắc hẳn ngân hàng đang mở cửa.",
+    "phase": "pause_slow",
+    "startSec": 3.72,
+    "endSec": 8.0
+  },
+  {
+    "index": 0,
+    "exampleId": "l29_ex1",
+    "hi": "इस समय बैंक खुला होगा।",
+    "ro": "is samay baiṅk khulā hogā.",
+    "vi": "Giờ này chắc hẳn ngân hàng đang mở cửa.",
+    "phase": "normal",
+    "startSec": 8.0,
+    "endSec": 10.76
+  },
+  {
+    "index": 0,
+    "exampleId": "l29_ex1",
+    "hi": "इस समय बैंक खुला होगा।",
+    "ro": "is samay baiṅk khulā hogā.",
+    "vi": "Giờ này chắc hẳn ngân hàng đang mở cửa.",
+    "phase": "pause_normal",
+    "startSec": 10.76,
+    "endSec": 13.8
+  },
+  {
+    "index": 1,
+    "exampleId": "l29_ex2",
+    "hi": "लड़का रोज़ सुबह अख़बार पढ़ता होगा।",
+    "ro": "laṛkā roz subah akhbār paṛhtā hogā.",
+    "vi": "Chắc hẳn cậu bé đọc báo mỗi sáng.",
+    "phase": "slow",
+    "startSec": 13.8,
+    "endSec": 18.65
+  },
+  {
+    "index": 1,
+    "exampleId": "l29_ex2",
+    "hi": "लड़का रोज़ सुबह अख़बार पढ़ता होगा।",
+    "ro": "laṛkā roz subah akhbār paṛhtā hogā.",
+    "vi": "Chắc hẳn cậu bé đọc báo mỗi sáng.",
+    "phase": "pause_slow",
+    "startSec": 18.65,
+    "endSec": 24.23
+  },
+  {
+    "index": 1,
+    "exampleId": "l29_ex2",
+    "hi": "लड़का रोज़ सुबह अख़बार पढ़ता होगा।",
+    "ro": "laṛkā roz subah akhbār paṛhtā hogā.",
+    "vi": "Chắc hẳn cậu bé đọc báo mỗi sáng.",
+    "phase": "normal",
+    "startSec": 24.23,
+    "endSec": 27.83
+  },
+  {
+    "index": 1,
+    "exampleId": "l29_ex2",
+    "hi": "लड़का रोज़ सुबह अख़बार पढ़ता होगा।",
+    "ro": "laṛkā roz subah akhbār paṛhtā hogā.",
+    "vi": "Chắc hẳn cậu bé đọc báo mỗi sáng.",
+    "phase": "pause_normal",
+    "startSec": 27.83,
+    "endSec": 31.79
+  },
+  {
+    "index": 2,
+    "exampleId": "l29_ex3",
+    "hi": "बच्चे बगीचे में क्रिकेट खेल रहे होंगे।",
+    "ro": "bacce bagīce mẽ krikeṭ khel rahe hõge.",
+    "vi": "Chắc hẳn lũ trẻ đang chơi cricket trong vườn.",
+    "phase": "slow",
+    "startSec": 31.79,
+    "endSec": 36.95
+  },
+  {
+    "index": 2,
+    "exampleId": "l29_ex3",
+    "hi": "बच्चे बगीचे में क्रिकेट खेल रहे होंगे।",
+    "ro": "bacce bagīce mẽ krikeṭ khel rahe hõge.",
+    "vi": "Chắc hẳn lũ trẻ đang chơi cricket trong vườn.",
+    "phase": "pause_slow",
+    "startSec": 36.95,
+    "endSec": 42.88
+  },
+  {
+    "index": 2,
+    "exampleId": "l29_ex3",
+    "hi": "बच्चे बगीचे में क्रिकेट खेल रहे होंगे।",
+    "ro": "bacce bagīce mẽ krikeṭ khel rahe hõge.",
+    "vi": "Chắc hẳn lũ trẻ đang chơi cricket trong vườn.",
+    "phase": "normal",
+    "startSec": 42.88,
+    "endSec": 46.72
+  },
+  {
+    "index": 2,
+    "exampleId": "l29_ex3",
+    "hi": "बच्चे बगीचे में क्रिकेट खेल रहे होंगे।",
+    "ro": "bacce bagīce mẽ krikeṭ khel rahe hõge.",
+    "vi": "Chắc hẳn lũ trẻ đang chơi cricket trong vườn.",
+    "phase": "pause_normal",
+    "startSec": 46.72,
+    "endSec": 50.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l29_ex4",
+    "hi": "लंबे सफ़र के बाद आपको नींद आ रही होगी।",
+    "ro": "lambe safar ke bād āpko nī̃d ā rahī hogī.",
+    "vi": "Sau chuyến đi dài chắc hẳn ngài đang buồn ngủ.",
+    "phase": "slow",
+    "startSec": 50.94,
+    "endSec": 56.51
+  },
+  {
+    "index": 3,
+    "exampleId": "l29_ex4",
+    "hi": "लंबे सफ़र के बाद आपको नींद आ रही होगी।",
+    "ro": "lambe safar ke bād āpko nī̃d ā rahī hogī.",
+    "vi": "Sau chuyến đi dài chắc hẳn ngài đang buồn ngủ.",
+    "phase": "pause_slow",
+    "startSec": 56.51,
+    "endSec": 62.91
+  },
+  {
+    "index": 3,
+    "exampleId": "l29_ex4",
+    "hi": "लंबे सफ़र के बाद आपको नींद आ रही होगी।",
+    "ro": "lambe safar ke bād āpko nī̃d ā rahī hogī.",
+    "vi": "Sau chuyến đi dài chắc hẳn ngài đang buồn ngủ.",
+    "phase": "normal",
+    "startSec": 62.91,
+    "endSec": 67.03
+  },
+  {
+    "index": 3,
+    "exampleId": "l29_ex4",
+    "hi": "लंबे सफ़र के बाद आपको नींद आ रही होगी।",
+    "ro": "lambe safar ke bād āpko nī̃d ā rahī hogī.",
+    "vi": "Sau chuyến đi dài chắc hẳn ngài đang buồn ngủ.",
+    "phase": "pause_normal",
+    "startSec": 67.03,
+    "endSec": 71.57
+  },
+  {
+    "index": 4,
+    "exampleId": "l29_ex5",
+    "hi": "जयपुर में भी लोग हिंदी बोलते होंगे।",
+    "ro": "jaypur mẽ bhī log hindī bolte hõge.",
+    "vi": "Ở Jaipur chắc hẳn mọi người cũng nói tiếng Hindi.",
+    "phase": "slow",
+    "startSec": 71.57,
+    "endSec": 76.45
+  },
+  {
+    "index": 4,
+    "exampleId": "l29_ex5",
+    "hi": "जयपुर में भी लोग हिंदी बोलते होंगे।",
+    "ro": "jaypur mẽ bhī log hindī bolte hõge.",
+    "vi": "Ở Jaipur chắc hẳn mọi người cũng nói tiếng Hindi.",
+    "phase": "pause_slow",
+    "startSec": 76.45,
+    "endSec": 82.05
+  },
+  {
+    "index": 4,
+    "exampleId": "l29_ex5",
+    "hi": "जयपुर में भी लोग हिंदी बोलते होंगे।",
+    "ro": "jaypur mẽ bhī log hindī bolte hõge.",
+    "vi": "Ở Jaipur chắc hẳn mọi người cũng nói tiếng Hindi.",
+    "phase": "normal",
+    "startSec": 82.05,
+    "endSec": 85.65
+  },
+  {
+    "index": 4,
+    "exampleId": "l29_ex5",
+    "hi": "जयपुर में भी लोग हिंदी बोलते होंगे।",
+    "ro": "jaypur mẽ bhī log hindī bolte hõge.",
+    "vi": "Ở Jaipur chắc hẳn mọi người cũng nói tiếng Hindi.",
+    "phase": "pause_normal",
+    "startSec": 85.65,
+    "endSec": 89.61
+  },
+  {
+    "index": 5,
+    "exampleId": "l29_ex6",
+    "hi": "उसकी उम्र कोई पच्चीस साल होगी।",
+    "ro": "uskī umr koī paccīs sāl hogī.",
+    "vi": "Tuổi của cô ấy chắc khoảng hai mươi lăm.",
+    "phase": "slow",
+    "startSec": 89.61,
+    "endSec": 94.48
+  },
+  {
+    "index": 5,
+    "exampleId": "l29_ex6",
+    "hi": "उसकी उम्र कोई पच्चीस साल होगी।",
+    "ro": "uskī umr koī paccīs sāl hogī.",
+    "vi": "Tuổi của cô ấy chắc khoảng hai mươi lăm.",
+    "phase": "pause_slow",
+    "startSec": 94.48,
+    "endSec": 100.08
+  },
+  {
+    "index": 5,
+    "exampleId": "l29_ex6",
+    "hi": "उसकी उम्र कोई पच्चीस साल होगी।",
+    "ro": "uskī umr koī paccīs sāl hogī.",
+    "vi": "Tuổi của cô ấy chắc khoảng hai mươi lăm.",
+    "phase": "normal",
+    "startSec": 100.08,
+    "endSec": 103.7
+  },
+  {
+    "index": 5,
+    "exampleId": "l29_ex6",
+    "hi": "उसकी उम्र कोई पच्चीस साल होगी।",
+    "ro": "uskī umr koī paccīs sāl hogī.",
+    "vi": "Tuổi của cô ấy chắc khoảng hai mươi lăm.",
+    "phase": "pause_normal",
+    "startSec": 103.7,
+    "endSec": 107.69
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l44_ex1",
+    "hi": "बचपन में मैं रोज़ शाम को नदी के किनारे जाया करता था।",
+    "ro": "bacpan mẽ maĩ roz śām ko nadī ke kināre jāyā kartā thā.",
+    "vi": "Hồi nhỏ mỗi buổi chiều tôi vẫn thường ra bờ sông chơi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.58
+  },
+  {
+    "index": 0,
+    "exampleId": "l44_ex1",
+    "hi": "बचपन में मैं रोज़ शाम को नदी के किनारे जाया करता था।",
+    "ro": "bacpan mẽ maĩ roz śām ko nadī ke kināre jāyā kartā thā.",
+    "vi": "Hồi nhỏ mỗi buổi chiều tôi vẫn thường ra bờ sông chơi.",
+    "phase": "pause_slow",
+    "startSec": 6.58,
+    "endSec": 14.14
+  },
+  {
+    "index": 0,
+    "exampleId": "l44_ex1",
+    "hi": "बचपन में मैं रोज़ शाम को नदी के किनारे जाया करता था।",
+    "ro": "bacpan mẽ maĩ roz śām ko nadī ke kināre jāyā kartā thā.",
+    "vi": "Hồi nhỏ mỗi buổi chiều tôi vẫn thường ra bờ sông chơi.",
+    "phase": "normal",
+    "startSec": 14.14,
+    "endSec": 19.01
+  },
+  {
+    "index": 0,
+    "exampleId": "l44_ex1",
+    "hi": "बचपन में मैं रोज़ शाम को नदी के किनारे जाया करता था।",
+    "ro": "bacpan mẽ maĩ roz śām ko nadī ke kināre jāyā kartā thā.",
+    "vi": "Hồi nhỏ mỗi buổi chiều tôi vẫn thường ra bờ sông chơi.",
+    "phase": "pause_normal",
+    "startSec": 19.01,
+    "endSec": 24.37
+  },
+  {
+    "index": 1,
+    "exampleId": "l44_ex2",
+    "hi": "आप कभी-कभी हमारे घर आया-जाया कीजिए।",
+    "ro": "āp kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+    "vi": "Thỉnh thoảng ngài nhớ ghé qua nhà chúng tôi chơi nhé.",
+    "phase": "slow",
+    "startSec": 24.37,
+    "endSec": 29.94
+  },
+  {
+    "index": 1,
+    "exampleId": "l44_ex2",
+    "hi": "आप कभी-कभी हमारे घर आया-जाया कीजिए।",
+    "ro": "āp kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+    "vi": "Thỉnh thoảng ngài nhớ ghé qua nhà chúng tôi chơi nhé.",
+    "phase": "pause_slow",
+    "startSec": 29.94,
+    "endSec": 36.34
+  },
+  {
+    "index": 1,
+    "exampleId": "l44_ex2",
+    "hi": "आप कभी-कभी हमारे घर आया-जाया कीजिए।",
+    "ro": "āp kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+    "vi": "Thỉnh thoảng ngài nhớ ghé qua nhà chúng tôi chơi nhé.",
+    "phase": "normal",
+    "startSec": 36.34,
+    "endSec": 40.46
+  },
+  {
+    "index": 1,
+    "exampleId": "l44_ex2",
+    "hi": "आप कभी-कभी हमारे घर आया-जाया कीजिए।",
+    "ro": "āp kabhī-kabhī hamāre ghar āyā-jāyā kījie.",
+    "vi": "Thỉnh thoảng ngài nhớ ghé qua nhà chúng tôi chơi nhé.",
+    "phase": "pause_normal",
+    "startSec": 40.46,
+    "endSec": 45.0
+  },
+  {
+    "index": 2,
+    "exampleId": "l44_ex3",
+    "hi": "वह घंटों तक चुपचाप किताब पढ़ती रही।",
+    "ro": "vah ghaṇṭõ tak cupcāp kitāb paṛhtī rahī.",
+    "vi": "Cô ấy cứ lặng lẽ đọc sách suốt nhiều tiếng đồng hồ.",
+    "phase": "slow",
+    "startSec": 45.0,
+    "endSec": 50.26
+  },
+  {
+    "index": 2,
+    "exampleId": "l44_ex3",
+    "hi": "वह घंटों तक चुपचाप किताब पढ़ती रही।",
+    "ro": "vah ghaṇṭõ tak cupcāp kitāb paṛhtī rahī.",
+    "vi": "Cô ấy cứ lặng lẽ đọc sách suốt nhiều tiếng đồng hồ.",
+    "phase": "pause_slow",
+    "startSec": 50.26,
+    "endSec": 56.3
+  },
+  {
+    "index": 2,
+    "exampleId": "l44_ex3",
+    "hi": "वह घंटों तक चुपचाप किताब पढ़ती रही।",
+    "ro": "vah ghaṇṭõ tak cupcāp kitāb paṛhtī rahī.",
+    "vi": "Cô ấy cứ lặng lẽ đọc sách suốt nhiều tiếng đồng hồ.",
+    "phase": "normal",
+    "startSec": 56.3,
+    "endSec": 60.19
+  },
+  {
+    "index": 2,
+    "exampleId": "l44_ex3",
+    "hi": "वह घंटों तक चुपचाप किताब पढ़ती रही।",
+    "ro": "vah ghaṇṭõ tak cupcāp kitāb paṛhtī rahī.",
+    "vi": "Cô ấy cứ lặng lẽ đọc sách suốt nhiều tiếng đồng hồ.",
+    "phase": "pause_normal",
+    "startSec": 60.19,
+    "endSec": 64.47
+  },
+  {
+    "index": 3,
+    "exampleId": "l44_ex4",
+    "hi": "अभ्यास करने से आपकी हिंदी बेहतर होती जाएगी।",
+    "ro": "abhyās karne se āpkī hindī behtar hotī jāegī.",
+    "vi": "Nhờ luyện tập, tiếng Hindi của ngài sẽ ngày càng tốt lên.",
+    "phase": "slow",
+    "startSec": 64.47,
+    "endSec": 70.4
+  },
+  {
+    "index": 3,
+    "exampleId": "l44_ex4",
+    "hi": "अभ्यास करने से आपकी हिंदी बेहतर होती जाएगी।",
+    "ro": "abhyās karne se āpkī hindī behtar hotī jāegī.",
+    "vi": "Nhờ luyện tập, tiếng Hindi của ngài sẽ ngày càng tốt lên.",
+    "phase": "pause_slow",
+    "startSec": 70.4,
+    "endSec": 77.22
+  },
+  {
+    "index": 3,
+    "exampleId": "l44_ex4",
+    "hi": "अभ्यास करने से आपकी हिंदी बेहतर होती जाएगी।",
+    "ro": "abhyās karne se āpkī hindī behtar hotī jāegī.",
+    "vi": "Nhờ luyện tập, tiếng Hindi của ngài sẽ ngày càng tốt lên.",
+    "phase": "normal",
+    "startSec": 77.22,
+    "endSec": 81.61
+  },
+  {
+    "index": 3,
+    "exampleId": "l44_ex4",
+    "hi": "अभ्यास करने से आपकी हिंदी बेहतर होती जाएगी।",
+    "ro": "abhyās karne se āpkī hindī behtar hotī jāegī.",
+    "vi": "Nhờ luyện tập, tiếng Hindi của ngài sẽ ngày càng tốt lên.",
+    "phase": "pause_normal",
+    "startSec": 81.61,
+    "endSec": 86.44
+  },
+  {
+    "index": 4,
+    "exampleId": "l44_ex5",
+    "hi": "भारत में यह त्योहार सदियों से मनाया जाता आया है।",
+    "ro": "bhārat mẽ yah tyohār sadiyõ se manāyā jātā āyā hai.",
+    "vi": "Ở Ấn Độ lễ hội này đã được tổ chức xuyên suốt nhiều thế kỷ qua.",
+    "phase": "slow",
+    "startSec": 86.44,
+    "endSec": 92.97
+  },
+  {
+    "index": 4,
+    "exampleId": "l44_ex5",
+    "hi": "भारत में यह त्योहार सदियों से मनाया जाता आया है।",
+    "ro": "bhārat mẽ yah tyohār sadiyõ se manāyā jātā āyā hai.",
+    "vi": "Ở Ấn Độ lễ hội này đã được tổ chức xuyên suốt nhiều thế kỷ qua.",
+    "phase": "pause_slow",
+    "startSec": 92.97,
+    "endSec": 100.48
+  },
+  {
+    "index": 4,
+    "exampleId": "l44_ex5",
+    "hi": "भारत में यह त्योहार सदियों से मनाया जाता आया है।",
+    "ro": "bhārat mẽ yah tyohār sadiyõ se manāyā jātā āyā hai.",
+    "vi": "Ở Ấn Độ lễ hội này đã được tổ chức xuyên suốt nhiều thế kỷ qua.",
+    "phase": "normal",
+    "startSec": 100.48,
+    "endSec": 105.32
+  },
+  {
+    "index": 4,
+    "exampleId": "l44_ex5",
+    "hi": "भारत में यह त्योहार सदियों से मनाया जाता आया है।",
+    "ro": "bhārat mẽ yah tyohār sadiyõ se manāyā jātā āyā hai.",
+    "vi": "Ở Ấn Độ lễ hội này đã được tổ chức xuyên suốt nhiều thế kỷ qua.",
+    "phase": "pause_normal",
+    "startSec": 105.32,
+    "endSec": 110.65
+  },
+  {
+    "index": 5,
+    "exampleId": "l44_ex6",
+    "hi": "मेरी बहन रोज़ सुबह योग किया करती है।",
+    "ro": "merī bahan roz subah yog kiyā kartī hai.",
+    "vi": "Em gái tôi vẫn thường tập yoga mỗi sáng (किया bất biến!).",
+    "phase": "slow",
+    "startSec": 110.65,
+    "endSec": 116.49
+  },
+  {
+    "index": 5,
+    "exampleId": "l44_ex6",
+    "hi": "मेरी बहन रोज़ सुबह योग किया करती है।",
+    "ro": "merī bahan roz subah yog kiyā kartī hai.",
+    "vi": "Em gái tôi vẫn thường tập yoga mỗi sáng (किया bất biến!).",
+    "phase": "pause_slow",
+    "startSec": 116.49,
+    "endSec": 123.2
+  },
+  {
+    "index": 5,
+    "exampleId": "l44_ex6",
+    "hi": "मेरी बहन रोज़ सुबह योग किया करती है।",
+    "ro": "merī bahan roz subah yog kiyā kartī hai.",
+    "vi": "Em gái tôi vẫn thường tập yoga mỗi sáng (किया bất biến!).",
+    "phase": "normal",
+    "startSec": 123.2,
+    "endSec": 127.52
+  },
+  {
+    "index": 5,
+    "exampleId": "l44_ex6",
+    "hi": "मेरी बहन रोज़ सुबह योग किया करती है।",
+    "ro": "merī bahan roz subah yog kiyā kartī hai.",
+    "vi": "Em gái tôi vẫn thường tập yoga mỗi sáng (किया bất biến!).",
+    "phase": "pause_normal",
+    "startSec": 127.52,
+    "endSec": 132.27
+  }
+]

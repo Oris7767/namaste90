@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l33_ex1",
+    "hi": "मैंने दौड़ते हुए लड़के को रोका।",
+    "ro": "maĩne dauṛte hue laṛke ko rokā.",
+    "vi": "Tôi đã chặn cậu bé đang chạy lại.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.63
+  },
+  {
+    "index": 0,
+    "exampleId": "l33_ex1",
+    "hi": "मैंने दौड़ते हुए लड़के को रोका।",
+    "ro": "maĩne dauṛte hue laṛke ko rokā.",
+    "vi": "Tôi đã chặn cậu bé đang chạy lại.",
+    "phase": "pause_slow",
+    "startSec": 4.63,
+    "endSec": 9.96
+  },
+  {
+    "index": 0,
+    "exampleId": "l33_ex1",
+    "hi": "मैंने दौड़ते हुए लड़के को रोका।",
+    "ro": "maĩne dauṛte hue laṛke ko rokā.",
+    "vi": "Tôi đã chặn cậu bé đang chạy lại.",
+    "phase": "normal",
+    "startSec": 9.96,
+    "endSec": 13.39
+  },
+  {
+    "index": 0,
+    "exampleId": "l33_ex1",
+    "hi": "मैंने दौड़ते हुए लड़के को रोका।",
+    "ro": "maĩne dauṛte hue laṛke ko rokā.",
+    "vi": "Tôi đã chặn cậu bé đang chạy lại.",
+    "phase": "pause_normal",
+    "startSec": 13.39,
+    "endSec": 17.17
+  },
+  {
+    "index": 1,
+    "exampleId": "l33_ex2",
+    "hi": "बहते हुए पानी की आवाज़ बहुत मधुर है।",
+    "ro": "bahte hue pānī kī āvāz bahut madhur hai.",
+    "vi": "Tiếng nước đang chảy nghe thật êm dịu.",
+    "phase": "slow",
+    "startSec": 17.17,
+    "endSec": 22.5
+  },
+  {
+    "index": 1,
+    "exampleId": "l33_ex2",
+    "hi": "बहते हुए पानी की आवाज़ बहुत मधुर है।",
+    "ro": "bahte hue pānī kī āvāz bahut madhur hai.",
+    "vi": "Tiếng nước đang chảy nghe thật êm dịu.",
+    "phase": "pause_slow",
+    "startSec": 22.5,
+    "endSec": 28.63
+  },
+  {
+    "index": 1,
+    "exampleId": "l33_ex2",
+    "hi": "बहते हुए पानी की आवाज़ बहुत मधुर है।",
+    "ro": "bahte hue pānī kī āvāz bahut madhur hai.",
+    "vi": "Tiếng nước đang chảy nghe thật êm dịu.",
+    "phase": "normal",
+    "startSec": 28.63,
+    "endSec": 32.57
+  },
+  {
+    "index": 1,
+    "exampleId": "l33_ex2",
+    "hi": "बहते हुए पानी की आवाज़ बहुत मधुर है।",
+    "ro": "bahte hue pānī kī āvāz bahut madhur hai.",
+    "vi": "Tiếng nước đang chảy nghe thật êm dịu.",
+    "phase": "pause_normal",
+    "startSec": 32.57,
+    "endSec": 36.9
+  },
+  {
+    "index": 2,
+    "exampleId": "l33_ex3",
+    "hi": "लड़की गाना गाते हुए कमरे में आई।",
+    "ro": "laṛkī gānā gāte hue kamre mẽ āī.",
+    "vi": "Cô gái vừa hát vừa bước vào phòng.",
+    "phase": "slow",
+    "startSec": 36.9,
+    "endSec": 41.6
+  },
+  {
+    "index": 2,
+    "exampleId": "l33_ex3",
+    "hi": "लड़की गाना गाते हुए कमरे में आई।",
+    "ro": "laṛkī gānā gāte hue kamre mẽ āī.",
+    "vi": "Cô gái vừa hát vừa bước vào phòng.",
+    "phase": "pause_slow",
+    "startSec": 41.6,
+    "endSec": 47.01
+  },
+  {
+    "index": 2,
+    "exampleId": "l33_ex3",
+    "hi": "लड़की गाना गाते हुए कमरे में आई।",
+    "ro": "laṛkī gānā gāte hue kamre mẽ āī.",
+    "vi": "Cô gái vừa hát vừa bước vào phòng.",
+    "phase": "normal",
+    "startSec": 47.01,
+    "endSec": 50.52
+  },
+  {
+    "index": 2,
+    "exampleId": "l33_ex3",
+    "hi": "लड़की गाना गाते हुए कमरे में आई।",
+    "ro": "laṛkī gānā gāte hue kamre mẽ āī.",
+    "vi": "Cô gái vừa hát vừa bước vào phòng.",
+    "phase": "pause_normal",
+    "startSec": 50.52,
+    "endSec": 54.37
+  },
+  {
+    "index": 3,
+    "exampleId": "l33_ex4",
+    "hi": "सड़क पर चलते-चलते उसे एक पुराना मित्र मिला।",
+    "ro": "saṛak par calte-calte use ek purānā mitra milā.",
+    "vi": "Đang đi dạo trên phố thì anh ấy gặp một người bạn cũ.",
+    "phase": "slow",
+    "startSec": 54.37,
+    "endSec": 60.44
+  },
+  {
+    "index": 3,
+    "exampleId": "l33_ex4",
+    "hi": "सड़क पर चलते-चलते उसे एक पुराना मित्र मिला।",
+    "ro": "saṛak par calte-calte use ek purānā mitra milā.",
+    "vi": "Đang đi dạo trên phố thì anh ấy gặp một người bạn cũ.",
+    "phase": "pause_slow",
+    "startSec": 60.44,
+    "endSec": 67.42
+  },
+  {
+    "index": 3,
+    "exampleId": "l33_ex4",
+    "hi": "सड़क पर चलते-चलते उसे एक पुराना मित्र मिला।",
+    "ro": "saṛak par calte-calte use ek purānā mitra milā.",
+    "vi": "Đang đi dạo trên phố thì anh ấy gặp một người bạn cũ.",
+    "phase": "normal",
+    "startSec": 67.42,
+    "endSec": 71.93
+  },
+  {
+    "index": 3,
+    "exampleId": "l33_ex4",
+    "hi": "सड़क पर चलते-चलते उसे एक पुराना मित्र मिला।",
+    "ro": "saṛak par calte-calte use ek purānā mitra milā.",
+    "vi": "Đang đi dạo trên phố thì anh ấy gặp một người bạn cũ.",
+    "phase": "pause_normal",
+    "startSec": 71.93,
+    "endSec": 76.89
+  },
+  {
+    "index": 4,
+    "exampleId": "l33_ex5",
+    "hi": "धूप निकलते ही मौसम सुहावना हो गया।",
+    "ro": "dhūp nikalte hī mausam suhāvnā ho gayā.",
+    "vi": "Vừa hửng nắng lên là thời tiết trở nên dễ chịu ngay.",
+    "phase": "slow",
+    "startSec": 76.89,
+    "endSec": 81.93
+  },
+  {
+    "index": 4,
+    "exampleId": "l33_ex5",
+    "hi": "धूप निकलते ही मौसम सुहावना हो गया।",
+    "ro": "dhūp nikalte hī mausam suhāvnā ho gayā.",
+    "vi": "Vừa hửng nắng lên là thời tiết trở nên dễ chịu ngay.",
+    "phase": "pause_slow",
+    "startSec": 81.93,
+    "endSec": 87.73
+  },
+  {
+    "index": 4,
+    "exampleId": "l33_ex5",
+    "hi": "धूप निकलते ही मौसम सुहावना हो गया।",
+    "ro": "dhūp nikalte hī mausam suhāvnā ho gayā.",
+    "vi": "Vừa hửng nắng lên là thời tiết trở nên dễ chịu ngay.",
+    "phase": "normal",
+    "startSec": 87.73,
+    "endSec": 91.47
+  },
+  {
+    "index": 4,
+    "exampleId": "l33_ex5",
+    "hi": "धूप निकलते ही मौसम सुहावना हो गया।",
+    "ro": "dhūp nikalte hī mausam suhāvnā ho gayā.",
+    "vi": "Vừa hửng nắng lên là thời tiết trở nên dễ chịu ngay.",
+    "phase": "pause_normal",
+    "startSec": 91.47,
+    "endSec": 95.59
+  },
+  {
+    "index": 5,
+    "exampleId": "l33_ex6",
+    "hi": "आगरा में आजकल चल रही योजना बहुत बड़ी है।",
+    "ro": "āgrā mẽ ājkal cal rahī yojnā bahut baṛī hai.",
+    "vi": "Dự án hiện đang triển khai ở Agra có quy mô rất lớn.",
+    "phase": "slow",
+    "startSec": 95.59,
+    "endSec": 101.19
+  },
+  {
+    "index": 5,
+    "exampleId": "l33_ex6",
+    "hi": "आगरा में आजकल चल रही योजना बहुत बड़ी है।",
+    "ro": "āgrā mẽ ājkal cal rahī yojnā bahut baṛī hai.",
+    "vi": "Dự án hiện đang triển khai ở Agra có quy mô rất lớn.",
+    "phase": "pause_slow",
+    "startSec": 101.19,
+    "endSec": 107.62
+  },
+  {
+    "index": 5,
+    "exampleId": "l33_ex6",
+    "hi": "आगरा में आजकल चल रही योजना बहुत बड़ी है।",
+    "ro": "āgrā mẽ ājkal cal rahī yojnā bahut baṛī hai.",
+    "vi": "Dự án hiện đang triển khai ở Agra có quy mô rất lớn.",
+    "phase": "normal",
+    "startSec": 107.62,
+    "endSec": 111.77
+  },
+  {
+    "index": 5,
+    "exampleId": "l33_ex6",
+    "hi": "आगरा में आजकल चल रही योजना बहुत बड़ी है।",
+    "ro": "āgrā mẽ ājkal cal rahī yojnā bahut baṛī hai.",
+    "vi": "Dự án hiện đang triển khai ở Agra có quy mô rất lớn.",
+    "phase": "pause_normal",
+    "startSec": 111.77,
+    "endSec": 116.34
+  }
+]

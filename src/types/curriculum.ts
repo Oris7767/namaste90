@@ -1,3 +1,5 @@
+export type PhaseNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
+
 export type ExerciseType =
   | "mcq"
   | "fill"
@@ -50,9 +52,10 @@ export interface VideoBreakdownStep {
 }
 
 export interface Lesson {
-  id: string; // "l1" .. "l24"
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
-  number: number; // 1 .. 24
+  id: string; // "l1" .. "l48"
+  phase: PhaseNumber;
+  track?: 1 | 2;
+  number: number; // 1 .. 48
   dayRange: string; // "Ngày 1–4"
   title: string;
   hindiTitle: string;
@@ -129,13 +132,13 @@ export interface DevanagariConsonant {
   roman: string;
   ipa: string;
   group:
-    | "velar"
-    | "palatal"
-    | "retroflex"
-    | "dental"
-    | "labial"
-    | "semivowel"
-    | "sibilant";
+  | "velar"
+  | "palatal"
+  | "retroflex"
+  | "dental"
+  | "labial"
+  | "semivowel"
+  | "sibilant";
   groupVi: string;
   aspirated: boolean;
   voiced: boolean;
@@ -190,7 +193,7 @@ export interface DevanagariDataset {
 
 export interface VocabCard {
   id: string;
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  phase: PhaseNumber;
   category: string;
   hi: string;
   ro: string;
@@ -237,11 +240,11 @@ export interface CheckpointRecord {
 }
 
 export interface UserProgressState {
-  completedDays: number[]; // 1..90
-  completedLessons: string[]; // "l1".."l24"
-  completedReadings: string[]; // "r1".."r8"
-  completedDrills: string[]; // "fsi1".."fsi12"
-  checkpointScores: Record<string, CheckpointRecord>; // "cp1".."cp6"
+  completedDays: number[]; // 1..180
+  completedLessons: string[]; // "l1".."l48"
+  completedReadings: string[]; // "r1".."r16"
+  completedDrills: string[]; // "fsi1".."fsi20"
+  checkpointScores: Record<string, CheckpointRecord>; // "cp1".."cp12"
   exerciseScores: Record<string, { correct: number; total: number }>;
   hideRomanization: boolean;
   lastStudyDate: string | null;
@@ -306,9 +309,9 @@ export interface DailyPlanTask {
 }
 
 export interface DailyPlanItem {
-  day: number; // 1..90
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
-  week: number; // 1..13
+  day: number; // 1..180
+  phase: PhaseNumber;
+  week: number; // 1..26
   title: string;
   type: "lesson" | "reading" | "communication" | "drill" | "review" | "checkpoint";
   focusSummary: string;
@@ -346,11 +349,12 @@ export interface ReadingQuestion {
 }
 
 export interface ReadingPassage {
-  id: string; // "r1".."r8"
+  id: string; // "r1".."r16"
   number: number;
   slug: string;
-  level: string; // "A0+", "A1", "A1+", "A1+/A2"
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  level: string; // "A0+", "A1", "A1+", "A1+/A2", "A2", "A2+", "B1"
+  phase: PhaseNumber;
+  track?: 1 | 2;
   title: string;
   hindiTitle: string;
   source: string;
@@ -438,9 +442,9 @@ export interface NumbersTimeDataset {
 }
 
 export interface FsiDrillUnit {
-  id: string; // "fsi1".."fsi12"
+  id: string; // "fsi1".."fsi20"
   number: number;
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
+  phase: PhaseNumber;
   fsiLessonRef: string;
   title: string;
   hindiTitle: string;
@@ -484,9 +488,9 @@ export interface CheckpointQuestion {
 }
 
 export interface CheckpointExam {
-  id: string; // "cp1".."cp6"
-  phase: 1 | 2 | 3 | 4 | 5 | 6;
-  day: number; // 15, 30, 45, 60, 75, 90
+  id: string; // "cp1".."cp12"
+  phase: PhaseNumber;
+  day: number; // 15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180
   title: string;
   hindiTitle: string;
   passScorePercent: number;

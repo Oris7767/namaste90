@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l27_ex1",
+    "hi": "मैं चाहता हूँ कि आप मेरी मदद करें।",
+    "ro": "maĩ cāhtā hū̃ ki āp merī madad karẽ.",
+    "vi": "Tôi muốn ngài giúp đỡ tôi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.3
+  },
+  {
+    "index": 0,
+    "exampleId": "l27_ex1",
+    "hi": "मैं चाहता हूँ कि आप मेरी मदद करें।",
+    "ro": "maĩ cāhtā hū̃ ki āp merī madad karẽ.",
+    "vi": "Tôi muốn ngài giúp đỡ tôi.",
+    "phase": "pause_slow",
+    "startSec": 5.3,
+    "endSec": 11.4
+  },
+  {
+    "index": 0,
+    "exampleId": "l27_ex1",
+    "hi": "मैं चाहता हूँ कि आप मेरी मदद करें।",
+    "ro": "maĩ cāhtā hū̃ ki āp merī madad karẽ.",
+    "vi": "Tôi muốn ngài giúp đỡ tôi.",
+    "phase": "normal",
+    "startSec": 11.4,
+    "endSec": 15.34
+  },
+  {
+    "index": 0,
+    "exampleId": "l27_ex1",
+    "hi": "मैं चाहता हूँ कि आप मेरी मदद करें।",
+    "ro": "maĩ cāhtā hū̃ ki āp merī madad karẽ.",
+    "vi": "Tôi muốn ngài giúp đỡ tôi.",
+    "phase": "pause_normal",
+    "startSec": 15.34,
+    "endSec": 19.67
+  },
+  {
+    "index": 1,
+    "exampleId": "l27_ex2",
+    "hi": "अगर आपको ज़रूरत हो, तो मैं खिड़की खोल दूँ।",
+    "ro": "agar āpko zarūrat ho, to maĩ khiṛkī khol dū̃.",
+    "vi": "Nếu ngài cần thì tôi mở cửa sổ nhé.",
+    "phase": "slow",
+    "startSec": 19.67,
+    "endSec": 25.72
+  },
+  {
+    "index": 1,
+    "exampleId": "l27_ex2",
+    "hi": "अगर आपको ज़रूरत हो, तो मैं खिड़की खोल दूँ।",
+    "ro": "agar āpko zarūrat ho, to maĩ khiṛkī khol dū̃.",
+    "vi": "Nếu ngài cần thì tôi mở cửa sổ nhé.",
+    "phase": "pause_slow",
+    "startSec": 25.72,
+    "endSec": 32.68
+  },
+  {
+    "index": 1,
+    "exampleId": "l27_ex2",
+    "hi": "अगर आपको ज़रूरत हो, तो मैं खिड़की खोल दूँ।",
+    "ro": "agar āpko zarūrat ho, to maĩ khiṛkī khol dū̃.",
+    "vi": "Nếu ngài cần thì tôi mở cửa sổ nhé.",
+    "phase": "normal",
+    "startSec": 32.68,
+    "endSec": 37.17
+  },
+  {
+    "index": 1,
+    "exampleId": "l27_ex2",
+    "hi": "अगर आपको ज़रूरत हो, तो मैं खिड़की खोल दूँ।",
+    "ro": "agar āpko zarūrat ho, to maĩ khiṛkī khol dū̃.",
+    "vi": "Nếu ngài cần thì tôi mở cửa sổ nhé.",
+    "phase": "pause_normal",
+    "startSec": 37.17,
+    "endSec": 42.11
+  },
+  {
+    "index": 2,
+    "exampleId": "l27_ex3",
+    "hi": "शायद वह आज कक्षा में न आए।",
+    "ro": "śāyad vah āj kakṣā mẽ na āe.",
+    "vi": "Có lẽ hôm nay anh ấy sẽ không đến lớp.",
+    "phase": "slow",
+    "startSec": 42.11,
+    "endSec": 46.62
+  },
+  {
+    "index": 2,
+    "exampleId": "l27_ex3",
+    "hi": "शायद वह आज कक्षा में न आए।",
+    "ro": "śāyad vah āj kakṣā mẽ na āe.",
+    "vi": "Có lẽ hôm nay anh ấy sẽ không đến lớp.",
+    "phase": "pause_slow",
+    "startSec": 46.62,
+    "endSec": 51.81
+  },
+  {
+    "index": 2,
+    "exampleId": "l27_ex3",
+    "hi": "शायद वह आज कक्षा में न आए।",
+    "ro": "śāyad vah āj kakṣā mẽ na āe.",
+    "vi": "Có lẽ hôm nay anh ấy sẽ không đến lớp.",
+    "phase": "normal",
+    "startSec": 51.81,
+    "endSec": 55.17
+  },
+  {
+    "index": 2,
+    "exampleId": "l27_ex3",
+    "hi": "शायद वह आज कक्षा में न आए।",
+    "ro": "śāyad vah āj kakṣā mẽ na āe.",
+    "vi": "Có lẽ hôm nay anh ấy sẽ không đến lớp.",
+    "phase": "pause_normal",
+    "startSec": 55.17,
+    "endSec": 58.87
+  },
+  {
+    "index": 3,
+    "exampleId": "l27_ex4",
+    "hi": "भाषा कोई भी हो, अभ्यास ज़रूरी है।",
+    "ro": "bhāṣā koī bhī ho, abhyās zarūrī hai.",
+    "vi": "Dù là ngôn ngữ nào đi nữa, thực hành đều cần thiết.",
+    "phase": "slow",
+    "startSec": 58.87,
+    "endSec": 63.96
+  },
+  {
+    "index": 3,
+    "exampleId": "l27_ex4",
+    "hi": "भाषा कोई भी हो, अभ्यास ज़रूरी है।",
+    "ro": "bhāṣā koī bhī ho, abhyās zarūrī hai.",
+    "vi": "Dù là ngôn ngữ nào đi nữa, thực hành đều cần thiết.",
+    "phase": "pause_slow",
+    "startSec": 63.96,
+    "endSec": 69.81
+  },
+  {
+    "index": 3,
+    "exampleId": "l27_ex4",
+    "hi": "भाषा कोई भी हो, अभ्यास ज़रूरी है।",
+    "ro": "bhāṣā koī bhī ho, abhyās zarūrī hai.",
+    "vi": "Dù là ngôn ngữ nào đi nữa, thực hành đều cần thiết.",
+    "phase": "normal",
+    "startSec": 69.81,
+    "endSec": 73.6
+  },
+  {
+    "index": 3,
+    "exampleId": "l27_ex4",
+    "hi": "भाषा कोई भी हो, अभ्यास ज़रूरी है।",
+    "ro": "bhāṣā koī bhī ho, abhyās zarūrī hai.",
+    "vi": "Dù là ngôn ngữ nào đi nữa, thực hành đều cần thiết.",
+    "phase": "pause_normal",
+    "startSec": 73.6,
+    "endSec": 77.77
+  },
+  {
+    "index": 4,
+    "exampleId": "l27_ex5",
+    "hi": "भगवान करे कि आपकी यात्रा मंगलमय हो।",
+    "ro": "bhagvān kare ki āpkī yātrā maṅgalmay ho.",
+    "vi": "Cầu chúc chuyến đi của ngài bình an tốt đẹp.",
+    "phase": "slow",
+    "startSec": 77.77,
+    "endSec": 83.36
+  },
+  {
+    "index": 4,
+    "exampleId": "l27_ex5",
+    "hi": "भगवान करे कि आपकी यात्रा मंगलमय हो।",
+    "ro": "bhagvān kare ki āpkī yātrā maṅgalmay ho.",
+    "vi": "Cầu chúc chuyến đi của ngài bình an tốt đẹp.",
+    "phase": "pause_slow",
+    "startSec": 83.36,
+    "endSec": 89.79
+  },
+  {
+    "index": 4,
+    "exampleId": "l27_ex5",
+    "hi": "भगवान करे कि आपकी यात्रा मंगलमय हो।",
+    "ro": "bhagvān kare ki āpkī yātrā maṅgalmay ho.",
+    "vi": "Cầu chúc chuyến đi của ngài bình an tốt đẹp.",
+    "phase": "normal",
+    "startSec": 89.79,
+    "endSec": 93.94
+  },
+  {
+    "index": 4,
+    "exampleId": "l27_ex5",
+    "hi": "भगवान करे कि आपकी यात्रा मंगलमय हो।",
+    "ro": "bhagvān kare ki āpkī yātrā maṅgalmay ho.",
+    "vi": "Cầu chúc chuyến đi của ngài bình an tốt đẹp.",
+    "phase": "pause_normal",
+    "startSec": 93.94,
+    "endSec": 98.51
+  },
+  {
+    "index": 5,
+    "exampleId": "l27_ex6",
+    "hi": "शायद उन्होंने यह ख़बर पढ़ ली हो।",
+    "ro": "śāyad unhõne yah khabar paṛh lī ho.",
+    "vi": "Có lẽ họ đã đọc tin tức này rồi.",
+    "phase": "slow",
+    "startSec": 98.51,
+    "endSec": 103.12
+  },
+  {
+    "index": 5,
+    "exampleId": "l27_ex6",
+    "hi": "शायद उन्होंने यह ख़बर पढ़ ली हो।",
+    "ro": "śāyad unhõne yah khabar paṛh lī ho.",
+    "vi": "Có lẽ họ đã đọc tin tức này rồi.",
+    "phase": "pause_slow",
+    "startSec": 103.12,
+    "endSec": 108.42
+  },
+  {
+    "index": 5,
+    "exampleId": "l27_ex6",
+    "hi": "शायद उन्होंने यह ख़बर पढ़ ली हो।",
+    "ro": "śāyad unhõne yah khabar paṛh lī ho.",
+    "vi": "Có lẽ họ đã đọc tin tức này rồi.",
+    "phase": "normal",
+    "startSec": 108.42,
+    "endSec": 111.85
+  },
+  {
+    "index": 5,
+    "exampleId": "l27_ex6",
+    "hi": "शायद उन्होंने यह ख़बर पढ़ ली हो।",
+    "ro": "śāyad unhõne yah khabar paṛh lī ho.",
+    "vi": "Có lẽ họ đã đọc tin tức này rồi.",
+    "phase": "pause_normal",
+    "startSec": 111.85,
+    "endSec": 115.63
+  }
+]

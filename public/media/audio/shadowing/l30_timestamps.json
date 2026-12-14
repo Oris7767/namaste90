@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l30_ex1",
+    "hi": "मैंने कल रात एक बहुत अच्छी किताब पढ़ी।",
+    "ro": "maĩne kal rāt ek bahut acchī kitāb paṛhī.",
+    "vi": "Tối qua tôi đã đọc một quyển sách rất hay.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.5
+  },
+  {
+    "index": 0,
+    "exampleId": "l30_ex1",
+    "hi": "मैंने कल रात एक बहुत अच्छी किताब पढ़ी।",
+    "ro": "maĩne kal rāt ek bahut acchī kitāb paṛhī.",
+    "vi": "Tối qua tôi đã đọc một quyển sách rất hay.",
+    "phase": "pause_slow",
+    "startSec": 5.5,
+    "endSec": 11.82
+  },
+  {
+    "index": 0,
+    "exampleId": "l30_ex1",
+    "hi": "मैंने कल रात एक बहुत अच्छी किताब पढ़ी।",
+    "ro": "maĩne kal rāt ek bahut acchī kitāb paṛhī.",
+    "vi": "Tối qua tôi đã đọc một quyển sách rất hay.",
+    "phase": "normal",
+    "startSec": 11.82,
+    "endSec": 15.9
+  },
+  {
+    "index": 0,
+    "exampleId": "l30_ex1",
+    "hi": "मैंने कल रात एक बहुत अच्छी किताब पढ़ी।",
+    "ro": "maĩne kal rāt ek bahut acchī kitāb paṛhī.",
+    "vi": "Tối qua tôi đã đọc một quyển sách rất hay.",
+    "phase": "pause_normal",
+    "startSec": 15.9,
+    "endSec": 20.39
+  },
+  {
+    "index": 1,
+    "exampleId": "l30_ex2",
+    "hi": "मैं पहले भी आगरा जा चुका हूँ।",
+    "ro": "maĩ pahle bhī āgrā jā cukā hū̃.",
+    "vi": "Trước đây tôi cũng đã từng đến Agra rồi.",
+    "phase": "slow",
+    "startSec": 20.39,
+    "endSec": 24.73
+  },
+  {
+    "index": 1,
+    "exampleId": "l30_ex2",
+    "hi": "मैं पहले भी आगरा जा चुका हूँ।",
+    "ro": "maĩ pahle bhī āgrā jā cukā hū̃.",
+    "vi": "Trước đây tôi cũng đã từng đến Agra rồi.",
+    "phase": "pause_slow",
+    "startSec": 24.73,
+    "endSec": 29.73
+  },
+  {
+    "index": 1,
+    "exampleId": "l30_ex2",
+    "hi": "मैं पहले भी आगरा जा चुका हूँ।",
+    "ro": "maĩ pahle bhī āgrā jā cukā hū̃.",
+    "vi": "Trước đây tôi cũng đã từng đến Agra rồi.",
+    "phase": "normal",
+    "startSec": 29.73,
+    "endSec": 32.95
+  },
+  {
+    "index": 1,
+    "exampleId": "l30_ex2",
+    "hi": "मैं पहले भी आगरा जा चुका हूँ।",
+    "ro": "maĩ pahle bhī āgrā jā cukā hū̃.",
+    "vi": "Trước đây tôi cũng đã từng đến Agra rồi.",
+    "phase": "pause_normal",
+    "startSec": 32.95,
+    "endSec": 36.49
+  },
+  {
+    "index": 2,
+    "exampleId": "l30_ex3",
+    "hi": "रहीम ने अपने मालिक की बहुत मदद की थी।",
+    "ro": "rahīm ne apne mālik kī bahut madad kī thī.",
+    "vi": "Rahim đã giúp đỡ chủ nhân của mình rất nhiều.",
+    "phase": "slow",
+    "startSec": 36.49,
+    "endSec": 41.86
+  },
+  {
+    "index": 2,
+    "exampleId": "l30_ex3",
+    "hi": "रहीम ने अपने मालिक की बहुत मदद की थी।",
+    "ro": "rahīm ne apne mālik kī bahut madad kī thī.",
+    "vi": "Rahim đã giúp đỡ chủ nhân của mình rất nhiều.",
+    "phase": "pause_slow",
+    "startSec": 41.86,
+    "endSec": 48.04
+  },
+  {
+    "index": 2,
+    "exampleId": "l30_ex3",
+    "hi": "रहीम ने अपने मालिक की बहुत मदद की थी।",
+    "ro": "rahīm ne apne mālik kī bahut madad kī thī.",
+    "vi": "Rahim đã giúp đỡ chủ nhân của mình rất nhiều.",
+    "phase": "normal",
+    "startSec": 48.04,
+    "endSec": 52.05
+  },
+  {
+    "index": 2,
+    "exampleId": "l30_ex3",
+    "hi": "रहीम ने अपने मालिक की बहुत मदद की थी।",
+    "ro": "rahīm ne apne mālik kī bahut madad kī thī.",
+    "vi": "Rahim đã giúp đỡ chủ nhân của mình rất nhiều.",
+    "phase": "pause_normal",
+    "startSec": 52.05,
+    "endSec": 56.46
+  },
+  {
+    "index": 3,
+    "exampleId": "l30_ex4",
+    "hi": "ट्रेन शायद अभी तक स्टेशन पहुँच गई होगी।",
+    "ro": "ṭren śāyad abhī tak sṭeśan pahũc gaī hogī.",
+    "vi": "Chắc hẳn đến giờ tàu đã tới ga rồi.",
+    "phase": "slow",
+    "startSec": 56.46,
+    "endSec": 61.79
+  },
+  {
+    "index": 3,
+    "exampleId": "l30_ex4",
+    "hi": "ट्रेन शायद अभी तक स्टेशन पहुँच गई होगी।",
+    "ro": "ṭren śāyad abhī tak sṭeśan pahũc gaī hogī.",
+    "vi": "Chắc hẳn đến giờ tàu đã tới ga rồi.",
+    "phase": "pause_slow",
+    "startSec": 61.79,
+    "endSec": 67.92
+  },
+  {
+    "index": 3,
+    "exampleId": "l30_ex4",
+    "hi": "ट्रेन शायद अभी तक स्टेशन पहुँच गई होगी।",
+    "ro": "ṭren śāyad abhī tak sṭeśan pahũc gaī hogī.",
+    "vi": "Chắc hẳn đến giờ tàu đã tới ga rồi.",
+    "phase": "normal",
+    "startSec": 67.92,
+    "endSec": 71.88
+  },
+  {
+    "index": 3,
+    "exampleId": "l30_ex4",
+    "hi": "ट्रेन शायद अभी तक स्टेशन पहुँच गई होगी।",
+    "ro": "ṭren śāyad abhī tak sṭeśan pahũc gaī hogī.",
+    "vi": "Chắc hẳn đến giờ tàu đã tới ga rồi.",
+    "phase": "pause_normal",
+    "startSec": 71.88,
+    "endSec": 76.24
+  },
+  {
+    "index": 4,
+    "exampleId": "l30_ex5",
+    "hi": "माफ़ कीजिए, मैं आपका नाम भूल गया।",
+    "ro": "māf kījie, maĩ āpkā nām bhūl gayā.",
+    "vi": "Xin lỗi, tôi đã quên mất tên của ngài.",
+    "phase": "slow",
+    "startSec": 76.24,
+    "endSec": 81.33
+  },
+  {
+    "index": 4,
+    "exampleId": "l30_ex5",
+    "hi": "माफ़ कीजिए, मैं आपका नाम भूल गया।",
+    "ro": "māf kījie, maĩ āpkā nām bhūl gayā.",
+    "vi": "Xin lỗi, tôi đã quên mất tên của ngài.",
+    "phase": "pause_slow",
+    "startSec": 81.33,
+    "endSec": 87.18
+  },
+  {
+    "index": 4,
+    "exampleId": "l30_ex5",
+    "hi": "माफ़ कीजिए, मैं आपका नाम भूल गया।",
+    "ro": "māf kījie, maĩ āpkā nām bhūl gayā.",
+    "vi": "Xin lỗi, tôi đã quên mất tên của ngài.",
+    "phase": "normal",
+    "startSec": 87.18,
+    "endSec": 90.97
+  },
+  {
+    "index": 4,
+    "exampleId": "l30_ex5",
+    "hi": "माफ़ कीजिए, मैं आपका नाम भूल गया।",
+    "ro": "māf kījie, maĩ āpkā nām bhūl gayā.",
+    "vi": "Xin lỗi, tôi đã quên mất tên của ngài.",
+    "phase": "pause_normal",
+    "startSec": 90.97,
+    "endSec": 95.14
+  },
+  {
+    "index": 5,
+    "exampleId": "l30_ex6",
+    "hi": "क्या साहब कॉफ़ी पी सके?",
+    "ro": "kyā sāhab kŏfī pī sake?",
+    "vi": "Ông chủ có uống được cà phê không?",
+    "phase": "slow",
+    "startSec": 95.14,
+    "endSec": 98.74
+  },
+  {
+    "index": 5,
+    "exampleId": "l30_ex6",
+    "hi": "क्या साहब कॉफ़ी पी सके?",
+    "ro": "kyā sāhab kŏfī pī sake?",
+    "vi": "Ông chủ có uống được cà phê không?",
+    "phase": "pause_slow",
+    "startSec": 98.74,
+    "endSec": 102.88
+  },
+  {
+    "index": 5,
+    "exampleId": "l30_ex6",
+    "hi": "क्या साहब कॉफ़ी पी सके?",
+    "ro": "kyā sāhab kŏfī pī sake?",
+    "vi": "Ông chủ có uống được cà phê không?",
+    "phase": "normal",
+    "startSec": 102.88,
+    "endSec": 105.54
+  },
+  {
+    "index": 5,
+    "exampleId": "l30_ex6",
+    "hi": "क्या साहब कॉफ़ी पी सके?",
+    "ro": "kyā sāhab kŏfī pī sake?",
+    "vi": "Ông chủ có uống được cà phê không?",
+    "phase": "pause_normal",
+    "startSec": 105.54,
+    "endSec": 108.47
+  }
+]

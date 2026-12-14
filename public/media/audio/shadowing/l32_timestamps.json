@@ -1,0 +1,242 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l32_ex1",
+    "hi": "बिना पूछे किसी की चीज़ नहीं लेनी चाहिए।",
+    "ro": "binā pūche kisī kī cīz nahī̃ lenī cāhie.",
+    "vi": "Không nên lấy đồ của ai mà chưa hỏi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.33
+  },
+  {
+    "index": 0,
+    "exampleId": "l32_ex1",
+    "hi": "बिना पूछे किसी की चीज़ नहीं लेनी चाहिए।",
+    "ro": "binā pūche kisī kī cīz nahī̃ lenī cāhie.",
+    "vi": "Không nên lấy đồ của ai mà chưa hỏi.",
+    "phase": "pause_slow",
+    "startSec": 5.33,
+    "endSec": 11.46
+  },
+  {
+    "index": 0,
+    "exampleId": "l32_ex1",
+    "hi": "बिना पूछे किसी की चीज़ नहीं लेनी चाहिए।",
+    "ro": "binā pūche kisī kī cīz nahī̃ lenī cāhie.",
+    "vi": "Không nên lấy đồ của ai mà chưa hỏi.",
+    "phase": "normal",
+    "startSec": 11.46,
+    "endSec": 15.42
+  },
+  {
+    "index": 0,
+    "exampleId": "l32_ex1",
+    "hi": "बिना पूछे किसी की चीज़ नहीं लेनी चाहिए।",
+    "ro": "binā pūche kisī kī cīz nahī̃ lenī cāhie.",
+    "vi": "Không nên lấy đồ của ai mà chưa hỏi.",
+    "phase": "pause_normal",
+    "startSec": 15.42,
+    "endSec": 19.78
+  },
+  {
+    "index": 1,
+    "exampleId": "l32_ex2",
+    "hi": "मैं अभी थोड़ा पानी पी कर आता हूँ।",
+    "ro": "maĩ abhī thoṛā pānī pī kar ātā hū̃.",
+    "vi": "Tôi uống chút nước rồi quay lại ngay.",
+    "phase": "slow",
+    "startSec": 19.78,
+    "endSec": 24.48
+  },
+  {
+    "index": 1,
+    "exampleId": "l32_ex2",
+    "hi": "मैं अभी थोड़ा पानी पी कर आता हूँ।",
+    "ro": "maĩ abhī thoṛā pānī pī kar ātā hū̃.",
+    "vi": "Tôi uống chút nước rồi quay lại ngay.",
+    "phase": "pause_slow",
+    "startSec": 24.48,
+    "endSec": 29.89
+  },
+  {
+    "index": 1,
+    "exampleId": "l32_ex2",
+    "hi": "मैं अभी थोड़ा पानी पी कर आता हूँ।",
+    "ro": "maĩ abhī thoṛā pānī pī kar ātā hū̃.",
+    "vi": "Tôi uống chút nước rồi quay lại ngay.",
+    "phase": "normal",
+    "startSec": 29.89,
+    "endSec": 33.4
+  },
+  {
+    "index": 1,
+    "exampleId": "l32_ex2",
+    "hi": "मैं अभी थोड़ा पानी पी कर आता हूँ।",
+    "ro": "maĩ abhī thoṛā pānī pī kar ātā hū̃.",
+    "vi": "Tôi uống chút nước rồi quay lại ngay.",
+    "phase": "pause_normal",
+    "startSec": 33.4,
+    "endSec": 37.25
+  },
+  {
+    "index": 2,
+    "exampleId": "l32_ex3",
+    "hi": "रहीम ने जूते झाड़-पोंछ कर रकाबी में रखे।",
+    "ro": "rahīm ne jūte jhāṛ-põch kar rakābī mẽ rakhe.",
+    "vi": "Rahim phủi lau đôi giày rồi đặt lên đĩa.",
+    "phase": "slow",
+    "startSec": 37.25,
+    "endSec": 42.67
+  },
+  {
+    "index": 2,
+    "exampleId": "l32_ex3",
+    "hi": "रहीम ने जूते झाड़-पोंछ कर रकाबी में रखे।",
+    "ro": "rahīm ne jūte jhāṛ-põch kar rakābī mẽ rakhe.",
+    "vi": "Rahim phủi lau đôi giày rồi đặt lên đĩa.",
+    "phase": "pause_slow",
+    "startSec": 42.67,
+    "endSec": 48.91
+  },
+  {
+    "index": 2,
+    "exampleId": "l32_ex3",
+    "hi": "रहीम ने जूते झाड़-पोंछ कर रकाबी में रखे।",
+    "ro": "rahīm ne jūte jhāṛ-põch kar rakābī mẽ rakhe.",
+    "vi": "Rahim phủi lau đôi giày rồi đặt lên đĩa.",
+    "phase": "normal",
+    "startSec": 48.91,
+    "endSec": 52.94
+  },
+  {
+    "index": 2,
+    "exampleId": "l32_ex3",
+    "hi": "रहीम ने जूते झाड़-पोंछ कर रकाबी में रखे।",
+    "ro": "rahīm ne jūte jhāṛ-põch kar rakābī mẽ rakhe.",
+    "vi": "Rahim phủi lau đôi giày rồi đặt lên đĩa.",
+    "phase": "pause_normal",
+    "startSec": 52.94,
+    "endSec": 57.38
+  },
+  {
+    "index": 3,
+    "exampleId": "l32_ex4",
+    "hi": "अपना काम पूरा करके वह घर लौट आई।",
+    "ro": "apnā kām pūrā karke vah ghar lauṭ āī.",
+    "vi": "Làm xong việc của mình, cô ấy trở về nhà.",
+    "phase": "slow",
+    "startSec": 57.38,
+    "endSec": 62.52
+  },
+  {
+    "index": 3,
+    "exampleId": "l32_ex4",
+    "hi": "अपना काम पूरा करके वह घर लौट आई।",
+    "ro": "apnā kām pūrā karke vah ghar lauṭ āī.",
+    "vi": "Làm xong việc của mình, cô ấy trở về nhà.",
+    "phase": "pause_slow",
+    "startSec": 62.52,
+    "endSec": 68.43
+  },
+  {
+    "index": 3,
+    "exampleId": "l32_ex4",
+    "hi": "अपना काम पूरा करके वह घर लौट आई।",
+    "ro": "apnā kām pūrā karke vah ghar lauṭ āī.",
+    "vi": "Làm xong việc của mình, cô ấy trở về nhà.",
+    "phase": "normal",
+    "startSec": 68.43,
+    "endSec": 72.24
+  },
+  {
+    "index": 3,
+    "exampleId": "l32_ex4",
+    "hi": "अपना काम पूरा करके वह घर लौट आई।",
+    "ro": "apnā kām pūrā karke vah ghar lauṭ āī.",
+    "vi": "Làm xong việc của mình, cô ấy trở về nhà.",
+    "phase": "pause_normal",
+    "startSec": 72.24,
+    "endSec": 76.44
+  },
+  {
+    "index": 4,
+    "exampleId": "l32_ex5",
+    "hi": "ख़राब पानी पी कर बहुत लोग बीमार हो गए।",
+    "ro": "kharāb pānī pī kar bahut log bīmār ho gae.",
+    "vi": "Vì uống nước bẩn nên nhiều người đã bị ốm.",
+    "phase": "slow",
+    "startSec": 76.44,
+    "endSec": 81.77
+  },
+  {
+    "index": 4,
+    "exampleId": "l32_ex5",
+    "hi": "ख़राब पानी पी कर बहुत लोग बीमार हो गए।",
+    "ro": "kharāb pānī pī kar bahut log bīmār ho gae.",
+    "vi": "Vì uống nước bẩn nên nhiều người đã bị ốm.",
+    "phase": "pause_slow",
+    "startSec": 81.77,
+    "endSec": 87.9
+  },
+  {
+    "index": 4,
+    "exampleId": "l32_ex5",
+    "hi": "ख़राब पानी पी कर बहुत लोग बीमार हो गए।",
+    "ro": "kharāb pānī pī kar bahut log bīmār ho gae.",
+    "vi": "Vì uống nước bẩn nên nhiều người đã bị ốm.",
+    "phase": "normal",
+    "startSec": 87.9,
+    "endSec": 91.86
+  },
+  {
+    "index": 4,
+    "exampleId": "l32_ex5",
+    "hi": "ख़राब पानी पी कर बहुत लोग बीमार हो गए।",
+    "ro": "kharāb pānī pī kar bahut log bīmār ho gae.",
+    "vi": "Vì uống nước bẩn nên nhiều người đã bị ốm.",
+    "phase": "pause_normal",
+    "startSec": 91.86,
+    "endSec": 96.22
+  },
+  {
+    "index": 5,
+    "exampleId": "l32_ex6",
+    "hi": "यह बस बिना रुके सीधे जयपुर जाती है।",
+    "ro": "yah bas binā ruke sīdhe jaypur jātī hai.",
+    "vi": "Chuyến xe buýt này chạy thẳng đến Jaipur không dừng nghỉ.",
+    "phase": "slow",
+    "startSec": 96.22,
+    "endSec": 101.96
+  },
+  {
+    "index": 5,
+    "exampleId": "l32_ex6",
+    "hi": "यह बस बिना रुके सीधे जयपुर जाती है।",
+    "ro": "yah bas binā ruke sīdhe jaypur jātī hai.",
+    "vi": "Chuyến xe buýt này chạy thẳng đến Jaipur không dừng nghỉ.",
+    "phase": "pause_slow",
+    "startSec": 101.96,
+    "endSec": 108.56
+  },
+  {
+    "index": 5,
+    "exampleId": "l32_ex6",
+    "hi": "यह बस बिना रुके सीधे जयपुर जाती है।",
+    "ro": "yah bas binā ruke sīdhe jaypur jātī hai.",
+    "vi": "Chuyến xe buýt này chạy thẳng đến Jaipur không dừng nghỉ.",
+    "phase": "normal",
+    "startSec": 108.56,
+    "endSec": 112.81
+  },
+  {
+    "index": 5,
+    "exampleId": "l32_ex6",
+    "hi": "यह बस बिना रुके सीधे जयपुर जाती है।",
+    "ro": "yah bas binā ruke sīdhe jaypur jātī hai.",
+    "vi": "Chuyến xe buýt này chạy thẳng đến Jaipur không dừng nghỉ.",
+    "phase": "pause_normal",
+    "startSec": 112.81,
+    "endSec": 117.48
+  }
+]
