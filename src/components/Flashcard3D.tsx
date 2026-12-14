@@ -216,10 +216,11 @@ export const Flashcard3D: React.FC<Props> = ({
               key={btn.q}
               type="button"
               onClick={() => onRate(btn.q)}
-              className={`py-3 px-3 border border-[#111111] text-center cursor-pointer transition-colors min-h-[56px] ${btn.q === 3
+              className={`py-3 px-3 border border-[#111111] text-center cursor-pointer transition-colors min-h-[56px] ${
+                btn.q === 3
                   ? "bg-[#111111] text-white hover:bg-[#27272a]"
                   : "bg-white text-[#111111] hover:bg-[#111111] hover:text-white"
-                }`}
+              }`}
             >
               <div className="font-mono-academic text-xs uppercase tracking-wider font-semibold">
                 [{btn.key}] {btn.label}

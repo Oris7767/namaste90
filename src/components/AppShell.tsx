@@ -78,8 +78,8 @@ export const AppShell: React.FC = () => {
                 onClick={() => setHideRomanization(!progress.hideRomanization)}
                 title="Bật hoặc ẩn phiên âm Latinh toàn ứng dụng (khuyến nghị ẩn sau Ngày 21)"
                 className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-2 transition-colors duration-150 cursor-pointer ${progress.hideRomanization
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
+                    ? "bg-[#111111] text-white border-[#111111]"
+                    : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
                   }`}
               >
                 {progress.hideRomanization ? (

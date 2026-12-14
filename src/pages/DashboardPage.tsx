@@ -222,11 +222,12 @@ export const DashboardPage: React.FC = () => {
                   type="button"
                   onClick={() => setInspectedDay(day)}
                   title={`Ngày ${day}: ${DAILY_PLAN_90[day - 1]?.title ?? ""}`}
-                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${inspectedDay === day
+                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${
+                    inspectedDay === day
                       ? "ring-2 ring-offset-1 ring-[#111111] " +
-                      (done
-                        ? "bg-[#111111] text-white border-[#111111] font-bold"
-                        : "bg-[#f4f4f2] text-[#111111] border-[#111111] font-bold")
+                        (done
+                          ? "bg-[#111111] text-white border-[#111111] font-bold"
+                          : "bg-[#f4f4f2] text-[#111111] border-[#111111] font-bold")
                       : done
                         ? "bg-[#111111] text-white border-[#111111] font-semibold"
                         : isDay21
@@ -234,7 +235,7 @@ export const DashboardPage: React.FC = () => {
                           : isSunday
                             ? "bg-white text-[#111111] border-[#111111]"
                             : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
-                    }`}
+                  }`}
                 >
                   <span>{day}</span>
                   {isSunday && !done && (
@@ -264,10 +265,11 @@ export const DashboardPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => toggleDay(inspectedPlan.day)}
-                  className={`px-3.5 py-2 text-xs font-mono-academic uppercase border min-h-[38px] cursor-pointer shrink-0 ${progress.completedDays.includes(inspectedPlan.day)
+                  className={`px-3.5 py-2 text-xs font-mono-academic uppercase border min-h-[38px] cursor-pointer shrink-0 ${
+                    progress.completedDays.includes(inspectedPlan.day)
                       ? "bg-[#111111] text-white border-[#111111]"
                       : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
-                    }`}
+                  }`}
                 >
                   {progress.completedDays.includes(inspectedPlan.day)
                     ? "Đã chốt Ngày " + inspectedPlan.day
@@ -438,8 +440,8 @@ export const DashboardPage: React.FC = () => {
                         <div className="flex items-start gap-3 min-w-0">
                           <span
                             className={`w-6 h-6 shrink-0 border flex items-center justify-center font-mono-academic text-[11px] mt-0.5 ${completed
-                              ? "bg-[#111111] text-white border-[#111111]"
-                              : "border-[#111111] text-[#111111]"
+                                ? "bg-[#111111] text-white border-[#111111]"
+                                : "border-[#111111] text-[#111111]"
                               }`}
                           >
                             {completed ? <Check className="w-3.5 h-3.5" /> : lesson.number}

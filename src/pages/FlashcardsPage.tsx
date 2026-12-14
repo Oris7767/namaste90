@@ -77,20 +77,22 @@ export const FlashcardsPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setViewMode("review")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "review"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
+              viewMode === "review"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-              }`}
+            }`}
           >
             Ôn thẻ SM-2
           </button>
           <button
             type="button"
             onClick={() => setViewMode("glossary")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "glossary"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
+              viewMode === "glossary"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-              }`}
+            }`}
           >
             Bảng từ điển ({VOCAB_CARDS.length})
           </button>
