@@ -8,8 +8,10 @@ import {
   ClipboardCheck,
   Film,
   Headphones,
+  Volume2,
 } from "lucide-react";
-import { LESSONS, getLessonById } from "../lib/data";
+import { LESSONS, VOCAB_CARDS, getLessonById } from "../lib/data";
+import { playAudioFile } from "../lib/audio";
 import { useProgress } from "../context/ProgressContext";
 import { LessonVideoPlayer } from "../components/LessonVideoPlayer";
 import { ShadowingAudioPlayer } from "../components/ShadowingAudioPlayer";
@@ -18,8 +20,8 @@ import { ExerciseEngine } from "../components/ExerciseEngine";
 type TabId = "video" | "theory" | "shadowing" | "exercises";
 
 const TABS: { id: TabId; numeral: string; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { id: "video", numeral: "1", label: "Video bài giảng", icon: Film },
-  { id: "theory", numeral: "2", label: "Lý thuyết & Công thức", icon: BookOpen },
+  { id: "video", numeral: "1", label: "Video Khẩu hình", icon: Film },
+  { id: "theory", numeral: "2", label: "Lý thuyết & Từ vựng", icon: BookOpen },
   { id: "shadowing", numeral: "3", label: "Mẫu câu & Shadowing", icon: Headphones },
   { id: "exercises", numeral: "4", label: "Bài tập thực hành", icon: ClipboardCheck },
 ];
@@ -48,6 +50,11 @@ export const LessonsPage: React.FC = () => {
   const prevLesson = lesson.number > 1 ? LESSONS[lesson.number - 2] : null;
   const nextLesson = lesson.number < LESSONS.length ? LESSONS[lesson.number] : null;
 
+  // Map 10 phase-aligned vocabulary cards to each lesson (4 lessons/phase × 10 = 40 words/phase = 240 total)
+  const phaseVocab = VOCAB_CARDS.filter((v) => v.phase === lesson.phase);
+  const slotInPhase = (lesson.number - 1) % 4;
+  const lessonVocab = phaseVocab.slice(slotInPhase * 10, slotInPhase * 10 + 10);
+
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       {/* Left Sidebar: 24-Lesson Index */}
@@ -67,11 +74,10 @@ export const LessonsPage: React.FC = () => {
             <button
               type="button"
               onClick={() => setPhaseFilter("all")}
-              className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${
-                phaseFilter === "all"
+              className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${phaseFilter === "all"
                   ? "bg-[#111111] text-white border-[#111111]"
                   : "bg-white text-[#111111] border-[#d4d4d8]"
-              }`}
+                }`}
             >
               Tất cả
             </button>
@@ -80,11 +86,10 @@ export const LessonsPage: React.FC = () => {
                 key={p}
                 type="button"
                 onClick={() => setPhaseFilter(p)}
-                className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${
-                  phaseFilter === p
+                className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${phaseFilter === p
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#d4d4d8]"
-                }`}
+                  }`}
               >
                 C{p}
               </button>
@@ -100,21 +105,19 @@ export const LessonsPage: React.FC = () => {
               <Link
                 key={item.id}
                 to={`/lessons/${item.id}`}
-                className={`block px-3.5 py-2.5 transition-colors ${
-                  active
+                className={`block px-3.5 py-2.5 transition-colors ${active
                     ? "bg-[#111111] text-white"
                     : "bg-white text-[#111111] hover:bg-[#fafafa]"
-                }`}
+                  }`}
               >
                 <div className="flex items-start gap-2.5">
                   <span
-                    className={`w-5 h-5 shrink-0 border flex items-center justify-center font-mono-academic text-[10px] mt-0.5 ${
-                      active
+                    className={`w-5 h-5 shrink-0 border flex items-center justify-center font-mono-academic text-[10px] mt-0.5 ${active
                         ? "border-white text-white"
                         : done
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "border-[#a1a1aa] text-[#52525b]"
-                    }`}
+                          ? "bg-[#111111] text-white border-[#111111]"
+                          : "border-[#a1a1aa] text-[#52525b]"
+                      }`}
                   >
                     {done ? <Check className="w-3 h-3" /> : item.number}
                   </span>
@@ -123,9 +126,8 @@ export const LessonsPage: React.FC = () => {
                       Bài {item.number}: {item.title}
                     </p>
                     <p
-                      className={`font-mono-academic text-[10px] mt-0.5 ${
-                        active ? "text-[#d4d4d8]" : "text-[#71717a]"
-                      }`}
+                      className={`font-mono-academic text-[10px] mt-0.5 ${active ? "text-[#d4d4d8]" : "text-[#71717a]"
+                        }`}
                     >
                       Chặng {item.phase} · {item.dayRange}
                     </p>
@@ -183,11 +185,10 @@ export const LessonsPage: React.FC = () => {
                 key={t.id}
                 type="button"
                 onClick={() => setActiveTab(t.id)}
-                className={`px-3 py-3 text-xs font-mono-academic uppercase tracking-wider flex items-center justify-center gap-2 border-r last:border-r-0 border-b sm:border-b-0 border-[#111111] min-h-[46px] cursor-pointer transition-colors ${
-                  active
+                className={`px-3 py-3 text-xs font-mono-academic uppercase tracking-wider flex items-center justify-center gap-2 border-r last:border-r-0 border-b sm:border-b-0 border-[#111111] min-h-[46px] cursor-pointer transition-colors ${active
                     ? "bg-[#111111] text-white font-semibold"
                     : "bg-white text-[#111111] hover:bg-[#fafafa]"
-                }`}
+                  }`}
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
                 <span className="truncate">
@@ -253,6 +254,68 @@ export const LessonsPage: React.FC = () => {
                   ))}
                 </div>
               </div>
+
+              {/* Dedicated Lesson Core Vocabulary (10 words with audio + gender) */}
+              {lessonVocab.length > 0 && (
+                <div className="border-2 border-[#111111] bg-white">
+                  <div className="px-5 py-3 border-b border-[#111111] bg-[#fafafa] flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="font-mono-academic text-xs uppercase tracking-widest font-semibold">
+                      Từ vựng trọng tâm của Bài {lesson.number} ({lessonVocab.length} từ · Có Audio bản xứ)
+                    </h3>
+                    <Link
+                      to="/flashcards"
+                      className="font-mono-academic text-[11px] underline text-[#111111]"
+                    >
+                      Ôn toàn bộ 240 thẻ SM-2 →
+                    </Link>
+                  </div>
+                  <div className="divide-y divide-[#e4e4e7]">
+                    {lessonVocab.map((v) => (
+                      <div
+                        key={v.id}
+                        className="px-5 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#fafafa]"
+                      >
+                        <div className="flex flex-wrap items-baseline gap-3">
+                          <span className="font-devanagari text-2xl font-bold text-[#111111] min-w-[110px]">
+                            {v.hi}
+                          </span>
+                          {!progress.hideRomanization && (
+                            <span className="font-mono-academic text-xs text-[#52525b]">
+                              {v.ro}
+                            </span>
+                          )}
+                          <span className="font-mono-academic text-[10px] border border-[#d4d4d8] px-1.5 py-0.5 text-[#52525b]">
+                            {v.partOfSpeech}
+                          </span>
+                          {v.gender === "m" && (
+                            <span className="font-mono-academic text-[10px] border border-[#111111] px-1.5 py-0.5 font-semibold">
+                              m.
+                            </span>
+                          )}
+                          {v.gender === "f" && (
+                            <span className="font-mono-academic text-[10px] bg-[#111111] text-white px-1.5 py-0.5 font-semibold">
+                              f.
+                            </span>
+                          )}
+                          {v.takesNe && (
+                            <span className="font-mono-academic text-[10px] border border-[#111111] bg-[#f4f4f5] px-1.5 py-0.5">
+                              N
+                            </span>
+                          )}
+                          <span className="text-sm font-medium text-[#111111]">— {v.vi}</span>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => playAudioFile(v.audioUrl)}
+                          className="btn-outline-ink px-3 py-1.5 text-xs font-mono-academic inline-flex items-center gap-1.5 self-start sm:self-center min-h-[36px] cursor-pointer"
+                        >
+                          <Volume2 className="w-3.5 h-3.5" /> Nghe
+                        </button>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           )}
 
@@ -266,11 +329,10 @@ export const LessonsPage: React.FC = () => {
           <button
             type="button"
             onClick={() => toggleLessonComplete(lesson.id)}
-            className={`px-5 py-3 text-xs font-mono-academic uppercase tracking-wider border inline-flex items-center gap-2 min-h-[44px] cursor-pointer ${
-              isCompleted
+            className={`px-5 py-3 text-xs font-mono-academic uppercase tracking-wider border inline-flex items-center gap-2 min-h-[44px] cursor-pointer ${isCompleted
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
-            }`}
+              }`}
           >
             <Check className="w-4 h-4" />
             <span>

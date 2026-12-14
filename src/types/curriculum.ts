@@ -220,3 +220,54 @@ export interface UserProgressState {
   totalMinutesStudied: number;
 }
 
+export interface CommunicationPhrase {
+  id: string;
+  hi: string;
+  ro: string;
+  vi: string;
+  contextNote: string;
+  audioNormalUrl: string;
+  audioSlowUrl: string;
+}
+
+export interface CommunicationScenario {
+  id: string; // e.g. "comm_daily"
+  number: number; // 1..8
+  slug: string;
+  title: string;
+  hindiTitle: string;
+  level: string;
+  summary: string;
+  culturalNote: string;
+  keyVocab: { hi: string; ro: string; vi: string; gender?: "m" | "f" | null }[];
+  video: {
+    url: string;
+    durationSec: number;
+    subtitles: {
+      devanagariVtt: string;
+      romanVtt: string;
+      vietnameseVtt: string;
+    };
+  };
+  shadowingAudio: {
+    url: string;
+    timestampsUrl: string;
+  };
+  phrases: CommunicationPhrase[];
+  dialogue: {
+    title: string;
+    setting: string;
+    fullAudioUrl: string;
+    lines: DialogueLine[];
+  };
+  quiz: {
+    id: string;
+    prompt: string;
+    audioUrl: string;
+    options: string[];
+    correctAnswer: number;
+    explanation: string;
+  }[];
+}
+
+

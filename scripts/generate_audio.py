@@ -138,7 +138,19 @@ async def generate_all():
         tasks.append(synth(card["hi"], url_to_path(card["audioUrl"]), VOICE_FEMALE, "-8%"))
         tasks.append(synth(card["exampleHi"], url_to_path(card["exampleAudioUrl"]), VOICE_FEMALE, "-4%"))
 
-    print(f"Synthesizing {len(tasks)} native Hindi MP3 clips via edge-tts...")
+    # 4b. Situational Communication scenarios (phrases normal/slow + 2-speaker dialogues)
+    comm_path = CONTENT_DIR / "communication_scenarios.json"
+    comm_scenarios = json.loads(comm_path.read_text(encoding="utf-8")) if comm_path.exists() else []
+    for sc in comm_scenarios:
+        base_voice = VOICE_FEMALE if sc["number"] % 2 == 1 else VOICE_MALE
+        for p in sc["phrases"]:
+            tasks.append(synth(p["hi"], url_to_path(p["audioNormalUrl"]), base_voice, "+0%"))
+            tasks.append(synth(p["hi"], url_to_path(p["audioSlowUrl"]), base_voice, "-25%"))
+        for line in sc["dialogue"]["lines"]:
+            v = VOICE_FEMALE if line["voice"] == "female" else VOICE_MALE
+            tasks.append(synth(line["hi"], url_to_path(line["audioUrl"]), v, "-3%"))
+
+    print(f"Synthesizing / checking {len(tasks)} native Hindi MP3 clips via edge-tts...")
     await asyncio.gather(*tasks)
     print("Base MP3 synthesis complete.")
 
@@ -234,7 +246,75 @@ async def generate_all():
             ts_dest.parent.mkdir(parents=True, exist_ok=True)
             ts_dest.write_text(json.dumps(timestamps, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print("All 20 stitched dialogues and 24 shadowing tracks + timestamps.json generated successfully.")
+        # 7. Stitch Communication scenario dialogues & shadowing tracks
+        for sc in comm_scenarios:
+            full_dest = url_to_path(sc["dialogue"]["fullAudioUrl"])
+            if not (full_dest.exists() and full_dest.stat().st_size > 1000):
+                d_parts: list[Path] = []
+                for idx, line in enumerate(sc["dialogue"]["lines"]):
+                    d_parts.append(url_to_path(line["audioUrl"]))
+                    if idx < len(sc["dialogue"]["lines"]) - 1:
+                        d_parts.append(gap_400)
+                concat_mp3(d_parts, full_dest)
+
+            shadow_dest = url_to_path(sc["shadowingAudio"]["url"])
+            ts_dest = url_to_path(sc["shadowingAudio"]["timestampsUrl"])
+            if shadow_dest.exists() and shadow_dest.stat().st_size > 2000 and ts_dest.exists():
+                continue
+
+            parts = []
+            timestamps = []
+            cursor = 0.0
+            for idx, ph in enumerate(sc["phrases"]):
+                slow_p = url_to_path(ph["audioSlowUrl"])
+                norm_p = url_to_path(ph["audioNormalUrl"])
+                slow_dur = probe_duration(slow_p)
+                norm_dur = probe_duration(norm_p)
+                pause_slow_dur = max(1.5, round(slow_dur * 1.12, 2))
+                pause_norm_dur = max(1.3, round(norm_dur * 1.08, 2))
+
+                ps_file = tmp / f"{sc['id']}_{idx}_ps.mp3"
+                pn_file = tmp / f"{sc['id']}_{idx}_pn.mp3"
+                make_silence(pause_slow_dur, ps_file)
+                make_silence(pause_norm_dur, pn_file)
+
+                parts.append(slow_p)
+                timestamps.append({
+                    "index": idx, "exampleId": ph["id"],
+                    "hi": ph["hi"], "ro": ph["ro"], "vi": ph["vi"],
+                    "phase": "slow", "startSec": round(cursor, 2), "endSec": round(cursor + slow_dur, 2),
+                })
+                cursor += slow_dur
+
+                parts.append(ps_file)
+                timestamps.append({
+                    "index": idx, "exampleId": ph["id"],
+                    "hi": ph["hi"], "ro": ph["ro"], "vi": ph["vi"],
+                    "phase": "pause_slow", "startSec": round(cursor, 2), "endSec": round(cursor + pause_slow_dur, 2),
+                })
+                cursor += pause_slow_dur
+
+                parts.append(norm_p)
+                timestamps.append({
+                    "index": idx, "exampleId": ph["id"],
+                    "hi": ph["hi"], "ro": ph["ro"], "vi": ph["vi"],
+                    "phase": "normal", "startSec": round(cursor, 2), "endSec": round(cursor + norm_dur, 2),
+                })
+                cursor += norm_dur
+
+                parts.append(pn_file)
+                timestamps.append({
+                    "index": idx, "exampleId": ph["id"],
+                    "hi": ph["hi"], "ro": ph["ro"], "vi": ph["vi"],
+                    "phase": "pause_normal", "startSec": round(cursor, 2), "endSec": round(cursor + pause_norm_dur, 2),
+                })
+                cursor += pause_norm_dur
+
+            concat_mp3(parts, shadow_dest)
+            ts_dest.parent.mkdir(parents=True, exist_ok=True)
+            ts_dest.write_text(json.dumps(timestamps, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print("All dialogues and shadowing tracks (24 lessons + 8 communication scenarios) generated successfully.")
 
 
 if __name__ == "__main__":

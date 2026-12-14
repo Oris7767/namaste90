@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "comm_daily",
+    "number": 1,
+    "slug": "daily",
+    "title": "Giao tiếp thường ngày & Xã giao chuẩn mực",
+    "hindiTitle": "दैनिक बातचीत और शिष्टाचार",
+    "level": "A0 – A1",
+    "summary": "10 mẫu câu chào hỏi, giới thiệu, cảm ơn, xin lỗi, hỏi thăm sức khỏe và từ biệt dùng mỗi ngày trong xã hội Ấn Độ.",
+    "culturalNote": "Người Ấn Độ thường thêm kính ngữ जी (jī) sau tên hoặc chức danh (शर्मा जी, दीदी जी) và chắp tay chào नमस्ते vào mọi khung giờ trong ngày.",
+    "keyVocab": [
+      {
+        "hi": "नमस्ते",
+        "ro": "namaste",
+        "vi": "xin chào / tạm biệt",
+        "gender": null
+      },
+      {
+        "hi": "माफ़ कीजिए",
+        "ro": "māf kījie",
+        "vi": "xin lỗi / cho tôi hỏi",
+        "gender": null
+      },
+      {
+        "hi": "तबियत",
+        "ro": "tabiyat",
+        "vi": "sức khỏe",
+        "gender": "f"
+      },
+      {
+        "hi": "परिचय",
+        "ro": "paricay",
+        "vi": "sự giới thiệu",
+        "gender": "m"
+      },
+      {
+        "hi": "फिर मिलेंगे",
+        "ro": "phir milẽge",
+        "vi": "hẹn gặp lại",
+        "gender": null
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_daily.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_daily_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_daily_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_daily_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_daily_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_daily_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_daily_p1",
+        "hi": "नमस्ते! आपका क्या हाल है?",
+        "ro": "namaste! āpkā kyā hāl hai?",
+        "vi": "Xin chào! Dạo này ngài thế nào?",
+        "contextNote": "Chào hỏi lịch sự với người mới gặp hoặc người lớn tuổi.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p1_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p2",
+        "hi": "मैं बिलकुल ठीक हूँ, धन्यवाद। और आप?",
+        "ro": "maĩ bilkul ṭhīk hū̃, dhanyavād. aur āp?",
+        "vi": "Tôi hoàn toàn khỏe, cảm ơn. Còn ngài thì sao?",
+        "contextNote": "Câu đáp chuẩn mực và hỏi lại đầy thiện chí.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p2_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p3",
+        "hi": "मेरा नाम मिन्ह है, मैं वियतनाम से हूँ।",
+        "ro": "merā nām minh hai, maĩ viyatnām se hū̃.",
+        "vi": "Tên tôi là Minh, tôi đến từ Việt Nam.",
+        "contextNote": "Mẫu câu giới thiệu tên và quốc tịch.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p3_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p4",
+        "hi": "आपसे मिलकर बहुत खुशी हुई।",
+        "ro": "āpse milkar bahut ḵẖuśī huī.",
+        "vi": "Rất vui được gặp ngài.",
+        "contextNote": "Dùng sau khi trao đổi tên lần đầu.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p4_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p5",
+        "hi": "माफ़ कीजिए, मैं हिन्दी अभी सीख रहा हूँ।",
+        "ro": "māf kījie, maĩ hindī abhī sīkh rahā hū̃.",
+        "vi": "Xin lỗi, tôi hiện mới đang học tiếng Hindi.",
+        "contextNote": "Rất hữu ích để người bản xứ nói chậm và rõ hơn.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p5_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p6",
+        "hi": "कृपया थोड़ा धीरे बोलिए।",
+        "ro": "kṛpayā thoṛā dhīre bolie.",
+        "vi": "Làm ơn hãy nói chậm lại một chút.",
+        "contextNote": "Câu cứu cánh quan trọng nhất cho người mới học.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p6_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p7",
+        "hi": "क्या आप यह फिर से बोल सकते हैं?",
+        "ro": "kyā āp yah phir se bol sakte haĩ?",
+        "vi": "Ngài có thể nhắc lại câu đó được không?",
+        "contextNote": "Yêu cầu lặp lại lịch sự.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p7_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p8",
+        "hi": "कोई बात नहीं, चिंता मत कीजिए।",
+        "ro": "koī bāt nahī̃, cintā mat kījie.",
+        "vi": "Không có gì đâu, đừng lo lắng.",
+        "contextNote": "Đáp lại lời xin lỗi hoặc cảm ơn.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p8_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p9",
+        "hi": "बहुत-बहुत धन्यवाद, आपने बड़ी मदद की।",
+        "ro": "bahut-bahut dhanyavād, āpne baṛī madad kī.",
+        "vi": "Cảm ơn rất nhiều, ngài đã giúp đỡ tôi rất lớn.",
+        "contextNote": "Bày tỏ lòng biết ơn trang trọng.",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p9_slow.mp3"
+      },
+      {
+        "id": "comm_daily_p10",
+        "hi": "अच्छा, अब मैं चलता हूँ। फिर मिलेंगे!",
+        "ro": "acchā, ab maĩ caltā hū̃. phir milẽge!",
+        "vi": "Thôi, bây giờ tôi xin phép đi. Hẹn gặp lại!",
+        "contextNote": "Cách chào tạm biệt tự nhiên của người Ấn (nam nói चलता, nữ nói चलती).",
+        "audioNormalUrl": "/media/audio/comm/comm_daily_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_daily_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Gặp gỡ người bạn mới tại công viên Delhi",
+      "setting": "Minh (nam) bắt chuyện lịch sự với Ananya (nữ) vào buổi sáng.",
+      "fullAudioUrl": "/media/audio/comm/comm_daily_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_daily_d1",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "नमस्ते जी! क्या मैं यहाँ बैठ सकता हूँ?",
+          "ro": "namaste jī! kyā maĩ yahā̃ baiṭh saktā hū̃?",
+          "vi": "Xin chào! Tôi có thể ngồi ở đây không?",
+          "audioUrl": "/media/audio/comm/comm_daily_d1.mp3"
+        },
+        {
+          "id": "comm_daily_d2",
+          "speaker": "Ananya",
+          "voice": "female",
+          "hi": "जी हाँ, ज़रूर बैठिए। क्या आप यहाँ नए हैं?",
+          "ro": "jī hā̃, zarūr baiṭhie. kyā āp yahā̃ nae haĩ?",
+          "vi": "Vâng, xin mời ngồi. Anh mới đến đây à?",
+          "audioUrl": "/media/audio/comm/comm_daily_d2.mp3"
+        },
+        {
+          "id": "comm_daily_d3",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "जी, मेरा नाम मिन्ह है। मैं वियतनाम से आया हूँ।",
+          "ro": "jī, merā nām minh hai. maĩ viyatnām se āyā hū̃.",
+          "vi": "Vâng, tên tôi là Minh. Tôi từ Việt Nam sang.",
+          "audioUrl": "/media/audio/comm/comm_daily_d3.mp3"
+        },
+        {
+          "id": "comm_daily_d4",
+          "speaker": "Ananya",
+          "voice": "female",
+          "hi": "आपसे मिलकर खुशी हुई! आपकी हिन्दी तो बहुत साफ़ है।",
+          "ro": "āpse milkar ḵẖuśī huī! āpkī hindī to bahut sāf hai.",
+          "vi": "Rất vui được gặp anh! Tiếng Hindi của anh phát âm rõ thật đấy.",
+          "audioUrl": "/media/audio/comm/comm_daily_d4.mp3"
+        },
+        {
+          "id": "comm_daily_d5",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "धन्यवाद, मैं अभी सीख रहा हूँ। कृपया थोड़ा धीरे बोलिए।",
+          "ro": "dhanyavād, maĩ abhī sīkh rahā hū̃. kṛpayā thoṛā dhīre bolie.",
+          "vi": "Cảm ơn chị, tôi mới đang học thôi. Xin chị nói chậm chút nhé.",
+          "audioUrl": "/media/audio/comm/comm_daily_d5.mp3"
+        },
+        {
+          "id": "comm_daily_d6",
+          "speaker": "Ananya",
+          "voice": "female",
+          "hi": "कोई बात नहीं! फिर मिलेंगे, नमस्ते।",
+          "ro": "koī bāt nahī̃! phir milẽge, namaste.",
+          "vi": "Không sao đâu! Hẹn gặp lại, chào anh.",
+          "audioUrl": "/media/audio/comm/comm_daily_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_daily_q1",
+        "prompt": "Nghe mẫu câu và chọn đúng ý nghĩa tiếng Việt:",
+        "audioUrl": "/media/audio/comm/comm_daily_p6_slow.mp3",
+        "options": [
+          "Làm ơn hãy nói chậm lại một chút.",
+          "Tôi không biết đường.",
+          "Hẹn gặp lại ngày mai.",
+          "Rất vui được gặp ngài."
+        ],
+        "correctAnswer": 0,
+        "explanation": "थोड़ा धीरे बोलिए = hãy nói chậm lại một chút."
+      },
+      {
+        "id": "comm_daily_q2",
+        "prompt": "Nghe câu chào tạm biệt và chọn đúng bản Devanagari:",
+        "audioUrl": "/media/audio/comm/comm_daily_p10_slow.mp3",
+        "options": [
+          "अच्छा, अब मैं चलता हूँ। फिर मिलेंगे!",
+          "नमस्ते! आपका क्या हाल है?",
+          "कोई बात नहीं, चिंता मत कीजिए।",
+          "आपसे मिलकर बहुत खुशी हुई।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "चलता हूँ (hoặc चलती हूँ) là cách nói thành ngữ cho 'tôi xin phép đi về'."
+      },
+      {
+        "id": "comm_daily_q3",
+        "prompt": "Khi muốn nhờ người bản xứ lặp lại câu vừa nói, câu nào lịch sự nhất?",
+        "audioUrl": "/media/audio/comm/comm_daily_p7_slow.mp3",
+        "options": [
+          "क्या आप यह फिर से बोल सकते हैं?",
+          "चुप रहो!",
+          "मुझे नहीं मालूम।",
+          "बाहर जाओ।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "फिर से (phir se) nghĩa là 'một lần nữa'."
+      }
+    ]
+  },
+  {
+    "id": "comm_airport",
+    "number": 2,
+    "slug": "airport",
+    "title": "Tại sân bay, Thủ tục nhập cảnh & Hành lý",
+    "hindiTitle": "हवाई अड्डे पर बातचीत",
+    "level": "A1",
+    "summary": "10 mẫu câu thiết yếu khi làm thủ tục check-in, qua hải quan, tìm cổng lên máy bay, nhận hành lý và gọi taxi rời sân bay Ấn Độ.",
+    "culturalNote": "Tại các sân bay lớn như Delhi (IGI) hay Mumbai, nhiều từ chuyên ngành hàng không dùng song song cả tiếng Anh Ấn hóa (बोर्डिंग पास, पासपोर्ट) lẫn từ Hindi (हवाई अड्डा, सामान).",
+    "keyVocab": [
+      {
+        "hi": "हवाई अड्डा",
+        "ro": "havāī aḍḍā",
+        "vi": "sân bay",
+        "gender": "m"
+      },
+      {
+        "hi": "हवाई जहाज़",
+        "ro": "havāī jahāz",
+        "vi": "máy bay",
+        "gender": "m"
+      },
+      {
+        "hi": "सामान",
+        "ro": "sāmān",
+        "vi": "hành lý, đồ đạc",
+        "gender": "m"
+      },
+      {
+        "hi": "पासपोर्ट",
+        "ro": "pāsporṭ",
+        "vi": "hộ chiếu",
+        "gender": "m"
+      },
+      {
+        "hi": "उड़ान",
+        "ro": "uṛān",
+        "vi": "chuyến bay",
+        "gender": "f"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_airport.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_airport_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_airport_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_airport_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_airport_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_airport_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_airport_p1",
+        "hi": "यह लीजिए मेरा पासपोर्ट और टिकट।",
+        "ro": "yah lījie merā pāsporṭ aur ṭikaṭ.",
+        "vi": "Đây là hộ chiếu và vé máy bay của tôi.",
+        "contextNote": "Đưa giấy tờ tại quầy check-in hoặc nhập cảnh.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p1_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p2",
+        "hi": "मैं घूमने के लिए दो हफ़्ते भारत आया हूँ।",
+        "ro": "maĩ ghūmne ke lie do hafte bhārat āyā hū̃.",
+        "vi": "Tôi đến Ấn Độ hai tuần để du lịch.",
+        "contextNote": "Trả lời câu hỏi mục đích nhập cảnh của hải quan.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p2_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p3",
+        "hi": "मेरी उड़ान किस गेट से जाएगी?",
+        "ro": "merī uṛān kis geṭ se jāegī?",
+        "vi": "Chuyến bay của tôi khởi hành ở cổng nào?",
+        "contextNote": "Hỏi số cổng lên máy bay (उड़ान giống cái).",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p3_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p4",
+        "hi": "बोर्डिंग किस समय शुरू होगी?",
+        "ro": "borḍiṅg kis samay śurū hogī?",
+        "vi": "Mấy giờ bắt đầu lên máy bay?",
+        "contextNote": "Hỏi giờ boarding tại sân bay.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p4_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p5",
+        "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?",
+        "ro": "kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+        "vi": "Tôi có thể xin ghế cạnh cửa sổ không?",
+        "contextNote": "Dùng hậu tố -वाली từ Rupert Snell Unit 10.5.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p5_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p6",
+        "hi": "सामान कहाँ से मिलेगा?",
+        "ro": "sāmān kahā̃ se milegā?",
+        "vi": "Tôi nhận hành lý ký gửi ở khu vực nào?",
+        "contextNote": "Hỏi băng chuyền hành lý (baggage claim).",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p6_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p7",
+        "hi": "मेरा एक सूटकेस अभी तक नहीं आया है।",
+        "ro": "merā ek sūṭkes abhī tak nahī̃ āyā hai.",
+        "vi": "Một chiếc vali của tôi đến giờ vẫn chưa ra.",
+        "contextNote": "Báo thất lạc hành lý tại quầy Lost & Found.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p7_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p8",
+        "hi": "क्या यहाँ मुद्रा बदलने का काउंटर है?",
+        "ro": "kyā yahā̃ mudrā badalne kā kāuṇṭar hai?",
+        "vi": "Ở đây có quầy đổi tiền ngoại tệ không?",
+        "contextNote": "Đổi USD/VND sang đồng Rupee Ấn Độ.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p8_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p9",
+        "hi": "प्रीपेड टैक्सी काउंटर किस तरफ़ है?",
+        "ro": "prīpeḍ ṭaiksī kāuṇṭar kis taraf hai?",
+        "vi": "Quầy taxi trả trước nằm ở phía nào?",
+        "contextNote": "Mẹo an toàn khi hạ cánh ở sân bay Delhi/Mumbai.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p9_slow.mp3"
+      },
+      {
+        "id": "comm_airport_p10",
+        "hi": "क्या मेरी फ़्लाइट समय पर है या देर से है?",
+        "ro": "kyā merī flāiṭ samay par hai yā der se hai?",
+        "vi": "Chuyến bay của tôi đúng giờ hay bị trễ?",
+        "contextNote": "Hỏi trạng thái chuyến bay.",
+        "audioNormalUrl": "/media/audio/comm/comm_airport_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_airport_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Làm thủ tục và hỏi đường tại sân bay Indira Gandhi",
+      "setting": "Hành khách Minh hỏi nhân viên mặt đất Priya về cổng bay và hành lý.",
+      "fullAudioUrl": "/media/audio/comm/comm_airport_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_airport_d1",
+          "speaker": "Priya",
+          "voice": "female",
+          "hi": "नमस्ते सर, कृपया अपना पासपोर्ट और टिकट दिखाइए।",
+          "ro": "namaste sar, kṛpayā apnā pāsporṭ aur ṭikaṭ dikhāie.",
+          "vi": "Xin chào anh, vui lòng cho xem hộ chiếu và vé ạ.",
+          "audioUrl": "/media/audio/comm/comm_airport_d1.mp3"
+        },
+        {
+          "id": "comm_airport_d2",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "यह लीजिए। क्या मुझे खिड़की वाली सीट मिल सकती है?",
+          "ro": "yah lījie. kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+          "vi": "Đây ạ. Tôi có thể lấy ghế cạnh cửa sổ được không?",
+          "audioUrl": "/media/audio/comm/comm_airport_d2.mp3"
+        },
+        {
+          "id": "comm_airport_d3",
+          "speaker": "Priya",
+          "voice": "female",
+          "hi": "जी हाँ, सीट नंबर बारह ए मिल गई है। यह आपका बोर्डिंग पास है।",
+          "ro": "jī hā̃, sīṭ nambar bārah e mil gaī hai. yah āpkā borḍiṅg pās hai.",
+          "vi": "Vâng được ạ, ghế số 12A. Đây là thẻ lên máy bay của anh.",
+          "audioUrl": "/media/audio/comm/comm_airport_d3.mp3"
+        },
+        {
+          "id": "comm_airport_d4",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "धन्यवाद। मेरी उड़ान किस गेट से जाएगी?",
+          "ro": "dhanyavād. merī uṛān kis geṭ se jāegī?",
+          "vi": "Cảm ơn. Chuyến bay của tôi đi từ cổng nào vậy?",
+          "audioUrl": "/media/audio/comm/comm_airport_d4.mp3"
+        },
+        {
+          "id": "comm_airport_d5",
+          "speaker": "Priya",
+          "voice": "female",
+          "hi": "गेट नंबर सात से। बोर्डिंग चार बजे शुरू होगी।",
+          "ro": "geṭ nambar sāt se. borḍiṅg cār baje śurū hogī.",
+          "vi": "Từ cổng số 7 ạ. Lên máy bay bắt đầu lúc 4 giờ.",
+          "audioUrl": "/media/audio/comm/comm_airport_d5.mp3"
+        },
+        {
+          "id": "comm_airport_d6",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "बहुत शुक्रिया, आपका दिन शुभ हो।",
+          "ro": "bahut śukriyā, āpkā din śubh ho.",
+          "vi": "Cảm ơn rất nhiều, chúc chị một ngày tốt lành.",
+          "audioUrl": "/media/audio/comm/comm_airport_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_airport_q1",
+        "prompt": "Nghe câu hỏi tại sân bay và chọn nghĩa đúng:",
+        "audioUrl": "/media/audio/comm/comm_airport_p3_slow.mp3",
+        "options": [
+          "Chuyến bay của tôi khởi hành ở cổng nào?",
+          "Quầy đổi tiền ở đâu?",
+          "Tôi bị mất hộ chiếu.",
+          "Vali của tôi quá nặng."
+        ],
+        "correctAnswer": 0,
+        "explanation": "उड़ान (chuyến bay) + किस गेट से (từ cổng nào)."
+      },
+      {
+        "id": "comm_airport_q2",
+        "prompt": "Nghe câu báo sự cố hành lý và chọn đáp án đúng:",
+        "audioUrl": "/media/audio/comm/comm_airport_p7_slow.mp3",
+        "options": [
+          "मेरा एक सूटकेस अभी तक नहीं आया है।",
+          "सामान कहाँ से मिलेगा?",
+          "यह लीजिए मेरा पासपोर्ट।",
+          "प्रीपेड टैक्सी किस तरफ़ है?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "अभी तक नहीं आया है = 'đến giờ vẫn chưa đến'."
+      },
+      {
+        "id": "comm_airport_q3",
+        "prompt": "Cụm từ 'खिड़की वाली सीट' có nghĩa là gì?",
+        "audioUrl": "/media/audio/comm/comm_airport_p5_slow.mp3",
+        "options": [
+          "Ghế cạnh cửa sổ",
+          "Ghế lối đi",
+          "Cửa thoát hiểm",
+          "Phòng chờ sân bay"
+        ],
+        "correctAnswer": 0,
+        "explanation": "खिड़की (cửa sổ) + hậu tố -वाली gắn với सीट [f.]."
+      }
+    ]
+  },
+  {
+    "id": "comm_market",
+    "number": 3,
+    "slug": "market",
+    "title": "Đi chợ, Mua sắm & Mặc cả giá",
+    "hindiTitle": "बाज़ार और ख़रीदारी",
+    "level": "A1",
+    "summary": "10 mẫu câu hỏi giá, xem hàng, chọn cỡ/màu, mặc cả khéo léo và thanh toán tiền lẻ khi đi chợ truyền thống Ấn Độ.",
+    "culturalNote": "Theo Appendix 2 của Rupert Snell (*Money and Shopping*), khi mặc cả ở chợ Ấn Độ, hãy dùng thái độ vui vẻ và mẫu câu lịch sự 'भाव कुछ कम कर दीजिए' (bớt giá chút đi nhé).",
+    "keyVocab": [
+      {
+        "hi": "दाम / क़ीमत",
+        "ro": "dām / qīmat",
+        "vi": "giá cả",
+        "gender": "m"
+      },
+      {
+        "hi": "सस्ता",
+        "ro": "sastā",
+        "vi": "rẻ tiền",
+        "gender": null
+      },
+      {
+        "hi": "महँगा",
+        "ro": "mahãgā",
+        "vi": "đắt tiền",
+        "gender": null
+      },
+      {
+        "hi": "खुले पैसे",
+        "ro": "khule paise",
+        "vi": "tiền lẻ",
+        "gender": "m"
+      },
+      {
+        "hi": "दुकानदार",
+        "ro": "dukāndār",
+        "vi": "chủ cửa hàng",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_market.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_market_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_market_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_market_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_market_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_market_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_market_p1",
+        "hi": "भैया, यह कितने का है?",
+        "ro": "bhaiyā, yah kitne kā hai?",
+        "vi": "Anh ơi, cái này giá bao nhiêu tiền?",
+        "contextNote": "Hỏi giá đồ vật giống đực (dùng कितने की cho vật giống cái như साड़ी).",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p1_slow.mp3"
+      },
+      {
+        "id": "comm_market_p2",
+        "hi": "इसका सही दाम क्या है?",
+        "ro": "iskā sahī dām kyā hai?",
+        "vi": "Giá chuẩn của món này là bao nhiêu?",
+        "contextNote": "Hỏi giá trực diện, lịch sự.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p2_slow.mp3"
+      },
+      {
+        "id": "comm_market_p3",
+        "hi": "यह तो बहुत महँगा है, थोड़ा कम कीजिए।",
+        "ro": "yah to bahut mahãgā hai, thoṛā kam kījie.",
+        "vi": "Cái này đắt quá, bớt giá xuống một chút đi ạ.",
+        "contextNote": "Câu mặc cả chuẩn mực và hiệu quả nhất.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p3_slow.mp3"
+      },
+      {
+        "id": "comm_market_p4",
+        "hi": "क्या आपके पास दूसरा रंग है?",
+        "ro": "kyā āpke pās dūsrā raṅg hai?",
+        "vi": "Cửa hàng có màu khác không?",
+        "contextNote": "Hỏi thêm màu sắc khi mua vải/áo kurta.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p4_slow.mp3"
+      },
+      {
+        "id": "comm_market_p5",
+        "hi": "कृपया एक किलो ताज़े आम दीजिए।",
+        "ro": "kṛpayā ek kilo tāze ām dījie.",
+        "vi": "Làm ơn cho tôi một ký xoài tươi.",
+        "contextNote": "Mua trái cây và thực phẩm theo cân ký.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p5_slow.mp3"
+      },
+      {
+        "id": "comm_market_p6",
+        "hi": "केले तुम कैसे दे रहे हो?",
+        "ro": "kele tum kaise de rahe ho?",
+        "vi": "Chuối bạn đang bán giá thế nào đấy?",
+        "contextNote": "Câu khẩu ngữ kinh điển từ Rupert Snell Appendix 2.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p6_slow.mp3"
+      },
+      {
+        "id": "comm_market_p7",
+        "hi": "मैं सिर्फ़ देख रहा हूँ, धन्यवाद।",
+        "ro": "maĩ sirf dekh rahā hū̃, dhanyavād.",
+        "vi": "Tôi chỉ xem qua thôi, cảm ơn.",
+        "contextNote": "Từ chối khéo khi chưa muốn mua.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p7_slow.mp3"
+      },
+      {
+        "id": "comm_market_p8",
+        "hi": "कुल मिलाकर कितना हुआ?",
+        "ro": "kul milākar kitnā huā?",
+        "vi": "Tính tổng cộng tất cả là bao nhiêu tiền?",
+        "contextNote": "Chốt hóa đơn khi mua nhiều món.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p8_slow.mp3"
+      },
+      {
+        "id": "comm_market_p9",
+        "hi": "मेरे पास खुले पैसे नहीं हैं।",
+        "ro": "mere pās khule paise nahī̃ haĩ.",
+        "vi": "Tôi không có tiền lẻ.",
+        "contextNote": "Báo trước khi đưa tờ tiền mệnh giá lớn.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p9_slow.mp3"
+      },
+      {
+        "id": "comm_market_p10",
+        "hi": "क्या यहाँ कार्ड या यूपीआई चलता है?",
+        "ro": "kyā yahā̃ kārḍ yā yūpīāī caltā hai?",
+        "vi": "Ở đây có nhận thẻ hoặc thanh toán UPI không?",
+        "contextNote": "Rất thực tế tại Ấn Độ hiện đại.",
+        "audioNormalUrl": "/media/audio/comm/comm_market_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_market_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Mặc cả mua áo Kurta tại chợ Janpath",
+      "setting": "Khách hàng Lan (nữ) hỏi mua áo và mặc cả với chủ tiệm Ramesh (nam).",
+      "fullAudioUrl": "/media/audio/comm/comm_market_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_market_d1",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "भैया, यह नीला कुरता कितने का है?",
+          "ro": "bhaiyā, yah nīlā kurtā kitne kā hai?",
+          "vi": "Anh ơi, chiếc áo kurta màu xanh này bao nhiêu tiền?",
+          "audioUrl": "/media/audio/comm/comm_market_d1.mp3"
+        },
+        {
+          "id": "comm_market_d2",
+          "speaker": "Ramesh",
+          "voice": "male",
+          "hi": "मैडम, यह बहुत बढ़िया सूती कपड़ा है — आठ सौ रुपये का है।",
+          "ro": "maiḍam, yah bahut baṛhiyā sūtī kapṛā hai — āṭh sau rupaye kā hai.",
+          "vi": "Thưa cô, đây là vải cotton cực đẹp — tám trăm rupee ạ.",
+          "audioUrl": "/media/audio/comm/comm_market_d2.mp3"
+        },
+        {
+          "id": "comm_market_d3",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "आठ सौ तो बहुत महँगा है! भाव कुछ कम कर दीजिए।",
+          "ro": "āṭh sau to bahut mahãgā hai! bhāv kuch kam kar dījie.",
+          "vi": "Tám trăm đắt quá! Anh bớt giá xuống một chút đi.",
+          "audioUrl": "/media/audio/comm/comm_market_d3.mp3"
+        },
+        {
+          "id": "comm_market_d4",
+          "speaker": "Ramesh",
+          "voice": "male",
+          "hi": "चलिए, आपके लिए छह सौ रुपये लगा दूँगा।",
+          "ro": "calie, āpke lie chah sau rupaye lagā dū̃gā.",
+          "vi": "Thôi được, để riêng cho cô giá sáu trăm rupee nhé.",
+          "audioUrl": "/media/audio/comm/comm_market_d4.mp3"
+        },
+        {
+          "id": "comm_market_d5",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "पाँच सौ पचास ठीक रहेगा? मैं दो कुरते लूँगी।",
+          "ro": "pā̃c sau pacās ṭhīk rahegā? maĩ do kurte lū̃gī.",
+          "vi": "Năm trăm rưỡi có được không? Tôi sẽ lấy hai chiếc.",
+          "audioUrl": "/media/audio/comm/comm_market_d5.mp3"
+        },
+        {
+          "id": "comm_market_d6",
+          "speaker": "Ramesh",
+          "voice": "male",
+          "hi": "अच्छा जी, ठीक है! कुल मिलाकर ग्यारह सौ रुपये हुए।",
+          "ro": "acchā jī, ṭhīk hai! kul milākar gyārah sau rupaye hue.",
+          "vi": "Vâng được luôn! Tổng cộng là một nghìn một trăm rupee ạ.",
+          "audioUrl": "/media/audio/comm/comm_market_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_market_q1",
+        "prompt": "Nghe mẫu câu mua sắm và chọn ý nghĩa đúng:",
+        "audioUrl": "/media/audio/comm/comm_market_p8_slow.mp3",
+        "options": [
+          "Tính tổng cộng tất cả là bao nhiêu?",
+          "Cái này có màu khác không?",
+          "Tôi chỉ xem thôi.",
+          "Cho tôi một ký xoài."
+        ],
+        "correctAnswer": 0,
+        "explanation": "कुल मिलाकर (kul milākar) = tính gộp / tổng cộng."
+      },
+      {
+        "id": "comm_market_q2",
+        "prompt": "Nghe câu về tiền thanh toán và chọn bản Devanagari đúng:",
+        "audioUrl": "/media/audio/comm/comm_market_p9_slow.mp3",
+        "options": [
+          "मेरे पास खुले पैसे नहीं हैं।",
+          "यह तो बहुत महँगा है।",
+          "भैया, यह कितने का है?",
+          "कुल मिलाकर कितना हुआ?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "खुले पैसे (khule paise) = tiền lẻ."
+      },
+      {
+        "id": "comm_market_q3",
+        "prompt": "Từ nào có nghĩa là 'đắt tiền' đối lập với सस्ता (rẻ)?",
+        "audioUrl": "/media/audio/comm/comm_market_p3_slow.mp3",
+        "options": [
+          "महँगा (mahãgā)",
+          "ताज़ा (tāzā)",
+          "साफ़ (sāf)",
+          "छोटा (choṭā)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "सस्ता (rẻ) đối lập trực tiếp với महँगा (đắt)."
+      }
+    ]
+  },
+  {
+    "id": "comm_school",
+    "number": 4,
+    "slug": "school",
+    "title": "Trong trường học, Lớp học & Học thuật",
+    "hindiTitle": "स्कूल और कक्षा में बातचीत",
+    "level": "A1 – A2",
+    "summary": "10 mẫu câu trao đổi với giáo sư, bạn học, hỏi nghĩa từ mới, xin phép phát biểu và thảo luận bài tập trong môi trường học đường.",
+    "culturalNote": "Trong trường học Ấn Độ, sinh viên gọi giáo viên là अध्यापक जी (thầy), अध्यापिका जी (cô), hoặc सर / मैडम đi kèm đại từ kính trọng आप.",
+    "keyVocab": [
+      {
+        "hi": "कक्षा",
+        "ro": "kakṣā",
+        "vi": "lớp học",
+        "gender": "f"
+      },
+      {
+        "hi": "परीक्षा",
+        "ro": "parīkṣā",
+        "vi": "kỳ thi, bài kiểm tra",
+        "gender": "f"
+      },
+      {
+        "hi": "पुस्तकालय",
+        "ro": "pustakālay",
+        "vi": "thư viện",
+        "gender": "m"
+      },
+      {
+        "hi": "सवाल",
+        "ro": "savāl",
+        "vi": "câu hỏi",
+        "gender": "m"
+      },
+      {
+        "hi": "अर्थ / मतलब",
+        "ro": "arth / matlab",
+        "vi": "ý nghĩa",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_school.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_school_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_school_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_school_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_school_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_school_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_school_p1",
+        "hi": "अध्यापक जी, क्या मैं अंदर आ सकता हूँ?",
+        "ro": "adhyāpak jī, kyā maĩ andar ā saktā hū̃?",
+        "vi": "Thưa thầy, em có thể vào lớp không ạ?",
+        "contextNote": "Xin phép lịch sự trước khi bước vào lớp.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p1_slow.mp3"
+      },
+      {
+        "id": "comm_school_p2",
+        "hi": "मुझे यह व्याकरण समझ में नहीं आया।",
+        "ro": "mujhe yah vyākaraṇ samajh mẽ nahī̃ āyā.",
+        "vi": "Em chưa hiểu rõ phần ngữ pháp này.",
+        "contextNote": "Cấu trúc 'समझ में आना' (đi vào sự hiểu biết — Rupert Snell).",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p2_slow.mp3"
+      },
+      {
+        "id": "comm_school_p3",
+        "hi": "कृपया इस शब्द का अर्थ बताइए।",
+        "ro": "kṛpayā is śabd kā arth batāie.",
+        "vi": "Xin thầy/cô giải thích nghĩa của từ này ạ.",
+        "contextNote": "Hỏi nghĩa từ vựng trong giờ học.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p3_slow.mp3"
+      },
+      {
+        "id": "comm_school_p4",
+        "hi": "इसे हिन्दी में क्या कहते हैं?",
+        "ro": "ise hindī mẽ kyā kahte haĩ?",
+        "vi": "Cái này trong tiếng Hindi gọi là gì?",
+        "contextNote": "Câu hỏi vàng mở rộng từ vựng trực tiếp bằng tiếng Hindi (Snell 6.1).",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p4_slow.mp3"
+      },
+      {
+        "id": "comm_school_p5",
+        "hi": "कृपया बोर्ड पर लिख दीजिए।",
+        "ro": "kṛpayā borḍ par likh dījie.",
+        "vi": "Xin vui lòng viết lên bảng giúp em ạ.",
+        "contextNote": "Nhờ ghi chính tả Devanagari lên bảng.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p5_slow.mp3"
+      },
+      {
+        "id": "comm_school_p6",
+        "hi": "आज का गृहकार्य क्या है?",
+        "ro": "āj kā gṛhkāry kyā hai?",
+        "vi": "Bài tập về nhà hôm nay là gì vậy?",
+        "contextNote": "Hỏi bài tập cuối buổi học.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p6_slow.mp3"
+      },
+      {
+        "id": "comm_school_p7",
+        "hi": "मेरा एक छोटा-सा सवाल है।",
+        "ro": "merā ek choṭā-sā savāl hai.",
+        "vi": "Em có một câu hỏi nho nhỏ ạ.",
+        "contextNote": "Xin phát biểu trong giảng đường.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p7_slow.mp3"
+      },
+      {
+        "id": "comm_school_p8",
+        "hi": "पुस्तकालय कितने बजे तक खुला रहता है?",
+        "ro": "pustakālay kitne baje tak khulā rahtā hai?",
+        "vi": "Thư viện mở cửa đến mấy giờ vậy?",
+        "contextNote": "Hỏi giờ hoạt động của thư viện đại học.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p8_slow.mp3"
+      },
+      {
+        "id": "comm_school_p9",
+        "hi": "हमारी परीक्षा अगले सोमवार को है।",
+        "ro": "hamārī parīkṣā agle somvār ko hai.",
+        "vi": "Kỳ thi của chúng ta diễn ra vào thứ Hai tuần tới.",
+        "contextNote": "Trao đổi lịch thi với bạn học.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p9_slow.mp3"
+      },
+      {
+        "id": "comm_school_p10",
+        "hi": "चलो, साथ मिलकर अभ्यास करते हैं।",
+        "ro": "calo, sāth milkar abhyās karte haĩ.",
+        "vi": "Nào, chúng ta hãy cùng nhau ôn tập nhé.",
+        "contextNote": "Rủ bạn cùng học nhóm.",
+        "audioNormalUrl": "/media/audio/comm/comm_school_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_school_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Hỏi bài thầy giáo sau giờ ngữ pháp",
+      "setting": "Sinh viên Minh trao đổi với cô giáo Sharma về quy tắc tiểu từ ने.",
+      "fullAudioUrl": "/media/audio/comm/comm_school_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_school_d1",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "अध्यापिका जी, मेरा एक सवाल है। क्या आपके पास दो मिनट हैं?",
+          "ro": "adhyāpikā jī, merā ek savāl hai. kyā āpke pās do minaṭ haĩ?",
+          "vi": "Thưa cô, em có một câu hỏi. Cô có rảnh hai phút không ạ?",
+          "audioUrl": "/media/audio/comm/comm_school_d1.mp3"
+        },
+        {
+          "id": "comm_school_d2",
+          "speaker": "Sharma",
+          "voice": "female",
+          "hi": "हाँ मिन्ह, ज़रूर पूछो। किस पाठ में समस्या है?",
+          "ro": "hā̃ minh, zarūr pūcho. kis pāṭh mẽ samasyā hai?",
+          "vi": "Ừ Minh, cứ hỏi đi em. Em vướng ở bài nào?",
+          "audioUrl": "/media/audio/comm/comm_school_d2.mp3"
+        },
+        {
+          "id": "comm_school_d3",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "मुझे पाठ उन्नीस में 'ने' का नियम पूरा समझ में नहीं आया।",
+          "ro": "mujhe pāṭh unnīs mẽ 'ne' kā niyam pūrā samajh mẽ nahī̃ āyā.",
+          "vi": "Em chưa hiểu trọn vẹn quy tắc 'ne' ở Bài 19 ạ.",
+          "audioUrl": "/media/audio/comm/comm_school_d3.mp3"
+        },
+        {
+          "id": "comm_school_d4",
+          "speaker": "Sharma",
+          "voice": "female",
+          "hi": "देखो, जब क्रिया भूतकाल में सकर्मक हो, तो कर्ता के साथ 'ने' लगता है।",
+          "ro": "dekho, jab kriyā bhūtkāl mẽ sakarmak ho, to kartā ke sāth 'ne' lagtā hai.",
+          "vi": "Xem này, khi ngoại động từ ở thì quá khứ hoàn thành thì chủ ngữ đi với 'ne'.",
+          "audioUrl": "/media/audio/comm/comm_school_d4.mp3"
+        },
+        {
+          "id": "comm_school_d5",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "अब समझ गया! कृपया एक उदाहरण बोर्ड पर लिख दीजिए।",
+          "ro": "ab samajh gayā! kṛpayā ek udāharaṇ borḍ par likh dījie.",
+          "vi": "Giờ em hiểu rồi ạ! Cô viết giúp em một ví dụ lên bảng nhé.",
+          "audioUrl": "/media/audio/comm/comm_school_d5.mp3"
+        },
+        {
+          "id": "comm_school_d6",
+          "speaker": "Sharma",
+          "voice": "female",
+          "hi": "बहुत बढ़िया! कल कक्षा में हम इसका और अभ्यास करेंगे।",
+          "ro": "bahut baṛhiyā! kal kakṣā mẽ ham iskā aur abhyās karẽge.",
+          "vi": "Tốt lắm! Ngày mai trên lớp chúng ta sẽ luyện thêm phần này.",
+          "audioUrl": "/media/audio/comm/comm_school_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_school_q1",
+        "prompt": "Nghe mẫu câu học thuật và chọn nghĩa tiếng Việt đúng:",
+        "audioUrl": "/media/audio/comm/comm_school_p4_slow.mp3",
+        "options": [
+          "Cái này trong tiếng Hindi gọi là gì?",
+          "Thư viện ở tầng mấy?",
+          "Khi nào có kỳ thi?",
+          "Bài tập hôm nay rất khó."
+        ],
+        "correctAnswer": 0,
+        "explanation": "इसे हिन्दी में क्या कहते हैं? = Người ta gọi cái này là gì trong tiếng Hindi?"
+      },
+      {
+        "id": "comm_school_q2",
+        "prompt": "Nghe câu sinh viên hỏi giáo viên và chọn đúng bản Devanagari:",
+        "audioUrl": "/media/audio/comm/comm_school_p2_slow.mp3",
+        "options": [
+          "मुझे यह व्याकरण समझ में नहीं आया।",
+          "आज का गृहकार्य क्या है?",
+          "कृपया बोर्ड पर लिख दीजिए।",
+          "हमारी परीक्षा सोमवार को है।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "व्याकरण (vyākaraṇ) = ngữ pháp."
+      },
+      {
+        "id": "comm_school_q3",
+        "prompt": "Từ 'पुस्तकालय' (पुस्तक + आलय) có nghĩa là gì?",
+        "audioUrl": "/media/audio/comm/comm_school_p8_slow.mp3",
+        "options": [
+          "Thư viện (nhà của sách)",
+          "Hiệu thuốc",
+          "Phòng thi",
+          "Ký túc xá"
+        ],
+        "correctAnswer": 0,
+        "explanation": "पुस्तक (sách) + आलय (nơi chứa) → thư viện."
+      }
+    ]
+  },
+  {
+    "id": "comm_restaurant",
+    "number": 5,
+    "slug": "restaurant",
+    "title": "Nhà hàng, Quán trà & Gọi món ăn",
+    "hindiTitle": "रेस्तराँ और चाय की दुकान पर",
+    "level": "A1",
+    "summary": "10 mẫu câu đặt bàn, gọi món chay/mặn, chỉnh độ cay, gọi trà masala và tính tiền tại nhà hàng hay quán trà Ấn Độ.",
+    "culturalNote": "Ẩm thực Ấn Độ phân biệt rất rõ đồ chay (शाकाहारी — śākāhārī) và đồ mặn (मांसाहारी — mā̃sāhārī). Luôn dặn 'मिर्च कम डालिए' nếu bạn không ăn cay được.",
+    "keyVocab": [
+      {
+        "hi": "शाकाहारी",
+        "ro": "śākāhārī",
+        "vi": "đồ ăn chay",
+        "gender": null
+      },
+      {
+        "hi": "मिर्च",
+        "ro": "mirc",
+        "vi": "ớt, vị cay",
+        "gender": "f"
+      },
+      {
+        "hi": "बिल",
+        "ro": "bil",
+        "vi": "hóa đơn tính tiền",
+        "gender": "m"
+      },
+      {
+        "hi": "स्वादिष्ट",
+        "ro": "svādiṣṭ",
+        "vi": "ngon miệng",
+        "gender": null
+      },
+      {
+        "hi": "नाश्ता",
+        "ro": "nāśtā",
+        "vi": "bữa sáng / ăn nhẹ",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_restaurant.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_restaurant_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_restaurant_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_restaurant_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_restaurant_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_restaurant_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_restaurant_p1",
+        "hi": "दो लोगों के लिए एक मेज़ चाहिए।",
+        "ro": "do logõ ke lie ek mez cāhie.",
+        "vi": "Cho chúng tôi một bàn cho hai người.",
+        "contextNote": "Đặt chỗ khi bước vào nhà hàng.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p1_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p2",
+        "hi": "कृपया मेन्यू दिखाइए, आज क्या ख़ास है?",
+        "ro": "kṛpayā menyū dikhāie, āj kyā ḵẖās hai?",
+        "vi": "Làm ơn cho xem thực đơn, hôm nay có món gì đặc biệt?",
+        "contextNote": "Hỏi món đặc sản trong ngày.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p2_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p3",
+        "hi": "मैं शाकाहारी खाना पसंद करता हूँ।",
+        "ro": "maĩ śākāhārī khānā pasand kartā hū̃.",
+        "vi": "Tôi thích dùng đồ ăn chay.",
+        "contextNote": "Báo rõ chế độ ăn với phục vụ.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p3_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p4",
+        "hi": "कृपया खाने में मिर्च कम डालिए।",
+        "ro": "kṛpayā khāne mẽ mirc kam ḍālie.",
+        "vi": "Làm ơn cho ít ớt vào món ăn giúp tôi.",
+        "contextNote": "Rất quan trọng khi ăn tại Bắc Ấn.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p4_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p5",
+        "hi": "हमें एक थाली, दाल और दो नान दीजिए।",
+        "ro": "hamẽ ek thālī, dāl aur do nān dījie.",
+        "vi": "Cho chúng tôi một mâm thali, đậu lăng và hai bánh naan.",
+        "contextNote": "Gọi các món kinh điển nhất của Ấn Độ.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p5_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p6",
+        "hi": "पीने के लिए एक बोतल साफ़ पानी लाइए।",
+        "ro": "pīne ke lie ek botal sāf pānī lāie.",
+        "vi": "Mang giúp một chai nước sạch để uống nhé.",
+        "contextNote": "Gọi nước đóng chai an toàn.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p6_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p7",
+        "hi": "भैया, दो कप गरम मसाला चाय देना।",
+        "ro": "bhaiyā, do kap garam masālā cāy denā.",
+        "vi": "Anh ơi, cho hai tách trà masala nóng nhé.",
+        "contextNote": "Gọi trà tại quán trà vỉa hè (chaiwala).",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p7_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p8",
+        "hi": "खाना बहुत स्वादिष्ट था, धन्यवाद!",
+        "ro": "khānā bahut svādiṣṭ thā, dhanyavād!",
+        "vi": "Bữa ăn rất ngon miệng, cảm ơn nhiều!",
+        "contextNote": "Khen món ăn sau khi dùng bữa.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p8_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p9",
+        "hi": "कृपया बिल ले आइए।",
+        "ro": "kṛpayā bil le āie.",
+        "vi": "Làm ơn mang hóa đơn tính tiền ra giúp tôi.",
+        "contextNote": "Yêu cầu thanh toán lịch sự.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p9_slow.mp3"
+      },
+      {
+        "id": "comm_restaurant_p10",
+        "hi": "क्या इसे पैक कर सकते हैं?",
+        "ro": "kyā ise paik kar sakte haĩ?",
+        "vi": "Nhà hàng có thể gói phần này mang về không?",
+        "contextNote": "Xin gói đồ ăn thừa mang về.",
+        "audioNormalUrl": "/media/audio/comm/comm_restaurant_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_restaurant_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Gọi bữa trưa tại nhà hàng truyền thống",
+      "setting": "Thực khách Minh và phục vụ Sunita trao đổi về món ăn và độ cay.",
+      "fullAudioUrl": "/media/audio/comm/comm_restaurant_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_restaurant_d1",
+          "speaker": "Sunita",
+          "voice": "female",
+          "hi": "नमस्ते सर, स्वागत है! आप क्या लेना पसंद करेंगे?",
+          "ro": "namaste sar, svāgat hai! āp kyā lenā pasand karẽge?",
+          "vi": "Xin chào anh, chào mừng đến quán! Anh muốn dùng món gì ạ?",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d1.mp3"
+        },
+        {
+          "id": "comm_restaurant_d2",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "नमस्ते। मुझे एक शाकाहारी थाली और एक गिलास लस्सी चाहिए।",
+          "ro": "namaste. mujhe ek śākāhārī thālī aur ek gilās lassī cāhie.",
+          "vi": "Chào chị. Cho tôi một phần thali chay và một ly lassi.",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d2.mp3"
+        },
+        {
+          "id": "comm_restaurant_d3",
+          "speaker": "Sunita",
+          "voice": "female",
+          "hi": "जी ज़रूर। क्या आप ज़्यादा मसाला खाते हैं या कम?",
+          "ro": "jī zarūr. kyā āp zyādā masālā khāte haĩ yā kam?",
+          "vi": "Vâng ạ. Anh ăn nhiều gia vị cay hay ăn ít ạ?",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d3.mp3"
+        },
+        {
+          "id": "comm_restaurant_d4",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "कृपया मिर्च बहुत कम डालिए। और एक बोतल पानी भी लाइए।",
+          "ro": "kṛpayā mirc bahut kam ḍālie. aur ek botal pānī bhī lāie.",
+          "vi": "Làm ơn cho thật ít ớt thôi. Và mang thêm một chai nước nhé.",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d4.mp3"
+        },
+        {
+          "id": "comm_restaurant_d5",
+          "speaker": "Sunita",
+          "voice": "female",
+          "hi": "ठीक है सर, दस मिनट में गरम खाना आ जाएगा।",
+          "ro": "ṭhīk hai sar, das minaṭ mẽ garam khānā ā jāegā.",
+          "vi": "Vâng ạ, mười phút nữa đồ ăn nóng sẽ lên ngay.",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d5.mp3"
+        },
+        {
+          "id": "comm_restaurant_d6",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "धन्यवाद, खाना बहुत स्वादिष्ट लग रहा है!",
+          "ro": "dhanyavād, khānā bahut svādiṣṭ lag rahā hai!",
+          "vi": "Cảm ơn, đồ ăn trông ngon quá!",
+          "audioUrl": "/media/audio/comm/comm_restaurant_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_restaurant_q1",
+        "prompt": "Nghe câu yêu cầu điều chỉnh món ăn và chọn nghĩa đúng:",
+        "audioUrl": "/media/audio/comm/comm_restaurant_p4_slow.mp3",
+        "options": [
+          "Làm ơn cho ít ớt vào món ăn.",
+          "Cho tôi thêm đường vào trà.",
+          "Món này hơi nguội.",
+          "Cho tôi hóa đơn."
+        ],
+        "correctAnswer": 0,
+        "explanation": "मिर्च कम डालिए = cho ít ớt."
+      },
+      {
+        "id": "comm_restaurant_q2",
+        "prompt": "Nghe câu gọi tính tiền và chọn bản Devanagari đúng:",
+        "audioUrl": "/media/audio/comm/comm_restaurant_p9_slow.mp3",
+        "options": [
+          "कृपया बिल ले आइए।",
+          "खाना बहुत स्वादिष्ट था।",
+          "कृपया मेन्यू दिखाइए।",
+          "दो लोगों के लिए मेज़ चाहिए।"
+        ],
+        "correctAnswer": 0,
+        "explanation": "बिल ले आइए = mang hóa đơn ra."
+      },
+      {
+        "id": "comm_restaurant_q3",
+        "prompt": "Từ 'शाकाहारी' dùng để chỉ loại thực phẩm nào?",
+        "audioUrl": "/media/audio/comm/comm_restaurant_p3_slow.mp3",
+        "options": [
+          "Đồ ăn chay",
+          "Đồ ăn cay",
+          "Đồ uống lạnh",
+          "Món tráng miệng"
+        ],
+        "correctAnswer": 0,
+        "explanation": "शाक (rau củ) + आहारी → người/món ăn chay."
+      }
+    ]
+  },
+  {
+    "id": "comm_transport",
+    "number": 6,
+    "slug": "transport",
+    "title": "Hỏi đường, Tàu hỏa & Xe Auto-Rickshaw",
+    "hindiTitle": "रास्ता पूछना और यातायात",
+    "level": "A1 – A2",
+    "summary": "10 mẫu câu hỏi đường trái/phải/thẳng, thương lượng giá xe auto-rickshaw, mua vé tàu hỏa và hỏi trạm dừng.",
+    "culturalNote": "Khi đi xe auto-rickshaw ở Ấn Độ, hãy thống nhất giá trước ('कितने रुपये लेंगे?') hoặc yêu cầu bật đồng hồ ('मीटर से चलिए').",
+    "keyVocab": [
+      {
+        "hi": "सीधे",
+        "ro": "sīdhe",
+        "vi": "đi thẳng",
+        "gender": null
+      },
+      {
+        "hi": "दाहिने",
+        "ro": "dāhine",
+        "vi": "bên phải",
+        "gender": null
+      },
+      {
+        "hi": "बाएँ",
+        "ro": "bāẽ",
+        "vi": "bên trái",
+        "gender": null
+      },
+      {
+        "hi": "स्टेशन",
+        "ro": "sṭeśan",
+        "vi": "nhà ga",
+        "gender": "m"
+      },
+      {
+        "hi": "किराया",
+        "ro": "kirāyā",
+        "vi": "tiền vé / giá cước",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_transport.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_transport_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_transport_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_transport_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_transport_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_transport_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_transport_p1",
+        "hi": "माफ़ कीजिए, रेलवे स्टेशन किस तरफ़ है?",
+        "ro": "māf kījie, relve sṭeśan kis taraf hai?",
+        "vi": "Xin lỗi, nhà ga tàu hỏa nằm về phía nào ạ?",
+        "contextNote": "Hỏi phương hướng chung.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p1_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p2",
+        "hi": "यहाँ से ताज महल कितनी दूर है?",
+        "ro": "yahā̃ se tāj mahal kitnī dūr hai?",
+        "vi": "Từ đây đến Taj Mahal bao xa?",
+        "contextNote": "Hỏi khoảng cách (दूर thường đi với कितनी).",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p2_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p3",
+        "hi": "सीधे जाइए और फिर बाएँ मुड़ जाइए।",
+        "ro": "sīdhe jāie aur phir bāẽ muṛ jāie.",
+        "vi": "Hãy đi thẳng rồi sau đó rẽ trái.",
+        "contextNote": "Chỉ đường cơ bản với động từ ghép मुड़ जाना.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p3_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p4",
+        "hi": "क्या मैं पैदल जा सकता हूँ?",
+        "ro": "kyā maĩ paidal jā saktā hū̃?",
+        "vi": "Tôi có thể đi bộ tới đó được không?",
+        "contextNote": "पैदल (paidal) = đi bộ.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p4_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p5",
+        "hi": "भैया, नई दिल्ली स्टेशन चलेंगे? किराया कितना होगा?",
+        "ro": "bhaiyā, naī dillī sṭeśan calẽge? kirāyā kitnā hogā?",
+        "vi": "Anh ơi có chạy tới ga New Delhi không? Giá cước bao nhiêu?",
+        "contextNote": "Gọi xe auto-rickshaw và hỏi giá trước.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p5_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p6",
+        "hi": "कृपया मीटर से चलिए।",
+        "ro": "kṛpayā mīṭar se calie.",
+        "vi": "Làm ơn chạy tính tiền theo đồng hồ ạ.",
+        "contextNote": "Câu nói chuẩn khi đi taxi/auto tại Mumbai hoặc Delhi.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p6_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p7",
+        "hi": "यहीं पर रोक दीजिए, धन्यवाद।",
+        "ro": "yahī̃ par rok dījie, dhanyavād.",
+        "vi": "Xin dừng ngay tại đây nhé, cảm ơn.",
+        "contextNote": "Yêu cầu tài xế dừng xe đúng điểm.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p7_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p8",
+        "hi": "वाराणसी के लिए अगली ट्रेन कब छूटेगी?",
+        "ro": "vārāṇasī ke lie aglī ṭren kab chūṭegī?",
+        "vi": "Chuyến tàu tiếp theo đi Varanasi mấy giờ khởi hành?",
+        "contextNote": "छूटना dùng cho tàu/xe khởi hành (Rupert Snell 12.2).",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p8_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p9",
+        "hi": "यह ट्रेन किस प्लेटफ़ॉर्म पर आएगी?",
+        "ro": "yah ṭren kis pleṭfŏrm par āegī?",
+        "vi": "Chuyến tàu này sẽ vào sân ga số mấy?",
+        "contextNote": "Hỏi số platform tại ga tàu Ấn Độ.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p9_slow.mp3"
+      },
+      {
+        "id": "comm_transport_p10",
+        "hi": "मुझे जयपुर के लिए दो टिकट चाहिए।",
+        "ro": "mujhe jaypur ke lie do ṭikaṭ cāhie.",
+        "vi": "Tôi muốn mua hai vé đi Jaipur.",
+        "contextNote": "Mua vé tại quầy.",
+        "audioNormalUrl": "/media/audio/comm/comm_transport_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_transport_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Bắt xe Auto-Rickshaw ra ga tàu",
+      "setting": "Du khách Lan gọi xe auto của tài xế Vikram để kịp chuyến tàu đi Agra.",
+      "fullAudioUrl": "/media/audio/comm/comm_transport_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_transport_d1",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "भैया, क्या आप रेलवे स्टेशन चलेंगे?",
+          "ro": "bhaiyā, kyā āp relve sṭeśan calẽge?",
+          "vi": "Anh ơi, anh có chạy ra nhà ga tàu hỏa không?",
+          "audioUrl": "/media/audio/comm/comm_transport_d1.mp3"
+        },
+        {
+          "id": "comm_transport_d2",
+          "speaker": "Vikram",
+          "voice": "male",
+          "hi": "जी मैडम, बैठिए। डेढ़ सौ रुपये लगेंगे।",
+          "ro": "jī maiḍam, baiṭhie. ḍeṛh sau rupaye lagẽge.",
+          "vi": "Có ạ thưa cô, mời lên xe. Hết một trăm rưỡi rupee nhé.",
+          "audioUrl": "/media/audio/comm/comm_transport_d2.mp3"
+        },
+        {
+          "id": "comm_transport_d3",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "एक सौ बीस ठीक है? स्टेशन यहाँ से ज़्यादा दूर नहीं है।",
+          "ro": "ek sau bīs ṭhīk hai? sṭeśan yahā̃ se zyādā dūr nahī̃ hai.",
+          "vi": "Một trăm hai mươi được không? Nhà ga cách đây đâu có xa.",
+          "audioUrl": "/media/audio/comm/comm_transport_d3.mp3"
+        },
+        {
+          "id": "comm_transport_d4",
+          "speaker": "Vikram",
+          "voice": "male",
+          "hi": "चलिए ठीक है, जल्दी बैठिए। आपकी ट्रेन कितने बजे है?",
+          "ro": "calie ṭhīk hai, jaldī baiṭhie. āpkī ṭren kitne baje hai?",
+          "vi": "Thôi được, mời cô lên nhanh. Tàu của cô mấy giờ chạy?",
+          "audioUrl": "/media/audio/comm/comm_transport_d4.mp3"
+        },
+        {
+          "id": "comm_transport_d5",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "साढ़े चार बजे छूटेगी। कृपया थोड़ा जल्दी चलिए।",
+          "ro": "sāṛhe cār baje chūṭegī. kṛpayā thoṛā jaldī calie.",
+          "vi": "Bốn giờ rưỡi tàu chạy. Nhờ anh đi nhanh một chút nhé.",
+          "audioUrl": "/media/audio/comm/comm_transport_d5.mp3"
+        },
+        {
+          "id": "comm_transport_d6",
+          "speaker": "Vikram",
+          "voice": "male",
+          "hi": "चिंता मत कीजिए, हम दस मिनट में पहुँच जाएँगे।",
+          "ro": "cintā mat kījie, ham das minaṭ mẽ pahũc jāẽge.",
+          "vi": "Cô đừng lo, mười phút nữa chúng ta sẽ tới nơi.",
+          "audioUrl": "/media/audio/comm/comm_transport_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_transport_q1",
+        "prompt": "Nghe chỉ dẫn đường và chọn đúng hướng rẽ:",
+        "audioUrl": "/media/audio/comm/comm_transport_p3_slow.mp3",
+        "options": [
+          "Đi thẳng rồi rẽ trái",
+          "Đi thẳng rồi rẽ phải",
+          "Quay ngược lại",
+          "Đi qua cầu rồi dừng"
+        ],
+        "correctAnswer": 0,
+        "explanation": "सीधे (thẳng) + बाएँ मुड़ जाइए (rẽ trái)."
+      },
+      {
+        "id": "comm_transport_q2",
+        "prompt": "Nghe câu yêu cầu tài xế dừng xe và chọn bản Devanagari đúng:",
+        "audioUrl": "/media/audio/comm/comm_transport_p7_slow.mp3",
+        "options": [
+          "यहीं पर रोक दीजिए, धन्यवाद।",
+          "कृपया मीटर से चलिए।",
+          "क्या मैं पैदल जा सकता हूँ?",
+          "किराया कितना होगा?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "रोक दीजिए = xin hãy dừng lại."
+      },
+      {
+        "id": "comm_transport_q3",
+        "prompt": "Từ 'किराया' (kirāyā) có nghĩa là gì?",
+        "audioUrl": "/media/audio/comm/comm_transport_p5_slow.mp3",
+        "options": [
+          "Tiền vé / cước xe / tiền thuê",
+          "Đường cao tốc",
+          "Bản đồ thành phố",
+          "Hành lý xách tay"
+        ],
+        "correctAnswer": 0,
+        "explanation": "किराया dùng cho cả giá cước xe lẫn tiền thuê phòng."
+      }
+    ]
+  },
+  {
+    "id": "comm_hotel",
+    "number": 7,
+    "slug": "hotel",
+    "title": "Khách sạn & Lưu trú",
+    "hindiTitle": "होटल में ठहरना",
+    "level": "A1 – A2",
+    "summary": "10 mẫu câu đặt phòng, hỏi giá theo đêm, kiểm tra tiện nghi (nước nóng, Wi-Fi, bữa sáng), báo sự cố phòng và trả phòng.",
+    "culturalNote": "Khi thuê phòng tại Ấn Độ, từ 'ठहरना' (ṭhaharnā) dùng riêng cho 'ở trọ/lưu trú tạm thời tại khách sạn', khác với 'रहना' (sống lâu dài).",
+    "keyVocab": [
+      {
+        "hi": "कमरा",
+        "ro": "kamrā",
+        "vi": "phòng nghỉ",
+        "gender": "m"
+      },
+      {
+        "hi": "चाबी",
+        "ro": "cābī",
+        "vi": "chìa khóa",
+        "gender": "f"
+      },
+      {
+        "hi": "आरक्षण",
+        "ro": "ārakṣaṇ",
+        "vi": "đặt trước (booking)",
+        "gender": "m"
+      },
+      {
+        "hi": "बिजली",
+        "ro": "bijlī",
+        "vi": "điện",
+        "gender": "f"
+      },
+      {
+        "hi": "तौलिया",
+        "ro": "tauliyā",
+        "vi": "khăn tắm",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_hotel.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_hotel_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_hotel_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_hotel_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_hotel_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_hotel_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_hotel_p1",
+        "hi": "नमस्ते, मैंने तीन रातों के लिए कमरा बुक किया है।",
+        "ro": "namaste, maĩne tīn rātõ ke lie kamrā buk kiyā hai.",
+        "vi": "Xin chào, tôi đã đặt phòng cho ba đêm.",
+        "contextNote": "Nhận phòng khi đã đặt trước.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p1_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p2",
+        "hi": "क्या आज रात के लिए कोई साफ़ कमरा ख़ाली है?",
+        "ro": "kyā āj rāt ke lie koī sāf kamrā ḵẖālī hai?",
+        "vi": "Tối nay khách sạn còn phòng sạch nào trống không?",
+        "contextNote": "Hỏi phòng trực tiếp không đặt trước.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p2_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p3",
+        "hi": "एक रात का किराया कितना है?",
+        "ro": "ek rāt kā kirāyā kitnā hai?",
+        "vi": "Giá thuê phòng một đêm là bao nhiêu?",
+        "contextNote": "Hỏi giá theo đêm.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p3_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p4",
+        "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+        "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+        "vi": "Giá phòng đã bao gồm bữa sáng chưa?",
+        "contextNote": "शामिल होना = được bao gồm.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p4_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p5",
+        "hi": "क्या कमरे में गरम पानी और वाई-फ़ाई है?",
+        "ro": "kyā kamre mẽ garam pānī aur vāī-fāī hai?",
+        "vi": "Trong phòng có nước nóng và Wi-Fi không?",
+        "contextNote": "Kiểm tra tiện nghi cơ bản trước khi nhận phòng.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p5_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p6",
+        "hi": "कृपया एक साफ़ तौलिया और कंबल भेज दीजिए।",
+        "ro": "kṛpayā ek sāf tauliyā aur kambal bhej dījie.",
+        "vi": "Làm ơn gửi giúp một khăn tắm sạch và một chiếc chăn.",
+        "contextNote": "Yêu cầu dịch vụ buồng phòng.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p6_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p7",
+        "hi": "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+        "ro": "mere kamre kā esī ṭhīk se kām nahī̃ kar rahā hai.",
+        "vi": "Điều hòa trong phòng tôi không hoạt động bình thường.",
+        "contextNote": "Báo sự cố kỹ thuật lịch sự.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p7_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p8",
+        "hi": "कृपया कमरे की चाबी यहाँ रख लीजिए।",
+        "ro": "kṛpayā kamre kī cābī yahā̃ rakh lījie.",
+        "vi": "Nhờ lễ tân giữ giúp chìa khóa phòng ở đây nhé.",
+        "contextNote": "Gửi chìa khóa khi ra ngoài.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p8_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p9",
+        "hi": "चेक-आउट का समय कितने बजे है?",
+        "ro": "cek-āuṭ kā samay kitne baje hai?",
+        "vi": "Mấy giờ là giờ trả phòng?",
+        "contextNote": "Hỏi giờ check-out.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p9_slow.mp3"
+      },
+      {
+        "id": "comm_hotel_p10",
+        "hi": "मैं कल सुबह आठ बजे चेक-आउट करूँगा।",
+        "ro": "maĩ kal subah āṭh baje cek-āuṭ karū̃gā.",
+        "vi": "Sáng mai tám giờ tôi sẽ làm thủ tục trả phòng.",
+        "contextNote": "Báo trước giờ rời khách sạn.",
+        "audioNormalUrl": "/media/audio/comm/comm_hotel_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_hotel_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Nhận phòng tại khách sạn ở Jaipur",
+      "setting": "Du khách Minh trao đổi với lễ tân Neha về tiện nghi và giờ ăn sáng.",
+      "fullAudioUrl": "/media/audio/comm/comm_hotel_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_hotel_d1",
+          "speaker": "Neha",
+          "voice": "female",
+          "hi": "नमस्ते सर, होटल जयपुर में आपका स्वागत है।",
+          "ro": "namaste sar, hoṭal jaypur mẽ āpkā svāgat hai.",
+          "vi": "Xin chào anh, chào mừng đến khách sạn Jaipur ạ.",
+          "audioUrl": "/media/audio/comm/comm_hotel_d1.mp3"
+        },
+        {
+          "id": "comm_hotel_d2",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "धन्यवाद। मैंने दो रातों के लिए कमरा बुक किया है, नाम मिन्ह है।",
+          "ro": "dhanyavād. maĩne do rātõ ke lie kamrā buk kiyā hai, nām minh hai.",
+          "vi": "Cảm ơn. Tôi đã đặt phòng hai đêm dưới tên Minh.",
+          "audioUrl": "/media/audio/comm/comm_hotel_d2.mp3"
+        },
+        {
+          "id": "comm_hotel_d3",
+          "speaker": "Neha",
+          "voice": "female",
+          "hi": "जी मिल गया! आपका कमरा दूसरी मंज़िल पर है, नंबर दो सौ पाँच।",
+          "ro": "jī mil gayā! āpkā kamrā dūsrī mãzil par hai, nambar do sau pā̃c.",
+          "vi": "Dạ thấy rồi ạ! Phòng của anh ở tầng hai, số 205.",
+          "audioUrl": "/media/audio/comm/comm_hotel_d3.mp3"
+        },
+        {
+          "id": "comm_hotel_d4",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+          "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+          "vi": "Giá phòng đã bao gồm bữa sáng chưa chị?",
+          "audioUrl": "/media/audio/comm/comm_hotel_d4.mp3"
+        },
+        {
+          "id": "comm_hotel_d5",
+          "speaker": "Neha",
+          "voice": "female",
+          "hi": "जी हाँ, नाश्ता सुबह सात से दस बजे तक मिलता है। यह लीजिए चाबी।",
+          "ro": "jī hā̃, nāśtā subah sāt se das baje tak miltā hai. yah lījie cābī.",
+          "vi": "Dạ có, bữa sáng phục vụ từ 7 đến 10 giờ sáng. Đây là chìa khóa ạ.",
+          "audioUrl": "/media/audio/comm/comm_hotel_d5.mp3"
+        },
+        {
+          "id": "comm_hotel_d6",
+          "speaker": "Minh",
+          "voice": "male",
+          "hi": "बहुत अच्छा, कृपया वाई-फ़ाई का पासवर्ड भी बता दीजिए।",
+          "ro": "bahut acchā, kṛpayā vāī-fāī kā pāsvaṛḍ bhī batā dījie.",
+          "vi": "Tuyệt quá, nhờ chị cho biết mật khẩu Wi-Fi luôn nhé.",
+          "audioUrl": "/media/audio/comm/comm_hotel_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_hotel_q1",
+        "prompt": "Nghe câu hỏi tại khách sạn và chọn ý nghĩa đúng:",
+        "audioUrl": "/media/audio/comm/comm_hotel_p4_slow.mp3",
+        "options": [
+          "Giá phòng đã bao gồm bữa sáng chưa?",
+          "Mấy giờ là giờ trả phòng?",
+          "Phòng có ban công không?",
+          "Tôi muốn đổi phòng khác."
+        ],
+        "correctAnswer": 0,
+        "explanation": "सुबह का नाश्ता (bữa sáng) + शामिल है (có bao gồm)."
+      },
+      {
+        "id": "comm_hotel_q2",
+        "prompt": "Nghe câu báo sự cố phòng và chọn đúng bản Devanagari:",
+        "audioUrl": "/media/audio/comm/comm_hotel_p7_slow.mp3",
+        "options": [
+          "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+          "एक रात का किराया कितना है?",
+          "कृपया चाबी यहाँ रख लीजिए।",
+          "क्या कोई कमरा ख़ाली है?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ठीक से काम नहीं कर रहा है = không hoạt động bình thường."
+      },
+      {
+        "id": "comm_hotel_q3",
+        "prompt": "Trong khách sạn, danh từ 'चाबी' (chìa khóa) mang giống nào?",
+        "audioUrl": "/media/audio/comm/comm_hotel_p8_slow.mp3",
+        "options": [
+          "Giống cái [f.] (कमरे की चाबी)",
+          "Giống đực [m.]",
+          "Không có giống",
+          "Chỉ dùng ở số nhiều"
+        ],
+        "correctAnswer": 0,
+        "explanation": "चाबी kết thúc bằng -ई và là danh từ giống cái chuẩn."
+      }
+    ]
+  },
+  {
+    "id": "comm_health",
+    "number": 8,
+    "slug": "health",
+    "title": "Y tế, Hiệu thuốc & Tình huống khẩn cấp",
+    "hindiTitle": "स्वास्थ्य, दवाई और आपातकाल",
+    "level": "A1 – A2",
+    "summary": "10 mẫu câu mô tả triệu chứng bệnh (đau đầu, sốt, đau bụng, dị ứng), mua thuốc tại hiệu thuốc và gọi hỗ trợ khẩn cấp.",
+    "culturalNote": "Theo Appendix 5 của Rupert Snell (*Body and Health*), mô tả đau ốm trong tiếng Hindi dùng cấu trúc chủ ngữ gián tiếp को / में: 'मेरे सिर में दर्द है' (đầu tôi đau), 'मुझे बुख़ार है' (tôi bị sốt).",
+    "keyVocab": [
+      {
+        "hi": "अस्पताल",
+        "ro": "aspatāl",
+        "vi": "bệnh viện",
+        "gender": "m"
+      },
+      {
+        "hi": "दवा / दवाई",
+        "ro": "davā / davāī",
+        "vi": "thuốc chữa bệnh",
+        "gender": "f"
+      },
+      {
+        "hi": "दर्द",
+        "ro": "dard",
+        "vi": "cơn đau",
+        "gender": "m"
+      },
+      {
+        "hi": "सिर",
+        "ro": "sir",
+        "vi": "cái đầu",
+        "gender": "m"
+      },
+      {
+        "hi": "पेट",
+        "ro": "peṭ",
+        "vi": "bụng, dạ dày",
+        "gender": "m"
+      }
+    ],
+    "video": {
+      "url": "/media/video/comm_health.mp4",
+      "durationSec": 66,
+      "subtitles": {
+        "devanagariVtt": "/media/subtitles/comm_health_hi.vtt",
+        "romanVtt": "/media/subtitles/comm_health_ro.vtt",
+        "vietnameseVtt": "/media/subtitles/comm_health_vi.vtt"
+      }
+    },
+    "shadowingAudio": {
+      "url": "/media/audio/comm/comm_health_shadowing.mp3",
+      "timestampsUrl": "/media/audio/comm/comm_health_timestamps.json"
+    },
+    "phrases": [
+      {
+        "id": "comm_health_p1",
+        "hi": "मेरी तबियत ठीक नहीं लग रही है।",
+        "ro": "merī tabiyat ṭhīk nahī̃ lag rahī hai.",
+        "vi": "Tôi cảm thấy trong người không được khỏe.",
+        "contextNote": "Mở đầu mô tả tình trạng sức khỏe.",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p1_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p1_slow.mp3"
+      },
+      {
+        "id": "comm_health_p2",
+        "hi": "मुझे कल रात से तेज़ बुख़ार है।",
+        "ro": "mujhe kal rāt se tez bukhār hai.",
+        "vi": "Tôi bị sốt cao từ tối hôm qua.",
+        "contextNote": "Sử dụng से cho mốc thời gian kéo dài tới hiện tại (Rupert Snell 15.3).",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p2_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p2_slow.mp3"
+      },
+      {
+        "id": "comm_health_p3",
+        "hi": "मेरे सिर और पेट में दर्द है।",
+        "ro": "mere sir aur peṭ mẽ dard hai.",
+        "vi": "Đầu và bụng của tôi đang bị đau.",
+        "contextNote": "Cấu trúc 'X में दर्द है' (có cơn đau ở bộ phận X).",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p3_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p3_slow.mp3"
+      },
+      {
+        "id": "comm_health_p4",
+        "hi": "पास में कोई अच्छा डॉक्टर या अस्पताल कहाँ है?",
+        "ro": "pās mẽ koī acchā ḍŏkṭar yā aspatāl kahā̃ hai?",
+        "vi": "Gần đây có bác sĩ giỏi hoặc bệnh viện nào không?",
+        "contextNote": "Tìm cơ sở y tế gần nhất.",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p4_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p4_slow.mp3"
+      },
+      {
+        "id": "comm_health_p5",
+        "hi": "कृपया खाँसी और ज़ुकाम की दवा दीजिए।",
+        "ro": "kṛpayā khā̃sī aur zukām kī davā dījie.",
+        "vi": "Làm ơn bán cho tôi thuốc trị ho và cảm lạnh.",
+        "contextNote": "Mua thuốc thông thường tại hiệu thuốc (दवा की दुकान).",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p5_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p5_slow.mp3"
+      },
+      {
+        "id": "comm_health_p6",
+        "hi": "यह दवा दिन में कितनी बार लेनी है?",
+        "ro": "yah davā din mẽ kitnī bār lenī hai?",
+        "vi": "Thuốc này phải uống mấy lần một ngày?",
+        "contextNote": "Dùng nguyên mẫu + है diễn đạt bổn phận/chỉ dẫn (Snell 13.3).",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p6_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p6_slow.mp3"
+      },
+      {
+        "id": "comm_health_p7",
+        "hi": "मुझे इस चीज़ से एलर्जी है।",
+        "ro": "mujhe is cīz se elarjī hai.",
+        "vi": "Tôi bị dị ứng với thứ này.",
+        "contextNote": "Cảnh báo dị ứng thuốc hoặc thực phẩm.",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p7_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p7_slow.mp3"
+      },
+      {
+        "id": "comm_health_p8",
+        "hi": "कृपया जल्दी मदद कीजिए, यह ज़रूरी है!",
+        "ro": "kṛpayā jaldī madad kījie, yah zarūrī hai!",
+        "vi": "Làm ơn giúp tôi nhanh với, chuyện này rất khẩn cấp!",
+        "contextNote": "Kêu gọi giúp đỡ trong tình huống cấp bách.",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p8_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p8_slow.mp3"
+      },
+      {
+        "id": "comm_health_p9",
+        "hi": "मेरा बैग और फ़ोन खो गया है।",
+        "ro": "merā baig aur fon kho gayā hai.",
+        "vi": "Túi xách và điện thoại của tôi đã bị mất rồi.",
+        "contextNote": "Trình báo mất đồ với cảnh sát/lễ tân.",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p9_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p9_slow.mp3"
+      },
+      {
+        "id": "comm_health_p10",
+        "hi": "कृपया पुलिस या एम्बुलेंस को फ़ोन कीजिए।",
+        "ro": "kṛpayā pulis yā embulens ko fon kījie.",
+        "vi": "Làm ơn gọi cảnh sát hoặc xe cứu thương giúp tôi.",
+        "contextNote": "Gọi số khẩn cấp tại Ấn Độ (112).",
+        "audioNormalUrl": "/media/audio/comm/comm_health_p10_normal.mp3",
+        "audioSlowUrl": "/media/audio/comm/comm_health_p10_slow.mp3"
+      }
+    ],
+    "dialogue": {
+      "title": "Mua thuốc cảm và hỏi liều dùng tại hiệu thuốc",
+      "setting": "Du khách Lan mô tả triệu chứng với dược sĩ Ajay.",
+      "fullAudioUrl": "/media/audio/comm/comm_health_dialogue_full.mp3",
+      "lines": [
+        {
+          "id": "comm_health_d1",
+          "speaker": "Ajay",
+          "voice": "male",
+          "hi": "नमस्ते, बताइए आपको क्या तकलीफ़ है?",
+          "ro": "namaste, batāie āpko kyā taklīf hai?",
+          "vi": "Xin chào, xin hỏi chị bị khó chịu ở đâu ạ?",
+          "audioUrl": "/media/audio/comm/comm_health_d1.mp3"
+        },
+        {
+          "id": "comm_health_d2",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "नमस्ते। मुझे कल शाम से ज़ुकाम और हल्का बुख़ार है।",
+          "ro": "namaste. mujhe kal śām se zukām aur halkā bukhār hai.",
+          "vi": "Xin chào. Tôi bị cảm lạnh và sốt nhẹ từ chiều qua.",
+          "audioUrl": "/media/audio/comm/comm_health_d2.mp3"
+        },
+        {
+          "id": "comm_health_d3",
+          "speaker": "Ajay",
+          "voice": "male",
+          "hi": "क्या सिर में दर्द या खाँसी भी है?",
+          "ro": "kyā sir mẽ dard yā khā̃sī bhī hai?",
+          "vi": "Chị có bị đau đầu hay ho nữa không?",
+          "audioUrl": "/media/audio/comm/comm_health_d3.mp3"
+        },
+        {
+          "id": "comm_health_d4",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "जी हाँ, थोड़ा सिर दर्द है। कृपया कोई अच्छी दवा दीजिए।",
+          "ro": "jī hā̃, thoṛā sir dard hai. kṛpayā koī acchī davā dījie.",
+          "vi": "Vâng có, hơi đau đầu. Làm ơn cho tôi loại thuốc tốt nhé.",
+          "audioUrl": "/media/audio/comm/comm_health_d4.mp3"
+        },
+        {
+          "id": "comm_health_d5",
+          "speaker": "Ajay",
+          "voice": "male",
+          "hi": "यह गोली लीजिए। इसे दिन में दो बार खाना खाने के बाद लेना है।",
+          "ro": "yah golī lījie. ise din mẽ do bār khānā khāne ke bād lenā hai.",
+          "vi": "Chị dùng viên thuốc này. Uống ngày hai lần sau khi ăn nhé.",
+          "audioUrl": "/media/audio/comm/comm_health_d5.mp3"
+        },
+        {
+          "id": "comm_health_d6",
+          "speaker": "Lan",
+          "voice": "female",
+          "hi": "बहुत धन्यवाद। कुल कितने रुपये हुए?",
+          "ro": "bahut dhanyavād. kul kitne rupaye hue?",
+          "vi": "Cảm ơn anh nhiều. Tổng cộng hết bao nhiêu tiền ạ?",
+          "audioUrl": "/media/audio/comm/comm_health_d6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "comm_health_q1",
+        "prompt": "Nghe câu mô tả triệu chứng và chọn nghĩa tiếng Việt đúng:",
+        "audioUrl": "/media/audio/comm/comm_health_p2_slow.mp3",
+        "options": [
+          "Tôi bị sốt cao từ tối hôm qua.",
+          "Tôi bị dị ứng thức ăn.",
+          "Tôi cần gọi xe cứu thương.",
+          "Tôi uống thuốc sau bữa ăn."
+        ],
+        "correctAnswer": 0,
+        "explanation": "कल रात से (từ tối hôm qua) + तेज़ बुख़ार (sốt cao)."
+      },
+      {
+        "id": "comm_health_q2",
+        "prompt": "Nghe câu hỏi liều dùng thuốc và chọn bản Devanagari đúng:",
+        "audioUrl": "/media/audio/comm/comm_health_p6_slow.mp3",
+        "options": [
+          "यह दवा दिन में कितनी बार लेनी है?",
+          "मेरा बैग खो गया है।",
+          "मेरे सिर में दर्द है।",
+          "पास में अस्पताल कहाँ है?"
+        ],
+        "correctAnswer": 0,
+        "explanation": "कितनी बार (bao nhiêu lần) + लेनी है (phải uống — hợp với दवा [f.])."
+      },
+      {
+        "id": "comm_health_q3",
+        "prompt": "Danh từ 'दवा' (thuốc) và 'तबियत' (sức khỏe) đều thuộc giống nào?",
+        "audioUrl": "/media/audio/comm/comm_health_p1_slow.mp3",
+        "options": [
+          "Giống cái [f.]",
+          "Giống đực [m.]",
+          "Một đực một cái",
+          "Danh từ bất biến"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cả दवा [f.] và तबियत [f.] đều là giống cái (मेरी तबियत, अच्छी दवा)."
+      }
+    ]
+  }
+]

@@ -8,6 +8,7 @@ import {
   Grid2X2,
   Layers,
   Menu,
+  MessageSquare,
   Mic,
   PenTool,
   X,
@@ -15,12 +16,13 @@ import {
 import { useProgress } from "../context/ProgressContext";
 
 const NAV_ITEMS = [
-  { to: "/dashboard", numeral: "I", label: "Lộ trình 90 ngày", icon: Grid2X2 },
-  { to: "/lessons", numeral: "II", label: "Phòng học 24 bài", icon: BookOpen },
-  { to: "/devanagari", numeral: "III", label: "Chữ Devanagari", icon: PenTool },
-  { to: "/flashcards", numeral: "IV", label: "Thẻ SM-2", icon: Layers },
-  { to: "/timer", numeral: "V", label: "Đồng hồ 60 phút", icon: Clock },
-  { to: "/speaking", numeral: "VI", label: "Thu âm & Giọng đọc", icon: Mic },
+  { to: "/dashboard", numeral: "I", label: "Lộ trình", icon: Grid2X2 },
+  { to: "/lessons", numeral: "II", label: "24 Bài học", icon: BookOpen },
+  { to: "/communication", numeral: "III", label: "Giao tiếp", icon: MessageSquare },
+  { to: "/devanagari", numeral: "IV", label: "Devanagari", icon: PenTool },
+  { to: "/flashcards", numeral: "V", label: "Thẻ SM-2", icon: Layers },
+  { to: "/timer", numeral: "VI", label: "60 Phút", icon: Clock },
+  { to: "/speaking", numeral: "VII", label: "Thu âm", icon: Mic },
 ];
 
 export const AppShell: React.FC = () => {
@@ -53,10 +55,9 @@ export const AppShell: React.FC = () => {
                   key={item.to}
                   to={item.to}
                   className={({ isActive }) =>
-                    `px-3 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 flex items-center gap-1.5 min-h-[40px] ${
-                      isActive
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
+                    `px-3 py-2 text-[13px] font-medium tracking-tight border transition-colors duration-150 flex items-center gap-1.5 min-h-[40px] ${isActive
+                      ? "bg-[#111111] text-white border-[#111111]"
+                      : "bg-white text-[#111111] border-transparent hover:border-[#111111]"
                     }`
                   }
                 >
@@ -72,11 +73,10 @@ export const AppShell: React.FC = () => {
                 type="button"
                 onClick={() => setHideRomanization(!progress.hideRomanization)}
                 title="Bật hoặc ẩn phiên âm Latinh toàn ứng dụng (khuyến nghị ẩn sau Ngày 21)"
-                className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-2 transition-colors duration-150 cursor-pointer ${
-                  progress.hideRomanization
+                className={`min-h-[40px] px-3 py-1.5 text-xs font-mono-academic uppercase tracking-wider border flex items-center gap-2 transition-colors duration-150 cursor-pointer ${progress.hideRomanization
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#111111] hover:bg-[#f4f4f5]"
-                }`}
+                  }`}
               >
                 {progress.hideRomanization ? (
                   <>
@@ -133,10 +133,9 @@ export const AppShell: React.FC = () => {
                     to={item.to}
                     onClick={() => setMobileMenuOpen(false)}
                     className={({ isActive }) =>
-                      `px-3 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${
-                        isActive
-                          ? "bg-[#111111] text-white border-[#111111]"
-                          : "bg-white text-[#111111] border-[#d4d4d8]"
+                      `px-3 py-3 text-sm font-medium border flex items-center gap-2.5 min-h-[44px] ${isActive
+                        ? "bg-[#111111] text-white border-[#111111]"
+                        : "bg-white text-[#111111] border-[#d4d4d8]"
                       }`
                     }
                   >

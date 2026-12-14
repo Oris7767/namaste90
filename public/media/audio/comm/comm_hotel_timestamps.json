@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_hotel_p1",
+    "hi": "नमस्ते, मैंने तीन रातों के लिए कमरा बुक किया है।",
+    "ro": "namaste, maĩne tīn rātõ ke lie kamrā buk kiyā hai.",
+    "vi": "Xin chào, tôi đã đặt phòng cho ba đêm.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.43
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_hotel_p1",
+    "hi": "नमस्ते, मैंने तीन रातों के लिए कमरा बुक किया है।",
+    "ro": "namaste, maĩne tīn rātõ ke lie kamrā buk kiyā hai.",
+    "vi": "Xin chào, tôi đã đặt phòng cho ba đêm.",
+    "phase": "pause_slow",
+    "startSec": 6.43,
+    "endSec": 13.63
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_hotel_p1",
+    "hi": "नमस्ते, मैंने तीन रातों के लिए कमरा बुक किया है।",
+    "ro": "namaste, maĩne tīn rātõ ke lie kamrā buk kiyā hai.",
+    "vi": "Xin chào, tôi đã đặt phòng cho ba đêm.",
+    "phase": "normal",
+    "startSec": 13.63,
+    "endSec": 18.46
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_hotel_p1",
+    "hi": "नमस्ते, मैंने तीन रातों के लिए कमरा बुक किया है।",
+    "ro": "namaste, maĩne tīn rātõ ke lie kamrā buk kiyā hai.",
+    "vi": "Xin chào, tôi đã đặt phòng cho ba đêm.",
+    "phase": "pause_normal",
+    "startSec": 18.46,
+    "endSec": 23.67
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_hotel_p2",
+    "hi": "क्या आज रात के लिए कोई साफ़ कमरा ख़ाली है?",
+    "ro": "kyā āj rāt ke lie koī sāf kamrā ḵẖālī hai?",
+    "vi": "Tối nay khách sạn còn phòng sạch nào trống không?",
+    "phase": "slow",
+    "startSec": 23.67,
+    "endSec": 29.28
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_hotel_p2",
+    "hi": "क्या आज रात के लिए कोई साफ़ कमरा ख़ाली है?",
+    "ro": "kyā āj rāt ke lie koī sāf kamrā ḵẖālī hai?",
+    "vi": "Tối nay khách sạn còn phòng sạch nào trống không?",
+    "phase": "pause_slow",
+    "startSec": 29.28,
+    "endSec": 35.57
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_hotel_p2",
+    "hi": "क्या आज रात के लिए कोई साफ़ कमरा ख़ाली है?",
+    "ro": "kyā āj rāt ke lie koī sāf kamrā ḵẖālī hai?",
+    "vi": "Tối nay khách sạn còn phòng sạch nào trống không?",
+    "phase": "normal",
+    "startSec": 35.57,
+    "endSec": 39.8
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_hotel_p2",
+    "hi": "क्या आज रात के लिए कोई साफ़ कमरा ख़ाली है?",
+    "ro": "kyā āj rāt ke lie koī sāf kamrā ḵẖālī hai?",
+    "vi": "Tối nay khách sạn còn phòng sạch nào trống không?",
+    "phase": "pause_normal",
+    "startSec": 39.8,
+    "endSec": 44.36
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_hotel_p3",
+    "hi": "एक रात का किराया कितना है?",
+    "ro": "ek rāt kā kirāyā kitnā hai?",
+    "vi": "Giá thuê phòng một đêm là bao nhiêu?",
+    "phase": "slow",
+    "startSec": 44.36,
+    "endSec": 48.24
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_hotel_p3",
+    "hi": "एक रात का किराया कितना है?",
+    "ro": "ek rāt kā kirāyā kitnā hai?",
+    "vi": "Giá thuê phòng một đêm là bao nhiêu?",
+    "phase": "pause_slow",
+    "startSec": 48.24,
+    "endSec": 52.59
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_hotel_p3",
+    "hi": "एक रात का किराया कितना है?",
+    "ro": "ek rāt kā kirāyā kitnā hai?",
+    "vi": "Giá thuê phòng một đêm là bao nhiêu?",
+    "phase": "normal",
+    "startSec": 52.59,
+    "endSec": 55.52
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_hotel_p3",
+    "hi": "एक रात का किराया कितना है?",
+    "ro": "ek rāt kā kirāyā kitnā hai?",
+    "vi": "Giá thuê phòng một đêm là bao nhiêu?",
+    "phase": "pause_normal",
+    "startSec": 55.52,
+    "endSec": 58.68
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_hotel_p4",
+    "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+    "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+    "vi": "Giá phòng đã bao gồm bữa sáng chưa?",
+    "phase": "slow",
+    "startSec": 58.68,
+    "endSec": 63.31
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_hotel_p4",
+    "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+    "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+    "vi": "Giá phòng đã bao gồm bữa sáng chưa?",
+    "phase": "pause_slow",
+    "startSec": 63.31,
+    "endSec": 68.5
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_hotel_p4",
+    "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+    "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+    "vi": "Giá phòng đã bao gồm bữa sáng chưa?",
+    "phase": "normal",
+    "startSec": 68.5,
+    "endSec": 71.98
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_hotel_p4",
+    "hi": "क्या किराए में सुबह का नाश्ता शामिल है?",
+    "ro": "kyā kirāe mẽ subah kā nāśtā śāmil hai?",
+    "vi": "Giá phòng đã bao gồm bữa sáng chưa?",
+    "phase": "pause_normal",
+    "startSec": 71.98,
+    "endSec": 75.74
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_hotel_p5",
+    "hi": "क्या कमरे में गरम पानी और वाई-फ़ाई है?",
+    "ro": "kyā kamre mẽ garam pānī aur vāī-fāī hai?",
+    "vi": "Trong phòng có nước nóng và Wi-Fi không?",
+    "phase": "slow",
+    "startSec": 75.74,
+    "endSec": 80.52
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_hotel_p5",
+    "hi": "क्या कमरे में गरम पानी और वाई-फ़ाई है?",
+    "ro": "kyā kamre mẽ garam pānī aur vāī-fāī hai?",
+    "vi": "Trong phòng có nước nóng và Wi-Fi không?",
+    "phase": "pause_slow",
+    "startSec": 80.52,
+    "endSec": 85.87
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_hotel_p5",
+    "hi": "क्या कमरे में गरम पानी और वाई-फ़ाई है?",
+    "ro": "kyā kamre mẽ garam pānī aur vāī-fāī hai?",
+    "vi": "Trong phòng có nước nóng và Wi-Fi không?",
+    "phase": "normal",
+    "startSec": 85.87,
+    "endSec": 89.47
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_hotel_p5",
+    "hi": "क्या कमरे में गरम पानी और वाई-फ़ाई है?",
+    "ro": "kyā kamre mẽ garam pānī aur vāī-fāī hai?",
+    "vi": "Trong phòng có nước nóng và Wi-Fi không?",
+    "phase": "pause_normal",
+    "startSec": 89.47,
+    "endSec": 93.36
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_hotel_p6",
+    "hi": "कृपया एक साफ़ तौलिया और कंबल भेज दीजिए।",
+    "ro": "kṛpayā ek sāf tauliyā aur kambal bhej dījie.",
+    "vi": "Làm ơn gửi giúp một khăn tắm sạch và một chiếc chăn.",
+    "phase": "slow",
+    "startSec": 93.36,
+    "endSec": 99.17
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_hotel_p6",
+    "hi": "कृपया एक साफ़ तौलिया और कंबल भेज दीजिए।",
+    "ro": "kṛpayā ek sāf tauliyā aur kambal bhej dījie.",
+    "vi": "Làm ơn gửi giúp một khăn tắm sạch và một chiếc chăn.",
+    "phase": "pause_slow",
+    "startSec": 99.17,
+    "endSec": 105.67
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_hotel_p6",
+    "hi": "कृपया एक साफ़ तौलिया और कंबल भेज दीजिए।",
+    "ro": "kṛpayā ek sāf tauliyā aur kambal bhej dījie.",
+    "vi": "Làm ơn gửi giúp một khăn tắm sạch và một chiếc chăn.",
+    "phase": "normal",
+    "startSec": 105.67,
+    "endSec": 110.04
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_hotel_p6",
+    "hi": "कृपया एक साफ़ तौलिया और कंबल भेज दीजिए।",
+    "ro": "kṛpayā ek sāf tauliyā aur kambal bhej dījie.",
+    "vi": "Làm ơn gửi giúp một khăn tắm sạch và một chiếc chăn.",
+    "phase": "pause_normal",
+    "startSec": 110.04,
+    "endSec": 114.76
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_hotel_p7",
+    "hi": "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+    "ro": "mere kamre kā esī ṭhīk se kām nahī̃ kar rahā hai.",
+    "vi": "Điều hòa trong phòng tôi không hoạt động bình thường.",
+    "phase": "slow",
+    "startSec": 114.76,
+    "endSec": 120.37
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_hotel_p7",
+    "hi": "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+    "ro": "mere kamre kā esī ṭhīk se kām nahī̃ kar rahā hai.",
+    "vi": "Điều hòa trong phòng tôi không hoạt động bình thường.",
+    "phase": "pause_slow",
+    "startSec": 120.37,
+    "endSec": 126.66
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_hotel_p7",
+    "hi": "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+    "ro": "mere kamre kā esī ṭhīk se kām nahī̃ kar rahā hai.",
+    "vi": "Điều hòa trong phòng tôi không hoạt động bình thường.",
+    "phase": "normal",
+    "startSec": 126.66,
+    "endSec": 130.89
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_hotel_p7",
+    "hi": "मेरे कमरे का एसी ठीक से काम नहीं कर रहा है।",
+    "ro": "mere kamre kā esī ṭhīk se kām nahī̃ kar rahā hai.",
+    "vi": "Điều hòa trong phòng tôi không hoạt động bình thường.",
+    "phase": "pause_normal",
+    "startSec": 130.89,
+    "endSec": 135.45
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_hotel_p8",
+    "hi": "कृपया कमरे की चाबी यहाँ रख लीजिए।",
+    "ro": "kṛpayā kamre kī cābī yahā̃ rakh lījie.",
+    "vi": "Nhờ lễ tân giữ giúp chìa khóa phòng ở đây nhé.",
+    "phase": "slow",
+    "startSec": 135.45,
+    "endSec": 140.49
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_hotel_p8",
+    "hi": "कृपया कमरे की चाबी यहाँ रख लीजिए।",
+    "ro": "kṛpayā kamre kī cābī yahā̃ rakh lījie.",
+    "vi": "Nhờ lễ tân giữ giúp chìa khóa phòng ở đây nhé.",
+    "phase": "pause_slow",
+    "startSec": 140.49,
+    "endSec": 146.13
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_hotel_p8",
+    "hi": "कृपया कमरे की चाबी यहाँ रख लीजिए।",
+    "ro": "kṛpayā kamre kī cābī yahā̃ rakh lījie.",
+    "vi": "Nhờ lễ tân giữ giúp chìa khóa phòng ở đây nhé.",
+    "phase": "normal",
+    "startSec": 146.13,
+    "endSec": 149.92
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_hotel_p8",
+    "hi": "कृपया कमरे की चाबी यहाँ रख लीजिए।",
+    "ro": "kṛpayā kamre kī cābī yahā̃ rakh lījie.",
+    "vi": "Nhờ lễ tân giữ giúp chìa khóa phòng ở đây nhé.",
+    "phase": "pause_normal",
+    "startSec": 149.92,
+    "endSec": 154.02
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_hotel_p9",
+    "hi": "चेक-आउट का समय कितने बजे है?",
+    "ro": "cek-āuṭ kā samay kitne baje hai?",
+    "vi": "Mấy giờ là giờ trả phòng?",
+    "phase": "slow",
+    "startSec": 154.02,
+    "endSec": 158.27
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_hotel_p9",
+    "hi": "चेक-आउट का समय कितने बजे है?",
+    "ro": "cek-āuṭ kā samay kitne baje hai?",
+    "vi": "Mấy giờ là giờ trả phòng?",
+    "phase": "pause_slow",
+    "startSec": 158.27,
+    "endSec": 163.03
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_hotel_p9",
+    "hi": "चेक-आउट का समय कितने बजे है?",
+    "ro": "cek-āuṭ kā samay kitne baje hai?",
+    "vi": "Mấy giờ là giờ trả phòng?",
+    "phase": "normal",
+    "startSec": 163.03,
+    "endSec": 166.22
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_hotel_p9",
+    "hi": "चेक-आउट का समय कितने बजे है?",
+    "ro": "cek-āuṭ kā samay kitne baje hai?",
+    "vi": "Mấy giờ là giờ trả phòng?",
+    "phase": "pause_normal",
+    "startSec": 166.22,
+    "endSec": 169.67
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_hotel_p10",
+    "hi": "मैं कल सुबह आठ बजे चेक-आउट करूँगा।",
+    "ro": "maĩ kal subah āṭh baje cek-āuṭ karū̃gā.",
+    "vi": "Sáng mai tám giờ tôi sẽ làm thủ tục trả phòng.",
+    "phase": "slow",
+    "startSec": 169.67,
+    "endSec": 174.68
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_hotel_p10",
+    "hi": "मैं कल सुबह आठ बजे चेक-आउट करूँगा।",
+    "ro": "maĩ kal subah āṭh baje cek-āuṭ karū̃gā.",
+    "vi": "Sáng mai tám giờ tôi sẽ làm thủ tục trả phòng.",
+    "phase": "pause_slow",
+    "startSec": 174.68,
+    "endSec": 180.3
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_hotel_p10",
+    "hi": "मैं कल सुबह आठ बजे चेक-आउट करूँगा।",
+    "ro": "maĩ kal subah āṭh baje cek-āuṭ karū̃gā.",
+    "vi": "Sáng mai tám giờ tôi sẽ làm thủ tục trả phòng.",
+    "phase": "normal",
+    "startSec": 180.3,
+    "endSec": 184.1
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_hotel_p10",
+    "hi": "मैं कल सुबह आठ बजे चेक-आउट करूँगा।",
+    "ro": "maĩ kal subah āṭh baje cek-āuṭ karū̃gā.",
+    "vi": "Sáng mai tám giờ tôi sẽ làm thủ tục trả phòng.",
+    "phase": "pause_normal",
+    "startSec": 184.1,
+    "endSec": 188.2
+  }
+]

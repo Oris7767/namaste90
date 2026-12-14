@@ -9,7 +9,7 @@ import {
   Mic,
   Upload,
 } from "lucide-react";
-import { LESSONS, PHASES, VOCAB_CARDS } from "../lib/data";
+import { COMMUNICATION_SCENARIOS, LESSONS, PHASES, VOCAB_CARDS } from "../lib/data";
 import { useProgress } from "../context/ProgressContext";
 import { isCardDue, isCardMastered } from "../lib/sm2";
 
@@ -202,18 +202,17 @@ export const DashboardPage: React.FC = () => {
                     isDay21
                       ? "Ngày 21: Mốc tắt phiên âm Latinh toàn ứng dụng"
                       : isSunday
-                      ? `Ngày ${day}: Chốt sổ Chủ Nhật — thu âm 2 phút`
-                      : `Ngày ${day}`
+                        ? `Ngày ${day}: Chốt sổ Chủ Nhật — thu âm 2 phút`
+                        : `Ngày ${day}`
                   }
-                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${
-                    done
+                  className={`h-9 text-xs font-mono-academic flex flex-col items-center justify-center border transition-colors cursor-pointer relative ${done
                       ? "bg-[#111111] text-white border-[#111111] font-semibold"
                       : isDay21
-                      ? "bg-[#f4f4f2] text-[#111111] border-2 border-[#111111] font-semibold"
-                      : isSunday
-                      ? "bg-white text-[#111111] border-[#111111]"
-                      : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
-                  }`}
+                        ? "bg-[#f4f4f2] text-[#111111] border-2 border-[#111111] font-semibold"
+                        : isSunday
+                          ? "bg-white text-[#111111] border-[#111111]"
+                          : "bg-white text-[#52525b] border-[#d4d4d8] hover:border-[#111111] hover:text-[#111111]"
+                    }`}
                 >
                   <span>{day}</span>
                   {isSunday && !done && (
@@ -325,7 +324,7 @@ export const DashboardPage: React.FC = () => {
             Mục Lục Giáo Trình 6 Chặng · 24 Bài Học Cốt Lõi
           </h2>
           <span className="font-mono-academic text-xs text-[#52525b]">
-            96 mẫu câu · 120 bài tập · 24 video Remotion
+            96 mẫu câu · 240 từ vựng · 120 bài tập · 24 video Remotion khẩu hình
           </span>
         </div>
 
@@ -368,11 +367,10 @@ export const DashboardPage: React.FC = () => {
                       >
                         <div className="flex items-start gap-3 min-w-0">
                           <span
-                            className={`w-6 h-6 shrink-0 border flex items-center justify-center font-mono-academic text-[11px] mt-0.5 ${
-                              completed
+                            className={`w-6 h-6 shrink-0 border flex items-center justify-center font-mono-academic text-[11px] mt-0.5 ${completed
                                 ? "bg-[#111111] text-white border-[#111111]"
                                 : "border-[#111111] text-[#111111]"
-                            }`}
+                              }`}
                           >
                             {completed ? <Check className="w-3.5 h-3.5" /> : lesson.number}
                           </span>
@@ -403,6 +401,51 @@ export const DashboardPage: React.FC = () => {
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* Situational Everyday Communication Shelf (8 Topics) */}
+      <section className="space-y-4">
+        <div className="academic-rule-double" />
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <h2 className="font-serif-academic text-2xl sm:text-3xl font-bold">
+              Chuyên Mục Giao Tiếp Thực Tế (8 Tình Huống · 80 Mẫu Câu)
+            </h2>
+            <p className="text-sm text-[#52525b] mt-1">
+              Giao tiếp thường ngày, Sân bay, Đi chợ mặc cả, Trường học, Nhà hàng, Giao thông, Khách sạn và Y tế — đầy đủ Audio 2 tốc độ &amp; Video khẩu hình Remotion.
+            </p>
+          </div>
+          <Link
+            to="/communication"
+            className="btn-outline-ink px-4 py-2 text-xs font-mono-academic uppercase tracking-wider"
+          >
+            Mở toàn bộ →
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {COMMUNICATION_SCENARIOS.map((sc) => (
+            <Link
+              key={sc.id}
+              to={`/communication/${sc.slug}`}
+              className="border border-[#111111] bg-white p-4 hover:bg-[#111111] hover:text-white transition-colors group flex flex-col justify-between gap-3"
+            >
+              <div>
+                <div className="flex items-center justify-between font-mono-academic text-[11px] opacity-70">
+                  <span>TÌNH HUỐNG 0{sc.number}</span>
+                  <span>{sc.level}</span>
+                </div>
+                <p className="font-devanagari text-xl font-bold mt-2">{sc.hindiTitle}</p>
+                <h3 className="font-serif-academic text-base font-semibold mt-1 leading-snug">
+                  {sc.title}
+                </h3>
+              </div>
+              <p className="font-mono-academic text-[11px] uppercase tracking-wider opacity-75">
+                10 mẫu câu · Hội thoại · Video →
+              </p>
+            </Link>
+          ))}
         </div>
       </section>
     </div>

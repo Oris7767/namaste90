@@ -3,6 +3,8 @@ import { Check, Volume2, X } from "lucide-react";
 import { DEVANAGARI } from "../lib/data";
 import { playAudioFile } from "../lib/audio";
 import { WritingCanvas } from "../components/WritingCanvas";
+import { getArticulationForChar } from "../lib/hindiPhonetics";
+import { ArticulatoryDiagram } from "../remotion/ArticulatoryDiagram";
 import type { DevanagariConsonant } from "../types/curriculum";
 
 type LabTab = "vowels" | "consonants" | "nukta" | "quiz";
@@ -12,14 +14,14 @@ const CONSONANT_GROUPS: {
   label: string;
   desc: string;
 }[] = [
-  { key: "velar", label: "I. Hàng Vòm mềm (Velar)", desc: "Cuống lưỡi chạm ngạc mềm" },
-  { key: "palatal", label: "II. Hàng Ngạc cứng (Palatal)", desc: "Mặt lưỡi chạm vòm cứng" },
-  { key: "retroflex", label: "III. Hàng Uốn lưỡi (Retroflex)", desc: "Đầu lưỡi uốn ngược chạm vòm cứng" },
-  { key: "dental", label: "IV. Hàng Răng (Dental)", desc: "Đầu lưỡi chạm mặt sau răng cửa trên" },
-  { key: "labial", label: "V. Hàng Môi (Labial)", desc: "Khép hai môi tạo âm tắc" },
-  { key: "semivowel", label: "VI. Bán nguyên âm (Antahstha)", desc: "Âm trượt & âm lỏng" },
-  { key: "sibilant", label: "VII. Âm xát & Hơi thở (Ushman)", desc: "Luồng hơi xát & âm h hữu thanh" },
-];
+    { key: "velar", label: "I. Hàng Vòm mềm (Velar)", desc: "Cuống lưỡi chạm ngạc mềm" },
+    { key: "palatal", label: "II. Hàng Ngạc cứng (Palatal)", desc: "Mặt lưỡi chạm vòm cứng" },
+    { key: "retroflex", label: "III. Hàng Uốn lưỡi (Retroflex)", desc: "Đầu lưỡi uốn ngược chạm vòm cứng" },
+    { key: "dental", label: "IV. Hàng Răng (Dental)", desc: "Đầu lưỡi chạm mặt sau răng cửa trên" },
+    { key: "labial", label: "V. Hàng Môi (Labial)", desc: "Khép hai môi tạo âm tắc" },
+    { key: "semivowel", label: "VI. Bán nguyên âm (Antahstha)", desc: "Âm trượt & âm lỏng" },
+    { key: "sibilant", label: "VII. Âm xát & Hơi thở (Ushman)", desc: "Luồng hơi xát & âm h hữu thanh" },
+  ];
 
 export const DevanagariPage: React.FC = () => {
   const [activeTab, setActiveTab] = useState<LabTab>("vowels");
@@ -103,11 +105,10 @@ export const DevanagariPage: React.FC = () => {
             key={t.id}
             type="button"
             onClick={() => setActiveTab(t.id)}
-            className={`flex-1 min-w-[180px] px-4 py-3 text-xs font-mono-academic uppercase tracking-wider border-r last:border-r-0 border-b lg:border-b-0 border-[#111111] min-h-[44px] cursor-pointer ${
-              activeTab === t.id
+            className={`flex-1 min-w-[180px] px-4 py-3 text-xs font-mono-academic uppercase tracking-wider border-r last:border-r-0 border-b lg:border-b-0 border-[#111111] min-h-[44px] cursor-pointer ${activeTab === t.id
                 ? "bg-[#111111] text-white font-semibold"
                 : "bg-white text-[#111111] hover:bg-[#fafafa]"
-            }`}
+              }`}
           >
             {t.label}
           </button>
@@ -138,11 +139,10 @@ export const DevanagariPage: React.FC = () => {
                       });
                       playAudioFile(v.audioUrl);
                     }}
-                    className={`p-4 border text-left transition-colors cursor-pointer ${
-                      isSel
+                    className={`p-4 border text-left transition-colors cursor-pointer ${isSel
                         ? "bg-[#111111] text-white border-[#111111]"
                         : "bg-white text-[#111111] border-[#d4d4d8] hover:border-[#111111]"
-                    }`}
+                      }`}
                   >
                     <div className="flex items-start justify-between">
                       <span className="font-devanagari text-5xl font-bold leading-none">
@@ -157,9 +157,8 @@ export const DevanagariPage: React.FC = () => {
                     </div>
 
                     <div
-                      className={`mt-3 pt-2 border-t flex items-center justify-between text-xs ${
-                        isSel ? "border-[#3f3f46] text-[#d4d4d8]" : "border-[#e4e4e7] text-[#3f3f46]"
-                      }`}
+                      className={`mt-3 pt-2 border-t flex items-center justify-between text-xs ${isSel ? "border-[#3f3f46] text-[#d4d4d8]" : "border-[#e4e4e7] text-[#3f3f46]"
+                        }`}
                     >
                       <span>
                         Matra: <strong className="font-devanagari text-base">{v.matra}</strong>
@@ -211,11 +210,10 @@ export const DevanagariPage: React.FC = () => {
                             });
                             playAudioFile(c.audioUrl);
                           }}
-                          className={`p-3 text-center transition-colors cursor-pointer flex flex-col items-center justify-between min-h-[112px] ${
-                            isSel
+                          className={`p-3 text-center transition-colors cursor-pointer flex flex-col items-center justify-between min-h-[112px] ${isSel
                               ? "bg-[#111111] text-white"
                               : "bg-white text-[#111111] hover:bg-[#fafafa]"
-                          }`}
+                            }`}
                         >
                           <span className="font-devanagari text-4xl font-bold leading-tight">
                             {c.char}
@@ -224,20 +222,18 @@ export const DevanagariPage: React.FC = () => {
                           <div className="flex flex-wrap justify-center gap-1 mt-1.5">
                             {c.aspirated && (
                               <span
-                                className={`text-[9px] font-mono-academic px-1 py-0.5 ${
-                                  isSel
+                                className={`text-[9px] font-mono-academic px-1 py-0.5 ${isSel
                                     ? "bg-white text-[#111111]"
                                     : "bg-[#111111] text-white"
-                                }`}
+                                  }`}
                               >
                                 ASP.
                               </span>
                             )}
                             {c.retroflex && (
                               <span
-                                className={`text-[9px] font-mono-academic px-1 py-0.5 border ${
-                                  isSel ? "border-white text-white" : "border-[#111111] text-[#111111]"
-                                }`}
+                                className={`text-[9px] font-mono-academic px-1 py-0.5 border ${isSel ? "border-white text-white" : "border-[#111111] text-[#111111]"
+                                  }`}
                               >
                                 RETRO.
                               </span>
@@ -485,8 +481,10 @@ export const DevanagariPage: React.FC = () => {
           )}
         </div>
 
-        {/* Right: Sticky Writing Canvas & Phonetic Note */}
+        {/* Right: Sticky Articulatory Mouth/Tongue Diagram + Writing Canvas */}
         <div className="lg:col-span-5 lg:sticky lg:top-20 space-y-4">
+          <ArticulatoryDiagram target={getArticulationForChar(selected.char)} compact />
+
           <WritingCanvas
             character={selected.char}
             roman={selected.roman}

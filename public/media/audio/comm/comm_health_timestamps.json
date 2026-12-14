@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_health_p1",
+    "hi": "मेरी तबियत ठीक नहीं लग रही है।",
+    "ro": "merī tabiyat ṭhīk nahī̃ lag rahī hai.",
+    "vi": "Tôi cảm thấy trong người không được khỏe.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.18
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_health_p1",
+    "hi": "मेरी तबियत ठीक नहीं लग रही है।",
+    "ro": "merī tabiyat ṭhīk nahī̃ lag rahī hai.",
+    "vi": "Tôi cảm thấy trong người không được khỏe.",
+    "phase": "pause_slow",
+    "startSec": 5.18,
+    "endSec": 10.99
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_health_p1",
+    "hi": "मेरी तबियत ठीक नहीं लग रही है।",
+    "ro": "merī tabiyat ṭhīk nahī̃ lag rahī hai.",
+    "vi": "Tôi cảm thấy trong người không được khỏe.",
+    "phase": "normal",
+    "startSec": 10.99,
+    "endSec": 14.91
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_health_p1",
+    "hi": "मेरी तबियत ठीक नहीं लग रही है।",
+    "ro": "merī tabiyat ṭhīk nahī̃ lag rahī hai.",
+    "vi": "Tôi cảm thấy trong người không được khỏe.",
+    "phase": "pause_normal",
+    "startSec": 14.91,
+    "endSec": 19.13
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_health_p2",
+    "hi": "मुझे कल रात से तेज़ बुख़ार है।",
+    "ro": "mujhe kal rāt se tez bukhār hai.",
+    "vi": "Tôi bị sốt cao từ tối hôm qua.",
+    "phase": "slow",
+    "startSec": 19.13,
+    "endSec": 24.21
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_health_p2",
+    "hi": "मुझे कल रात से तेज़ बुख़ार है।",
+    "ro": "mujhe kal rāt se tez bukhār hai.",
+    "vi": "Tôi bị sốt cao từ tối hôm qua.",
+    "phase": "pause_slow",
+    "startSec": 24.21,
+    "endSec": 29.91
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_health_p2",
+    "hi": "मुझे कल रात से तेज़ बुख़ार है।",
+    "ro": "mujhe kal rāt se tez bukhār hai.",
+    "vi": "Tôi bị sốt cao từ tối hôm qua.",
+    "phase": "normal",
+    "startSec": 29.91,
+    "endSec": 33.73
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_health_p2",
+    "hi": "मुझे कल रात से तेज़ बुख़ार है।",
+    "ro": "mujhe kal rāt se tez bukhār hai.",
+    "vi": "Tôi bị sốt cao từ tối hôm qua.",
+    "phase": "pause_normal",
+    "startSec": 33.73,
+    "endSec": 37.85
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_health_p3",
+    "hi": "मेरे सिर और पेट में दर्द है।",
+    "ro": "mere sir aur peṭ mẽ dard hai.",
+    "vi": "Đầu và bụng của tôi đang bị đau.",
+    "phase": "slow",
+    "startSec": 37.85,
+    "endSec": 42.7
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_health_p3",
+    "hi": "मेरे सिर और पेट में दर्द है।",
+    "ro": "mere sir aur peṭ mẽ dard hai.",
+    "vi": "Đầu và bụng của tôi đang bị đau.",
+    "phase": "pause_slow",
+    "startSec": 42.7,
+    "endSec": 48.13
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_health_p3",
+    "hi": "मेरे सिर और पेट में दर्द है।",
+    "ro": "mere sir aur peṭ mẽ dard hai.",
+    "vi": "Đầu và bụng của tôi đang bị đau.",
+    "phase": "normal",
+    "startSec": 48.13,
+    "endSec": 51.78
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_health_p3",
+    "hi": "मेरे सिर और पेट में दर्द है।",
+    "ro": "mere sir aur peṭ mẽ dard hai.",
+    "vi": "Đầu và bụng của tôi đang bị đau.",
+    "phase": "pause_normal",
+    "startSec": 51.78,
+    "endSec": 55.72
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_health_p4",
+    "hi": "पास में कोई अच्छा डॉक्टर या अस्पताल कहाँ है?",
+    "ro": "pās mẽ koī acchā ḍŏkṭar yā aspatāl kahā̃ hai?",
+    "vi": "Gần đây có bác sĩ giỏi hoặc bệnh viện nào không?",
+    "phase": "slow",
+    "startSec": 55.72,
+    "endSec": 61.79
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_health_p4",
+    "hi": "पास में कोई अच्छा डॉक्टर या अस्पताल कहाँ है?",
+    "ro": "pās mẽ koī acchā ḍŏkṭar yā aspatāl kahā̃ hai?",
+    "vi": "Gần đây có bác sĩ giỏi hoặc bệnh viện nào không?",
+    "phase": "pause_slow",
+    "startSec": 61.79,
+    "endSec": 68.59
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_health_p4",
+    "hi": "पास में कोई अच्छा डॉक्टर या अस्पताल कहाँ है?",
+    "ro": "pās mẽ koī acchā ḍŏkṭar yā aspatāl kahā̃ hai?",
+    "vi": "Gần đây có bác sĩ giỏi hoặc bệnh viện nào không?",
+    "phase": "normal",
+    "startSec": 68.59,
+    "endSec": 73.17
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_health_p4",
+    "hi": "पास में कोई अच्छा डॉक्टर या अस्पताल कहाँ है?",
+    "ro": "pās mẽ koī acchā ḍŏkṭar yā aspatāl kahā̃ hai?",
+    "vi": "Gần đây có bác sĩ giỏi hoặc bệnh viện nào không?",
+    "phase": "pause_normal",
+    "startSec": 73.17,
+    "endSec": 78.12
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_health_p5",
+    "hi": "कृपया खाँसी और ज़ुकाम की दवा दीजिए।",
+    "ro": "kṛpayā khā̃sī aur zukām kī davā dījie.",
+    "vi": "Làm ơn bán cho tôi thuốc trị ho và cảm lạnh.",
+    "phase": "slow",
+    "startSec": 78.12,
+    "endSec": 83.19
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_health_p5",
+    "hi": "कृपया खाँसी और ज़ुकाम की दवा दीजिए।",
+    "ro": "kṛpayā khā̃sī aur zukām kī davā dījie.",
+    "vi": "Làm ơn bán cho tôi thuốc trị ho và cảm lạnh.",
+    "phase": "pause_slow",
+    "startSec": 83.19,
+    "endSec": 88.86
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_health_p5",
+    "hi": "कृपया खाँसी और ज़ुकाम की दवा दीजिए।",
+    "ro": "kṛpayā khā̃sī aur zukām kī davā dījie.",
+    "vi": "Làm ơn bán cho tôi thuốc trị ho và cảm lạnh.",
+    "phase": "normal",
+    "startSec": 88.86,
+    "endSec": 92.67
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_health_p5",
+    "hi": "कृपया खाँसी और ज़ुकाम की दवा दीजिए।",
+    "ro": "kṛpayā khā̃sī aur zukām kī davā dījie.",
+    "vi": "Làm ơn bán cho tôi thuốc trị ho và cảm lạnh.",
+    "phase": "pause_normal",
+    "startSec": 92.67,
+    "endSec": 96.79
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_health_p6",
+    "hi": "यह दवा दिन में कितनी बार लेनी है?",
+    "ro": "yah davā din mẽ kitnī bār lenī hai?",
+    "vi": "Thuốc này phải uống mấy lần một ngày?",
+    "phase": "slow",
+    "startSec": 96.79,
+    "endSec": 101.9
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_health_p6",
+    "hi": "यह दवा दिन में कितनी बार लेनी है?",
+    "ro": "yah davā din mẽ kitnī bār lenī hai?",
+    "vi": "Thuốc này phải uống mấy lần một ngày?",
+    "phase": "pause_slow",
+    "startSec": 101.9,
+    "endSec": 107.63
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_health_p6",
+    "hi": "यह दवा दिन में कितनी बार लेनी है?",
+    "ro": "yah davā din mẽ kitnī bār lenī hai?",
+    "vi": "Thuốc này phải uống mấy lần một ngày?",
+    "phase": "normal",
+    "startSec": 107.63,
+    "endSec": 111.47
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_health_p6",
+    "hi": "यह दवा दिन में कितनी बार लेनी है?",
+    "ro": "yah davā din mẽ kitnī bār lenī hai?",
+    "vi": "Thuốc này phải uống mấy lần một ngày?",
+    "phase": "pause_normal",
+    "startSec": 111.47,
+    "endSec": 115.62
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_health_p7",
+    "hi": "मुझे इस चीज़ से एलर्जी है।",
+    "ro": "mujhe is cīz se elarjī hai.",
+    "vi": "Tôi bị dị ứng với thứ này.",
+    "phase": "slow",
+    "startSec": 115.62,
+    "endSec": 120.52
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_health_p7",
+    "hi": "मुझे इस चीज़ से एलर्जी है।",
+    "ro": "mujhe is cīz se elarjī hai.",
+    "vi": "Tôi bị dị ứng với thứ này.",
+    "phase": "pause_slow",
+    "startSec": 120.52,
+    "endSec": 126.0
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_health_p7",
+    "hi": "मुझे इस चीज़ से एलर्जी है।",
+    "ro": "mujhe is cīz se elarjī hai.",
+    "vi": "Tôi bị dị ứng với thứ này.",
+    "phase": "normal",
+    "startSec": 126.0,
+    "endSec": 129.7
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_health_p7",
+    "hi": "मुझे इस चीज़ से एलर्जी है।",
+    "ro": "mujhe is cīz se elarjī hai.",
+    "vi": "Tôi bị dị ứng với thứ này.",
+    "phase": "pause_normal",
+    "startSec": 129.7,
+    "endSec": 133.69
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_health_p8",
+    "hi": "कृपया जल्दी मदद कीजिए, यह ज़रूरी है!",
+    "ro": "kṛpayā jaldī madad kījie, yah zarūrī hai!",
+    "vi": "Làm ơn giúp tôi nhanh với, chuyện này rất khẩn cấp!",
+    "phase": "slow",
+    "startSec": 133.69,
+    "endSec": 139.47
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_health_p8",
+    "hi": "कृपया जल्दी मदद कीजिए, यह ज़रूरी है!",
+    "ro": "kṛpayā jaldī madad kījie, yah zarūrī hai!",
+    "vi": "Làm ơn giúp tôi nhanh với, chuyện này rất khẩn cấp!",
+    "phase": "pause_slow",
+    "startSec": 139.47,
+    "endSec": 145.95
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_health_p8",
+    "hi": "कृपया जल्दी मदद कीजिए, यह ज़रूरी है!",
+    "ro": "kṛpayā jaldī madad kījie, yah zarūrī hai!",
+    "vi": "Làm ơn giúp tôi nhanh với, chuyện này rất khẩn cấp!",
+    "phase": "normal",
+    "startSec": 145.95,
+    "endSec": 150.29
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_health_p8",
+    "hi": "कृपया जल्दी मदद कीजिए, यह ज़रूरी है!",
+    "ro": "kṛpayā jaldī madad kījie, yah zarūrī hai!",
+    "vi": "Làm ơn giúp tôi nhanh với, chuyện này rất khẩn cấp!",
+    "phase": "pause_normal",
+    "startSec": 150.29,
+    "endSec": 154.98
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_health_p9",
+    "hi": "मेरा बैग और फ़ोन खो गया है।",
+    "ro": "merā baig aur fon kho gayā hai.",
+    "vi": "Túi xách và điện thoại của tôi đã bị mất rồi.",
+    "phase": "slow",
+    "startSec": 154.98,
+    "endSec": 159.74
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_health_p9",
+    "hi": "मेरा बैग और फ़ोन खो गया है।",
+    "ro": "merā baig aur fon kho gayā hai.",
+    "vi": "Túi xách và điện thoại của tôi đã bị mất rồi.",
+    "phase": "pause_slow",
+    "startSec": 159.74,
+    "endSec": 165.06
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_health_p9",
+    "hi": "मेरा बैग और फ़ोन खो गया है।",
+    "ro": "merā baig aur fon kho gayā hai.",
+    "vi": "Túi xách và điện thoại của tôi đã bị mất rồi.",
+    "phase": "normal",
+    "startSec": 165.06,
+    "endSec": 168.63
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_health_p9",
+    "hi": "मेरा बैग और फ़ोन खो गया है।",
+    "ro": "merā baig aur fon kho gayā hai.",
+    "vi": "Túi xách và điện thoại của tôi đã bị mất rồi.",
+    "phase": "pause_normal",
+    "startSec": 168.63,
+    "endSec": 172.49
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_health_p10",
+    "hi": "कृपया पुलिस या एम्बुलेंस को फ़ोन कीजिए।",
+    "ro": "kṛpayā pulis yā embulens ko fon kījie.",
+    "vi": "Làm ơn gọi cảnh sát hoặc xe cứu thương giúp tôi.",
+    "phase": "slow",
+    "startSec": 172.49,
+    "endSec": 177.68
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_health_p10",
+    "hi": "कृपया पुलिस या एम्बुलेंस को फ़ोन कीजिए।",
+    "ro": "kṛpayā pulis yā embulens ko fon kījie.",
+    "vi": "Làm ơn gọi cảnh sát hoặc xe cứu thương giúp tôi.",
+    "phase": "pause_slow",
+    "startSec": 177.68,
+    "endSec": 183.49
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_health_p10",
+    "hi": "कृपया पुलिस या एम्बुलेंस को फ़ोन कीजिए।",
+    "ro": "kṛpayā pulis yā embulens ko fon kījie.",
+    "vi": "Làm ơn gọi cảnh sát hoặc xe cứu thương giúp tôi.",
+    "phase": "normal",
+    "startSec": 183.49,
+    "endSec": 187.37
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_health_p10",
+    "hi": "कृपया पुलिस या एम्बुलेंस को फ़ोन कीजिए।",
+    "ro": "kṛpayā pulis yā embulens ko fon kījie.",
+    "vi": "Làm ơn gọi cảnh sát hoặc xe cứu thương giúp tôi.",
+    "phase": "pause_normal",
+    "startSec": 187.37,
+    "endSec": 191.57
+  }
+]

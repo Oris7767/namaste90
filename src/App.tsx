@@ -4,6 +4,7 @@ import { ProgressProvider } from "./context/ProgressContext";
 import { AppShell } from "./components/AppShell";
 import { DashboardPage } from "./pages/DashboardPage";
 import { LessonsPage } from "./pages/LessonsPage";
+import { CommunicationPage } from "./pages/CommunicationPage";
 import { DevanagariPage } from "./pages/DevanagariPage";
 import { FlashcardsPage } from "./pages/FlashcardsPage";
 import { TimerPage } from "./pages/TimerPage";
@@ -19,6 +20,8 @@ export const App: React.FC = () => {
             <Route path="/dashboard" element={<DashboardPage />} />
             <Route path="/lessons" element={<LessonsPage />} />
             <Route path="/lessons/:id" element={<LessonsPage />} />
+            <Route path="/communication" element={<CommunicationPage />} />
+            <Route path="/communication/:id" element={<CommunicationPage />} />
             <Route path="/devanagari" element={<DevanagariPage />} />
             <Route path="/flashcards" element={<FlashcardsPage />} />
             <Route path="/timer" element={<TimerPage />} />

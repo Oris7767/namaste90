@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_airport_p1",
+    "hi": "यह लीजिए मेरा पासपोर्ट और टिकट।",
+    "ro": "yah lījie merā pāsporṭ aur ṭikaṭ.",
+    "vi": "Đây là hộ chiếu và vé máy bay của tôi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.75
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_airport_p1",
+    "hi": "यह लीजिए मेरा पासपोर्ट और टिकट।",
+    "ro": "yah lījie merā pāsporṭ aur ṭikaṭ.",
+    "vi": "Đây là hộ chiếu và vé máy bay của tôi.",
+    "phase": "pause_slow",
+    "startSec": 4.75,
+    "endSec": 10.07
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_airport_p1",
+    "hi": "यह लीजिए मेरा पासपोर्ट और टिकट।",
+    "ro": "yah lījie merā pāsporṭ aur ṭikaṭ.",
+    "vi": "Đây là hộ chiếu và vé máy bay của tôi.",
+    "phase": "normal",
+    "startSec": 10.07,
+    "endSec": 13.65
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_airport_p1",
+    "hi": "यह लीजिए मेरा पासपोर्ट और टिकट।",
+    "ro": "yah lījie merā pāsporṭ aur ṭikaṭ.",
+    "vi": "Đây là hộ chiếu và vé máy bay của tôi.",
+    "phase": "pause_normal",
+    "startSec": 13.65,
+    "endSec": 17.51
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_airport_p2",
+    "hi": "मैं घूमने के लिए दो हफ़्ते भारत आया हूँ।",
+    "ro": "maĩ ghūmne ke lie do hafte bhārat āyā hū̃.",
+    "vi": "Tôi đến Ấn Độ hai tuần để du lịch.",
+    "phase": "slow",
+    "startSec": 17.51,
+    "endSec": 22.79
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_airport_p2",
+    "hi": "मैं घूमने के लिए दो हफ़्ते भारत आया हूँ।",
+    "ro": "maĩ ghūmne ke lie do hafte bhārat āyā hū̃.",
+    "vi": "Tôi đến Ấn Độ hai tuần để du lịch.",
+    "phase": "pause_slow",
+    "startSec": 22.79,
+    "endSec": 28.7
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_airport_p2",
+    "hi": "मैं घूमने के लिए दो हफ़्ते भारत आया हूँ।",
+    "ro": "maĩ ghūmne ke lie do hafte bhārat āyā hū̃.",
+    "vi": "Tôi đến Ấn Độ hai tuần để du lịch.",
+    "phase": "normal",
+    "startSec": 28.7,
+    "endSec": 32.68
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_airport_p2",
+    "hi": "मैं घूमने के लिए दो हफ़्ते भारत आया हूँ।",
+    "ro": "maĩ ghūmne ke lie do hafte bhārat āyā hū̃.",
+    "vi": "Tôi đến Ấn Độ hai tuần để du lịch.",
+    "phase": "pause_normal",
+    "startSec": 32.68,
+    "endSec": 36.98
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_airport_p3",
+    "hi": "मेरी उड़ान किस गेट से जाएगी?",
+    "ro": "merī uṛān kis geṭ se jāegī?",
+    "vi": "Chuyến bay của tôi khởi hành ở cổng nào?",
+    "phase": "slow",
+    "startSec": 36.98,
+    "endSec": 41.3
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_airport_p3",
+    "hi": "मेरी उड़ान किस गेट से जाएगी?",
+    "ro": "merī uṛān kis geṭ se jāegī?",
+    "vi": "Chuyến bay của tôi khởi hành ở cổng nào?",
+    "phase": "pause_slow",
+    "startSec": 41.3,
+    "endSec": 46.14
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_airport_p3",
+    "hi": "मेरी उड़ान किस गेट से जाएगी?",
+    "ro": "merī uṛān kis geṭ se jāegī?",
+    "vi": "Chuyến bay của tôi khởi hành ở cổng nào?",
+    "phase": "normal",
+    "startSec": 46.14,
+    "endSec": 49.38
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_airport_p3",
+    "hi": "मेरी उड़ान किस गेट से जाएगी?",
+    "ro": "merī uṛān kis geṭ se jāegī?",
+    "vi": "Chuyến bay của tôi khởi hành ở cổng nào?",
+    "phase": "pause_normal",
+    "startSec": 49.38,
+    "endSec": 52.88
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_airport_p4",
+    "hi": "बोर्डिंग किस समय शुरू होगी?",
+    "ro": "borḍiṅg kis samay śurū hogī?",
+    "vi": "Mấy giờ bắt đầu lên máy bay?",
+    "phase": "slow",
+    "startSec": 52.88,
+    "endSec": 56.67
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_airport_p4",
+    "hi": "बोर्डिंग किस समय शुरू होगी?",
+    "ro": "borḍiṅg kis samay śurū hogī?",
+    "vi": "Mấy giờ bắt đầu lên máy bay?",
+    "phase": "pause_slow",
+    "startSec": 56.67,
+    "endSec": 60.92
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_airport_p4",
+    "hi": "बोर्डिंग किस समय शुरू होगी?",
+    "ro": "borḍiṅg kis samay śurū hogī?",
+    "vi": "Mấy giờ bắt đầu lên máy bay?",
+    "phase": "normal",
+    "startSec": 60.92,
+    "endSec": 63.78
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_airport_p4",
+    "hi": "बोर्डिंग किस समय शुरू होगी?",
+    "ro": "borḍiṅg kis samay śurū hogī?",
+    "vi": "Mấy giờ bắt đầu lên máy bay?",
+    "phase": "pause_normal",
+    "startSec": 63.78,
+    "endSec": 66.86
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_airport_p5",
+    "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?",
+    "ro": "kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+    "vi": "Tôi có thể xin ghế cạnh cửa sổ không?",
+    "phase": "slow",
+    "startSec": 66.86,
+    "endSec": 72.26
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_airport_p5",
+    "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?",
+    "ro": "kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+    "vi": "Tôi có thể xin ghế cạnh cửa sổ không?",
+    "phase": "pause_slow",
+    "startSec": 72.26,
+    "endSec": 78.31
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_airport_p5",
+    "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?",
+    "ro": "kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+    "vi": "Tôi có thể xin ghế cạnh cửa sổ không?",
+    "phase": "normal",
+    "startSec": 78.31,
+    "endSec": 82.39
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_airport_p5",
+    "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?",
+    "ro": "kyā mujhe khiṛkī vālī sīṭ mil saktī hai?",
+    "vi": "Tôi có thể xin ghế cạnh cửa sổ không?",
+    "phase": "pause_normal",
+    "startSec": 82.39,
+    "endSec": 86.8
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_airport_p6",
+    "hi": "सामान कहाँ से मिलेगा?",
+    "ro": "sāmān kahā̃ se milegā?",
+    "vi": "Tôi nhận hành lý ký gửi ở khu vực nào?",
+    "phase": "slow",
+    "startSec": 86.8,
+    "endSec": 90.35
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_airport_p6",
+    "hi": "सामान कहाँ से मिलेगा?",
+    "ro": "sāmān kahā̃ se milegā?",
+    "vi": "Tôi nhận hành lý ký gửi ở khu vực nào?",
+    "phase": "pause_slow",
+    "startSec": 90.35,
+    "endSec": 94.33
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_airport_p6",
+    "hi": "सामान कहाँ से मिलेगा?",
+    "ro": "sāmān kahā̃ se milegā?",
+    "vi": "Tôi nhận hành lý ký gửi ở khu vực nào?",
+    "phase": "normal",
+    "startSec": 94.33,
+    "endSec": 97.0
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_airport_p6",
+    "hi": "सामान कहाँ से मिलेगा?",
+    "ro": "sāmān kahā̃ se milegā?",
+    "vi": "Tôi nhận hành lý ký gửi ở khu vực nào?",
+    "phase": "pause_normal",
+    "startSec": 97.0,
+    "endSec": 99.88
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_airport_p7",
+    "hi": "मेरा एक सूटकेस अभी तक नहीं आया है।",
+    "ro": "merā ek sūṭkes abhī tak nahī̃ āyā hai.",
+    "vi": "Một chiếc vali của tôi đến giờ vẫn chưa ra.",
+    "phase": "slow",
+    "startSec": 99.88,
+    "endSec": 105.49
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_airport_p7",
+    "hi": "मेरा एक सूटकेस अभी तक नहीं आया है।",
+    "ro": "merā ek sūṭkes abhī tak nahī̃ āyā hai.",
+    "vi": "Một chiếc vali của tôi đến giờ vẫn chưa ra.",
+    "phase": "pause_slow",
+    "startSec": 105.49,
+    "endSec": 111.78
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_airport_p7",
+    "hi": "मेरा एक सूटकेस अभी तक नहीं आया है।",
+    "ro": "merā ek sūṭkes abhī tak nahī̃ āyā hai.",
+    "vi": "Một chiếc vali của tôi đến giờ vẫn chưa ra.",
+    "phase": "normal",
+    "startSec": 111.78,
+    "endSec": 116.01
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_airport_p7",
+    "hi": "मेरा एक सूटकेस अभी तक नहीं आया है।",
+    "ro": "merā ek sūṭkes abhī tak nahī̃ āyā hai.",
+    "vi": "Một chiếc vali của tôi đến giờ vẫn chưa ra.",
+    "phase": "pause_normal",
+    "startSec": 116.01,
+    "endSec": 120.57
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_airport_p8",
+    "hi": "क्या यहाँ मुद्रा बदलने का काउंटर है?",
+    "ro": "kyā yahā̃ mudrā badalne kā kāuṇṭar hai?",
+    "vi": "Ở đây có quầy đổi tiền ngoại tệ không?",
+    "phase": "slow",
+    "startSec": 120.57,
+    "endSec": 125.65
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_airport_p8",
+    "hi": "क्या यहाँ मुद्रा बदलने का काउंटर है?",
+    "ro": "kyā yahā̃ mudrā badalne kā kāuṇṭar hai?",
+    "vi": "Ở đây có quầy đổi tiền ngoại tệ không?",
+    "phase": "pause_slow",
+    "startSec": 125.65,
+    "endSec": 131.35
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_airport_p8",
+    "hi": "क्या यहाँ मुद्रा बदलने का काउंटर है?",
+    "ro": "kyā yahā̃ mudrā badalne kā kāuṇṭar hai?",
+    "vi": "Ở đây có quầy đổi tiền ngoại tệ không?",
+    "phase": "normal",
+    "startSec": 131.35,
+    "endSec": 135.19
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_airport_p8",
+    "hi": "क्या यहाँ मुद्रा बदलने का काउंटर है?",
+    "ro": "kyā yahā̃ mudrā badalne kā kāuṇṭar hai?",
+    "vi": "Ở đây có quầy đổi tiền ngoại tệ không?",
+    "phase": "pause_normal",
+    "startSec": 135.19,
+    "endSec": 139.34
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_airport_p9",
+    "hi": "प्रीपेड टैक्सी काउंटर किस तरफ़ है?",
+    "ro": "prīpeḍ ṭaiksī kāuṇṭar kis taraf hai?",
+    "vi": "Quầy taxi trả trước nằm ở phía nào?",
+    "phase": "slow",
+    "startSec": 139.34,
+    "endSec": 144.31
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_airport_p9",
+    "hi": "प्रीपेड टैक्सी काउंटर किस तरफ़ है?",
+    "ro": "prīpeḍ ṭaiksī kāuṇṭar kis taraf hai?",
+    "vi": "Quầy taxi trả trước nằm ở phía nào?",
+    "phase": "pause_slow",
+    "startSec": 144.31,
+    "endSec": 149.87
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_airport_p9",
+    "hi": "प्रीपेड टैक्सी काउंटर किस तरफ़ है?",
+    "ro": "prīpeḍ ṭaiksī kāuṇṭar kis taraf hai?",
+    "vi": "Quầy taxi trả trước nằm ở phía nào?",
+    "phase": "normal",
+    "startSec": 149.87,
+    "endSec": 153.62
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_airport_p9",
+    "hi": "प्रीपेड टैक्सी काउंटर किस तरफ़ है?",
+    "ro": "prīpeḍ ṭaiksī kāuṇṭar kis taraf hai?",
+    "vi": "Quầy taxi trả trước nằm ở phía nào?",
+    "phase": "pause_normal",
+    "startSec": 153.62,
+    "endSec": 157.66
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_airport_p10",
+    "hi": "क्या मेरी फ़्लाइट समय पर है या देर से है?",
+    "ro": "kyā merī flāiṭ samay par hai yā der se hai?",
+    "vi": "Chuyến bay của tôi đúng giờ hay bị trễ?",
+    "phase": "slow",
+    "startSec": 157.66,
+    "endSec": 163.32
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_airport_p10",
+    "hi": "क्या मेरी फ़्लाइट समय पर है या देर से है?",
+    "ro": "kyā merī flāiṭ samay par hai yā der se hai?",
+    "vi": "Chuyến bay của tôi đúng giờ hay bị trễ?",
+    "phase": "pause_slow",
+    "startSec": 163.32,
+    "endSec": 169.66
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_airport_p10",
+    "hi": "क्या मेरी फ़्लाइट समय पर है या देर से है?",
+    "ro": "kyā merī flāiṭ samay par hai yā der se hai?",
+    "vi": "Chuyến bay của tôi đúng giờ hay bị trễ?",
+    "phase": "normal",
+    "startSec": 169.66,
+    "endSec": 173.91
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_airport_p10",
+    "hi": "क्या मेरी फ़्लाइट समय पर है या देर से है?",
+    "ro": "kyā merī flāiṭ samay par hai yā der se hai?",
+    "vi": "Chuyến bay của tôi đúng giờ hay bị trễ?",
+    "phase": "pause_normal",
+    "startSec": 173.91,
+    "endSec": 178.5
+  }
+]

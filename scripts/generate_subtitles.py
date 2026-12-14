@@ -79,7 +79,40 @@ def main():
         write_vtt(SUB_DIR / f"{lid}_ro.vtt", cues_ro)
         write_vtt(SUB_DIR / f"{lid}_vi.vtt", cues_vi)
 
-    print(f"Generated 3-layer VTT subtitles for all {len(lessons)} lessons ({len(lessons) * 3} files).")
+    # Also generate 3-layer VTT subtitles for all 8 Communication scenarios (66s timeline)
+    # 0-8s: Intro, 8-44s: 6 featured phrases (6s each), 44-66s: 6 dialogue lines (~3.66s each)
+    comm_path = CONTENT_DIR / "communication_scenarios.json"
+    comm_scenarios = json.loads(comm_path.read_text(encoding="utf-8")) if comm_path.exists() else []
+    for sc in comm_scenarios:
+        sid = sc["id"]
+        c_hi, c_ro, c_vi = [], [], []
+        c_hi.append((0.4, 7.8, f"अभ्यास {sc['number']}: {sc['hindiTitle']}"))
+        c_ro.append((0.4, 7.8, f"Chủ đề {sc['number']} — {sc['title']}"))
+        c_vi.append((0.4, 7.8, sc["summary"]))
+
+        for idx, ph in enumerate(sc["phrases"][:6]):
+            s = 8.0 + idx * 6.0
+            e = s + 5.8
+            c_hi.append((s, e, ph["hi"]))
+            c_ro.append((s, e, ph["ro"]))
+            c_vi.append((s, e, f"{ph['vi']} ({ph['contextNote']})"))
+
+        lines = sc["dialogue"]["lines"][:6]
+        line_dur = 22.0 / max(1, len(lines))
+        for idx, ln in enumerate(lines):
+            s = 44.0 + idx * line_dur
+            e = s + line_dur - 0.15
+            c_hi.append((s, e, f"{ln['speaker']}: {ln['hi']}"))
+            c_ro.append((s, e, f"{ln['speaker']}: {ln['ro']}"))
+            c_vi.append((s, e, f"{ln['speaker']}: {ln['vi']}"))
+
+        write_vtt(SUB_DIR / f"{sid}_hi.vtt", c_hi)
+        write_vtt(SUB_DIR / f"{sid}_ro.vtt", c_ro)
+        write_vtt(SUB_DIR / f"{sid}_vi.vtt", c_vi)
+
+    print(
+        f"Generated 3-layer VTT subtitles for {len(lessons)} lessons and {len(comm_scenarios)} communication scenarios."
+    )
 
 
 if __name__ == "__main__":

@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_restaurant_p1",
+    "hi": "दो लोगों के लिए एक मेज़ चाहिए।",
+    "ro": "do logõ ke lie ek mez cāhie.",
+    "vi": "Cho chúng tôi một bàn cho hai người.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.39
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_restaurant_p1",
+    "hi": "दो लोगों के लिए एक मेज़ चाहिए।",
+    "ro": "do logõ ke lie ek mez cāhie.",
+    "vi": "Cho chúng tôi một bàn cho hai người.",
+    "phase": "pause_slow",
+    "startSec": 4.39,
+    "endSec": 9.31
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_restaurant_p1",
+    "hi": "दो लोगों के लिए एक मेज़ चाहिए।",
+    "ro": "do logõ ke lie ek mez cāhie.",
+    "vi": "Cho chúng tôi một bàn cho hai người.",
+    "phase": "normal",
+    "startSec": 9.31,
+    "endSec": 12.62
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_restaurant_p1",
+    "hi": "दो लोगों के लिए एक मेज़ चाहिए।",
+    "ro": "do logõ ke lie ek mez cāhie.",
+    "vi": "Cho chúng tôi một bàn cho hai người.",
+    "phase": "pause_normal",
+    "startSec": 12.62,
+    "endSec": 16.2
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_restaurant_p2",
+    "hi": "कृपया मेन्यू दिखाइए, आज क्या ख़ास है?",
+    "ro": "kṛpayā menyū dikhāie, āj kyā ḵẖās hai?",
+    "vi": "Làm ơn cho xem thực đơn, hôm nay có món gì đặc biệt?",
+    "phase": "slow",
+    "startSec": 16.2,
+    "endSec": 21.53
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_restaurant_p2",
+    "hi": "कृपया मेन्यू दिखाइए, आज क्या ख़ास है?",
+    "ro": "kṛpayā menyū dikhāie, āj kyā ḵẖās hai?",
+    "vi": "Làm ơn cho xem thực đơn, hôm nay có món gì đặc biệt?",
+    "phase": "pause_slow",
+    "startSec": 21.53,
+    "endSec": 27.5
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_restaurant_p2",
+    "hi": "कृपया मेन्यू दिखाइए, आज क्या ख़ास है?",
+    "ro": "kṛpayā menyū dikhāie, āj kyā ḵẖās hai?",
+    "vi": "Làm ơn cho xem thực đơn, hôm nay có món gì đặc biệt?",
+    "phase": "normal",
+    "startSec": 27.5,
+    "endSec": 31.51
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_restaurant_p2",
+    "hi": "कृपया मेन्यू दिखाइए, आज क्या ख़ास है?",
+    "ro": "kṛpayā menyū dikhāie, āj kyā ḵẖās hai?",
+    "vi": "Làm ơn cho xem thực đơn, hôm nay có món gì đặc biệt?",
+    "phase": "pause_normal",
+    "startSec": 31.51,
+    "endSec": 35.84
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_restaurant_p3",
+    "hi": "मैं शाकाहारी खाना पसंद करता हूँ।",
+    "ro": "maĩ śākāhārī khānā pasand kartā hū̃.",
+    "vi": "Tôi thích dùng đồ ăn chay.",
+    "phase": "slow",
+    "startSec": 35.84,
+    "endSec": 40.78
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_restaurant_p3",
+    "hi": "मैं शाकाहारी खाना पसंद करता हूँ।",
+    "ro": "maĩ śākāhārī khānā pasand kartā hū̃.",
+    "vi": "Tôi thích dùng đồ ăn chay.",
+    "phase": "pause_slow",
+    "startSec": 40.78,
+    "endSec": 46.32
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_restaurant_p3",
+    "hi": "मैं शाकाहारी खाना पसंद करता हूँ।",
+    "ro": "maĩ śākāhārī khānā pasand kartā hū̃.",
+    "vi": "Tôi thích dùng đồ ăn chay.",
+    "phase": "normal",
+    "startSec": 46.32,
+    "endSec": 50.04
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_restaurant_p3",
+    "hi": "मैं शाकाहारी खाना पसंद करता हूँ।",
+    "ro": "maĩ śākāhārī khānā pasand kartā hū̃.",
+    "vi": "Tôi thích dùng đồ ăn chay.",
+    "phase": "pause_normal",
+    "startSec": 50.04,
+    "endSec": 54.06
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_restaurant_p4",
+    "hi": "कृपया खाने में मिर्च कम डालिए।",
+    "ro": "kṛpayā khāne mẽ mirc kam ḍālie.",
+    "vi": "Làm ơn cho ít ớt vào món ăn giúp tôi.",
+    "phase": "slow",
+    "startSec": 54.06,
+    "endSec": 58.41
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_restaurant_p4",
+    "hi": "कृपया खाने में मिर्च कम डालिए।",
+    "ro": "kṛpayā khāne mẽ mirc kam ḍālie.",
+    "vi": "Làm ơn cho ít ớt vào món ăn giúp tôi.",
+    "phase": "pause_slow",
+    "startSec": 58.41,
+    "endSec": 63.28
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_restaurant_p4",
+    "hi": "कृपया खाने में मिर्च कम डालिए।",
+    "ro": "kṛpayā khāne mẽ mirc kam ḍālie.",
+    "vi": "Làm ơn cho ít ớt vào món ăn giúp tôi.",
+    "phase": "normal",
+    "startSec": 63.28,
+    "endSec": 66.54
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_restaurant_p4",
+    "hi": "कृपया खाने में मिर्च कम डालिए।",
+    "ro": "kṛpayā khāne mẽ mirc kam ḍālie.",
+    "vi": "Làm ơn cho ít ớt vào món ăn giúp tôi.",
+    "phase": "pause_normal",
+    "startSec": 66.54,
+    "endSec": 70.07
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_restaurant_p5",
+    "hi": "हमें एक थाली, दाल और दो नान दीजिए।",
+    "ro": "hamẽ ek thālī, dāl aur do nān dījie.",
+    "vi": "Cho chúng tôi một mâm thali, đậu lăng và hai bánh naan.",
+    "phase": "slow",
+    "startSec": 70.07,
+    "endSec": 75.66
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_restaurant_p5",
+    "hi": "हमें एक थाली, दाल और दो नान दीजिए।",
+    "ro": "hamẽ ek thālī, dāl aur do nān dījie.",
+    "vi": "Cho chúng tôi một mâm thali, đậu lăng và hai bánh naan.",
+    "phase": "pause_slow",
+    "startSec": 75.66,
+    "endSec": 81.92
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_restaurant_p5",
+    "hi": "हमें एक थाली, दाल और दो नान दीजिए।",
+    "ro": "hamẽ ek thālī, dāl aur do nān dījie.",
+    "vi": "Cho chúng tôi một mâm thali, đậu lăng và hai bánh naan.",
+    "phase": "normal",
+    "startSec": 81.92,
+    "endSec": 86.12
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_restaurant_p5",
+    "hi": "हमें एक थाली, दाल और दो नान दीजिए।",
+    "ro": "hamẽ ek thālī, dāl aur do nān dījie.",
+    "vi": "Cho chúng tôi một mâm thali, đậu lăng và hai bánh naan.",
+    "phase": "pause_normal",
+    "startSec": 86.12,
+    "endSec": 90.66
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_restaurant_p6",
+    "hi": "पीने के लिए एक बोतल साफ़ पानी लाइए।",
+    "ro": "pīne ke lie ek botal sāf pānī lāie.",
+    "vi": "Mang giúp một chai nước sạch để uống nhé.",
+    "phase": "slow",
+    "startSec": 90.66,
+    "endSec": 95.85
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_restaurant_p6",
+    "hi": "पीने के लिए एक बोतल साफ़ पानी लाइए।",
+    "ro": "pīne ke lie ek botal sāf pānī lāie.",
+    "vi": "Mang giúp một chai nước sạch để uống nhé.",
+    "phase": "pause_slow",
+    "startSec": 95.85,
+    "endSec": 101.66
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_restaurant_p6",
+    "hi": "पीने के लिए एक बोतल साफ़ पानी लाइए।",
+    "ro": "pīne ke lie ek botal sāf pānī lāie.",
+    "vi": "Mang giúp một chai nước sạch để uống nhé.",
+    "phase": "normal",
+    "startSec": 101.66,
+    "endSec": 105.57
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_restaurant_p6",
+    "hi": "पीने के लिए एक बोतल साफ़ पानी लाइए।",
+    "ro": "pīne ke lie ek botal sāf pānī lāie.",
+    "vi": "Mang giúp một chai nước sạch để uống nhé.",
+    "phase": "pause_normal",
+    "startSec": 105.57,
+    "endSec": 109.79
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_restaurant_p7",
+    "hi": "भैया, दो कप गरम मसाला चाय देना।",
+    "ro": "bhaiyā, do kap garam masālā cāy denā.",
+    "vi": "Anh ơi, cho hai tách trà masala nóng nhé.",
+    "phase": "slow",
+    "startSec": 109.79,
+    "endSec": 115.19
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_restaurant_p7",
+    "hi": "भैया, दो कप गरम मसाला चाय देना।",
+    "ro": "bhaiyā, do kap garam masālā cāy denā.",
+    "vi": "Anh ơi, cho hai tách trà masala nóng nhé.",
+    "phase": "pause_slow",
+    "startSec": 115.19,
+    "endSec": 121.24
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_restaurant_p7",
+    "hi": "भैया, दो कप गरम मसाला चाय देना।",
+    "ro": "bhaiyā, do kap garam masālā cāy denā.",
+    "vi": "Anh ơi, cho hai tách trà masala nóng nhé.",
+    "phase": "normal",
+    "startSec": 121.24,
+    "endSec": 125.3
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_restaurant_p7",
+    "hi": "भैया, दो कप गरम मसाला चाय देना।",
+    "ro": "bhaiyā, do kap garam masālā cāy denā.",
+    "vi": "Anh ơi, cho hai tách trà masala nóng nhé.",
+    "phase": "pause_normal",
+    "startSec": 125.3,
+    "endSec": 129.68
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_restaurant_p8",
+    "hi": "खाना बहुत स्वादिष्ट था, धन्यवाद!",
+    "ro": "khānā bahut svādiṣṭ thā, dhanyavād!",
+    "vi": "Bữa ăn rất ngon miệng, cảm ơn nhiều!",
+    "phase": "slow",
+    "startSec": 129.68,
+    "endSec": 134.93
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_restaurant_p8",
+    "hi": "खाना बहुत स्वादिष्ट था, धन्यवाद!",
+    "ro": "khānā bahut svādiṣṭ thā, dhanyavād!",
+    "vi": "Bữa ăn rất ngon miệng, cảm ơn nhiều!",
+    "phase": "pause_slow",
+    "startSec": 134.93,
+    "endSec": 140.82
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_restaurant_p8",
+    "hi": "खाना बहुत स्वादिष्ट था, धन्यवाद!",
+    "ro": "khānā bahut svādiṣṭ thā, dhanyavād!",
+    "vi": "Bữa ăn rất ngon miệng, cảm ơn nhiều!",
+    "phase": "normal",
+    "startSec": 140.82,
+    "endSec": 144.78
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_restaurant_p8",
+    "hi": "खाना बहुत स्वादिष्ट था, धन्यवाद!",
+    "ro": "khānā bahut svādiṣṭ thā, dhanyavād!",
+    "vi": "Bữa ăn rất ngon miệng, cảm ơn nhiều!",
+    "phase": "pause_normal",
+    "startSec": 144.78,
+    "endSec": 149.06
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_restaurant_p9",
+    "hi": "कृपया बिल ले आइए।",
+    "ro": "kṛpayā bil le āie.",
+    "vi": "Làm ơn mang hóa đơn tính tiền ra giúp tôi.",
+    "phase": "slow",
+    "startSec": 149.06,
+    "endSec": 152.4
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_restaurant_p9",
+    "hi": "कृपया बिल ले आइए।",
+    "ro": "kṛpayā bil le āie.",
+    "vi": "Làm ơn mang hóa đơn tính tiền ra giúp tôi.",
+    "phase": "pause_slow",
+    "startSec": 152.4,
+    "endSec": 156.14
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_restaurant_p9",
+    "hi": "कृपया बिल ले आइए।",
+    "ro": "kṛpayā bil le āie.",
+    "vi": "Làm ơn mang hóa đơn tính tiền ra giúp tôi.",
+    "phase": "normal",
+    "startSec": 156.14,
+    "endSec": 158.66
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_restaurant_p9",
+    "hi": "कृपया बिल ले आइए।",
+    "ro": "kṛpayā bil le āie.",
+    "vi": "Làm ơn mang hóa đơn tính tiền ra giúp tôi.",
+    "phase": "pause_normal",
+    "startSec": 158.66,
+    "endSec": 161.38
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_restaurant_p10",
+    "hi": "क्या इसे पैक कर सकते हैं?",
+    "ro": "kyā ise paik kar sakte haĩ?",
+    "vi": "Nhà hàng có thể gói phần này mang về không?",
+    "phase": "slow",
+    "startSec": 161.38,
+    "endSec": 165.03
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_restaurant_p10",
+    "hi": "क्या इसे पैक कर सकते हैं?",
+    "ro": "kyā ise paik kar sakte haĩ?",
+    "vi": "Nhà hàng có thể gói phần này mang về không?",
+    "phase": "pause_slow",
+    "startSec": 165.03,
+    "endSec": 169.12
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_restaurant_p10",
+    "hi": "क्या इसे पैक कर सकते हैं?",
+    "ro": "kyā ise paik kar sakte haĩ?",
+    "vi": "Nhà hàng có thể gói phần này mang về không?",
+    "phase": "normal",
+    "startSec": 169.12,
+    "endSec": 171.88
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_restaurant_p10",
+    "hi": "क्या इसे पैक कर सकते हैं?",
+    "ro": "kyā ise paik kar sakte haĩ?",
+    "vi": "Nhà hàng có thể gói phần này mang về không?",
+    "phase": "pause_normal",
+    "startSec": 171.88,
+    "endSec": 174.86
+  }
+]

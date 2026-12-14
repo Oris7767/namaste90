@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_school_p1",
+    "hi": "अध्यापक जी, क्या मैं अंदर आ सकता हूँ?",
+    "ro": "adhyāpak jī, kyā maĩ andar ā saktā hū̃?",
+    "vi": "Thưa thầy, em có thể vào lớp không ạ?",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.97
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_school_p1",
+    "hi": "अध्यापक जी, क्या मैं अंदर आ सकता हूँ?",
+    "ro": "adhyāpak jī, kyā maĩ andar ā saktā hū̃?",
+    "vi": "Thưa thầy, em có thể vào lớp không ạ?",
+    "phase": "pause_slow",
+    "startSec": 4.97,
+    "endSec": 10.53
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_school_p1",
+    "hi": "अध्यापक जी, क्या मैं अंदर आ सकता हूँ?",
+    "ro": "adhyāpak jī, kyā maĩ andar ā saktā hū̃?",
+    "vi": "Thưa thầy, em có thể vào lớp không ạ?",
+    "phase": "normal",
+    "startSec": 10.53,
+    "endSec": 14.27
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_school_p1",
+    "hi": "अध्यापक जी, क्या मैं अंदर आ सकता हूँ?",
+    "ro": "adhyāpak jī, kyā maĩ andar ā saktā hū̃?",
+    "vi": "Thưa thầy, em có thể vào lớp không ạ?",
+    "phase": "pause_normal",
+    "startSec": 14.27,
+    "endSec": 18.31
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_school_p2",
+    "hi": "मुझे यह व्याकरण समझ में नहीं आया।",
+    "ro": "mujhe yah vyākaraṇ samajh mẽ nahī̃ āyā.",
+    "vi": "Em chưa hiểu rõ phần ngữ pháp này.",
+    "phase": "slow",
+    "startSec": 18.31,
+    "endSec": 22.94
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_school_p2",
+    "hi": "मुझे यह व्याकरण समझ में नहीं आया।",
+    "ro": "mujhe yah vyākaraṇ samajh mẽ nahī̃ āyā.",
+    "vi": "Em chưa hiểu rõ phần ngữ pháp này.",
+    "phase": "pause_slow",
+    "startSec": 22.94,
+    "endSec": 28.13
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_school_p2",
+    "hi": "मुझे यह व्याकरण समझ में नहीं आया।",
+    "ro": "mujhe yah vyākaraṇ samajh mẽ nahī̃ āyā.",
+    "vi": "Em chưa hiểu rõ phần ngữ pháp này.",
+    "phase": "normal",
+    "startSec": 28.13,
+    "endSec": 31.61
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_school_p2",
+    "hi": "मुझे यह व्याकरण समझ में नहीं आया।",
+    "ro": "mujhe yah vyākaraṇ samajh mẽ nahī̃ āyā.",
+    "vi": "Em chưa hiểu rõ phần ngữ pháp này.",
+    "phase": "pause_normal",
+    "startSec": 31.61,
+    "endSec": 35.37
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_school_p3",
+    "hi": "कृपया इस शब्द का अर्थ बताइए।",
+    "ro": "kṛpayā is śabd kā arth batāie.",
+    "vi": "Xin thầy/cô giải thích nghĩa của từ này ạ.",
+    "phase": "slow",
+    "startSec": 35.37,
+    "endSec": 39.79
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_school_p3",
+    "hi": "कृपया इस शब्द का अर्थ बताइए।",
+    "ro": "kṛpayā is śabd kā arth batāie.",
+    "vi": "Xin thầy/cô giải thích nghĩa của từ này ạ.",
+    "phase": "pause_slow",
+    "startSec": 39.79,
+    "endSec": 44.74
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_school_p3",
+    "hi": "कृपया इस शब्द का अर्थ बताइए।",
+    "ro": "kṛpayā is śabd kā arth batāie.",
+    "vi": "Xin thầy/cô giải thích nghĩa của từ này ạ.",
+    "phase": "normal",
+    "startSec": 44.74,
+    "endSec": 48.08
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_school_p3",
+    "hi": "कृपया इस शब्द का अर्थ बताइए।",
+    "ro": "kṛpayā is śabd kā arth batāie.",
+    "vi": "Xin thầy/cô giải thích nghĩa của từ này ạ.",
+    "phase": "pause_normal",
+    "startSec": 48.08,
+    "endSec": 51.68
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_school_p4",
+    "hi": "इसे हिन्दी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "slow",
+    "startSec": 51.68,
+    "endSec": 55.97
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_school_p4",
+    "hi": "इसे हिन्दी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "pause_slow",
+    "startSec": 55.97,
+    "endSec": 60.78
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_school_p4",
+    "hi": "इसे हिन्दी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "normal",
+    "startSec": 60.78,
+    "endSec": 64.02
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_school_p4",
+    "hi": "इसे हिन्दी में क्या कहते हैं?",
+    "ro": "ise hindī mẽ kyā kahte haĩ?",
+    "vi": "Cái này trong tiếng Hindi gọi là gì?",
+    "phase": "pause_normal",
+    "startSec": 64.02,
+    "endSec": 67.52
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_school_p5",
+    "hi": "कृपया बोर्ड पर लिख दीजिए।",
+    "ro": "kṛpayā borḍ par likh dījie.",
+    "vi": "Xin vui lòng viết lên bảng giúp em ạ.",
+    "phase": "slow",
+    "startSec": 67.52,
+    "endSec": 71.39
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_school_p5",
+    "hi": "कृपया बोर्ड पर लिख दीजिए।",
+    "ro": "kṛpayā borḍ par likh dījie.",
+    "vi": "Xin vui lòng viết lên bảng giúp em ạ.",
+    "phase": "pause_slow",
+    "startSec": 71.39,
+    "endSec": 75.72
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_school_p5",
+    "hi": "कृपया बोर्ड पर लिख दीजिए।",
+    "ro": "kṛpayā borḍ par likh dījie.",
+    "vi": "Xin vui lòng viết lên bảng giúp em ạ.",
+    "phase": "normal",
+    "startSec": 75.72,
+    "endSec": 78.62
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_school_p5",
+    "hi": "कृपया बोर्ड पर लिख दीजिए।",
+    "ro": "kṛpayā borḍ par likh dījie.",
+    "vi": "Xin vui lòng viết lên bảng giúp em ạ.",
+    "phase": "pause_normal",
+    "startSec": 78.62,
+    "endSec": 81.76
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_school_p6",
+    "hi": "आज का गृहकार्य क्या है?",
+    "ro": "āj kā gṛhkāry kyā hai?",
+    "vi": "Bài tập về nhà hôm nay là gì vậy?",
+    "phase": "slow",
+    "startSec": 81.76,
+    "endSec": 86.03
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_school_p6",
+    "hi": "आज का गृहकार्य क्या है?",
+    "ro": "āj kā gṛhkāry kyā hai?",
+    "vi": "Bài tập về nhà hôm nay là gì vậy?",
+    "phase": "pause_slow",
+    "startSec": 86.03,
+    "endSec": 90.81
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_school_p6",
+    "hi": "आज का गृहकार्य क्या है?",
+    "ro": "āj kā gṛhkāry kyā hai?",
+    "vi": "Bài tập về nhà hôm nay là gì vậy?",
+    "phase": "normal",
+    "startSec": 90.81,
+    "endSec": 94.03
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_school_p6",
+    "hi": "आज का गृहकार्य क्या है?",
+    "ro": "āj kā gṛhkāry kyā hai?",
+    "vi": "Bài tập về nhà hôm nay là gì vậy?",
+    "phase": "pause_normal",
+    "startSec": 94.03,
+    "endSec": 97.5
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_school_p7",
+    "hi": "मेरा एक छोटा-सा सवाल है।",
+    "ro": "merā ek choṭā-sā savāl hai.",
+    "vi": "Em có một câu hỏi nho nhỏ ạ.",
+    "phase": "slow",
+    "startSec": 97.5,
+    "endSec": 102.3
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_school_p7",
+    "hi": "मेरा एक छोटा-सा सवाल है।",
+    "ro": "merā ek choṭā-sā savāl hai.",
+    "vi": "Em có một câu hỏi nho nhỏ ạ.",
+    "phase": "pause_slow",
+    "startSec": 102.3,
+    "endSec": 107.68
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_school_p7",
+    "hi": "मेरा एक छोटा-सा सवाल है।",
+    "ro": "merā ek choṭā-sā savāl hai.",
+    "vi": "Em có một câu hỏi nho nhỏ ạ.",
+    "phase": "normal",
+    "startSec": 107.68,
+    "endSec": 111.3
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_school_p7",
+    "hi": "मेरा एक छोटा-सा सवाल है।",
+    "ro": "merā ek choṭā-sā savāl hai.",
+    "vi": "Em có một câu hỏi nho nhỏ ạ.",
+    "phase": "pause_normal",
+    "startSec": 111.3,
+    "endSec": 115.21
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_school_p8",
+    "hi": "पुस्तकालय कितने बजे तक खुला रहता है?",
+    "ro": "pustakālay kitne baje tak khulā rahtā hai?",
+    "vi": "Thư viện mở cửa đến mấy giờ vậy?",
+    "phase": "slow",
+    "startSec": 115.21,
+    "endSec": 120.68
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_school_p8",
+    "hi": "पुस्तकालय कितने बजे तक खुला रहता है?",
+    "ro": "pustakālay kitne baje tak khulā rahtā hai?",
+    "vi": "Thư viện mở cửa đến mấy giờ vậy?",
+    "phase": "pause_slow",
+    "startSec": 120.68,
+    "endSec": 126.81
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_school_p8",
+    "hi": "पुस्तकालय कितने बजे तक खुला रहता है?",
+    "ro": "pustakālay kitne baje tak khulā rahtā hai?",
+    "vi": "Thư viện mở cửa đến mấy giờ vậy?",
+    "phase": "normal",
+    "startSec": 126.81,
+    "endSec": 130.92
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_school_p8",
+    "hi": "पुस्तकालय कितने बजे तक खुला रहता है?",
+    "ro": "pustakālay kitne baje tak khulā rahtā hai?",
+    "vi": "Thư viện mở cửa đến mấy giờ vậy?",
+    "phase": "pause_normal",
+    "startSec": 130.92,
+    "endSec": 135.35
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_school_p9",
+    "hi": "हमारी परीक्षा अगले सोमवार को है।",
+    "ro": "hamārī parīkṣā agle somvār ko hai.",
+    "vi": "Kỳ thi của chúng ta diễn ra vào thứ Hai tuần tới.",
+    "phase": "slow",
+    "startSec": 135.35,
+    "endSec": 140.58
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_school_p9",
+    "hi": "हमारी परीक्षा अगले सोमवार को है।",
+    "ro": "hamārī parīkṣā agle somvār ko hai.",
+    "vi": "Kỳ thi của chúng ta diễn ra vào thứ Hai tuần tới.",
+    "phase": "pause_slow",
+    "startSec": 140.58,
+    "endSec": 146.44
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_school_p9",
+    "hi": "हमारी परीक्षा अगले सोमवार को है।",
+    "ro": "hamārī parīkṣā agle somvār ko hai.",
+    "vi": "Kỳ thi của chúng ta diễn ra vào thứ Hai tuần tới.",
+    "phase": "normal",
+    "startSec": 146.44,
+    "endSec": 150.38
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_school_p9",
+    "hi": "हमारी परीक्षा अगले सोमवार को है।",
+    "ro": "hamārī parīkṣā agle somvār ko hai.",
+    "vi": "Kỳ thi của chúng ta diễn ra vào thứ Hai tuần tới.",
+    "phase": "pause_normal",
+    "startSec": 150.38,
+    "endSec": 154.63
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_school_p10",
+    "hi": "चलो, साथ मिलकर अभ्यास करते हैं।",
+    "ro": "calo, sāth milkar abhyās karte haĩ.",
+    "vi": "Nào, chúng ta hãy cùng nhau ôn tập nhé.",
+    "phase": "slow",
+    "startSec": 154.63,
+    "endSec": 159.93
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_school_p10",
+    "hi": "चलो, साथ मिलकर अभ्यास करते हैं।",
+    "ro": "calo, sāth milkar abhyās karte haĩ.",
+    "vi": "Nào, chúng ta hãy cùng nhau ôn tập nhé.",
+    "phase": "pause_slow",
+    "startSec": 159.93,
+    "endSec": 165.87
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_school_p10",
+    "hi": "चलो, साथ मिलकर अभ्यास करते हैं।",
+    "ro": "calo, sāth milkar abhyās karte haĩ.",
+    "vi": "Nào, chúng ta hãy cùng nhau ôn tập nhé.",
+    "phase": "normal",
+    "startSec": 165.87,
+    "endSec": 169.88
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_school_p10",
+    "hi": "चलो, साथ मिलकर अभ्यास करते हैं।",
+    "ro": "calo, sāth milkar abhyās karte haĩ.",
+    "vi": "Nào, chúng ta hãy cùng nhau ôn tập nhé.",
+    "phase": "pause_normal",
+    "startSec": 169.88,
+    "endSec": 174.21
+  }
+]

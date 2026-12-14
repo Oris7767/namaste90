@@ -1,0 +1,402 @@
+[
+  {
+    "index": 0,
+    "exampleId": "comm_market_p1",
+    "hi": "भैया, यह कितने का है?",
+    "ro": "bhaiyā, yah kitne kā hai?",
+    "vi": "Anh ơi, cái này giá bao nhiêu tiền?",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.91
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_market_p1",
+    "hi": "भैया, यह कितने का है?",
+    "ro": "bhaiyā, yah kitne kā hai?",
+    "vi": "Anh ơi, cái này giá bao nhiêu tiền?",
+    "phase": "pause_slow",
+    "startSec": 3.91,
+    "endSec": 8.29
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_market_p1",
+    "hi": "भैया, यह कितने का है?",
+    "ro": "bhaiyā, yah kitne kā hai?",
+    "vi": "Anh ơi, cái này giá bao nhiêu tiền?",
+    "phase": "normal",
+    "startSec": 8.29,
+    "endSec": 11.24
+  },
+  {
+    "index": 0,
+    "exampleId": "comm_market_p1",
+    "hi": "भैया, यह कितने का है?",
+    "ro": "bhaiyā, yah kitne kā hai?",
+    "vi": "Anh ơi, cái này giá bao nhiêu tiền?",
+    "phase": "pause_normal",
+    "startSec": 11.24,
+    "endSec": 14.43
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_market_p2",
+    "hi": "इसका सही दाम क्या है?",
+    "ro": "iskā sahī dām kyā hai?",
+    "vi": "Giá chuẩn của món này là bao nhiêu?",
+    "phase": "slow",
+    "startSec": 14.43,
+    "endSec": 17.99
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_market_p2",
+    "hi": "इसका सही दाम क्या है?",
+    "ro": "iskā sahī dām kyā hai?",
+    "vi": "Giá chuẩn của món này là bao nhiêu?",
+    "phase": "pause_slow",
+    "startSec": 17.99,
+    "endSec": 21.97
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_market_p2",
+    "hi": "इसका सही दाम क्या है?",
+    "ro": "iskā sahī dām kyā hai?",
+    "vi": "Giá chuẩn của món này là bao nhiêu?",
+    "phase": "normal",
+    "startSec": 21.97,
+    "endSec": 24.65
+  },
+  {
+    "index": 1,
+    "exampleId": "comm_market_p2",
+    "hi": "इसका सही दाम क्या है?",
+    "ro": "iskā sahī dām kyā hai?",
+    "vi": "Giá chuẩn của món này là bao nhiêu?",
+    "phase": "pause_normal",
+    "startSec": 24.65,
+    "endSec": 27.55
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_market_p3",
+    "hi": "यह तो बहुत महँगा है, थोड़ा कम कीजिए।",
+    "ro": "yah to bahut mahãgā hai, thoṛā kam kījie.",
+    "vi": "Cái này đắt quá, bớt giá xuống một chút đi ạ.",
+    "phase": "slow",
+    "startSec": 27.55,
+    "endSec": 33.07
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_market_p3",
+    "hi": "यह तो बहुत महँगा है, थोड़ा कम कीजिए।",
+    "ro": "yah to bahut mahãgā hai, thoṛā kam kījie.",
+    "vi": "Cái này đắt quá, bớt giá xuống một chút đi ạ.",
+    "phase": "pause_slow",
+    "startSec": 33.07,
+    "endSec": 39.25
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_market_p3",
+    "hi": "यह तो बहुत महँगा है, थोड़ा कम कीजिए।",
+    "ro": "yah to bahut mahãgā hai, thoṛā kam kījie.",
+    "vi": "Cái này đắt quá, bớt giá xuống một chút đi ạ.",
+    "phase": "normal",
+    "startSec": 39.25,
+    "endSec": 43.41
+  },
+  {
+    "index": 2,
+    "exampleId": "comm_market_p3",
+    "hi": "यह तो बहुत महँगा है, थोड़ा कम कीजिए।",
+    "ro": "yah to bahut mahãgā hai, thoṛā kam kījie.",
+    "vi": "Cái này đắt quá, bớt giá xuống một chút đi ạ.",
+    "phase": "pause_normal",
+    "startSec": 43.41,
+    "endSec": 47.89
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_market_p4",
+    "hi": "क्या आपके पास दूसरा रंग है?",
+    "ro": "kyā āpke pās dūsrā raṅg hai?",
+    "vi": "Cửa hàng có màu khác không?",
+    "phase": "slow",
+    "startSec": 47.89,
+    "endSec": 52.04
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_market_p4",
+    "hi": "क्या आपके पास दूसरा रंग है?",
+    "ro": "kyā āpke pās dūsrā raṅg hai?",
+    "vi": "Cửa hàng có màu khác không?",
+    "phase": "pause_slow",
+    "startSec": 52.04,
+    "endSec": 56.69
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_market_p4",
+    "hi": "क्या आपके पास दूसरा रंग है?",
+    "ro": "kyā āpke pās dūsrā raṅg hai?",
+    "vi": "Cửa hàng có màu khác không?",
+    "phase": "normal",
+    "startSec": 56.69,
+    "endSec": 59.81
+  },
+  {
+    "index": 3,
+    "exampleId": "comm_market_p4",
+    "hi": "क्या आपके पास दूसरा रंग है?",
+    "ro": "kyā āpke pās dūsrā raṅg hai?",
+    "vi": "Cửa hàng có màu khác không?",
+    "phase": "pause_normal",
+    "startSec": 59.81,
+    "endSec": 63.18
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_market_p5",
+    "hi": "कृपया एक किलो ताज़े आम दीजिए।",
+    "ro": "kṛpayā ek kilo tāze ām dījie.",
+    "vi": "Làm ơn cho tôi một ký xoài tươi.",
+    "phase": "slow",
+    "startSec": 63.18,
+    "endSec": 67.86
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_market_p5",
+    "hi": "कृपया एक किलो ताज़े आम दीजिए।",
+    "ro": "kṛpayā ek kilo tāze ām dījie.",
+    "vi": "Làm ơn cho tôi một ký xoài tươi.",
+    "phase": "pause_slow",
+    "startSec": 67.86,
+    "endSec": 73.1
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_market_p5",
+    "hi": "कृपया एक किलो ताज़े आम दीजिए।",
+    "ro": "kṛpayā ek kilo tāze ām dījie.",
+    "vi": "Làm ơn cho tôi một ký xoài tươi.",
+    "phase": "normal",
+    "startSec": 73.1,
+    "endSec": 76.63
+  },
+  {
+    "index": 4,
+    "exampleId": "comm_market_p5",
+    "hi": "कृपया एक किलो ताज़े आम दीजिए।",
+    "ro": "kṛpayā ek kilo tāze ām dījie.",
+    "vi": "Làm ơn cho tôi một ký xoài tươi.",
+    "phase": "pause_normal",
+    "startSec": 76.63,
+    "endSec": 80.44
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_market_p6",
+    "hi": "केले तुम कैसे दे रहे हो?",
+    "ro": "kele tum kaise de rahe ho?",
+    "vi": "Chuối bạn đang bán giá thế nào đấy?",
+    "phase": "slow",
+    "startSec": 80.44,
+    "endSec": 84.25
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_market_p6",
+    "hi": "केले तुम कैसे दे रहे हो?",
+    "ro": "kele tum kaise de rahe ho?",
+    "vi": "Chuối bạn đang bán giá thế nào đấy?",
+    "phase": "pause_slow",
+    "startSec": 84.25,
+    "endSec": 88.52
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_market_p6",
+    "hi": "केले तुम कैसे दे रहे हो?",
+    "ro": "kele tum kaise de rahe ho?",
+    "vi": "Chuối bạn đang bán giá thế nào đấy?",
+    "phase": "normal",
+    "startSec": 88.52,
+    "endSec": 91.4
+  },
+  {
+    "index": 5,
+    "exampleId": "comm_market_p6",
+    "hi": "केले तुम कैसे दे रहे हो?",
+    "ro": "kele tum kaise de rahe ho?",
+    "vi": "Chuối bạn đang bán giá thế nào đấy?",
+    "phase": "pause_normal",
+    "startSec": 91.4,
+    "endSec": 94.51
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_market_p7",
+    "hi": "मैं सिर्फ़ देख रहा हूँ, धन्यवाद।",
+    "ro": "maĩ sirf dekh rahā hū̃, dhanyavād.",
+    "vi": "Tôi chỉ xem qua thôi, cảm ơn.",
+    "phase": "slow",
+    "startSec": 94.51,
+    "endSec": 99.55
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_market_p7",
+    "hi": "मैं सिर्फ़ देख रहा हूँ, धन्यवाद।",
+    "ro": "maĩ sirf dekh rahā hū̃, dhanyavād.",
+    "vi": "Tôi chỉ xem qua thôi, cảm ơn.",
+    "phase": "pause_slow",
+    "startSec": 99.55,
+    "endSec": 105.19
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_market_p7",
+    "hi": "मैं सिर्फ़ देख रहा हूँ, धन्यवाद।",
+    "ro": "maĩ sirf dekh rahā hū̃, dhanyavād.",
+    "vi": "Tôi chỉ xem qua thôi, cảm ơn.",
+    "phase": "normal",
+    "startSec": 105.19,
+    "endSec": 108.98
+  },
+  {
+    "index": 6,
+    "exampleId": "comm_market_p7",
+    "hi": "मैं सिर्फ़ देख रहा हूँ, धन्यवाद।",
+    "ro": "maĩ sirf dekh rahā hū̃, dhanyavād.",
+    "vi": "Tôi chỉ xem qua thôi, cảm ơn.",
+    "phase": "pause_normal",
+    "startSec": 108.98,
+    "endSec": 113.08
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_market_p8",
+    "hi": "कुल मिलाकर कितना हुआ?",
+    "ro": "kul milākar kitnā huā?",
+    "vi": "Tính tổng cộng tất cả là bao nhiêu tiền?",
+    "phase": "slow",
+    "startSec": 113.08,
+    "endSec": 116.52
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_market_p8",
+    "hi": "कुल मिलाकर कितना हुआ?",
+    "ro": "kul milākar kitnā huā?",
+    "vi": "Tính tổng cộng tất cả là bao nhiêu tiền?",
+    "phase": "pause_slow",
+    "startSec": 116.52,
+    "endSec": 120.36
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_market_p8",
+    "hi": "कुल मिलाकर कितना हुआ?",
+    "ro": "kul milākar kitnā huā?",
+    "vi": "Tính tổng cộng tất cả là bao nhiêu tiền?",
+    "phase": "normal",
+    "startSec": 120.36,
+    "endSec": 122.95
+  },
+  {
+    "index": 7,
+    "exampleId": "comm_market_p8",
+    "hi": "कुल मिलाकर कितना हुआ?",
+    "ro": "kul milākar kitnā huā?",
+    "vi": "Tính tổng cộng tất cả là bao nhiêu tiền?",
+    "phase": "pause_normal",
+    "startSec": 122.95,
+    "endSec": 125.75
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_market_p9",
+    "hi": "मेरे पास खुले पैसे नहीं हैं।",
+    "ro": "mere pās khule paise nahī̃ haĩ.",
+    "vi": "Tôi không có tiền lẻ.",
+    "phase": "slow",
+    "startSec": 125.75,
+    "endSec": 130.21
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_market_p9",
+    "hi": "मेरे पास खुले पैसे नहीं हैं।",
+    "ro": "mere pās khule paise nahī̃ haĩ.",
+    "vi": "Tôi không có tiền lẻ.",
+    "phase": "pause_slow",
+    "startSec": 130.21,
+    "endSec": 135.21
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_market_p9",
+    "hi": "मेरे पास खुले पैसे नहीं हैं।",
+    "ro": "mere pās khule paise nahī̃ haĩ.",
+    "vi": "Tôi không có tiền lẻ.",
+    "phase": "normal",
+    "startSec": 135.21,
+    "endSec": 138.57
+  },
+  {
+    "index": 8,
+    "exampleId": "comm_market_p9",
+    "hi": "मेरे पास खुले पैसे नहीं हैं।",
+    "ro": "mere pās khule paise nahī̃ haĩ.",
+    "vi": "Tôi không có tiền lẻ.",
+    "phase": "pause_normal",
+    "startSec": 138.57,
+    "endSec": 142.2
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_market_p10",
+    "hi": "क्या यहाँ कार्ड या यूपीआई चलता है?",
+    "ro": "kyā yahā̃ kārḍ yā yūpīāī caltā hai?",
+    "vi": "Ở đây có nhận thẻ hoặc thanh toán UPI không?",
+    "phase": "slow",
+    "startSec": 142.2,
+    "endSec": 146.81
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_market_p10",
+    "hi": "क्या यहाँ कार्ड या यूपीआई चलता है?",
+    "ro": "kyā yahā̃ kārḍ yā yūpīāī caltā hai?",
+    "vi": "Ở đây có nhận thẻ hoặc thanh toán UPI không?",
+    "phase": "pause_slow",
+    "startSec": 146.81,
+    "endSec": 151.97
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_market_p10",
+    "hi": "क्या यहाँ कार्ड या यूपीआई चलता है?",
+    "ro": "kyā yahā̃ kārḍ yā yūpīāī caltā hai?",
+    "vi": "Ở đây có nhận thẻ hoặc thanh toán UPI không?",
+    "phase": "normal",
+    "startSec": 151.97,
+    "endSec": 155.45
+  },
+  {
+    "index": 9,
+    "exampleId": "comm_market_p10",
+    "hi": "क्या यहाँ कार्ड या यूपीआई चलता है?",
+    "ro": "kyā yahā̃ kārḍ yā yūpīāī caltā hai?",
+    "vi": "Ở đây có nhận thẻ hoặc thanh toán UPI không?",
+    "phase": "pause_normal",
+    "startSec": 155.45,
+    "endSec": 159.21
+  }
+]

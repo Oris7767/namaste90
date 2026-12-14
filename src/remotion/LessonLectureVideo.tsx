@@ -10,6 +10,8 @@ import {
   useVideoConfig,
 } from "remotion";
 import type { Lesson } from "../types/curriculum";
+import { extractArticulationTimeline } from "../lib/hindiPhonetics";
+import { ArticulatoryDiagram } from "./ArticulatoryDiagram";
 
 export interface LessonVideoProps {
   lesson: Lesson;
@@ -330,12 +332,21 @@ const ExampleSlide: React.FC<{
     extrapolateRight: "clamp",
   });
 
+  // Dynamic syllable-to-phoneme articulatory sync + karaoke word highlight
+  const articTimeline = extractArticulationTimeline(ex.hi);
+  const words = ex.hi.split(" ");
+  const activeRatio = Math.min(0.999, (frame % listenEnd) / listenEnd);
+  const activeTarget =
+    articTimeline[Math.floor(activeRatio * articTimeline.length)] ?? articTimeline[0];
+  const activeWordIdx = Math.floor(activeRatio * words.length);
+  const pulse = (Math.sin(frame * 0.45) + 1) / 2;
+
   return (
     <AbsoluteFill
       style={{
         backgroundColor: "#ffffff",
         color: "#111111",
-        padding: "64px 88px",
+        padding: "56px 76px",
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
@@ -345,94 +356,118 @@ const ExampleSlide: React.FC<{
 
       <MastheadBar
         lesson={lesson}
-        sectionLabel={`PHẦN III · LUYỆN NGHE – NHẠI CÂU ${index + 1} / 4`}
+        sectionLabel={`PHẦN III · LUYỆN NGHE – NHẠI & KHẨU HÌNH · CÂU ${index + 1} / 4`}
       />
 
       <div
         style={{
           flex: 1,
           display: "flex",
-          flexDirection: "column",
-          justifyContent: "center",
+          alignItems: "center",
+          gap: 52,
           opacity: enter,
           transform: `translateY(${interpolate(enter, [0, 1], [18, 0])}px)`,
         }}
       >
-        <div
-          style={{
-            display: "inline-flex",
-            alignSelf: "flex-start",
-            padding: "8px 18px",
-            border: "1px solid #111111",
-            backgroundColor: isShadowingPhase ? "#111111" : "#ffffff",
-            color: isShadowingPhase ? "#ffffff" : "#111111",
-            fontFamily: "'IBM Plex Mono', monospace",
-            fontSize: 19,
-            letterSpacing: "0.1em",
-            textTransform: "uppercase",
-            marginBottom: 32,
-          }}
-        >
-          {isShadowingPhase
-            ? "ĐẾN LƯỢT BẠN · ĐỌC TO THEO MẪU (SHADOWING)"
-            : "NGHE MẪU BẢN XỨ (HI-IN NEURAL)"}
+        {/* Left: Sentence + Karaoke Highlight + Gloss */}
+        <div style={{ flex: 1.25, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+          <div
+            style={{
+              display: "inline-flex",
+              alignSelf: "flex-start",
+              padding: "8px 18px",
+              border: "1.5px solid #111111",
+              backgroundColor: isShadowingPhase ? "#111111" : "#ffffff",
+              color: isShadowingPhase ? "#ffffff" : "#111111",
+              fontFamily: "'IBM Plex Mono', monospace",
+              fontSize: 18,
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              marginBottom: 28,
+            }}
+          >
+            {isShadowingPhase
+              ? "ĐẾN LƯỢT BẠN · NHẠI LẠI THEO KHẨU HÌNH"
+              : "NGHE MẪU BẢN XỨ · QUAN SÁT VỊ TRÍ LƯỠI"}
+          </div>
+
+          {showDevanagari && (
+            <div
+              style={{
+                fontFamily: "'Noto Serif Devanagari', 'Noto Sans Devanagari', serif",
+                fontSize: 64,
+                fontWeight: 700,
+                lineHeight: 1.42,
+                color: "#0a0a0a",
+                marginBottom: 22,
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "8px 16px",
+              }}
+            >
+              {words.map((w, wIdx) => {
+                const isCur = wIdx === activeWordIdx;
+                return (
+                  <span
+                    key={wIdx}
+                    style={{
+                      padding: "2px 8px",
+                      backgroundColor: isCur ? "#111111" : "transparent",
+                      color: isCur ? "#ffffff" : "#0a0a0a",
+                    }}
+                  >
+                    {w}
+                  </span>
+                );
+              })}
+            </div>
+          )}
+
+          {showRoman && (
+            <div
+              style={{
+                fontFamily: "'IBM Plex Mono', monospace",
+                fontSize: 28,
+                color: "#3f3f46",
+                marginBottom: 20,
+              }}
+            >
+              {ex.ro}
+            </div>
+          )}
+
+          {showVietnamese && (
+            <div
+              style={{
+                fontFamily: "'Newsreader', 'Noto Serif', Georgia, serif",
+                fontSize: 34,
+                color: "#111111",
+                borderLeft: "4px solid #111111",
+                paddingLeft: 24,
+                marginBottom: 20,
+              }}
+            >
+              {ex.vi}
+            </div>
+          )}
+
+          {ex.gloss && (
+            <div
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontSize: 20,
+                color: "#52525b",
+              }}
+            >
+              Phân tích hình thái: {ex.gloss}
+            </div>
+          )}
         </div>
 
-        {showDevanagari && (
-          <div
-            style={{
-              fontFamily: "'Noto Serif Devanagari', 'Noto Sans Devanagari', serif",
-              fontSize: 72,
-              fontWeight: 700,
-              lineHeight: 1.38,
-              color: "#0a0a0a",
-              marginBottom: 24,
-            }}
-          >
-            {ex.hi}
-          </div>
-        )}
-
-        {showRoman && (
-          <div
-            style={{
-              fontFamily: "'IBM Plex Mono', monospace",
-              fontSize: 32,
-              color: "#3f3f46",
-              marginBottom: 24,
-            }}
-          >
-            {ex.ro}
-          </div>
-        )}
-
-        {showVietnamese && (
-          <div
-            style={{
-              fontFamily: "'Newsreader', 'Noto Serif', Georgia, serif",
-              fontSize: 38,
-              color: "#111111",
-              borderLeft: "4px solid #111111",
-              paddingLeft: 28,
-              marginBottom: 24,
-            }}
-          >
-            {ex.vi}
-          </div>
-        )}
-
-        {ex.gloss && (
-          <div
-            style={{
-              fontFamily: "'Inter', sans-serif",
-              fontSize: 22,
-              color: "#52525b",
-              marginTop: 8,
-            }}
-          >
-            Phân tích hình thái: {ex.gloss}
-          </div>
-        )}
+        {/* Right: Live Animated Sagittal Vocal Tract & Front Lip Aperture */}
+        <div style={{ width: 610, flexShrink: 0 }}>
+          <ArticulatoryDiagram target={activeTarget} pulse={pulse} />
+        </div>
       </div>
 
       <div>
@@ -446,7 +481,7 @@ const ExampleSlide: React.FC<{
             marginBottom: 10,
           }}
         >
-          <span>MẪU CÂU 0{index + 1}</span>
+          <span>MẪU CÂU 0{index + 1} · ÂM ĐANG PHÁT: {activeTarget.symbol} ({activeTarget.labelVi})</span>
           <span>{isShadowingPhase ? "KHOẢNG NGHỈ NHẠI LẠI" : "ĐANG PHÁT AUDIO BẢN XỨ"}</span>
         </div>
         <div style={{ width: "100%", height: 6, backgroundColor: "#e4e4e7" }}>
@@ -459,7 +494,7 @@ const ExampleSlide: React.FC<{
           />
         </div>
       </div>
-    </AbsoluteFill>
+    </AbsoluteFill >
   );
 };
 
