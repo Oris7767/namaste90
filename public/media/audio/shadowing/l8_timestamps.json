@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l8_ex1",
+    "hi": "यह कमरा बहुत बड़ा है, दूसरे कमरे छोटे हैं।",
+    "ro": "yah kamrā bahut baṛā hai, dūsre kamre choṭe haĩ.",
+    "vi": "Căn phòng này rất to, các phòng khác nhỏ.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.5
+  },
+  {
+    "index": 0,
+    "exampleId": "l8_ex1",
+    "hi": "यह कमरा बहुत बड़ा है, दूसरे कमरे छोटे हैं।",
+    "ro": "yah kamrā bahut baṛā hai, dūsre kamre choṭe haĩ.",
+    "vi": "Căn phòng này rất to, các phòng khác nhỏ.",
+    "phase": "pause_slow",
+    "startSec": 6.5,
+    "endSec": 13.98
+  },
+  {
+    "index": 0,
+    "exampleId": "l8_ex1",
+    "hi": "यह कमरा बहुत बड़ा है, दूसरे कमरे छोटे हैं।",
+    "ro": "yah kamrā bahut baṛā hai, dūsre kamre choṭe haĩ.",
+    "vi": "Căn phòng này rất to, các phòng khác nhỏ.",
+    "phase": "normal",
+    "startSec": 13.98,
+    "endSec": 18.81
+  },
+  {
+    "index": 0,
+    "exampleId": "l8_ex1",
+    "hi": "यह कमरा बहुत बड़ा है, दूसरे कमरे छोटे हैं।",
+    "ro": "yah kamrā bahut baṛā hai, dūsre kamre choṭe haĩ.",
+    "vi": "Căn phòng này rất to, các phòng khác nhỏ.",
+    "phase": "pause_normal",
+    "startSec": 18.81,
+    "endSec": 24.12
+  },
+  {
+    "index": 1,
+    "exampleId": "l8_ex2",
+    "hi": "यहाँ एक मेज़ और दो कुर्सियाँ हैं।",
+    "ro": "yahā̃ ek mez aur do kursiyā̃ haĩ.",
+    "vi": "Ở đây có một cái bàn và hai cái ghế.",
+    "phase": "slow",
+    "startSec": 24.12,
+    "endSec": 29.57
+  },
+  {
+    "index": 1,
+    "exampleId": "l8_ex2",
+    "hi": "यहाँ एक मेज़ और दो कुर्सियाँ हैं।",
+    "ro": "yahā̃ ek mez aur do kursiyā̃ haĩ.",
+    "vi": "Ở đây có một cái bàn và hai cái ghế.",
+    "phase": "pause_slow",
+    "startSec": 29.57,
+    "endSec": 35.84
+  },
+  {
+    "index": 1,
+    "exampleId": "l8_ex2",
+    "hi": "यहाँ एक मेज़ और दो कुर्सियाँ हैं।",
+    "ro": "yahā̃ ek mez aur do kursiyā̃ haĩ.",
+    "vi": "Ở đây có một cái bàn và hai cái ghế.",
+    "phase": "normal",
+    "startSec": 35.84,
+    "endSec": 39.89
+  },
+  {
+    "index": 1,
+    "exampleId": "l8_ex2",
+    "hi": "यहाँ एक मेज़ और दो कुर्सियाँ हैं।",
+    "ro": "yahā̃ ek mez aur do kursiyā̃ haĩ.",
+    "vi": "Ở đây có một cái bàn và hai cái ghế.",
+    "phase": "pause_normal",
+    "startSec": 39.89,
+    "endSec": 44.35
+  },
+  {
+    "index": 2,
+    "exampleId": "l8_ex3",
+    "hi": "वे किताबें सस्ती और अच्छी हैं।",
+    "ro": "ve kitābẽ sastī aur acchī haĩ.",
+    "vi": "Những quyển sách kia rẻ và hay.",
+    "phase": "slow",
+    "startSec": 44.35,
+    "endSec": 49.73
+  },
+  {
+    "index": 2,
+    "exampleId": "l8_ex3",
+    "hi": "वे किताबें सस्ती और अच्छी हैं।",
+    "ro": "ve kitābẽ sastī aur acchī haĩ.",
+    "vi": "Những quyển sách kia rẻ và hay.",
+    "phase": "pause_slow",
+    "startSec": 49.73,
+    "endSec": 55.91
+  },
+  {
+    "index": 2,
+    "exampleId": "l8_ex3",
+    "hi": "वे किताबें सस्ती और अच्छी हैं।",
+    "ro": "ve kitābẽ sastī aur acchī haĩ.",
+    "vi": "Những quyển sách kia rẻ và hay.",
+    "phase": "normal",
+    "startSec": 55.91,
+    "endSec": 59.92
+  },
+  {
+    "index": 2,
+    "exampleId": "l8_ex3",
+    "hi": "वे किताबें सस्ती और अच्छी हैं।",
+    "ro": "ve kitābẽ sastī aur acchī haĩ.",
+    "vi": "Những quyển sách kia rẻ và hay.",
+    "phase": "pause_normal",
+    "startSec": 59.92,
+    "endSec": 64.33
+  },
+  {
+    "index": 3,
+    "exampleId": "l8_ex4",
+    "hi": "दोनों मकान साफ़ और हवादार हैं।",
+    "ro": "donõ makān sāf aur havādār haĩ.",
+    "vi": "Cả hai ngôi nhà đều sạch và thoáng mát.",
+    "phase": "slow",
+    "startSec": 64.33,
+    "endSec": 69.7
+  },
+  {
+    "index": 3,
+    "exampleId": "l8_ex4",
+    "hi": "दोनों मकान साफ़ और हवादार हैं।",
+    "ro": "donõ makān sāf aur havādār haĩ.",
+    "vi": "Cả hai ngôi nhà đều sạch và thoáng mát.",
+    "phase": "pause_slow",
+    "startSec": 69.7,
+    "endSec": 75.88
+  },
+  {
+    "index": 3,
+    "exampleId": "l8_ex4",
+    "hi": "दोनों मकान साफ़ और हवादार हैं।",
+    "ro": "donõ makān sāf aur havādār haĩ.",
+    "vi": "Cả hai ngôi nhà đều sạch và thoáng mát.",
+    "phase": "normal",
+    "startSec": 75.88,
+    "endSec": 79.89
+  },
+  {
+    "index": 3,
+    "exampleId": "l8_ex4",
+    "hi": "दोनों मकान साफ़ और हवादार हैं।",
+    "ro": "donõ makān sāf aur havādār haĩ.",
+    "vi": "Cả hai ngôi nhà đều sạch và thoáng mát.",
+    "phase": "pause_normal",
+    "startSec": 79.89,
+    "endSec": 84.3
+  }
+]

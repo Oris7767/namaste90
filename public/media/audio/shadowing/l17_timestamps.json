@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l17_ex1",
+    "hi": "मैं कल दफ़्तर में था।",
+    "ro": "maĩ kal daftar mẽ thā.",
+    "vi": "Hôm qua tôi đã ở văn phòng (nam nói).",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.29
+  },
+  {
+    "index": 0,
+    "exampleId": "l17_ex1",
+    "hi": "मैं कल दफ़्तर में था।",
+    "ro": "maĩ kal daftar mẽ thā.",
+    "vi": "Hôm qua tôi đã ở văn phòng (nam nói).",
+    "phase": "pause_slow",
+    "startSec": 3.29,
+    "endSec": 7.07
+  },
+  {
+    "index": 0,
+    "exampleId": "l17_ex1",
+    "hi": "मैं कल दफ़्तर में था।",
+    "ro": "maĩ kal daftar mẽ thā.",
+    "vi": "Hôm qua tôi đã ở văn phòng (nam nói).",
+    "phase": "normal",
+    "startSec": 7.07,
+    "endSec": 9.52
+  },
+  {
+    "index": 0,
+    "exampleId": "l17_ex1",
+    "hi": "मैं कल दफ़्तर में था।",
+    "ro": "maĩ kal daftar mẽ thā.",
+    "vi": "Hôm qua tôi đã ở văn phòng (nam nói).",
+    "phase": "pause_normal",
+    "startSec": 9.52,
+    "endSec": 12.21
+  },
+  {
+    "index": 1,
+    "exampleId": "l17_ex2",
+    "hi": "संगीता कल कॉलेज में नहीं थी।",
+    "ro": "saṅgītā kal kŏlej mẽ nahī̃ thī.",
+    "vi": "Hôm qua Sangeeta đã không ở trường đại học.",
+    "phase": "slow",
+    "startSec": 12.21,
+    "endSec": 16.57
+  },
+  {
+    "index": 1,
+    "exampleId": "l17_ex2",
+    "hi": "संगीता कल कॉलेज में नहीं थी।",
+    "ro": "saṅgītā kal kŏlej mẽ nahī̃ thī.",
+    "vi": "Hôm qua Sangeeta đã không ở trường đại học.",
+    "phase": "pause_slow",
+    "startSec": 16.57,
+    "endSec": 21.59
+  },
+  {
+    "index": 1,
+    "exampleId": "l17_ex2",
+    "hi": "संगीता कल कॉलेज में नहीं थी।",
+    "ro": "saṅgītā kal kŏlej mẽ nahī̃ thī.",
+    "vi": "Hôm qua Sangeeta đã không ở trường đại học.",
+    "phase": "normal",
+    "startSec": 21.59,
+    "endSec": 24.83
+  },
+  {
+    "index": 1,
+    "exampleId": "l17_ex2",
+    "hi": "संगीता कल कॉलेज में नहीं थी।",
+    "ro": "saṅgītā kal kŏlej mẽ nahī̃ thī.",
+    "vi": "Hôm qua Sangeeta đã không ở trường đại học.",
+    "phase": "pause_normal",
+    "startSec": 24.83,
+    "endSec": 28.39
+  },
+  {
+    "index": 2,
+    "exampleId": "l17_ex3",
+    "hi": "जब तुम आए, मैं चाय पी रहा था।",
+    "ro": "jab tum āe, maĩ cāy pī rahā thā.",
+    "vi": "Khi cậu đến, tôi đang uống trà.",
+    "phase": "slow",
+    "startSec": 28.39,
+    "endSec": 33.43
+  },
+  {
+    "index": 2,
+    "exampleId": "l17_ex3",
+    "hi": "जब तुम आए, मैं चाय पी रहा था।",
+    "ro": "jab tum āe, maĩ cāy pī rahā thā.",
+    "vi": "Khi cậu đến, tôi đang uống trà.",
+    "phase": "pause_slow",
+    "startSec": 33.43,
+    "endSec": 39.23
+  },
+  {
+    "index": 2,
+    "exampleId": "l17_ex3",
+    "hi": "जब तुम आए, मैं चाय पी रहा था।",
+    "ro": "jab tum āe, maĩ cāy pī rahā thā.",
+    "vi": "Khi cậu đến, tôi đang uống trà.",
+    "phase": "normal",
+    "startSec": 39.23,
+    "endSec": 42.98
+  },
+  {
+    "index": 2,
+    "exampleId": "l17_ex3",
+    "hi": "जब तुम आए, मैं चाय पी रहा था।",
+    "ro": "jab tum āe, maĩ cāy pī rahā thā.",
+    "vi": "Khi cậu đến, tôi đang uống trà.",
+    "phase": "pause_normal",
+    "startSec": 42.98,
+    "endSec": 47.1
+  },
+  {
+    "index": 3,
+    "exampleId": "l17_ex4",
+    "hi": "पिताजी पहले कॉलेज में पढ़ाते थे।",
+    "ro": "pitājī pahle kŏlej mẽ paṛhāte थे।",
+    "vi": "Trước đây cha tôi từng dạy ở trường đại học.",
+    "phase": "slow",
+    "startSec": 47.1,
+    "endSec": 51.83
+  },
+  {
+    "index": 3,
+    "exampleId": "l17_ex4",
+    "hi": "पिताजी पहले कॉलेज में पढ़ाते थे।",
+    "ro": "pitājī pahle kŏlej mẽ paṛhāte थे।",
+    "vi": "Trước đây cha tôi từng dạy ở trường đại học.",
+    "phase": "pause_slow",
+    "startSec": 51.83,
+    "endSec": 57.27
+  },
+  {
+    "index": 3,
+    "exampleId": "l17_ex4",
+    "hi": "पिताजी पहले कॉलेज में पढ़ाते थे।",
+    "ro": "pitājī pahle kŏlej mẽ paṛhāte थे।",
+    "vi": "Trước đây cha tôi từng dạy ở trường đại học.",
+    "phase": "normal",
+    "startSec": 57.27,
+    "endSec": 60.77
+  },
+  {
+    "index": 3,
+    "exampleId": "l17_ex4",
+    "hi": "पिताजी पहले कॉलेज में पढ़ाते थे।",
+    "ro": "pitājī pahle kŏlej mẽ paṛhāte थे।",
+    "vi": "Trước đây cha tôi từng dạy ở trường đại học.",
+    "phase": "pause_normal",
+    "startSec": 60.77,
+    "endSec": 64.62
+  }
+]

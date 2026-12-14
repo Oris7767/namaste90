@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l2_ex1",
+    "hi": "किताब मेज़ पर है।",
+    "ro": "kitāb mez par hai.",
+    "vi": "Quyển sách ở trên bàn.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.82
+  },
+  {
+    "index": 0,
+    "exampleId": "l2_ex1",
+    "hi": "किताब मेज़ पर है।",
+    "ro": "kitāb mez par hai.",
+    "vi": "Quyển sách ở trên bàn.",
+    "phase": "pause_slow",
+    "startSec": 3.82,
+    "endSec": 8.21
+  },
+  {
+    "index": 0,
+    "exampleId": "l2_ex1",
+    "hi": "किताब मेज़ पर है।",
+    "ro": "kitāb mez par hai.",
+    "vi": "Quyển sách ở trên bàn.",
+    "phase": "normal",
+    "startSec": 8.21,
+    "endSec": 11.04
+  },
+  {
+    "index": 0,
+    "exampleId": "l2_ex1",
+    "hi": "किताब मेज़ पर है।",
+    "ro": "kitāb mez par hai.",
+    "vi": "Quyển sách ở trên bàn.",
+    "phase": "pause_normal",
+    "startSec": 11.04,
+    "endSec": 14.16
+  },
+  {
+    "index": 1,
+    "exampleId": "l2_ex2",
+    "hi": "मेरा कमरा साफ़ है।",
+    "ro": "merā kamrā sāf hai.",
+    "vi": "Phòng của tôi sạch sẽ.",
+    "phase": "slow",
+    "startSec": 14.16,
+    "endSec": 18.12
+  },
+  {
+    "index": 1,
+    "exampleId": "l2_ex2",
+    "hi": "मेरा कमरा साफ़ है।",
+    "ro": "merā kamrā sāf hai.",
+    "vi": "Phòng của tôi sạch sẽ.",
+    "phase": "pause_slow",
+    "startSec": 18.12,
+    "endSec": 22.67
+  },
+  {
+    "index": 1,
+    "exampleId": "l2_ex2",
+    "hi": "मेरा कमरा साफ़ है।",
+    "ro": "merā kamrā sāf hai.",
+    "vi": "Phòng của tôi sạch sẽ.",
+    "phase": "normal",
+    "startSec": 22.67,
+    "endSec": 25.6
+  },
+  {
+    "index": 1,
+    "exampleId": "l2_ex2",
+    "hi": "मेरा कमरा साफ़ है।",
+    "ro": "merā kamrā sāf hai.",
+    "vi": "Phòng của tôi sạch sẽ.",
+    "phase": "pause_normal",
+    "startSec": 25.6,
+    "endSec": 28.82
+  },
+  {
+    "index": 2,
+    "exampleId": "l2_ex3",
+    "hi": "यह पानी मीठा है।",
+    "ro": "yah pānī mīṭhā hai.",
+    "vi": "Nước này ngọt.",
+    "phase": "slow",
+    "startSec": 28.82,
+    "endSec": 32.73
+  },
+  {
+    "index": 2,
+    "exampleId": "l2_ex3",
+    "hi": "यह पानी मीठा है।",
+    "ro": "yah pānī mīṭhā hai.",
+    "vi": "Nước này ngọt.",
+    "phase": "pause_slow",
+    "startSec": 32.73,
+    "endSec": 37.23
+  },
+  {
+    "index": 2,
+    "exampleId": "l2_ex3",
+    "hi": "यह पानी मीठा है।",
+    "ro": "yah pānī mīṭhā hai.",
+    "vi": "Nước này ngọt.",
+    "phase": "normal",
+    "startSec": 37.23,
+    "endSec": 40.13
+  },
+  {
+    "index": 2,
+    "exampleId": "l2_ex3",
+    "hi": "यह पानी मीठा है।",
+    "ro": "yah pānī mīṭhā hai.",
+    "vi": "Nước này ngọt.",
+    "phase": "pause_normal",
+    "startSec": 40.13,
+    "endSec": 43.32
+  },
+  {
+    "index": 3,
+    "exampleId": "l2_ex4",
+    "hi": "रुपया यहाँ है।",
+    "ro": "rupayā yahā̃ hai.",
+    "vi": "Tiền rupee ở đây.",
+    "phase": "slow",
+    "startSec": 43.32,
+    "endSec": 46.83
+  },
+  {
+    "index": 3,
+    "exampleId": "l2_ex4",
+    "hi": "रुपया यहाँ है।",
+    "ro": "rupayā yahā̃ hai.",
+    "vi": "Tiền rupee ở đây.",
+    "phase": "pause_slow",
+    "startSec": 46.83,
+    "endSec": 50.86
+  },
+  {
+    "index": 3,
+    "exampleId": "l2_ex4",
+    "hi": "रुपया यहाँ है।",
+    "ro": "rupayā yahā̃ hai.",
+    "vi": "Tiền rupee ở đây.",
+    "phase": "normal",
+    "startSec": 50.86,
+    "endSec": 53.47
+  },
+  {
+    "index": 3,
+    "exampleId": "l2_ex4",
+    "hi": "रुपया यहाँ है।",
+    "ro": "rupayā yahā̃ hai.",
+    "vi": "Tiền rupee ở đây.",
+    "phase": "pause_normal",
+    "startSec": 53.47,
+    "endSec": 56.35
+  }
+]

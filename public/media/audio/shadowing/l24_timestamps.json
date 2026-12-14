@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l24_ex1",
+    "hi": "तीन महीने पहले मैं देवनागरी का एक अक्षर भी नहीं जानता था।",
+    "ro": "tīn mahīne pahle maĩ devanāgarī kā ek akṣar bhī nahī̃ jāntā thā.",
+    "vi": "Ba tháng trước tôi thậm chí không biết một chữ cái Devanagari nào.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 7.3
+  },
+  {
+    "index": 0,
+    "exampleId": "l24_ex1",
+    "hi": "तीन महीने पहले मैं देवनागरी का एक अक्षर भी नहीं जानता था।",
+    "ro": "tīn mahīne pahle maĩ devanāgarī kā ek akṣar bhī nahī̃ jāntā thā.",
+    "vi": "Ba tháng trước tôi thậm chí không biết một chữ cái Devanagari nào.",
+    "phase": "pause_slow",
+    "startSec": 7.3,
+    "endSec": 15.69
+  },
+  {
+    "index": 0,
+    "exampleId": "l24_ex1",
+    "hi": "तीन महीने पहले मैं देवनागरी का एक अक्षर भी नहीं जानता था।",
+    "ro": "tīn mahīne pahle maĩ devanāgarī kā ek akṣar bhī nahī̃ jāntā thā.",
+    "vi": "Ba tháng trước tôi thậm chí không biết một chữ cái Devanagari nào.",
+    "phase": "normal",
+    "startSec": 15.69,
+    "endSec": 21.09
+  },
+  {
+    "index": 0,
+    "exampleId": "l24_ex1",
+    "hi": "तीन महीने पहले मैं देवनागरी का एक अक्षर भी नहीं जानता था।",
+    "ro": "tīn mahīne pahle maĩ devanāgarī kā ek akṣar bhī nahī̃ jāntā thā.",
+    "vi": "Ba tháng trước tôi thậm chí không biết một chữ cái Devanagari nào.",
+    "phase": "pause_normal",
+    "startSec": 21.09,
+    "endSec": 27.03
+  },
+  {
+    "index": 1,
+    "exampleId": "l24_ex2",
+    "hi": "इन नब्बे दिनों में मैंने चौबीस पाठ पूरे कर लिए हैं।",
+    "ro": "in nabbe dinõ mẽ maĩne caubīs pāṭh pūre kar lie haĩ.",
+    "vi": "Trong 90 ngày này tôi đã hoàn thành trọn vẹn 24 bài học.",
+    "phase": "slow",
+    "startSec": 27.03,
+    "endSec": 33.91
+  },
+  {
+    "index": 1,
+    "exampleId": "l24_ex2",
+    "hi": "इन नब्बे दिनों में मैंने चौबीस पाठ पूरे कर लिए हैं।",
+    "ro": "in nabbe dinõ mẽ maĩne caubīs pāṭh pūre kar lie haĩ.",
+    "vi": "Trong 90 ngày này tôi đã hoàn thành trọn vẹn 24 bài học.",
+    "phase": "pause_slow",
+    "startSec": 33.91,
+    "endSec": 41.83
+  },
+  {
+    "index": 1,
+    "exampleId": "l24_ex2",
+    "hi": "इन नब्बे दिनों में मैंने चौबीस पाठ पूरे कर लिए हैं।",
+    "ro": "in nabbe dinõ mẽ maĩne caubīs pāṭh pūre kar lie haĩ.",
+    "vi": "Trong 90 ngày này tôi đã hoàn thành trọn vẹn 24 bài học.",
+    "phase": "normal",
+    "startSec": 41.83,
+    "endSec": 46.95
+  },
+  {
+    "index": 1,
+    "exampleId": "l24_ex2",
+    "hi": "इन नब्बे दिनों में मैंने चौबीस पाठ पूरे कर लिए हैं।",
+    "ro": "in nabbe dinõ mẽ maĩne caubīs pāṭh pūre kar lie haĩ.",
+    "vi": "Trong 90 ngày này tôi đã hoàn thành trọn vẹn 24 bài học.",
+    "phase": "pause_normal",
+    "startSec": 46.95,
+    "endSec": 52.57
+  },
+  {
+    "index": 2,
+    "exampleId": "l24_ex3",
+    "hi": "अब मैं बिना रोमन लिपि के हिन्दी पढ़ और समझ सकता हूँ।",
+    "ro": "ab maĩ binā roman lipi ke hindī paṛh aur samajh saktā hū̃.",
+    "vi": "Bây giờ tôi có thể đọc và hiểu tiếng Hindi mà không cần chữ Latinh.",
+    "phase": "slow",
+    "startSec": 52.57,
+    "endSec": 59.05
+  },
+  {
+    "index": 2,
+    "exampleId": "l24_ex3",
+    "hi": "अब मैं बिना रोमन लिपि के हिन्दी पढ़ और समझ सकता हूँ।",
+    "ro": "ab maĩ binā roman lipi ke hindī paṛh aur samajh saktā hū̃.",
+    "vi": "Bây giờ tôi có thể đọc và hiểu tiếng Hindi mà không cần chữ Latinh.",
+    "phase": "pause_slow",
+    "startSec": 59.05,
+    "endSec": 66.5
+  },
+  {
+    "index": 2,
+    "exampleId": "l24_ex3",
+    "hi": "अब मैं बिना रोमन लिपि के हिन्दी पढ़ और समझ सकता हूँ।",
+    "ro": "ab maĩ binā roman lipi ke hindī paṛh aur samajh saktā hū̃.",
+    "vi": "Bây giờ tôi có thể đọc và hiểu tiếng Hindi mà không cần chữ Latinh.",
+    "phase": "normal",
+    "startSec": 66.5,
+    "endSec": 71.3
+  },
+  {
+    "index": 2,
+    "exampleId": "l24_ex3",
+    "hi": "अब मैं बिना रोमन लिपि के हिन्दी पढ़ और समझ सकता हूँ।",
+    "ro": "ab maĩ binā roman lipi ke hindī paṛh aur samajh saktā hū̃.",
+    "vi": "Bây giờ tôi có thể đọc và hiểu tiếng Hindi mà không cần chữ Latinh.",
+    "phase": "pause_normal",
+    "startSec": 71.3,
+    "endSec": 76.58
+  },
+  {
+    "index": 3,
+    "exampleId": "l24_ex4",
+    "hi": "अगले साल जब मैं भारत जाऊँगा, तो स्थानीय लोगों से हिन्दी में बात करूँगा।",
+    "ro": "agle sāl jab maĩ bhārat jāū̃gā, to sthānīy logõ se hindī mẽ bāt karū̃gā.",
+    "vi": "Năm tới khi tôi sang Ấn Độ, tôi sẽ trò chuyện bằng tiếng Hindi với người bản địa.",
+    "phase": "slow",
+    "startSec": 76.58,
+    "endSec": 84.95
+  },
+  {
+    "index": 3,
+    "exampleId": "l24_ex4",
+    "hi": "अगले साल जब मैं भारत जाऊँगा, तो स्थानीय लोगों से हिन्दी में बात करूँगा।",
+    "ro": "agle sāl jab maĩ bhārat jāū̃gā, to sthānīy logõ se hindī mẽ bāt karū̃gā.",
+    "vi": "Năm tới khi tôi sang Ấn Độ, tôi sẽ trò chuyện bằng tiếng Hindi với người bản địa.",
+    "phase": "pause_slow",
+    "startSec": 84.95,
+    "endSec": 94.58
+  },
+  {
+    "index": 3,
+    "exampleId": "l24_ex4",
+    "hi": "अगले साल जब मैं भारत जाऊँगा, तो स्थानीय लोगों से हिन्दी में बात करूँगा।",
+    "ro": "agle sāl jab maĩ bhārat jāū̃gā, to sthānīy logõ se hindī mẽ bāt karū̃gā.",
+    "vi": "Năm tới khi tôi sang Ấn Độ, tôi sẽ trò chuyện bằng tiếng Hindi với người bản địa.",
+    "phase": "normal",
+    "startSec": 94.58,
+    "endSec": 100.8
+  },
+  {
+    "index": 3,
+    "exampleId": "l24_ex4",
+    "hi": "अगले साल जब मैं भारत जाऊँगा, तो स्थानीय लोगों से हिन्दी में बात करूँगा।",
+    "ro": "agle sāl jab maĩ bhārat jāū̃gā, to sthānīy logõ se hindī mẽ bāt karū̃gā.",
+    "vi": "Năm tới khi tôi sang Ấn Độ, tôi sẽ trò chuyện bằng tiếng Hindi với người bản địa.",
+    "phase": "pause_normal",
+    "startSec": 100.8,
+    "endSec": 107.64
+  }
+]

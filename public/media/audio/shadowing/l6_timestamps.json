@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l6_ex1",
+    "hi": "मैं विद्यार्थी हूँ।",
+    "ro": "maĩ vidyārthī hū̃.",
+    "vi": "Tôi là sinh viên.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.24
+  },
+  {
+    "index": 0,
+    "exampleId": "l6_ex1",
+    "hi": "मैं विद्यार्थी हूँ।",
+    "ro": "maĩ vidyārthī hū̃.",
+    "vi": "Tôi là sinh viên.",
+    "phase": "pause_slow",
+    "startSec": 3.24,
+    "endSec": 6.97
+  },
+  {
+    "index": 0,
+    "exampleId": "l6_ex1",
+    "hi": "मैं विद्यार्थी हूँ।",
+    "ro": "maĩ vidyārthī hū̃.",
+    "vi": "Tôi là sinh viên.",
+    "phase": "normal",
+    "startSec": 6.97,
+    "endSec": 9.37
+  },
+  {
+    "index": 0,
+    "exampleId": "l6_ex1",
+    "hi": "मैं विद्यार्थी हूँ।",
+    "ro": "maĩ vidyārthī hū̃.",
+    "vi": "Tôi là sinh viên.",
+    "phase": "pause_normal",
+    "startSec": 9.37,
+    "endSec": 12.01
+  },
+  {
+    "index": 1,
+    "exampleId": "l6_ex2",
+    "hi": "क्या वह गाड़ी जापानी है?",
+    "ro": "kyā vah gāṛī jāpānī hai?",
+    "vi": "Chiếc xe kia có phải của Nhật không?",
+    "phase": "slow",
+    "startSec": 12.01,
+    "endSec": 16.31
+  },
+  {
+    "index": 1,
+    "exampleId": "l6_ex2",
+    "hi": "क्या वह गाड़ी जापानी है?",
+    "ro": "kyā vah gāṛī jāpānī hai?",
+    "vi": "Chiếc xe kia có phải của Nhật không?",
+    "phase": "pause_slow",
+    "startSec": 16.31,
+    "endSec": 21.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l6_ex2",
+    "hi": "क्या वह गाड़ी जापानी है?",
+    "ro": "kyā vah gāṛī jāpānī hai?",
+    "vi": "Chiếc xe kia có phải của Nhật không?",
+    "phase": "normal",
+    "startSec": 21.25,
+    "endSec": 24.44
+  },
+  {
+    "index": 1,
+    "exampleId": "l6_ex2",
+    "hi": "क्या वह गाड़ी जापानी है?",
+    "ro": "kyā vah gāṛī jāpānī hai?",
+    "vi": "Chiếc xe kia có phải của Nhật không?",
+    "phase": "pause_normal",
+    "startSec": 24.44,
+    "endSec": 27.95
+  },
+  {
+    "index": 2,
+    "exampleId": "l6_ex3",
+    "hi": "हम लोग वियतनाम से हैं।",
+    "ro": "ham log viyatnām se haĩ.",
+    "vi": "Chúng tôi đến từ Việt Nam.",
+    "phase": "slow",
+    "startSec": 27.95,
+    "endSec": 32.53
+  },
+  {
+    "index": 2,
+    "exampleId": "l6_ex3",
+    "hi": "हम लोग वियतनाम से हैं।",
+    "ro": "ham log viyatnām se haĩ.",
+    "vi": "Chúng tôi đến từ Việt Nam.",
+    "phase": "pause_slow",
+    "startSec": 32.53,
+    "endSec": 37.8
+  },
+  {
+    "index": 2,
+    "exampleId": "l6_ex3",
+    "hi": "हम लोग वियतनाम से हैं।",
+    "ro": "ham log viyatnām se haĩ.",
+    "vi": "Chúng tôi đến từ Việt Nam.",
+    "phase": "normal",
+    "startSec": 37.8,
+    "endSec": 41.21
+  },
+  {
+    "index": 2,
+    "exampleId": "l6_ex3",
+    "hi": "हम लोग वियतनाम से हैं।",
+    "ro": "ham log viyatnām se haĩ.",
+    "vi": "Chúng tôi đến từ Việt Nam.",
+    "phase": "pause_normal",
+    "startSec": 41.21,
+    "endSec": 44.96
+  },
+  {
+    "index": 3,
+    "exampleId": "l6_ex4",
+    "hi": "वह आदमी अंग्रेज़ नहीं है।",
+    "ro": "vah ādmī ãgrez nahī̃ hai.",
+    "vi": "Người đàn ông kia không phải người Anh.",
+    "phase": "slow",
+    "startSec": 44.96,
+    "endSec": 49.64
+  },
+  {
+    "index": 3,
+    "exampleId": "l6_ex4",
+    "hi": "वह आदमी अंग्रेज़ नहीं है।",
+    "ro": "vah ādmī ãgrez nahī̃ hai.",
+    "vi": "Người đàn ông kia không phải người Anh.",
+    "phase": "pause_slow",
+    "startSec": 49.64,
+    "endSec": 55.02
+  },
+  {
+    "index": 3,
+    "exampleId": "l6_ex4",
+    "hi": "वह आदमी अंग्रेज़ नहीं है।",
+    "ro": "vah ādmī ãgrez nahī̃ hai.",
+    "vi": "Người đàn ông kia không phải người Anh.",
+    "phase": "normal",
+    "startSec": 55.02,
+    "endSec": 58.5
+  },
+  {
+    "index": 3,
+    "exampleId": "l6_ex4",
+    "hi": "वह आदमी अंग्रेज़ नहीं है।",
+    "ro": "vah ādmī ãgrez nahī̃ hai.",
+    "vi": "Người đàn ông kia không phải người Anh.",
+    "phase": "pause_normal",
+    "startSec": 58.5,
+    "endSec": 62.33
+  }
+]

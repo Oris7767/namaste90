@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l23_ex1",
+    "hi": "भैया, दो कप गरम-गरम मसाला चाय देना!",
+    "ro": "bhaiyā, do kap garam-garam masālā cāy denā!",
+    "vi": "Anh ơi, cho hai tách trà masala nóng hổi nhé!",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.88
+  },
+  {
+    "index": 0,
+    "exampleId": "l23_ex1",
+    "hi": "भैया, दो कप गरम-गरम मसाला चाय देना!",
+    "ro": "bhaiyā, do kap garam-garam masālā cāy denā!",
+    "vi": "Anh ơi, cho hai tách trà masala nóng hổi nhé!",
+    "phase": "pause_slow",
+    "startSec": 5.88,
+    "endSec": 12.64
+  },
+  {
+    "index": 0,
+    "exampleId": "l23_ex1",
+    "hi": "भैया, दो कप गरम-गरम मसाला चाय देना!",
+    "ro": "bhaiyā, do kap garam-garam masālā cāy denā!",
+    "vi": "Anh ơi, cho hai tách trà masala nóng hổi nhé!",
+    "phase": "normal",
+    "startSec": 12.64,
+    "endSec": 17.01
+  },
+  {
+    "index": 0,
+    "exampleId": "l23_ex1",
+    "hi": "भैया, दो कप गरम-गरम मसाला चाय देना!",
+    "ro": "bhaiyā, do kap garam-garam masālā cāy denā!",
+    "vi": "Anh ơi, cho hai tách trà masala nóng hổi nhé!",
+    "phase": "pause_normal",
+    "startSec": 17.01,
+    "endSec": 21.81
+  },
+  {
+    "index": 1,
+    "exampleId": "l23_ex2",
+    "hi": "अच्छा! और कुछ चाय-वाय लोगे या बस इतना ही?",
+    "ro": "acchā! aur kuch cāy-vāy loge yā bas itnā hī?",
+    "vi": "Thế à! Có dùng thêm trà nước gì không hay chỉ thế thôi?",
+    "phase": "slow",
+    "startSec": 21.81,
+    "endSec": 28.96
+  },
+  {
+    "index": 1,
+    "exampleId": "l23_ex2",
+    "hi": "अच्छा! और कुछ चाय-वाय लोगे या बस इतना ही?",
+    "ro": "acchā! aur kuch cāy-vāy loge yā bas itnā hī?",
+    "vi": "Thế à! Có dùng thêm trà nước gì không hay chỉ thế thôi?",
+    "phase": "pause_slow",
+    "startSec": 28.96,
+    "endSec": 37.18
+  },
+  {
+    "index": 1,
+    "exampleId": "l23_ex2",
+    "hi": "अच्छा! और कुछ चाय-वाय लोगे या बस इतना ही?",
+    "ro": "acchā! aur kuch cāy-vāy loge yā bas itnā hī?",
+    "vi": "Thế à! Có dùng thêm trà nước gì không hay chỉ thế thôi?",
+    "phase": "normal",
+    "startSec": 37.18,
+    "endSec": 42.48
+  },
+  {
+    "index": 1,
+    "exampleId": "l23_ex2",
+    "hi": "अच्छा! और कुछ चाय-वाय लोगे या बस इतना ही?",
+    "ro": "acchā! aur kuch cāy-vāy loge yā bas itnā hī?",
+    "vi": "Thế à! Có dùng thêm trà nước gì không hay chỉ thế thôi?",
+    "phase": "pause_normal",
+    "startSec": 42.48,
+    "endSec": 48.31
+  },
+  {
+    "index": 2,
+    "exampleId": "l23_ex3",
+    "hi": "ख़ैर, यह दुकान छोटी तो है, पर चाय लाजवाब है।",
+    "ro": "ḵẖair, yah dukān choṭī to hai, par cāy lājavāb hai.",
+    "vi": "Thôi thì, quán này nhỏ thì có nhỏ, nhưng trà tuyệt đỉnh.",
+    "phase": "slow",
+    "startSec": 48.31,
+    "endSec": 55.32
+  },
+  {
+    "index": 2,
+    "exampleId": "l23_ex3",
+    "hi": "ख़ैर, यह दुकान छोटी तो है, पर चाय लाजवाब है।",
+    "ro": "ḵẖair, yah dukān choṭī to hai, par cāy lājavāb hai.",
+    "vi": "Thôi thì, quán này nhỏ thì có nhỏ, nhưng trà tuyệt đỉnh.",
+    "phase": "pause_slow",
+    "startSec": 55.32,
+    "endSec": 63.38
+  },
+  {
+    "index": 2,
+    "exampleId": "l23_ex3",
+    "hi": "ख़ैर, यह दुकान छोटी तो है, पर चाय लाजवाब है।",
+    "ro": "ḵẖair, yah dukān choṭī to hai, par cāy lājavāb hai.",
+    "vi": "Thôi thì, quán này nhỏ thì có nhỏ, nhưng trà tuyệt đỉnh.",
+    "phase": "normal",
+    "startSec": 63.38,
+    "endSec": 68.59
+  },
+  {
+    "index": 2,
+    "exampleId": "l23_ex3",
+    "hi": "ख़ैर, यह दुकान छोटी तो है, पर चाय लाजवाब है।",
+    "ro": "ḵẖair, yah dukān choṭī to hai, par cāy lājavāb hai.",
+    "vi": "Thôi thì, quán này nhỏ thì có nhỏ, nhưng trà tuyệt đỉnh.",
+    "phase": "pause_normal",
+    "startSec": 68.59,
+    "endSec": 74.32
+  },
+  {
+    "index": 3,
+    "exampleId": "l23_ex4",
+    "hi": "तुम रोज़ यहीं आते हो, न? — जी हाँ, बिलकुल ठीक!",
+    "ro": "tum roz yahī̃ āte ho, na? — jī hā̃, bilkul ṭhīk!",
+    "vi": "Cậu ngày nào cũng đến ngay đây phải không? — Đúng thế!",
+    "phase": "slow",
+    "startSec": 74.32,
+    "endSec": 82.34
+  },
+  {
+    "index": 3,
+    "exampleId": "l23_ex4",
+    "hi": "तुम रोज़ यहीं आते हो, न? — जी हाँ, बिलकुल ठीक!",
+    "ro": "tum roz yahī̃ āte ho, na? — jī hā̃, bilkul ṭhīk!",
+    "vi": "Cậu ngày nào cũng đến ngay đây phải không? — Đúng thế!",
+    "phase": "pause_slow",
+    "startSec": 82.34,
+    "endSec": 91.56
+  },
+  {
+    "index": 3,
+    "exampleId": "l23_ex4",
+    "hi": "तुम रोज़ यहीं आते हो, न? — जी हाँ, बिलकुल ठीक!",
+    "ro": "tum roz yahī̃ āte ho, na? — jī hā̃, bilkul ṭhīk!",
+    "vi": "Cậu ngày nào cũng đến ngay đây phải không? — Đúng thế!",
+    "phase": "normal",
+    "startSec": 91.56,
+    "endSec": 97.48
+  },
+  {
+    "index": 3,
+    "exampleId": "l23_ex4",
+    "hi": "तुम रोज़ यहीं आते हो, न? — जी हाँ, बिलकुल ठीक!",
+    "ro": "tum roz yahī̃ āte ho, na? — jī hā̃, bilkul ṭhīk!",
+    "vi": "Cậu ngày nào cũng đến ngay đây phải không? — Đúng thế!",
+    "phase": "pause_normal",
+    "startSec": 97.48,
+    "endSec": 104.0
+  }
+]

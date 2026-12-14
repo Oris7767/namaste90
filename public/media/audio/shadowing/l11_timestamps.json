@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l11_ex1",
+    "hi": "लड़के इस बड़े कमरे में हैं।",
+    "ro": "laṛke is baṛe kamre mẽ haĩ.",
+    "vi": "Các cậu bé ở trong căn phòng lớn này.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.84
+  },
+  {
+    "index": 0,
+    "exampleId": "l11_ex1",
+    "hi": "लड़के इस बड़े कमरे में हैं।",
+    "ro": "laṛke is baṛe kamre mẽ haĩ.",
+    "vi": "Các cậu bé ở trong căn phòng lớn này.",
+    "phase": "pause_slow",
+    "startSec": 3.84,
+    "endSec": 8.26
+  },
+  {
+    "index": 0,
+    "exampleId": "l11_ex1",
+    "hi": "लड़के इस बड़े कमरे में हैं।",
+    "ro": "laṛke is baṛe kamre mẽ haĩ.",
+    "vi": "Các cậu bé ở trong căn phòng lớn này.",
+    "phase": "normal",
+    "startSec": 8.26,
+    "endSec": 11.12
+  },
+  {
+    "index": 0,
+    "exampleId": "l11_ex1",
+    "hi": "लड़के इस बड़े कमरे में हैं।",
+    "ro": "laṛke is baṛe kamre mẽ haĩ.",
+    "vi": "Các cậu bé ở trong căn phòng lớn này.",
+    "phase": "pause_normal",
+    "startSec": 11.12,
+    "endSec": 14.26
+  },
+  {
+    "index": 1,
+    "exampleId": "l11_ex2",
+    "hi": "किताबें इन पुरानी मेज़ों पर हैं।",
+    "ro": "kitābẽ in purānī mezõ par haĩ.",
+    "vi": "Những quyển sách ở trên những chiếc bàn cũ này.",
+    "phase": "slow",
+    "startSec": 14.26,
+    "endSec": 18.65
+  },
+  {
+    "index": 1,
+    "exampleId": "l11_ex2",
+    "hi": "किताबें इन पुरानी मेज़ों पर हैं।",
+    "ro": "kitābẽ in purānī mezõ par haĩ.",
+    "vi": "Những quyển sách ở trên những chiếc bàn cũ này.",
+    "phase": "pause_slow",
+    "startSec": 18.65,
+    "endSec": 23.7
+  },
+  {
+    "index": 1,
+    "exampleId": "l11_ex2",
+    "hi": "किताबें इन पुरानी मेज़ों पर हैं।",
+    "ro": "kitābẽ in purānī mezõ par haĩ.",
+    "vi": "Những quyển sách ở trên những chiếc bàn cũ này.",
+    "phase": "normal",
+    "startSec": 23.7,
+    "endSec": 26.96
+  },
+  {
+    "index": 1,
+    "exampleId": "l11_ex2",
+    "hi": "किताबें इन पुरानी मेज़ों पर हैं।",
+    "ro": "kitābẽ in purānī mezõ par haĩ.",
+    "vi": "Những quyển sách ở trên những chiếc bàn cũ này.",
+    "phase": "pause_normal",
+    "startSec": 26.96,
+    "endSec": 30.55
+  },
+  {
+    "index": 2,
+    "exampleId": "l11_ex3",
+    "hi": "वे लड़कियाँ पुराने शहर से हैं।",
+    "ro": "ve laṛkiyā̃ purāne śahar se haĩ.",
+    "vi": "Các cô gái kia đến từ thành phố cổ.",
+    "phase": "slow",
+    "startSec": 30.55,
+    "endSec": 34.87
+  },
+  {
+    "index": 2,
+    "exampleId": "l11_ex3",
+    "hi": "वे लड़कियाँ पुराने शहर से हैं।",
+    "ro": "ve laṛkiyā̃ purāne śahar se haĩ.",
+    "vi": "Các cô gái kia đến từ thành phố cổ.",
+    "phase": "pause_slow",
+    "startSec": 34.87,
+    "endSec": 39.84
+  },
+  {
+    "index": 2,
+    "exampleId": "l11_ex3",
+    "hi": "वे लड़कियाँ पुराने शहर से हैं।",
+    "ro": "ve laṛkiyā̃ purāne śahar se haĩ.",
+    "vi": "Các cô gái kia đến từ thành phố cổ.",
+    "phase": "normal",
+    "startSec": 39.84,
+    "endSec": 43.06
+  },
+  {
+    "index": 2,
+    "exampleId": "l11_ex3",
+    "hi": "वे लड़कियाँ पुराने शहर से हैं।",
+    "ro": "ve laṛkiyā̃ purāne śahar se haĩ.",
+    "vi": "Các cô gái kia đến từ thành phố cổ.",
+    "phase": "pause_normal",
+    "startSec": 43.06,
+    "endSec": 46.6
+  },
+  {
+    "index": 3,
+    "exampleId": "l11_ex4",
+    "hi": "मेज़ पर क़लम है। — क़लम मेज़ पर है।",
+    "ro": "mez par qalam hai. — qalam mez par hai.",
+    "vi": "Trên bàn có một cây bút. — Cây bút ở trên bàn.",
+    "phase": "slow",
+    "startSec": 46.6,
+    "endSec": 52.12
+  },
+  {
+    "index": 3,
+    "exampleId": "l11_ex4",
+    "hi": "मेज़ पर क़लम है। — क़लम मेज़ पर है।",
+    "ro": "mez par qalam hai. — qalam mez par hai.",
+    "vi": "Trên bàn có một cây bút. — Cây bút ở trên bàn.",
+    "phase": "pause_slow",
+    "startSec": 52.12,
+    "endSec": 58.47
+  },
+  {
+    "index": 3,
+    "exampleId": "l11_ex4",
+    "hi": "मेज़ पर क़लम है। — क़लम मेज़ पर है।",
+    "ro": "mez par qalam hai. — qalam mez par hai.",
+    "vi": "Trên bàn có một cây bút. — Cây bút ở trên bàn.",
+    "phase": "normal",
+    "startSec": 58.47,
+    "endSec": 62.57
+  },
+  {
+    "index": 3,
+    "exampleId": "l11_ex4",
+    "hi": "मेज़ पर क़लम है। — क़लम मेज़ पर है।",
+    "ro": "mez par qalam hai. — qalam mez par hai.",
+    "vi": "Trên bàn có một cây bút. — Cây bút ở trên bàn.",
+    "phase": "pause_normal",
+    "startSec": 62.57,
+    "endSec": 67.08
+  }
+]

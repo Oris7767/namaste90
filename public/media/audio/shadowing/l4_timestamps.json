@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l4_ex1",
+    "hi": "यह बाज़ार बहुत साफ़ है।",
+    "ro": "yah bāzār bahut sāf hai.",
+    "vi": "Khu chợ này rất sạch sẽ.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.58
+  },
+  {
+    "index": 0,
+    "exampleId": "l4_ex1",
+    "hi": "यह बाज़ार बहुत साफ़ है।",
+    "ro": "yah bāzār bahut sāf hai.",
+    "vi": "Khu chợ này rất sạch sẽ.",
+    "phase": "pause_slow",
+    "startSec": 4.58,
+    "endSec": 9.85
+  },
+  {
+    "index": 0,
+    "exampleId": "l4_ex1",
+    "hi": "यह बाज़ार बहुत साफ़ है।",
+    "ro": "yah bāzār bahut sāf hai.",
+    "vi": "Khu chợ này rất sạch sẽ.",
+    "phase": "normal",
+    "startSec": 9.85,
+    "endSec": 13.26
+  },
+  {
+    "index": 0,
+    "exampleId": "l4_ex1",
+    "hi": "यह बाज़ार बहुत साफ़ है।",
+    "ro": "yah bāzār bahut sāf hai.",
+    "vi": "Khu chợ này rất sạch sẽ.",
+    "phase": "pause_normal",
+    "startSec": 13.26,
+    "endSec": 17.01
+  },
+  {
+    "index": 1,
+    "exampleId": "l4_ex2",
+    "hi": "ख़बर बिलकुल सही है।",
+    "ro": "ḵẖabar bilkul sahī hai.",
+    "vi": "Tin tức hoàn toàn chính xác.",
+    "phase": "slow",
+    "startSec": 17.01,
+    "endSec": 21.07
+  },
+  {
+    "index": 1,
+    "exampleId": "l4_ex2",
+    "hi": "ख़बर बिलकुल सही है।",
+    "ro": "ḵẖabar bilkul sahī hai.",
+    "vi": "Tin tức hoàn toàn chính xác.",
+    "phase": "pause_slow",
+    "startSec": 21.07,
+    "endSec": 25.73
+  },
+  {
+    "index": 1,
+    "exampleId": "l4_ex2",
+    "hi": "ख़बर बिलकुल सही है।",
+    "ro": "ḵẖabar bilkul sahī hai.",
+    "vi": "Tin tức hoàn toàn chính xác.",
+    "phase": "normal",
+    "startSec": 25.73,
+    "endSec": 28.73
+  },
+  {
+    "index": 1,
+    "exampleId": "l4_ex2",
+    "hi": "ख़बर बिलकुल सही है।",
+    "ro": "ḵẖabar bilkul sahī hai.",
+    "vi": "Tin tức hoàn toàn chính xác.",
+    "phase": "pause_normal",
+    "startSec": 28.73,
+    "endSec": 32.03
+  },
+  {
+    "index": 2,
+    "exampleId": "l4_ex3",
+    "hi": "मेरा कमरा और किताब यहाँ हैं।",
+    "ro": "merā kamrā aur kitāb yahā̃ haĩ.",
+    "vi": "Phòng của tôi và sách ở đây.",
+    "phase": "slow",
+    "startSec": 32.03,
+    "endSec": 37.04
+  },
+  {
+    "index": 2,
+    "exampleId": "l4_ex3",
+    "hi": "मेरा कमरा और किताब यहाँ हैं।",
+    "ro": "merā kamrā aur kitāb yahā̃ haĩ.",
+    "vi": "Phòng của tôi và sách ở đây.",
+    "phase": "pause_slow",
+    "startSec": 37.04,
+    "endSec": 42.81
+  },
+  {
+    "index": 2,
+    "exampleId": "l4_ex3",
+    "hi": "मेरा कमरा और किताब यहाँ हैं।",
+    "ro": "merā kamrā aur kitāb yahā̃ haĩ.",
+    "vi": "Phòng của tôi và sách ở đây.",
+    "phase": "normal",
+    "startSec": 42.81,
+    "endSec": 46.53
+  },
+  {
+    "index": 2,
+    "exampleId": "l4_ex3",
+    "hi": "मेरा कमरा और किताब यहाँ हैं।",
+    "ro": "merā kamrā aur kitāb yahā̃ haĩ.",
+    "vi": "Phòng của tôi và sách ở đây.",
+    "phase": "pause_normal",
+    "startSec": 46.53,
+    "endSec": 50.62
+  },
+  {
+    "index": 3,
+    "exampleId": "l4_ex4",
+    "hi": "ज़रूर, मैं हिंदी पढ़ता हूँ।",
+    "ro": "zarūr, maĩ hindī paṛhtā hū̃.",
+    "vi": "Chắc chắn rồi, tôi học tiếng Hindi.",
+    "phase": "slow",
+    "startSec": 50.62,
+    "endSec": 54.66
+  },
+  {
+    "index": 3,
+    "exampleId": "l4_ex4",
+    "hi": "ज़रूर, मैं हिंदी पढ़ता हूँ।",
+    "ro": "zarūr, maĩ hindī paṛhtā hū̃.",
+    "vi": "Chắc chắn rồi, tôi học tiếng Hindi.",
+    "phase": "pause_slow",
+    "startSec": 54.66,
+    "endSec": 59.3
+  },
+  {
+    "index": 3,
+    "exampleId": "l4_ex4",
+    "hi": "ज़रूर, मैं हिंदी पढ़ता हूँ।",
+    "ro": "zarūr, maĩ hindī paṛhtā hū̃.",
+    "vi": "Chắc chắn rồi, tôi học tiếng Hindi.",
+    "phase": "normal",
+    "startSec": 59.3,
+    "endSec": 62.3
+  },
+  {
+    "index": 3,
+    "exampleId": "l4_ex4",
+    "hi": "ज़रूर, मैं हिंदी पढ़ता हूँ।",
+    "ro": "zarūr, maĩ hindī paṛhtā hū̃.",
+    "vi": "Chắc chắn rồi, tôi học tiếng Hindi.",
+    "phase": "pause_normal",
+    "startSec": 62.3,
+    "endSec": 65.6
+  }
+]

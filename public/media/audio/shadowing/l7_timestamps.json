@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l7_ex1",
+    "hi": "आप कैसे हैं? — मैं ठीक हूँ, शुक्रिया।",
+    "ro": "āp kaise haĩ? — maĩ ṭhīk hū̃, śukriyā.",
+    "vi": "Ngài có khỏe không? — Tôi khỏe, cảm ơn.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.7
+  },
+  {
+    "index": 0,
+    "exampleId": "l7_ex1",
+    "hi": "आप कैसे हैं? — मैं ठीक हूँ, शुक्रिया।",
+    "ro": "āp kaise haĩ? — maĩ ṭhīk hū̃, śukriyā.",
+    "vi": "Ngài có khỏe không? — Tôi khỏe, cảm ơn.",
+    "phase": "pause_slow",
+    "startSec": 6.7,
+    "endSec": 14.4
+  },
+  {
+    "index": 0,
+    "exampleId": "l7_ex1",
+    "hi": "आप कैसे हैं? — मैं ठीक हूँ, शुक्रिया।",
+    "ro": "āp kaise haĩ? — maĩ ṭhīk hū̃, śukriyā.",
+    "vi": "Ngài có khỏe không? — Tôi khỏe, cảm ơn.",
+    "phase": "normal",
+    "startSec": 14.4,
+    "endSec": 19.36
+  },
+  {
+    "index": 0,
+    "exampleId": "l7_ex1",
+    "hi": "आप कैसे हैं? — मैं ठीक हूँ, शुक्रिया।",
+    "ro": "āp kaise haĩ? — maĩ ṭhīk hū̃, śukriyā.",
+    "vi": "Ngài có khỏe không? — Tôi khỏe, cảm ơn.",
+    "phase": "pause_normal",
+    "startSec": 19.36,
+    "endSec": 24.82
+  },
+  {
+    "index": 1,
+    "exampleId": "l7_ex2",
+    "hi": "तुम कौन हो और कहाँ से हो?",
+    "ro": "tum kaun ho aur kahā̃ se ho?",
+    "vi": "Cậu là ai và đến từ đâu?",
+    "phase": "slow",
+    "startSec": 24.82,
+    "endSec": 28.88
+  },
+  {
+    "index": 1,
+    "exampleId": "l7_ex2",
+    "hi": "तुम कौन हो और कहाँ से हो?",
+    "ro": "tum kaun ho aur kahā̃ se ho?",
+    "vi": "Cậu là ai và đến từ đâu?",
+    "phase": "pause_slow",
+    "startSec": 28.88,
+    "endSec": 33.54
+  },
+  {
+    "index": 1,
+    "exampleId": "l7_ex2",
+    "hi": "तुम कौन हो और कहाँ से हो?",
+    "ro": "tum kaun ho aur kahā̃ se ho?",
+    "vi": "Cậu là ai và đến từ đâu?",
+    "phase": "normal",
+    "startSec": 33.54,
+    "endSec": 36.56
+  },
+  {
+    "index": 1,
+    "exampleId": "l7_ex2",
+    "hi": "तुम कौन हो और कहाँ से हो?",
+    "ro": "tum kaun ho aur kahā̃ se ho?",
+    "vi": "Cậu là ai và đến từ đâu?",
+    "phase": "pause_normal",
+    "startSec": 36.56,
+    "endSec": 39.89
+  },
+  {
+    "index": 2,
+    "exampleId": "l7_ex3",
+    "hi": "आज मौसम कैसा है?",
+    "ro": "āj mausam kaisā hai?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "phase": "slow",
+    "startSec": 39.89,
+    "endSec": 43.4
+  },
+  {
+    "index": 2,
+    "exampleId": "l7_ex3",
+    "hi": "आज मौसम कैसा है?",
+    "ro": "āj mausam kaisā hai?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "phase": "pause_slow",
+    "startSec": 43.4,
+    "endSec": 47.43
+  },
+  {
+    "index": 2,
+    "exampleId": "l7_ex3",
+    "hi": "आज मौसम कैसा है?",
+    "ro": "āj mausam kaisā hai?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "phase": "normal",
+    "startSec": 47.43,
+    "endSec": 50.02
+  },
+  {
+    "index": 2,
+    "exampleId": "l7_ex3",
+    "hi": "आज मौसम कैसा है?",
+    "ro": "āj mausam kaisā hai?",
+    "vi": "Thời tiết hôm nay thế nào?",
+    "phase": "pause_normal",
+    "startSec": 50.02,
+    "endSec": 52.87
+  },
+  {
+    "index": 3,
+    "exampleId": "l7_ex4",
+    "hi": "यहाँ कितने विद्यार्थी हैं?",
+    "ro": "yahā̃ kitne vidyārthī haĩ?",
+    "vi": "Ở đây có bao nhiêu sinh viên?",
+    "phase": "slow",
+    "startSec": 52.87,
+    "endSec": 56.66
+  },
+  {
+    "index": 3,
+    "exampleId": "l7_ex4",
+    "hi": "यहाँ कितने विद्यार्थी हैं?",
+    "ro": "yahā̃ kitne vidyārthī haĩ?",
+    "vi": "Ở đây có bao nhiêu sinh viên?",
+    "phase": "pause_slow",
+    "startSec": 56.66,
+    "endSec": 61.02
+  },
+  {
+    "index": 3,
+    "exampleId": "l7_ex4",
+    "hi": "यहाँ कितने विद्यार्थी हैं?",
+    "ro": "yahā̃ kitne vidyārthī haĩ?",
+    "vi": "Ở đây có bao nhiêu sinh viên?",
+    "phase": "normal",
+    "startSec": 61.02,
+    "endSec": 63.83
+  },
+  {
+    "index": 3,
+    "exampleId": "l7_ex4",
+    "hi": "यहाँ कितने विद्यार्थी हैं?",
+    "ro": "yahā̃ kitne vidyārthī haĩ?",
+    "vi": "Ở đây có bao nhiêu sinh viên?",
+    "phase": "pause_normal",
+    "startSec": 63.83,
+    "endSec": 66.92
+  }
+]

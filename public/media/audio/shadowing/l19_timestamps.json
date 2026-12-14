@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l19_ex1",
+    "hi": "लड़के ने एक चिट्ठी लिखी।",
+    "ro": "laṛke ne ek ciṭṭhī likhī.",
+    "vi": "Cậu bé đã viết một lá thư.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.1
+  },
+  {
+    "index": 0,
+    "exampleId": "l19_ex1",
+    "hi": "लड़के ने एक चिट्ठी लिखी।",
+    "ro": "laṛke ne ek ciṭṭhī likhī.",
+    "vi": "Cậu bé đã viết một lá thư.",
+    "phase": "pause_slow",
+    "startSec": 4.1,
+    "endSec": 8.82
+  },
+  {
+    "index": 0,
+    "exampleId": "l19_ex1",
+    "hi": "लड़के ने एक चिट्ठी लिखी।",
+    "ro": "laṛke ne ek ciṭṭhī likhī.",
+    "vi": "Cậu bé đã viết một lá thư.",
+    "phase": "normal",
+    "startSec": 8.82,
+    "endSec": 11.87
+  },
+  {
+    "index": 0,
+    "exampleId": "l19_ex1",
+    "hi": "लड़के ने एक चिट्ठी लिखी।",
+    "ro": "laṛke ne ek ciṭṭhī likhī.",
+    "vi": "Cậu bé đã viết một lá thư.",
+    "phase": "pause_normal",
+    "startSec": 11.87,
+    "endSec": 15.22
+  },
+  {
+    "index": 1,
+    "exampleId": "l19_ex2",
+    "hi": "राम ने दस प्याले ख़रीदे हैं।",
+    "ro": "rām ne das pyāle ḵẖarīde haĩ.",
+    "vi": "Ram đã mua mười chiếc cốc.",
+    "phase": "slow",
+    "startSec": 15.22,
+    "endSec": 19.4
+  },
+  {
+    "index": 1,
+    "exampleId": "l19_ex2",
+    "hi": "राम ने दस प्याले ख़रीदे हैं।",
+    "ro": "rām ne das pyāle ḵẖarīde haĩ.",
+    "vi": "Ram đã mua mười chiếc cốc.",
+    "phase": "pause_slow",
+    "startSec": 19.4,
+    "endSec": 24.2
+  },
+  {
+    "index": 1,
+    "exampleId": "l19_ex2",
+    "hi": "राम ने दस प्याले ख़रीदे हैं।",
+    "ro": "rām ne das pyāle ḵẖarīde haĩ.",
+    "vi": "Ram đã mua mười chiếc cốc.",
+    "phase": "normal",
+    "startSec": 24.2,
+    "endSec": 27.29
+  },
+  {
+    "index": 1,
+    "exampleId": "l19_ex2",
+    "hi": "राम ने दस प्याले ख़रीदे हैं।",
+    "ro": "rām ne das pyāle ḵẖarīde haĩ.",
+    "vi": "Ram đã mua mười chiếc cốc.",
+    "phase": "pause_normal",
+    "startSec": 27.29,
+    "endSec": 30.7
+  },
+  {
+    "index": 2,
+    "exampleId": "l19_ex3",
+    "hi": "मैंने चाय पी और रोटी खाई।",
+    "ro": "maĩne cāy pī aur roṭī khāī.",
+    "vi": "Tôi đã uống trà và ăn bánh roti.",
+    "phase": "slow",
+    "startSec": 30.7,
+    "endSec": 35.22
+  },
+  {
+    "index": 2,
+    "exampleId": "l19_ex3",
+    "hi": "मैंने चाय पी और रोटी खाई।",
+    "ro": "maĩne cāy pī aur roṭī khāī.",
+    "vi": "Tôi đã uống trà và ăn bánh roti.",
+    "phase": "pause_slow",
+    "startSec": 35.22,
+    "endSec": 40.41
+  },
+  {
+    "index": 2,
+    "exampleId": "l19_ex3",
+    "hi": "मैंने चाय पी और रोटी खाई।",
+    "ro": "maĩne cāy pī aur roṭī khāī.",
+    "vi": "Tôi đã uống trà và ăn bánh roti.",
+    "phase": "normal",
+    "startSec": 40.41,
+    "endSec": 43.77
+  },
+  {
+    "index": 2,
+    "exampleId": "l19_ex3",
+    "hi": "मैंने चाय पी और रोटी खाई।",
+    "ro": "maĩne cāy pī aur roṭī khāī.",
+    "vi": "Tôi đã uống trà và ăn bánh roti.",
+    "phase": "pause_normal",
+    "startSec": 43.77,
+    "endSec": 47.47
+  },
+  {
+    "index": 3,
+    "exampleId": "l19_ex4",
+    "hi": "उसने दोनों किताबों को पढ़ा।",
+    "ro": "usne donõ kitābõ ko paṛhā.",
+    "vi": "Anh ấy/Cô ấy đã đọc cả hai quyển sách đó.",
+    "phase": "slow",
+    "startSec": 47.47,
+    "endSec": 51.47
+  },
+  {
+    "index": 3,
+    "exampleId": "l19_ex4",
+    "hi": "उसने दोनों किताबों को पढ़ा।",
+    "ro": "usne donõ kitābõ ko paṛhā.",
+    "vi": "Anh ấy/Cô ấy đã đọc cả hai quyển sách đó.",
+    "phase": "pause_slow",
+    "startSec": 51.47,
+    "endSec": 56.08
+  },
+  {
+    "index": 3,
+    "exampleId": "l19_ex4",
+    "hi": "उसने दोनों किताबों को पढ़ा।",
+    "ro": "usne donõ kitābõ ko paṛhā.",
+    "vi": "Anh ấy/Cô ấy đã đọc cả hai quyển sách đó.",
+    "phase": "normal",
+    "startSec": 56.08,
+    "endSec": 59.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l19_ex4",
+    "hi": "उसने दोनों किताबों को पढ़ा।",
+    "ro": "usne donõ kitābõ ko paṛhā.",
+    "vi": "Anh ấy/Cô ấy đã đọc cả hai quyển sách đó.",
+    "phase": "pause_normal",
+    "startSec": 59.06,
+    "endSec": 62.33
+  }
+]

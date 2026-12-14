@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l1_ex1",
+    "hi": "अब आम आओ।",
+    "ro": "ab ām āo.",
+    "vi": "Bây giờ hãy đến lấy xoài.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 2.83
+  },
+  {
+    "index": 0,
+    "exampleId": "l1_ex1",
+    "hi": "अब आम आओ।",
+    "ro": "ab ām āo.",
+    "vi": "Bây giờ hãy đến lấy xoài.",
+    "phase": "pause_slow",
+    "startSec": 2.83,
+    "endSec": 6.09
+  },
+  {
+    "index": 0,
+    "exampleId": "l1_ex1",
+    "hi": "अब आम आओ।",
+    "ro": "ab ām āo.",
+    "vi": "Bây giờ hãy đến lấy xoài.",
+    "phase": "normal",
+    "startSec": 6.09,
+    "endSec": 8.2
+  },
+  {
+    "index": 0,
+    "exampleId": "l1_ex1",
+    "hi": "अब आम आओ।",
+    "ro": "ab ām āo.",
+    "vi": "Bây giờ hãy đến lấy xoài.",
+    "phase": "pause_normal",
+    "startSec": 8.2,
+    "endSec": 10.52
+  },
+  {
+    "index": 1,
+    "exampleId": "l1_ex2",
+    "hi": "एक और आदमी आया।",
+    "ro": "ek aur ādmī āyā.",
+    "vi": "Một người đàn ông nữa đã đến.",
+    "phase": "slow",
+    "startSec": 10.52,
+    "endSec": 13.91
+  },
+  {
+    "index": 1,
+    "exampleId": "l1_ex2",
+    "hi": "एक और आदमी आया।",
+    "ro": "ek aur ādmī āyā.",
+    "vi": "Một người đàn ông nữa đã đến.",
+    "phase": "pause_slow",
+    "startSec": 13.91,
+    "endSec": 17.8
+  },
+  {
+    "index": 1,
+    "exampleId": "l1_ex2",
+    "hi": "एक और आदमी आया।",
+    "ro": "ek aur ādmī āyā.",
+    "vi": "Một người đàn ông nữa đã đến.",
+    "phase": "normal",
+    "startSec": 17.8,
+    "endSec": 20.32
+  },
+  {
+    "index": 1,
+    "exampleId": "l1_ex2",
+    "hi": "एक और आदमी आया।",
+    "ro": "ek aur ādmī āyā.",
+    "vi": "Một người đàn ông nữa đã đến.",
+    "phase": "pause_normal",
+    "startSec": 20.32,
+    "endSec": 23.09
+  },
+  {
+    "index": 2,
+    "exampleId": "l1_ex3",
+    "hi": "ऊपर आसमान है।",
+    "ro": "ūpar āsmān hai.",
+    "vi": "Phía trên là bầu trời.",
+    "phase": "slow",
+    "startSec": 23.09,
+    "endSec": 26.09
+  },
+  {
+    "index": 2,
+    "exampleId": "l1_ex3",
+    "hi": "ऊपर आसमान है।",
+    "ro": "ūpar āsmān hai.",
+    "vi": "Phía trên là bầu trời.",
+    "phase": "pause_slow",
+    "startSec": 26.09,
+    "endSec": 29.54
+  },
+  {
+    "index": 2,
+    "exampleId": "l1_ex3",
+    "hi": "ऊपर आसमान है।",
+    "ro": "ūpar āsmān hai.",
+    "vi": "Phía trên là bầu trời.",
+    "phase": "normal",
+    "startSec": 29.54,
+    "endSec": 31.77
+  },
+  {
+    "index": 2,
+    "exampleId": "l1_ex3",
+    "hi": "ऊपर आसमान है।",
+    "ro": "ūpar āsmān hai.",
+    "vi": "Phía trên là bầu trời.",
+    "phase": "pause_normal",
+    "startSec": 31.77,
+    "endSec": 34.23
+  },
+  {
+    "index": 3,
+    "exampleId": "l1_ex4",
+    "hi": "इस ओर आइए।",
+    "ro": "is or āie.",
+    "vi": "Xin mời đi về phía này.",
+    "phase": "slow",
+    "startSec": 34.23,
+    "endSec": 36.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l1_ex4",
+    "hi": "इस ओर आइए।",
+    "ro": "is or āie.",
+    "vi": "Xin mời đi về phía này.",
+    "phase": "pause_slow",
+    "startSec": 36.94,
+    "endSec": 40.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l1_ex4",
+    "hi": "इस ओर आइए।",
+    "ro": "is or āie.",
+    "vi": "Xin mời đi về phía này.",
+    "phase": "normal",
+    "startSec": 40.06,
+    "endSec": 42.08
+  },
+  {
+    "index": 3,
+    "exampleId": "l1_ex4",
+    "hi": "इस ओर आइए।",
+    "ro": "is or āie.",
+    "vi": "Xin mời đi về phía này.",
+    "phase": "pause_normal",
+    "startSec": 42.08,
+    "endSec": 44.3
+  }
+]

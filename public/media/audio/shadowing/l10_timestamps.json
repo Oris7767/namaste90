@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l10_ex1",
+    "hi": "हम लोग अभी हिन्दी सीख रहे हैं।",
+    "ro": "ham log abhī hindī sīkh rahe haĩ.",
+    "vi": "Bây giờ chúng tôi đang học tiếng Hindi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.3
+  },
+  {
+    "index": 0,
+    "exampleId": "l10_ex1",
+    "hi": "हम लोग अभी हिन्दी सीख रहे हैं।",
+    "ro": "ham log abhī hindī sīkh rahe haĩ.",
+    "vi": "Bây giờ chúng tôi đang học tiếng Hindi.",
+    "phase": "pause_slow",
+    "startSec": 5.3,
+    "endSec": 11.4
+  },
+  {
+    "index": 0,
+    "exampleId": "l10_ex1",
+    "hi": "हम लोग अभी हिन्दी सीख रहे हैं।",
+    "ro": "ham log abhī hindī sīkh rahe haĩ.",
+    "vi": "Bây giờ chúng tôi đang học tiếng Hindi.",
+    "phase": "normal",
+    "startSec": 11.4,
+    "endSec": 15.34
+  },
+  {
+    "index": 0,
+    "exampleId": "l10_ex1",
+    "hi": "हम लोग अभी हिन्दी सीख रहे हैं।",
+    "ro": "ham log abhī hindī sīkh rahe haĩ.",
+    "vi": "Bây giờ chúng tôi đang học tiếng Hindi.",
+    "phase": "pause_normal",
+    "startSec": 15.34,
+    "endSec": 19.67
+  },
+  {
+    "index": 1,
+    "exampleId": "l10_ex2",
+    "hi": "तुम कौनसी किताब पढ़ रही हो?",
+    "ro": "tum kaunsī kitāb paṛh rahī ho?",
+    "vi": "Cậu (nữ) đang đọc quyển sách nào thế?",
+    "phase": "slow",
+    "startSec": 19.67,
+    "endSec": 23.61
+  },
+  {
+    "index": 1,
+    "exampleId": "l10_ex2",
+    "hi": "तुम कौनसी किताब पढ़ रही हो?",
+    "ro": "tum kaunsī kitāb paṛh rahī ho?",
+    "vi": "Cậu (nữ) đang đọc quyển sách nào thế?",
+    "phase": "pause_slow",
+    "startSec": 23.61,
+    "endSec": 28.14
+  },
+  {
+    "index": 1,
+    "exampleId": "l10_ex2",
+    "hi": "तुम कौनसी किताब पढ़ रही हो?",
+    "ro": "tum kaunsī kitāb paṛh rahī ho?",
+    "vi": "Cậu (nữ) đang đọc quyển sách nào thế?",
+    "phase": "normal",
+    "startSec": 28.14,
+    "endSec": 31.06
+  },
+  {
+    "index": 1,
+    "exampleId": "l10_ex2",
+    "hi": "तुम कौनसी किताब पढ़ रही हो?",
+    "ro": "tum kaunsī kitāb paṛh rahī ho?",
+    "vi": "Cậu (nữ) đang đọc quyển sách nào thế?",
+    "phase": "pause_normal",
+    "startSec": 31.06,
+    "endSec": 34.28
+  },
+  {
+    "index": 2,
+    "exampleId": "l10_ex3",
+    "hi": "बाहर तेज़ बारिश हो रही है।",
+    "ro": "bāhar tez bāriś ho rahī hai.",
+    "vi": "Bên ngoài trời đang mưa to.",
+    "phase": "slow",
+    "startSec": 34.28,
+    "endSec": 39.04
+  },
+  {
+    "index": 2,
+    "exampleId": "l10_ex3",
+    "hi": "बाहर तेज़ बारिश हो रही है।",
+    "ro": "bāhar tez bāriś ho rahī hai.",
+    "vi": "Bên ngoài trời đang mưa to.",
+    "phase": "pause_slow",
+    "startSec": 39.04,
+    "endSec": 44.5
+  },
+  {
+    "index": 2,
+    "exampleId": "l10_ex3",
+    "hi": "बाहर तेज़ बारिश हो रही है।",
+    "ro": "bāhar tez bāriś ho rahī hai.",
+    "vi": "Bên ngoài trời đang mưa to.",
+    "phase": "normal",
+    "startSec": 44.5,
+    "endSec": 48.02
+  },
+  {
+    "index": 2,
+    "exampleId": "l10_ex3",
+    "hi": "बाहर तेज़ बारिश हो रही है।",
+    "ro": "bāhar tez bāriś ho rahī hai.",
+    "vi": "Bên ngoài trời đang mưa to.",
+    "phase": "pause_normal",
+    "startSec": 48.02,
+    "endSec": 51.9
+  },
+  {
+    "index": 3,
+    "exampleId": "l10_ex4",
+    "hi": "मैं सोमवार को दिल्ली जा रहा हूँ।",
+    "ro": "maĩ somvār ko dillī jā rahā hū̃.",
+    "vi": "Thứ Hai này tôi sẽ/đang đi Delhi.",
+    "phase": "slow",
+    "startSec": 51.9,
+    "endSec": 56.25
+  },
+  {
+    "index": 3,
+    "exampleId": "l10_ex4",
+    "hi": "मैं सोमवार को दिल्ली जा रहा हूँ।",
+    "ro": "maĩ somvār ko dillī jā rahā hū̃.",
+    "vi": "Thứ Hai này tôi sẽ/đang đi Delhi.",
+    "phase": "pause_slow",
+    "startSec": 56.25,
+    "endSec": 61.25
+  },
+  {
+    "index": 3,
+    "exampleId": "l10_ex4",
+    "hi": "मैं सोमवार को दिल्ली जा रहा हूँ।",
+    "ro": "maĩ somvār ko dillī jā rahā hū̃.",
+    "vi": "Thứ Hai này tôi sẽ/đang đi Delhi.",
+    "phase": "normal",
+    "startSec": 61.25,
+    "endSec": 64.46
+  },
+  {
+    "index": 3,
+    "exampleId": "l10_ex4",
+    "hi": "मैं सोमवार को दिल्ली जा रहा हूँ।",
+    "ro": "maĩ somvār ko dillī jā rahā hū̃.",
+    "vi": "Thứ Hai này tôi sẽ/đang đi Delhi.",
+    "phase": "pause_normal",
+    "startSec": 64.46,
+    "endSec": 68.0
+  }
+]

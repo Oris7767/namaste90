@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l20_ex1",
+    "hi": "मैंने सारा काम ख़त्म कर लिया है।",
+    "ro": "maĩne sārā kām ḵẖatm kar liyā hai.",
+    "vi": "Tôi đã hoàn thành xong hết mọi việc rồi (nhẹ nhõm).",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.09
+  },
+  {
+    "index": 0,
+    "exampleId": "l20_ex1",
+    "hi": "मैंने सारा काम ख़त्म कर लिया है।",
+    "ro": "maĩne sārā kām ḵẖatm kar liyā hai.",
+    "vi": "Tôi đã hoàn thành xong hết mọi việc rồi (nhẹ nhõm).",
+    "phase": "pause_slow",
+    "startSec": 5.09,
+    "endSec": 10.94
+  },
+  {
+    "index": 0,
+    "exampleId": "l20_ex1",
+    "hi": "मैंने सारा काम ख़त्म कर लिया है।",
+    "ro": "maĩne sārā kām ḵẖatm kar liyā hai.",
+    "vi": "Tôi đã hoàn thành xong hết mọi việc rồi (nhẹ nhõm).",
+    "phase": "normal",
+    "startSec": 10.94,
+    "endSec": 14.71
+  },
+  {
+    "index": 0,
+    "exampleId": "l20_ex1",
+    "hi": "मैंने सारा काम ख़त्म कर लिया है।",
+    "ro": "maĩne sārā kām ḵẖatm kar liyā hai.",
+    "vi": "Tôi đã hoàn thành xong hết mọi việc rồi (nhẹ nhõm).",
+    "phase": "pause_normal",
+    "startSec": 14.71,
+    "endSec": 18.85
+  },
+  {
+    "index": 1,
+    "exampleId": "l20_ex2",
+    "hi": "माँ ने हमें सारी कहानी सुना दी।",
+    "ro": "mā̃ ne hamẽ sārī kahānī sunā dī.",
+    "vi": "Mẹ đã kể hết cả câu chuyện cho chúng tôi nghe.",
+    "phase": "slow",
+    "startSec": 18.85,
+    "endSec": 23.29
+  },
+  {
+    "index": 1,
+    "exampleId": "l20_ex2",
+    "hi": "माँ ने हमें सारी कहानी सुना दी।",
+    "ro": "mā̃ ne hamẽ sārī kahānī sunā dī.",
+    "vi": "Mẹ đã kể hết cả câu chuyện cho chúng tôi nghe.",
+    "phase": "pause_slow",
+    "startSec": 23.29,
+    "endSec": 28.4
+  },
+  {
+    "index": 1,
+    "exampleId": "l20_ex2",
+    "hi": "माँ ने हमें सारी कहानी सुना दी।",
+    "ro": "mā̃ ne hamẽ sārī kahānī sunā dī.",
+    "vi": "Mẹ đã kể hết cả câu chuyện cho chúng tôi nghe.",
+    "phase": "normal",
+    "startSec": 28.4,
+    "endSec": 31.68
+  },
+  {
+    "index": 1,
+    "exampleId": "l20_ex2",
+    "hi": "माँ ने हमें सारी कहानी सुना दी।",
+    "ro": "mā̃ ne hamẽ sārī kahānī sunā dī.",
+    "vi": "Mẹ đã kể hết cả câu chuyện cho chúng tôi nghe.",
+    "phase": "pause_normal",
+    "startSec": 31.68,
+    "endSec": 35.3
+  },
+  {
+    "index": 2,
+    "exampleId": "l20_ex3",
+    "hi": "तुम मेरी बात समझ गए होगे।",
+    "ro": "tum merī bāt samajh gae hoge.",
+    "vi": "Chắc cậu đã hiểu ra ý của mình rồi.",
+    "phase": "slow",
+    "startSec": 35.3,
+    "endSec": 39.41
+  },
+  {
+    "index": 2,
+    "exampleId": "l20_ex3",
+    "hi": "तुम मेरी बात समझ गए होगे।",
+    "ro": "tum merī bāt samajh gae hoge.",
+    "vi": "Chắc cậu đã hiểu ra ý của mình rồi.",
+    "phase": "pause_slow",
+    "startSec": 39.41,
+    "endSec": 44.13
+  },
+  {
+    "index": 2,
+    "exampleId": "l20_ex3",
+    "hi": "तुम मेरी बात समझ गए होगे।",
+    "ro": "tum merī bāt samajh gae hoge.",
+    "vi": "Chắc cậu đã hiểu ra ý của mình rồi.",
+    "phase": "normal",
+    "startSec": 44.13,
+    "endSec": 47.18
+  },
+  {
+    "index": 2,
+    "exampleId": "l20_ex3",
+    "hi": "तुम मेरी बात समझ गए होगे।",
+    "ro": "tum merī bāt samajh gae hoge.",
+    "vi": "Chắc cậu đã hiểu ra ý của mình rồi.",
+    "phase": "pause_normal",
+    "startSec": 47.18,
+    "endSec": 50.53
+  },
+  {
+    "index": 3,
+    "exampleId": "l20_ex4",
+    "hi": "बच्चे नौ बजे सो जाते हैं।",
+    "ro": "bacce nau baje so jāte haĩ.",
+    "vi": "Bọn trẻ thường ngủ thiếp đi lúc chín giờ.",
+    "phase": "slow",
+    "startSec": 50.53,
+    "endSec": 55.16
+  },
+  {
+    "index": 3,
+    "exampleId": "l20_ex4",
+    "hi": "बच्चे नौ बजे सो जाते हैं।",
+    "ro": "bacce nau baje so jāte haĩ.",
+    "vi": "Bọn trẻ thường ngủ thiếp đi lúc chín giờ.",
+    "phase": "pause_slow",
+    "startSec": 55.16,
+    "endSec": 60.49
+  },
+  {
+    "index": 3,
+    "exampleId": "l20_ex4",
+    "hi": "बच्चे नौ बजे सो जाते हैं।",
+    "ro": "bacce nau baje so jāte haĩ.",
+    "vi": "Bọn trẻ thường ngủ thiếp đi lúc chín giờ.",
+    "phase": "normal",
+    "startSec": 60.49,
+    "endSec": 63.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l20_ex4",
+    "hi": "बच्चे नौ बजे सो जाते हैं।",
+    "ro": "bacce nau baje so jāte haĩ.",
+    "vi": "Bọn trẻ thường ngủ thiếp đi lúc chín giờ.",
+    "phase": "pause_normal",
+    "startSec": 63.94,
+    "endSec": 67.74
+  }
+]

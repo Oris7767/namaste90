@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l18_ex1",
+    "hi": "मैं कल रात दिल्ली लौटा।",
+    "ro": "maĩ kal rāt dillī lauṭā.",
+    "vi": "Tối qua tôi đã trở về Delhi (nam nói).",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 3.84
+  },
+  {
+    "index": 0,
+    "exampleId": "l18_ex1",
+    "hi": "मैं कल रात दिल्ली लौटा।",
+    "ro": "maĩ kal rāt dillī lauṭā.",
+    "vi": "Tối qua tôi đã trở về Delhi (nam nói).",
+    "phase": "pause_slow",
+    "startSec": 3.84,
+    "endSec": 8.26
+  },
+  {
+    "index": 0,
+    "exampleId": "l18_ex1",
+    "hi": "मैं कल रात दिल्ली लौटा।",
+    "ro": "maĩ kal rāt dillī lauṭā.",
+    "vi": "Tối qua tôi đã trở về Delhi (nam nói).",
+    "phase": "normal",
+    "startSec": 8.26,
+    "endSec": 11.12
+  },
+  {
+    "index": 0,
+    "exampleId": "l18_ex1",
+    "hi": "मैं कल रात दिल्ली लौटा।",
+    "ro": "maĩ kal rāt dillī lauṭā.",
+    "vi": "Tối qua tôi đã trở về Delhi (nam nói).",
+    "phase": "pause_normal",
+    "startSec": 11.12,
+    "endSec": 14.26
+  },
+  {
+    "index": 1,
+    "exampleId": "l18_ex2",
+    "hi": "लड़कियाँ सुबह बनारस पहुँचीं।",
+    "ro": "laṛkiyā̃ subah banāras pahũcī̃.",
+    "vi": "Các cô gái đã đến Banaras vào buổi sáng.",
+    "phase": "slow",
+    "startSec": 14.26,
+    "endSec": 18.5
+  },
+  {
+    "index": 1,
+    "exampleId": "l18_ex2",
+    "hi": "लड़कियाँ सुबह बनारस पहुँचीं।",
+    "ro": "laṛkiyā̃ subah banāras pahũcī̃.",
+    "vi": "Các cô gái đã đến Banaras vào buổi sáng.",
+    "phase": "pause_slow",
+    "startSec": 18.5,
+    "endSec": 23.39
+  },
+  {
+    "index": 1,
+    "exampleId": "l18_ex2",
+    "hi": "लड़कियाँ सुबह बनारस पहुँचीं।",
+    "ro": "laṛkiyā̃ subah banāras pahũcī̃.",
+    "vi": "Các cô gái đã đến Banaras vào buổi sáng.",
+    "phase": "normal",
+    "startSec": 23.39,
+    "endSec": 26.56
+  },
+  {
+    "index": 1,
+    "exampleId": "l18_ex2",
+    "hi": "लड़कियाँ सुबह बनारस पहुँचीं।",
+    "ro": "laṛkiyā̃ subah banāras pahũcī̃.",
+    "vi": "Các cô gái đã đến Banaras vào buổi sáng.",
+    "phase": "pause_normal",
+    "startSec": 26.56,
+    "endSec": 30.04
+  },
+  {
+    "index": 2,
+    "exampleId": "l18_ex3",
+    "hi": "वह अपने दोस्तों के साथ नेपाल गया था।",
+    "ro": "vah apne dostõ ke sāth nepāl gayā thā.",
+    "vi": "Anh ấy đã đi Nepal cùng bạn bè (quá khứ xa).",
+    "phase": "slow",
+    "startSec": 30.04,
+    "endSec": 35.32
+  },
+  {
+    "index": 2,
+    "exampleId": "l18_ex3",
+    "hi": "वह अपने दोस्तों के साथ नेपाल गया था।",
+    "ro": "vah apne dostõ ke sāth nepāl gayā thā.",
+    "vi": "Anh ấy đã đi Nepal cùng bạn bè (quá khứ xa).",
+    "phase": "pause_slow",
+    "startSec": 35.32,
+    "endSec": 41.39
+  },
+  {
+    "index": 2,
+    "exampleId": "l18_ex3",
+    "hi": "वह अपने दोस्तों के साथ नेपाल गया था।",
+    "ro": "vah apne dostõ ke sāth nepāl gayā thā.",
+    "vi": "Anh ấy đã đi Nepal cùng bạn bè (quá khứ xa).",
+    "phase": "normal",
+    "startSec": 41.39,
+    "endSec": 45.3
+  },
+  {
+    "index": 2,
+    "exampleId": "l18_ex3",
+    "hi": "वह अपने दोस्तों के साथ नेपाल गया था।",
+    "ro": "vah apne dostõ ke sāth nepāl gayā thā.",
+    "vi": "Anh ấy đã đi Nepal cùng bạn bè (quá khứ xa).",
+    "phase": "pause_normal",
+    "startSec": 45.3,
+    "endSec": 49.6
+  },
+  {
+    "index": 3,
+    "exampleId": "l18_ex4",
+    "hi": "क्या हुआ? कोई समस्या हुई है?",
+    "ro": "kyā huā? koī samasyā huī hai?",
+    "vi": "Có chuyện gì xảy ra thế? Có vấn đề gì à?",
+    "phase": "slow",
+    "startSec": 49.6,
+    "endSec": 55.6
+  },
+  {
+    "index": 3,
+    "exampleId": "l18_ex4",
+    "hi": "क्या हुआ? कोई समस्या हुई है?",
+    "ro": "kyā huā? koī samasyā huī hai?",
+    "vi": "Có chuyện gì xảy ra thế? Có vấn đề gì à?",
+    "phase": "pause_slow",
+    "startSec": 55.6,
+    "endSec": 62.5
+  },
+  {
+    "index": 3,
+    "exampleId": "l18_ex4",
+    "hi": "क्या हुआ? कोई समस्या हुई है?",
+    "ro": "kyā huā? koī samasyā huī hai?",
+    "vi": "Có chuyện gì xảy ra thế? Có vấn đề gì à?",
+    "phase": "normal",
+    "startSec": 62.5,
+    "endSec": 66.94
+  },
+  {
+    "index": 3,
+    "exampleId": "l18_ex4",
+    "hi": "क्या हुआ? कोई समस्या हुई है?",
+    "ro": "kyā huā? koī samasyā huī hai?",
+    "vi": "Có chuyện gì xảy ra thế? Có vấn đề gì à?",
+    "phase": "pause_normal",
+    "startSec": 66.94,
+    "endSec": 71.82
+  }
+]

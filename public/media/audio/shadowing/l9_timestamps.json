@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l9_ex1",
+    "hi": "मैं रोज़ सात बजे उठता हूँ।",
+    "ro": "maĩ roz sāt baje uṭhtā hū̃.",
+    "vi": "Tôi dậy lúc bảy giờ mỗi ngày (nam nói).",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.68
+  },
+  {
+    "index": 0,
+    "exampleId": "l9_ex1",
+    "hi": "मैं रोज़ सात बजे उठता हूँ।",
+    "ro": "maĩ roz sāt baje uṭhtā hū̃.",
+    "vi": "Tôi dậy lúc bảy giờ mỗi ngày (nam nói).",
+    "phase": "pause_slow",
+    "startSec": 4.68,
+    "endSec": 10.06
+  },
+  {
+    "index": 0,
+    "exampleId": "l9_ex1",
+    "hi": "मैं रोज़ सात बजे उठता हूँ।",
+    "ro": "maĩ roz sāt baje uṭhtā hū̃.",
+    "vi": "Tôi dậy lúc bảy giờ mỗi ngày (nam nói).",
+    "phase": "normal",
+    "startSec": 10.06,
+    "endSec": 13.54
+  },
+  {
+    "index": 0,
+    "exampleId": "l9_ex1",
+    "hi": "मैं रोज़ सात बजे उठता हूँ।",
+    "ro": "maĩ roz sāt baje uṭhtā hū̃.",
+    "vi": "Tôi dậy lúc bảy giờ mỗi ngày (nam nói).",
+    "phase": "pause_normal",
+    "startSec": 13.54,
+    "endSec": 17.37
+  },
+  {
+    "index": 1,
+    "exampleId": "l9_ex2",
+    "hi": "मेरी बहन स्कूल में हिन्दी पढ़ाती है।",
+    "ro": "merī bahan skūl mẽ hindī paṛhātī hai.",
+    "vi": "Chị gái tôi dạy tiếng Hindi ở trường.",
+    "phase": "slow",
+    "startSec": 17.37,
+    "endSec": 22.17
+  },
+  {
+    "index": 1,
+    "exampleId": "l9_ex2",
+    "hi": "मेरी बहन स्कूल में हिन्दी पढ़ाती है।",
+    "ro": "merī bahan skūl mẽ hindī paṛhātī hai.",
+    "vi": "Chị gái tôi dạy tiếng Hindi ở trường.",
+    "phase": "pause_slow",
+    "startSec": 22.17,
+    "endSec": 27.69
+  },
+  {
+    "index": 1,
+    "exampleId": "l9_ex2",
+    "hi": "मेरी बहन स्कूल में हिन्दी पढ़ाती है।",
+    "ro": "merī bahan skūl mẽ hindī paṛhātī hai.",
+    "vi": "Chị gái tôi dạy tiếng Hindi ở trường.",
+    "phase": "normal",
+    "startSec": 27.69,
+    "endSec": 31.24
+  },
+  {
+    "index": 1,
+    "exampleId": "l9_ex2",
+    "hi": "मेरी बहन स्कूल में हिन्दी पढ़ाती है।",
+    "ro": "merī bahan skūl mẽ hindī paṛhātī hai.",
+    "vi": "Chị gái tôi dạy tiếng Hindi ở trường.",
+    "phase": "pause_normal",
+    "startSec": 31.24,
+    "endSec": 35.15
+  },
+  {
+    "index": 2,
+    "exampleId": "l9_ex3",
+    "hi": "हम लोग शाम को चाय पीते हैं।",
+    "ro": "ham log śām ko cāy pīte haĩ.",
+    "vi": "Chúng tôi uống trà vào buổi tối.",
+    "phase": "slow",
+    "startSec": 35.15,
+    "endSec": 39.59
+  },
+  {
+    "index": 2,
+    "exampleId": "l9_ex3",
+    "hi": "हम लोग शाम को चाय पीते हैं।",
+    "ro": "ham log śām ko cāy pīte haĩ.",
+    "vi": "Chúng tôi uống trà vào buổi tối.",
+    "phase": "pause_slow",
+    "startSec": 39.59,
+    "endSec": 44.7
+  },
+  {
+    "index": 2,
+    "exampleId": "l9_ex3",
+    "hi": "हम लोग शाम को चाय पीते हैं।",
+    "ro": "ham log śām ko cāy pīte haĩ.",
+    "vi": "Chúng tôi uống trà vào buổi tối.",
+    "phase": "normal",
+    "startSec": 44.7,
+    "endSec": 47.99
+  },
+  {
+    "index": 2,
+    "exampleId": "l9_ex3",
+    "hi": "हम लोग शाम को चाय पीते हैं।",
+    "ro": "ham log śām ko cāy pīte haĩ.",
+    "vi": "Chúng tôi uống trà vào buổi tối.",
+    "phase": "pause_normal",
+    "startSec": 47.99,
+    "endSec": 51.61
+  },
+  {
+    "index": 3,
+    "exampleId": "l9_ex4",
+    "hi": "क्या आप शुद्ध हिन्दी बोलते हैं?",
+    "ro": "kyā āp śuddh hindī bolte haĩ?",
+    "vi": "Ngài có nói tiếng Hindi chuẩn không?",
+    "phase": "slow",
+    "startSec": 51.61,
+    "endSec": 55.79
+  },
+  {
+    "index": 3,
+    "exampleId": "l9_ex4",
+    "hi": "क्या आप शुद्ध हिन्दी बोलते हैं?",
+    "ro": "kyā āp śuddh hindī bolte haĩ?",
+    "vi": "Ngài có nói tiếng Hindi chuẩn không?",
+    "phase": "pause_slow",
+    "startSec": 55.79,
+    "endSec": 60.59
+  },
+  {
+    "index": 3,
+    "exampleId": "l9_ex4",
+    "hi": "क्या आप शुद्ध हिन्दी बोलते हैं?",
+    "ro": "kyā āp śuddh hindī bolte haĩ?",
+    "vi": "Ngài có nói tiếng Hindi chuẩn không?",
+    "phase": "normal",
+    "startSec": 60.59,
+    "endSec": 63.68
+  },
+  {
+    "index": 3,
+    "exampleId": "l9_ex4",
+    "hi": "क्या आप शुद्ध हिन्दी बोलते हैं?",
+    "ro": "kyā āp śuddh hindī bolte haĩ?",
+    "vi": "Ngài có nói tiếng Hindi chuẩn không?",
+    "phase": "pause_normal",
+    "startSec": 63.68,
+    "endSec": 67.09
+  }
+]

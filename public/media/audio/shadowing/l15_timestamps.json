@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l15_ex1",
+    "hi": "आपको क्या चाहिए? — मुझे गरम चाय चाहिए।",
+    "ro": "āpko kyā cāhie? — mujhe garam cāy cāhie.",
+    "vi": "Ngài cần gì? — Tôi cần trà nóng.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.62
+  },
+  {
+    "index": 0,
+    "exampleId": "l15_ex1",
+    "hi": "आपको क्या चाहिए? — मुझे गरम चाय चाहिए।",
+    "ro": "āpko kyā cāhie? — mujhe garam cāy cāhie.",
+    "vi": "Ngài cần gì? — Tôi cần trà nóng.",
+    "phase": "pause_slow",
+    "startSec": 6.62,
+    "endSec": 14.24
+  },
+  {
+    "index": 0,
+    "exampleId": "l15_ex1",
+    "hi": "आपको क्या चाहिए? — मुझे गरम चाय चाहिए।",
+    "ro": "āpko kyā cāhie? — mujhe garam cāy cāhie.",
+    "vi": "Ngài cần gì? — Tôi cần trà nóng.",
+    "phase": "normal",
+    "startSec": 14.24,
+    "endSec": 19.16
+  },
+  {
+    "index": 0,
+    "exampleId": "l15_ex1",
+    "hi": "आपको क्या चाहिए? — मुझे गरम चाय चाहिए।",
+    "ro": "āpko kyā cāhie? — mujhe garam cāy cāhie.",
+    "vi": "Ngài cần gì? — Tôi cần trà nóng.",
+    "phase": "pause_normal",
+    "startSec": 19.16,
+    "endSec": 24.57
+  },
+  {
+    "index": 1,
+    "exampleId": "l15_ex2",
+    "hi": "हमें भारतीय खाना बहुत पसंद है।",
+    "ro": "hamẽ bhārtīy khānā bahut pasand hai.",
+    "vi": "Chúng tôi rất thích ẩm thực Ấn Độ.",
+    "phase": "slow",
+    "startSec": 24.57,
+    "endSec": 29.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l15_ex2",
+    "hi": "हमें भारतीय खाना बहुत पसंद है।",
+    "ro": "hamẽ bhārtīy khānā bahut pasand hai.",
+    "vi": "Chúng tôi rất thích ẩm thực Ấn Độ.",
+    "phase": "pause_slow",
+    "startSec": 29.25,
+    "endSec": 34.63
+  },
+  {
+    "index": 1,
+    "exampleId": "l15_ex2",
+    "hi": "हमें भारतीय खाना बहुत पसंद है।",
+    "ro": "hamẽ bhārtīy khānā bahut pasand hai.",
+    "vi": "Chúng tôi rất thích ẩm thực Ấn Độ.",
+    "phase": "normal",
+    "startSec": 34.63,
+    "endSec": 38.11
+  },
+  {
+    "index": 1,
+    "exampleId": "l15_ex2",
+    "hi": "हमें भारतीय खाना बहुत पसंद है।",
+    "ro": "hamẽ bhārtīy khānā bahut pasand hai.",
+    "vi": "Chúng tôi rất thích ẩm thực Ấn Độ.",
+    "phase": "pause_normal",
+    "startSec": 38.11,
+    "endSec": 41.94
+  },
+  {
+    "index": 2,
+    "exampleId": "l15_ex3",
+    "hi": "क्या तुम्हें मालूम है कि राज कहाँ है?",
+    "ro": "kyā tumhẽ mālūm hai ki rāj kahā̃ hai?",
+    "vi": "Cậu có biết Raj đang ở đâu không?",
+    "phase": "slow",
+    "startSec": 41.94,
+    "endSec": 46.43
+  },
+  {
+    "index": 2,
+    "exampleId": "l15_ex3",
+    "hi": "क्या तुम्हें मालूम है कि राज कहाँ है?",
+    "ro": "kyā tumhẽ mālūm hai ki rāj kahā̃ hai?",
+    "vi": "Cậu có biết Raj đang ở đâu không?",
+    "phase": "pause_slow",
+    "startSec": 46.43,
+    "endSec": 51.59
+  },
+  {
+    "index": 2,
+    "exampleId": "l15_ex3",
+    "hi": "क्या तुम्हें मालूम है कि राज कहाँ है?",
+    "ro": "kyā tumhẽ mālūm hai ki rāj kahā̃ hai?",
+    "vi": "Cậu có biết Raj đang ở đâu không?",
+    "phase": "normal",
+    "startSec": 51.59,
+    "endSec": 54.93
+  },
+  {
+    "index": 2,
+    "exampleId": "l15_ex3",
+    "hi": "क्या तुम्हें मालूम है कि राज कहाँ है?",
+    "ro": "kyā tumhẽ mālūm hai ki rāj kahā̃ hai?",
+    "vi": "Cậu có biết Raj đang ở đâu không?",
+    "phase": "pause_normal",
+    "startSec": 54.93,
+    "endSec": 58.6
+  },
+  {
+    "index": 3,
+    "exampleId": "l15_ex4",
+    "hi": "बच्चों को भूख और प्यास लगी है।",
+    "ro": "baccõ ko bhūkh aur pyās lagī hai.",
+    "vi": "Bọn trẻ đang cảm thấy đói và khát.",
+    "phase": "slow",
+    "startSec": 58.6,
+    "endSec": 63.11
+  },
+  {
+    "index": 3,
+    "exampleId": "l15_ex4",
+    "hi": "बच्चों को भूख और प्यास लगी है।",
+    "ro": "baccõ ko bhūkh aur pyās lagī hai.",
+    "vi": "Bọn trẻ đang cảm thấy đói và khát.",
+    "phase": "pause_slow",
+    "startSec": 63.11,
+    "endSec": 68.3
+  },
+  {
+    "index": 3,
+    "exampleId": "l15_ex4",
+    "hi": "बच्चों को भूख और प्यास लगी है।",
+    "ro": "baccõ ko bhūkh aur pyās lagī hai.",
+    "vi": "Bọn trẻ đang cảm thấy đói và khát.",
+    "phase": "normal",
+    "startSec": 68.3,
+    "endSec": 71.66
+  },
+  {
+    "index": 3,
+    "exampleId": "l15_ex4",
+    "hi": "बच्चों को भूख और प्यास लगी है।",
+    "ro": "baccõ ko bhūkh aur pyās lagī hai.",
+    "vi": "Bọn trẻ đang cảm thấy đói và khát.",
+    "phase": "pause_normal",
+    "startSec": 71.66,
+    "endSec": 75.36
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l21_ex1",
+    "hi": "मैं आज बाहर नहीं गया क्योंकि बहुत बारिश हो रही थी।",
+    "ro": "maĩ āj bāhar nahī̃ gayā kyõki bahut bāriś ho rahī thī.",
+    "vi": "Hôm nay tôi không ra ngoài vì trời mưa rất to.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 6.58
+  },
+  {
+    "index": 0,
+    "exampleId": "l21_ex1",
+    "hi": "मैं आज बाहर नहीं गया क्योंकि बहुत बारिश हो रही थी।",
+    "ro": "maĩ āj bāhar nahī̃ gayā kyõki bahut bāriś ho rahī thī.",
+    "vi": "Hôm nay tôi không ra ngoài vì trời mưa rất to.",
+    "phase": "pause_slow",
+    "startSec": 6.58,
+    "endSec": 14.14
+  },
+  {
+    "index": 0,
+    "exampleId": "l21_ex1",
+    "hi": "मैं आज बाहर नहीं गया क्योंकि बहुत बारिश हो रही थी।",
+    "ro": "maĩ āj bāhar nahī̃ gayā kyõki bahut bāriś ho rahī thī.",
+    "vi": "Hôm nay tôi không ra ngoài vì trời mưa rất to.",
+    "phase": "normal",
+    "startSec": 14.14,
+    "endSec": 19.01
+  },
+  {
+    "index": 0,
+    "exampleId": "l21_ex1",
+    "hi": "मैं आज बाहर नहीं गया क्योंकि बहुत बारिश हो रही थी।",
+    "ro": "maĩ āj bāhar nahī̃ gayā kyõki bahut bāriś ho rahī thī.",
+    "vi": "Hôm nay tôi không ra ngoài vì trời mưa rất to.",
+    "phase": "pause_normal",
+    "startSec": 19.01,
+    "endSec": 24.37
+  },
+  {
+    "index": 1,
+    "exampleId": "l21_ex2",
+    "hi": "दिल्ली सुंदर है, लेकिन हवा थोड़ी गर्म है।",
+    "ro": "dillī sundar hai, lekin havā thoṛī garm hai.",
+    "vi": "Delhi rất đẹp, nhưng không khí hơi nóng.",
+    "phase": "slow",
+    "startSec": 24.37,
+    "endSec": 29.89
+  },
+  {
+    "index": 1,
+    "exampleId": "l21_ex2",
+    "hi": "दिल्ली सुंदर है, लेकिन हवा थोड़ी गर्म है।",
+    "ro": "dillī sundar hai, lekin havā thoṛī garm hai.",
+    "vi": "Delhi rất đẹp, nhưng không khí hơi nóng.",
+    "phase": "pause_slow",
+    "startSec": 29.89,
+    "endSec": 36.24
+  },
+  {
+    "index": 1,
+    "exampleId": "l21_ex2",
+    "hi": "दिल्ली सुंदर है, लेकिन हवा थोड़ी गर्म है।",
+    "ro": "dillī sundar hai, lekin havā thoṛī garm hai.",
+    "vi": "Delhi rất đẹp, nhưng không khí hơi nóng.",
+    "phase": "normal",
+    "startSec": 36.24,
+    "endSec": 40.34
+  },
+  {
+    "index": 1,
+    "exampleId": "l21_ex2",
+    "hi": "दिल्ली सुंदर है, लेकिन हवा थोड़ी गर्म है।",
+    "ro": "dillī sundar hai, lekin havā thoṛī garm hai.",
+    "vi": "Delhi rất đẹp, nhưng không khí hơi nóng.",
+    "phase": "pause_normal",
+    "startSec": 40.34,
+    "endSec": 44.85
+  },
+  {
+    "index": 2,
+    "exampleId": "l21_ex3",
+    "hi": "मुझे काम था, इसलिए मैं समय पर नहीं आ सका।",
+    "ro": "mujhe kām thā, islie maĩ samay par nahī̃ ā sakā.",
+    "vi": "Tôi có việc bận nên không thể đến đúng giờ.",
+    "phase": "slow",
+    "startSec": 44.85,
+    "endSec": 50.97
+  },
+  {
+    "index": 2,
+    "exampleId": "l21_ex3",
+    "hi": "मुझे काम था, इसलिए मैं समय पर नहीं आ सका।",
+    "ro": "mujhe kām thā, islie maĩ samay par nahī̃ ā sakā.",
+    "vi": "Tôi có việc bận nên không thể đến đúng giờ.",
+    "phase": "pause_slow",
+    "startSec": 50.97,
+    "endSec": 58.01
+  },
+  {
+    "index": 2,
+    "exampleId": "l21_ex3",
+    "hi": "मुझे काम था, इसलिए मैं समय पर नहीं आ सका।",
+    "ro": "mujhe kām thā, islie maĩ samay par nahī̃ ā sakā.",
+    "vi": "Tôi có việc bận nên không thể đến đúng giờ.",
+    "phase": "normal",
+    "startSec": 58.01,
+    "endSec": 62.55
+  },
+  {
+    "index": 2,
+    "exampleId": "l21_ex3",
+    "hi": "मुझे काम था, इसलिए मैं समय पर नहीं आ सका।",
+    "ro": "mujhe kām thā, islie maĩ samay par nahī̃ ā sakā.",
+    "vi": "Tôi có việc bận nên không thể đến đúng giờ.",
+    "phase": "pause_normal",
+    "startSec": 62.55,
+    "endSec": 67.54
+  },
+  {
+    "index": 3,
+    "exampleId": "l21_ex4",
+    "hi": "हालाँकि हिन्दी थोड़ी कठिन है, फिर भी बहुत रोचक है।",
+    "ro": "hālā̃ki hindī thoṛī kaṭhin hai, phir bhī bahut rocak hai.",
+    "vi": "Mặc dù tiếng Hindi hơi khó, nhưng vẫn rất thú vị.",
+    "phase": "slow",
+    "startSec": 67.54,
+    "endSec": 74.23
+  },
+  {
+    "index": 3,
+    "exampleId": "l21_ex4",
+    "hi": "हालाँकि हिन्दी थोड़ी कठिन है, फिर भी बहुत रोचक है।",
+    "ro": "hālā̃ki hindī thoṛī kaṭhin hai, phir bhī bahut rocak hai.",
+    "vi": "Mặc dù tiếng Hindi hơi khó, nhưng vẫn rất thú vị.",
+    "phase": "pause_slow",
+    "startSec": 74.23,
+    "endSec": 81.93
+  },
+  {
+    "index": 3,
+    "exampleId": "l21_ex4",
+    "hi": "हालाँकि हिन्दी थोड़ी कठिन है, फिर भी बहुत रोचक है।",
+    "ro": "hālā̃ki hindī thoṛī kaṭhin hai, phir bhī bahut rocak hai.",
+    "vi": "Mặc dù tiếng Hindi hơi khó, nhưng vẫn rất thú vị.",
+    "phase": "normal",
+    "startSec": 81.93,
+    "endSec": 86.9
+  },
+  {
+    "index": 3,
+    "exampleId": "l21_ex4",
+    "hi": "हालाँकि हिन्दी थोड़ी कठिन है, फिर भी बहुत रोचक है।",
+    "ro": "hālā̃ki hindī thoṛī kaṭhin hai, phir bhī bahut rocak hai.",
+    "vi": "Mặc dù tiếng Hindi hơi khó, nhưng vẫn rất thú vị.",
+    "phase": "pause_normal",
+    "startSec": 86.9,
+    "endSec": 92.36
+  }
+]

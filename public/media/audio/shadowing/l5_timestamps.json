@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l5_ex1",
+    "hi": "नमस्ते, मेरा नाम प्रताप है।",
+    "ro": "namaste, merā nām pratāp hai.",
+    "vi": "Xin chào, tên tôi là Pratap.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.7
+  },
+  {
+    "index": 0,
+    "exampleId": "l5_ex1",
+    "hi": "नमस्ते, मेरा नाम प्रताप है।",
+    "ro": "namaste, merā nām pratāp hai.",
+    "vi": "Xin chào, tên tôi là Pratap.",
+    "phase": "pause_slow",
+    "startSec": 4.7,
+    "endSec": 10.11
+  },
+  {
+    "index": 0,
+    "exampleId": "l5_ex1",
+    "hi": "नमस्ते, मेरा नाम प्रताप है।",
+    "ro": "namaste, merā nām pratāp hai.",
+    "vi": "Xin chào, tên tôi là Pratap.",
+    "phase": "normal",
+    "startSec": 10.11,
+    "endSec": 13.62
+  },
+  {
+    "index": 0,
+    "exampleId": "l5_ex1",
+    "hi": "नमस्ते, मेरा नाम प्रताप है।",
+    "ro": "namaste, merā nām pratāp hai.",
+    "vi": "Xin chào, tên tôi là Pratap.",
+    "phase": "pause_normal",
+    "startSec": 13.62,
+    "endSec": 17.47
+  },
+  {
+    "index": 1,
+    "exampleId": "l5_ex2",
+    "hi": "वह मेरा अच्छा मित्र है।",
+    "ro": "vah merā acchā mitr hai.",
+    "vi": "Anh ấy là người bạn tốt của tôi.",
+    "phase": "slow",
+    "startSec": 17.47,
+    "endSec": 21.19
+  },
+  {
+    "index": 1,
+    "exampleId": "l5_ex2",
+    "hi": "वह मेरा अच्छा मित्र है।",
+    "ro": "vah merā acchā mitr hai.",
+    "vi": "Anh ấy là người bạn tốt của tôi.",
+    "phase": "pause_slow",
+    "startSec": 21.19,
+    "endSec": 25.47
+  },
+  {
+    "index": 1,
+    "exampleId": "l5_ex2",
+    "hi": "वह मेरा अच्छा मित्र है।",
+    "ro": "vah merā acchā mitr hai.",
+    "vi": "Anh ấy là người bạn tốt của tôi.",
+    "phase": "normal",
+    "startSec": 25.47,
+    "endSec": 28.25
+  },
+  {
+    "index": 1,
+    "exampleId": "l5_ex2",
+    "hi": "वह मेरा अच्छा मित्र है।",
+    "ro": "vah merā acchā mitr hai.",
+    "vi": "Anh ấy là người bạn tốt của tôi.",
+    "phase": "pause_normal",
+    "startSec": 28.25,
+    "endSec": 31.31
+  },
+  {
+    "index": 2,
+    "exampleId": "l5_ex3",
+    "hi": "यह दिल्ली की ट्रेन है।",
+    "ro": "yah dillī kī ṭren hai.",
+    "vi": "Đây là chuyến tàu của Delhi.",
+    "phase": "slow",
+    "startSec": 31.31,
+    "endSec": 34.82
+  },
+  {
+    "index": 2,
+    "exampleId": "l5_ex3",
+    "hi": "यह दिल्ली की ट्रेन है।",
+    "ro": "yah dillī kī ṭren hai.",
+    "vi": "Đây là chuyến tàu của Delhi.",
+    "phase": "pause_slow",
+    "startSec": 34.82,
+    "endSec": 38.85
+  },
+  {
+    "index": 2,
+    "exampleId": "l5_ex3",
+    "hi": "यह दिल्ली की ट्रेन है।",
+    "ro": "yah dillī kī ṭren hai.",
+    "vi": "Đây là chuyến tàu của Delhi.",
+    "phase": "normal",
+    "startSec": 38.85,
+    "endSec": 41.46
+  },
+  {
+    "index": 2,
+    "exampleId": "l5_ex3",
+    "hi": "यह दिल्ली की ट्रेन है।",
+    "ro": "yah dillī kī ṭren hai.",
+    "vi": "Đây là chuyến tàu của Delhi.",
+    "phase": "pause_normal",
+    "startSec": 41.46,
+    "endSec": 44.34
+  },
+  {
+    "index": 3,
+    "exampleId": "l5_ex4",
+    "hi": "हिन्दी भाषा का अभ्यास ज़रूरी है।",
+    "ro": "hindī bhāṣā kā abhyās zarūrī hai.",
+    "vi": "Việc thực hành tiếng Hindi là rất cần thiết.",
+    "phase": "slow",
+    "startSec": 44.34,
+    "endSec": 48.85
+  },
+  {
+    "index": 3,
+    "exampleId": "l5_ex4",
+    "hi": "हिन्दी भाषा का अभ्यास ज़रूरी है।",
+    "ro": "hindī bhāṣā kā abhyās zarūrī hai.",
+    "vi": "Việc thực hành tiếng Hindi là rất cần thiết.",
+    "phase": "pause_slow",
+    "startSec": 48.85,
+    "endSec": 54.04
+  },
+  {
+    "index": 3,
+    "exampleId": "l5_ex4",
+    "hi": "हिन्दी भाषा का अभ्यास ज़रूरी है।",
+    "ro": "hindī bhāṣā kā abhyās zarūrī hai.",
+    "vi": "Việc thực hành tiếng Hindi là rất cần thiết.",
+    "phase": "normal",
+    "startSec": 54.04,
+    "endSec": 57.38
+  },
+  {
+    "index": 3,
+    "exampleId": "l5_ex4",
+    "hi": "हिन्दी भाषा का अभ्यास ज़रूरी है।",
+    "ro": "hindī bhāṣā kā abhyās zarūrī hai.",
+    "vi": "Việc thực hành tiếng Hindi là rất cần thiết.",
+    "phase": "pause_normal",
+    "startSec": 57.38,
+    "endSec": 61.05
+  }
+]

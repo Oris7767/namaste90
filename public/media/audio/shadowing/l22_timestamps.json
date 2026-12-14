@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l22_ex1",
+    "hi": "अगर आपके पास समय हो, तो हमसे ज़रूर मिलिए।",
+    "ro": "agar āpke pās samay ho, to hamse zarūr milie.",
+    "vi": "Nếu ngài có thời gian, nhất định hãy gặp chúng tôi.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.81
+  },
+  {
+    "index": 0,
+    "exampleId": "l22_ex1",
+    "hi": "अगर आपके पास समय हो, तो हमसे ज़रूर मिलिए।",
+    "ro": "agar āpke pās samay ho, to hamse zarūr milie.",
+    "vi": "Nếu ngài có thời gian, nhất định hãy gặp chúng tôi.",
+    "phase": "pause_slow",
+    "startSec": 5.81,
+    "endSec": 12.49
+  },
+  {
+    "index": 0,
+    "exampleId": "l22_ex1",
+    "hi": "अगर आपके पास समय हो, तो हमसे ज़रूर मिलिए।",
+    "ro": "agar āpke pās samay ho, to hamse zarūr milie.",
+    "vi": "Nếu ngài có thời gian, nhất định hãy gặp chúng tôi.",
+    "phase": "normal",
+    "startSec": 12.49,
+    "endSec": 16.81
+  },
+  {
+    "index": 0,
+    "exampleId": "l22_ex1",
+    "hi": "अगर आपके पास समय हो, तो हमसे ज़रूर मिलिए।",
+    "ro": "agar āpke pās samay ho, to hamse zarūr milie.",
+    "vi": "Nếu ngài có thời gian, nhất định hãy gặp chúng tôi.",
+    "phase": "pause_normal",
+    "startSec": 16.81,
+    "endSec": 21.56
+  },
+  {
+    "index": 1,
+    "exampleId": "l22_ex2",
+    "hi": "जब ट्रेन आएगी, तब हम दिल्ली जाएँगे।",
+    "ro": "jab ṭren āegī, tab ham dillī jāẽge.",
+    "vi": "Khi nào tàu đến thì chúng tôi sẽ đi Delhi.",
+    "phase": "slow",
+    "startSec": 21.56,
+    "endSec": 26.69
+  },
+  {
+    "index": 1,
+    "exampleId": "l22_ex2",
+    "hi": "जब ट्रेन आएगी, तब हम दिल्ली जाएँगे।",
+    "ro": "jab ṭren āegī, tab ham dillī jāẽge.",
+    "vi": "Khi nào tàu đến thì chúng tôi sẽ đi Delhi.",
+    "phase": "pause_slow",
+    "startSec": 26.69,
+    "endSec": 32.6
+  },
+  {
+    "index": 1,
+    "exampleId": "l22_ex2",
+    "hi": "जब ट्रेन आएगी, तब हम दिल्ली जाएँगे।",
+    "ro": "jab ṭren āegī, tab ham dillī jāẽge.",
+    "vi": "Khi nào tàu đến thì chúng tôi sẽ đi Delhi.",
+    "phase": "normal",
+    "startSec": 32.6,
+    "endSec": 36.42
+  },
+  {
+    "index": 1,
+    "exampleId": "l22_ex2",
+    "hi": "जब ट्रेन आएगी, तब हम दिल्ली जाएँगे।",
+    "ro": "jab ṭren āegī, tab ham dillī jāẽge.",
+    "vi": "Khi nào tàu đến thì chúng tôi sẽ đi Delhi.",
+    "phase": "pause_normal",
+    "startSec": 36.42,
+    "endSec": 40.62
+  },
+  {
+    "index": 2,
+    "exampleId": "l22_ex3",
+    "hi": "जो लड़का कोने में बैठा है, वह मेरा भाई है।",
+    "ro": "jo laṛkā kone mẽ baiṭhā hai, vah merā bhāī hai.",
+    "vi": "Cậu bé đang ngồi ở góc phòng là em trai tôi.",
+    "phase": "slow",
+    "startSec": 40.62,
+    "endSec": 46.98
+  },
+  {
+    "index": 2,
+    "exampleId": "l22_ex3",
+    "hi": "जो लड़का कोने में बैठा है, वह मेरा भाई है।",
+    "ro": "jo laṛkā kone mẽ baiṭhā hai, vah merā bhāī hai.",
+    "vi": "Cậu bé đang ngồi ở góc phòng là em trai tôi.",
+    "phase": "pause_slow",
+    "startSec": 46.98,
+    "endSec": 54.29
+  },
+  {
+    "index": 2,
+    "exampleId": "l22_ex3",
+    "hi": "जो लड़का कोने में बैठा है, वह मेरा भाई है।",
+    "ro": "jo laṛkā kone mẽ baiṭhā hai, vah merā bhāī hai.",
+    "vi": "Cậu bé đang ngồi ở góc phòng là em trai tôi.",
+    "phase": "normal",
+    "startSec": 54.29,
+    "endSec": 59.02
+  },
+  {
+    "index": 2,
+    "exampleId": "l22_ex3",
+    "hi": "जो लड़का कोने में बैठा है, वह मेरा भाई है।",
+    "ro": "jo laṛkā kone mẽ baiṭhā hai, vah merā bhāī hai.",
+    "vi": "Cậu bé đang ngồi ở góc phòng là em trai tôi.",
+    "phase": "pause_normal",
+    "startSec": 59.02,
+    "endSec": 64.22
+  },
+  {
+    "index": 3,
+    "exampleId": "l22_ex4",
+    "hi": "जहाँ भारत में चाय मिलती है, वहाँ लोग बातें करते हैं।",
+    "ro": "jahā̃ bhārat mẽ cāy miltī hai, vahā̃ log bātẽ karte haĩ.",
+    "vi": "Ở đâu tại Ấn Độ có bán trà, ở đó mọi người trò chuyện.",
+    "phase": "slow",
+    "startSec": 64.22,
+    "endSec": 71.59
+  },
+  {
+    "index": 3,
+    "exampleId": "l22_ex4",
+    "hi": "जहाँ भारत में चाय मिलती है, वहाँ लोग बातें करते हैं।",
+    "ro": "jahā̃ bhārat mẽ cāy miltī hai, vahā̃ log bātẽ karte haĩ.",
+    "vi": "Ở đâu tại Ấn Độ có bán trà, ở đó mọi người trò chuyện.",
+    "phase": "pause_slow",
+    "startSec": 71.59,
+    "endSec": 80.06
+  },
+  {
+    "index": 3,
+    "exampleId": "l22_ex4",
+    "hi": "जहाँ भारत में चाय मिलती है, वहाँ लोग बातें करते हैं।",
+    "ro": "jahā̃ bhārat mẽ cāy miltī hai, vahā̃ log bātẽ karte haĩ.",
+    "vi": "Ở đâu tại Ấn Độ có bán trà, ở đó mọi người trò chuyện.",
+    "phase": "normal",
+    "startSec": 80.06,
+    "endSec": 85.5
+  },
+  {
+    "index": 3,
+    "exampleId": "l22_ex4",
+    "hi": "जहाँ भारत में चाय मिलती है, वहाँ लोग बातें करते हैं।",
+    "ro": "jahā̃ bhārat mẽ cāy miltī hai, vahā̃ log bātẽ karte haĩ.",
+    "vi": "Ở đâu tại Ấn Độ có bán trà, ở đó mọi người trò chuyện.",
+    "phase": "pause_normal",
+    "startSec": 85.5,
+    "endSec": 91.49
+  }
+]

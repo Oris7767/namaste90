@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l12_ex1",
+    "hi": "अंदर आइए और यहाँ बैठिए।",
+    "ro": "andar āie aur yahā̃ baiṭhie.",
+    "vi": "Xin mời vào trong và ngồi ở đây.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.2
+  },
+  {
+    "index": 0,
+    "exampleId": "l12_ex1",
+    "hi": "अंदर आइए और यहाँ बैठिए।",
+    "ro": "andar āie aur yahā̃ baiṭhie.",
+    "vi": "Xin mời vào trong và ngồi ở đây.",
+    "phase": "pause_slow",
+    "startSec": 4.2,
+    "endSec": 9.03
+  },
+  {
+    "index": 0,
+    "exampleId": "l12_ex1",
+    "hi": "अंदर आइए और यहाँ बैठिए।",
+    "ro": "andar āie aur yahā̃ baiṭhie.",
+    "vi": "Xin mời vào trong và ngồi ở đây.",
+    "phase": "normal",
+    "startSec": 9.03,
+    "endSec": 12.15
+  },
+  {
+    "index": 0,
+    "exampleId": "l12_ex1",
+    "hi": "अंदर आइए और यहाँ बैठिए।",
+    "ro": "andar āie aur yahā̃ baiṭhie.",
+    "vi": "Xin mời vào trong và ngồi ở đây.",
+    "phase": "pause_normal",
+    "startSec": 12.15,
+    "endSec": 15.58
+  },
+  {
+    "index": 1,
+    "exampleId": "l12_ex2",
+    "hi": "कृपया मुझे एक कप गरम चाय दीजिए।",
+    "ro": "kṛpayā mujhe ek kap garam cāy dījie.",
+    "vi": "Làm ơn cho tôi một tách trà nóng.",
+    "phase": "slow",
+    "startSec": 15.58,
+    "endSec": 20.48
+  },
+  {
+    "index": 1,
+    "exampleId": "l12_ex2",
+    "hi": "कृपया मुझे एक कप गरम चाय दीजिए।",
+    "ro": "kṛpayā mujhe ek kap garam cāy dījie.",
+    "vi": "Làm ơn cho tôi một tách trà nóng.",
+    "phase": "pause_slow",
+    "startSec": 20.48,
+    "endSec": 26.11
+  },
+  {
+    "index": 1,
+    "exampleId": "l12_ex2",
+    "hi": "कृपया मुझे एक कप गरम चाय दीजिए।",
+    "ro": "kṛpayā mujhe ek kap garam cāy dījie.",
+    "vi": "Làm ơn cho tôi một tách trà nóng.",
+    "phase": "normal",
+    "startSec": 26.11,
+    "endSec": 29.73
+  },
+  {
+    "index": 1,
+    "exampleId": "l12_ex2",
+    "hi": "कृपया मुझे एक कप गरम चाय दीजिए।",
+    "ro": "kṛpayā mujhe ek kap garam cāy dījie.",
+    "vi": "Làm ơn cho tôi một tách trà nóng.",
+    "phase": "pause_normal",
+    "startSec": 29.73,
+    "endSec": 33.72
+  },
+  {
+    "index": 2,
+    "exampleId": "l12_ex3",
+    "hi": "यहाँ सिगरेट मत पीजिए, पानी पीजिए।",
+    "ro": "yahā̃ sigreṭ mat pījie, pānī pījie.",
+    "vi": "Xin đừng hút thuốc ở đây, hãy uống nước.",
+    "phase": "slow",
+    "startSec": 33.72,
+    "endSec": 38.88
+  },
+  {
+    "index": 2,
+    "exampleId": "l12_ex3",
+    "hi": "यहाँ सिगरेट मत पीजिए, पानी पीजिए।",
+    "ro": "yahā̃ sigreṭ mat pījie, pānī pījie.",
+    "vi": "Xin đừng hút thuốc ở đây, hãy uống nước.",
+    "phase": "pause_slow",
+    "startSec": 38.88,
+    "endSec": 44.81
+  },
+  {
+    "index": 2,
+    "exampleId": "l12_ex3",
+    "hi": "यहाँ सिगरेट मत पीजिए, पानी पीजिए।",
+    "ro": "yahā̃ sigreṭ mat pījie, pānī pījie.",
+    "vi": "Xin đừng hút thuốc ở đây, hãy uống nước.",
+    "phase": "normal",
+    "startSec": 44.81,
+    "endSec": 48.65
+  },
+  {
+    "index": 2,
+    "exampleId": "l12_ex3",
+    "hi": "यहाँ सिगरेट मत पीजिए, पानी पीजिए।",
+    "ro": "yahā̃ sigreṭ mat pījie, pānī pījie.",
+    "vi": "Xin đừng hút thuốc ở đây, hãy uống nước.",
+    "phase": "pause_normal",
+    "startSec": 48.65,
+    "endSec": 52.87
+  },
+  {
+    "index": 3,
+    "exampleId": "l12_ex4",
+    "hi": "ध्यान से सुनिए और धीरे बोलिए।",
+    "ro": "dhyān se sunie aur dhīre bolie.",
+    "vi": "Xin hãy lắng nghe cẩn thận và nói chậm lại.",
+    "phase": "slow",
+    "startSec": 52.87,
+    "endSec": 57.36
+  },
+  {
+    "index": 3,
+    "exampleId": "l12_ex4",
+    "hi": "ध्यान से सुनिए और धीरे बोलिए।",
+    "ro": "dhyān se sunie aur dhīre bolie.",
+    "vi": "Xin hãy lắng nghe cẩn thận và nói chậm lại.",
+    "phase": "pause_slow",
+    "startSec": 57.36,
+    "endSec": 62.52
+  },
+  {
+    "index": 3,
+    "exampleId": "l12_ex4",
+    "hi": "ध्यान से सुनिए और धीरे बोलिए।",
+    "ro": "dhyān se sunie aur dhīre bolie.",
+    "vi": "Xin hãy lắng nghe cẩn thận và nói chậm lại.",
+    "phase": "normal",
+    "startSec": 62.52,
+    "endSec": 65.85
+  },
+  {
+    "index": 3,
+    "exampleId": "l12_ex4",
+    "hi": "ध्यान से सुनिए और धीरे बोलिए।",
+    "ro": "dhyān se sunie aur dhīre bolie.",
+    "vi": "Xin hãy lắng nghe cẩn thận và nói chậm lại.",
+    "phase": "pause_normal",
+    "startSec": 65.85,
+    "endSec": 69.52
+  }
+]

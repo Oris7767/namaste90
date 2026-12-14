@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l3_ex1",
+    "hi": "इधर मत बैठ, उधर बैठ।",
+    "ro": "idhar mat baiṭh, udhar baiṭh.",
+    "vi": "Đừng ngồi đằng này, hãy ngồi đằng kia.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 4.18
+  },
+  {
+    "index": 0,
+    "exampleId": "l3_ex1",
+    "hi": "इधर मत बैठ, उधर बैठ।",
+    "ro": "idhar mat baiṭh, udhar baiṭh.",
+    "vi": "Đừng ngồi đằng này, hãy ngồi đằng kia.",
+    "phase": "pause_slow",
+    "startSec": 4.18,
+    "endSec": 8.98
+  },
+  {
+    "index": 0,
+    "exampleId": "l3_ex1",
+    "hi": "इधर मत बैठ, उधर बैठ।",
+    "ro": "idhar mat baiṭh, udhar baiṭh.",
+    "vi": "Đừng ngồi đằng này, hãy ngồi đằng kia.",
+    "phase": "normal",
+    "startSec": 8.98,
+    "endSec": 12.1
+  },
+  {
+    "index": 0,
+    "exampleId": "l3_ex1",
+    "hi": "इधर मत बैठ, उधर बैठ।",
+    "ro": "idhar mat baiṭh, udhar baiṭh.",
+    "vi": "Đừng ngồi đằng này, hãy ngồi đằng kia.",
+    "phase": "pause_normal",
+    "startSec": 12.1,
+    "endSec": 15.53
+  },
+  {
+    "index": 1,
+    "exampleId": "l3_ex2",
+    "hi": "मुझे दाल और फल चाहिए।",
+    "ro": "mujhe dāl aur phal cāhie.",
+    "vi": "Tôi cần món đậu lăng và trái cây.",
+    "phase": "slow",
+    "startSec": 15.53,
+    "endSec": 19.44
+  },
+  {
+    "index": 1,
+    "exampleId": "l3_ex2",
+    "hi": "मुझे दाल और फल चाहिए।",
+    "ro": "mujhe dāl aur phal cāhie.",
+    "vi": "Tôi cần món đậu lăng và trái cây.",
+    "phase": "pause_slow",
+    "startSec": 19.44,
+    "endSec": 23.94
+  },
+  {
+    "index": 1,
+    "exampleId": "l3_ex2",
+    "hi": "मुझे दाल और फल चाहिए।",
+    "ro": "mujhe dāl aur phal cāhie.",
+    "vi": "Tôi cần món đậu lăng và trái cây.",
+    "phase": "normal",
+    "startSec": 23.94,
+    "endSec": 26.84
+  },
+  {
+    "index": 1,
+    "exampleId": "l3_ex2",
+    "hi": "मुझे दाल और फल चाहिए।",
+    "ro": "mujhe dāl aur phal cāhie.",
+    "vi": "Tôi cần món đậu lăng và trái cây.",
+    "phase": "pause_normal",
+    "startSec": 26.84,
+    "endSec": 30.03
+  },
+  {
+    "index": 2,
+    "exampleId": "l3_ex3",
+    "hi": "सात बजे साथ चलें।",
+    "ro": "sāt baje sāth calẽ.",
+    "vi": "Bảy giờ hãy đi cùng nhau.",
+    "phase": "slow",
+    "startSec": 30.03,
+    "endSec": 33.7
+  },
+  {
+    "index": 2,
+    "exampleId": "l3_ex3",
+    "hi": "सात बजे साथ चलें।",
+    "ro": "sāt baje sāth calẽ.",
+    "vi": "Bảy giờ hãy đi cùng nhau.",
+    "phase": "pause_slow",
+    "startSec": 33.7,
+    "endSec": 37.92
+  },
+  {
+    "index": 2,
+    "exampleId": "l3_ex3",
+    "hi": "सात बजे साथ चलें।",
+    "ro": "sāt baje sāth calẽ.",
+    "vi": "Bảy giờ hãy đi cùng nhau.",
+    "phase": "normal",
+    "startSec": 37.92,
+    "endSec": 40.66
+  },
+  {
+    "index": 2,
+    "exampleId": "l3_ex3",
+    "hi": "सात बजे साथ चलें।",
+    "ro": "sāt baje sāth calẽ.",
+    "vi": "Bảy giờ hãy đi cùng nhau.",
+    "phase": "pause_normal",
+    "startSec": 40.66,
+    "endSec": 43.67
+  },
+  {
+    "index": 3,
+    "exampleId": "l3_ex4",
+    "hi": "पेड़ की डाल पर मोती है।",
+    "ro": "peṛ kī ḍāl par motī hai.",
+    "vi": "Trên cành cây có viên ngọc trai.",
+    "phase": "slow",
+    "startSec": 43.67,
+    "endSec": 47.44
+  },
+  {
+    "index": 3,
+    "exampleId": "l3_ex4",
+    "hi": "पेड़ की डाल पर मोती है।",
+    "ro": "peṛ kī ḍāl par motī hai.",
+    "vi": "Trên cành cây có viên ngọc trai.",
+    "phase": "pause_slow",
+    "startSec": 47.44,
+    "endSec": 51.77
+  },
+  {
+    "index": 3,
+    "exampleId": "l3_ex4",
+    "hi": "पेड़ की डाल पर मोती है।",
+    "ro": "peṛ kī ḍāl par motī hai.",
+    "vi": "Trên cành cây có viên ngọc trai.",
+    "phase": "normal",
+    "startSec": 51.77,
+    "endSec": 54.58
+  },
+  {
+    "index": 3,
+    "exampleId": "l3_ex4",
+    "hi": "पेड़ की डाल पर मोती है।",
+    "ro": "peṛ kī ḍāl par motī hai.",
+    "vi": "Trên cành cây có viên ngọc trai.",
+    "phase": "pause_normal",
+    "startSec": 54.58,
+    "endSec": 57.67
+  }
+]

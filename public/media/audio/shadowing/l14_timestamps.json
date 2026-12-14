@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "exampleId": "l14_ex1",
+    "hi": "मेरे पास अभी ज़्यादा पैसा नहीं है।",
+    "ro": "mere pās abhī zyādā paisā nahī̃ hai.",
+    "vi": "Bây giờ tôi không có nhiều tiền.",
+    "phase": "slow",
+    "startSec": 0.0,
+    "endSec": 5.38
+  },
+  {
+    "index": 0,
+    "exampleId": "l14_ex1",
+    "hi": "मेरे पास अभी ज़्यादा पैसा नहीं है।",
+    "ro": "mere pās abhī zyādā paisā nahī̃ hai.",
+    "vi": "Bây giờ tôi không có nhiều tiền.",
+    "phase": "pause_slow",
+    "startSec": 5.38,
+    "endSec": 11.56
+  },
+  {
+    "index": 0,
+    "exampleId": "l14_ex1",
+    "hi": "मेरे पास अभी ज़्यादा पैसा नहीं है।",
+    "ro": "mere pās abhī zyādā paisā nahī̃ hai.",
+    "vi": "Bây giờ tôi không có nhiều tiền.",
+    "phase": "normal",
+    "startSec": 11.56,
+    "endSec": 15.54
+  },
+  {
+    "index": 0,
+    "exampleId": "l14_ex1",
+    "hi": "मेरे पास अभी ज़्यादा पैसा नहीं है।",
+    "ro": "mere pās abhī zyādā paisā nahī̃ hai.",
+    "vi": "Bây giờ tôi không có nhiều tiền.",
+    "phase": "pause_normal",
+    "startSec": 15.54,
+    "endSec": 19.92
+  },
+  {
+    "index": 1,
+    "exampleId": "l14_ex2",
+    "hi": "प्रकाश के तीन बच्चे हैं।",
+    "ro": "prakāś ke tīn bacce haĩ.",
+    "vi": "Prakash có ba người con.",
+    "phase": "slow",
+    "startSec": 19.92,
+    "endSec": 24.36
+  },
+  {
+    "index": 1,
+    "exampleId": "l14_ex2",
+    "hi": "प्रकाश के तीन बच्चे हैं।",
+    "ro": "prakāś ke tīn bacce haĩ.",
+    "vi": "Prakash có ba người con.",
+    "phase": "pause_slow",
+    "startSec": 24.36,
+    "endSec": 29.47
+  },
+  {
+    "index": 1,
+    "exampleId": "l14_ex2",
+    "hi": "प्रकाश के तीन बच्चे हैं।",
+    "ro": "prakāś ke tīn bacce haĩ.",
+    "vi": "Prakash có ba người con.",
+    "phase": "normal",
+    "startSec": 29.47,
+    "endSec": 32.76
+  },
+  {
+    "index": 1,
+    "exampleId": "l14_ex2",
+    "hi": "प्रकाश के तीन बच्चे हैं।",
+    "ro": "prakāś ke tīn bacce haĩ.",
+    "vi": "Prakash có ba người con.",
+    "phase": "pause_normal",
+    "startSec": 32.76,
+    "endSec": 36.38
+  },
+  {
+    "index": 2,
+    "exampleId": "l14_ex3",
+    "hi": "क्या आपके पास नया शब्दकोश है?",
+    "ro": "kyā āpke pās nayā śabdkoś hai?",
+    "vi": "Ngài có cuốn từ điển mới không?",
+    "phase": "slow",
+    "startSec": 36.38,
+    "endSec": 41.49
+  },
+  {
+    "index": 2,
+    "exampleId": "l14_ex3",
+    "hi": "क्या आपके पास नया शब्दकोश है?",
+    "ro": "kyā āpke pās nayā śabdkoś hai?",
+    "vi": "Ngài có cuốn từ điển mới không?",
+    "phase": "pause_slow",
+    "startSec": 41.49,
+    "endSec": 47.37
+  },
+  {
+    "index": 2,
+    "exampleId": "l14_ex3",
+    "hi": "क्या आपके पास नया शब्दकोश है?",
+    "ro": "kyā āpke pās nayā śabdkoś hai?",
+    "vi": "Ngài có cuốn từ điển mới không?",
+    "phase": "normal",
+    "startSec": 47.37,
+    "endSec": 51.16
+  },
+  {
+    "index": 2,
+    "exampleId": "l14_ex3",
+    "hi": "क्या आपके पास नया शब्दकोश है?",
+    "ro": "kyā āpke pās nayā śabdkoś hai?",
+    "vi": "Ngài có cuốn từ điển mới không?",
+    "phase": "pause_normal",
+    "startSec": 51.16,
+    "endSec": 55.33
+  },
+  {
+    "index": 3,
+    "exampleId": "l14_ex4",
+    "hi": "मुझे थोड़ा ज़ुकाम है और काम बहुत है।",
+    "ro": "mujhe thoṛā zukām hai aur kām bahut hai.",
+    "vi": "Tôi hơi bị cảm lạnh và có rất nhiều việc.",
+    "phase": "slow",
+    "startSec": 55.33,
+    "endSec": 61.24
+  },
+  {
+    "index": 3,
+    "exampleId": "l14_ex4",
+    "hi": "मुझे थोड़ा ज़ुकाम है और काम बहुत है।",
+    "ro": "mujhe thoṛā zukām hai aur kām bahut hai.",
+    "vi": "Tôi hơi bị cảm lạnh và có rất nhiều việc.",
+    "phase": "pause_slow",
+    "startSec": 61.24,
+    "endSec": 68.03
+  },
+  {
+    "index": 3,
+    "exampleId": "l14_ex4",
+    "hi": "मुझे थोड़ा ज़ुकाम है और काम बहुत है।",
+    "ro": "mujhe thoṛā zukām hai aur kām bahut hai.",
+    "vi": "Tôi hơi bị cảm lạnh và có rất nhiều việc.",
+    "phase": "normal",
+    "startSec": 68.03,
+    "endSec": 72.42
+  },
+  {
+    "index": 3,
+    "exampleId": "l14_ex4",
+    "hi": "मुझे थोड़ा ज़ुकाम है और काम बहुत है।",
+    "ro": "mujhe thoṛā zukām hai aur kām bahut hai.",
+    "vi": "Tôi hơi bị cảm lạnh và có rất nhiều việc.",
+    "phase": "pause_normal",
+    "startSec": 72.42,
+    "endSec": 77.25
+  }
+]
