@@ -261,17 +261,19 @@ export const TimerPage: React.FC = () => {
                 <div
                   key={b.id}
                   onClick={() => selectBlock(b.id)}
-                  className={`p-4 sm:p-5 flex items-start justify-between gap-4 cursor-pointer transition-colors ${isCurrent ? "bg-[#111111] text-white" : "bg-white hover:bg-[#fafafa]"
-                    }`}
+                  className={`p-4 sm:p-5 flex items-start justify-between gap-4 cursor-pointer transition-colors ${
+                    isCurrent ? "bg-[#111111] text-white" : "bg-white hover:bg-[#fafafa]"
+                  }`}
                 >
                   <div className="flex items-start gap-3">
                     <span
-                      className={`w-7 h-7 shrink-0 border flex items-center justify-center font-mono-academic text-xs mt-0.5 ${isCurrent
+                      className={`w-7 h-7 shrink-0 border flex items-center justify-center font-mono-academic text-xs mt-0.5 ${
+                        isCurrent
                           ? "border-white text-white"
                           : isDone
-                            ? "bg-[#111111] text-white border-[#111111]"
-                            : "border-[#111111] text-[#111111]"
-                        }`}
+                          ? "bg-[#111111] text-white border-[#111111]"
+                          : "border-[#111111] text-[#111111]"
+                      }`}
                     >
                       {isDone ? <Check className="w-4 h-4" /> : b.numeral}
                     </span>
@@ -280,16 +282,18 @@ export const TimerPage: React.FC = () => {
                         {b.title}
                       </p>
                       <p
-                        className={`text-xs mt-1 ${isCurrent ? "text-[#d4d4d8]" : "text-[#52525b]"
-                          }`}
+                        className={`text-xs mt-1 ${
+                          isCurrent ? "text-[#d4d4d8]" : "text-[#52525b]"
+                        }`}
                       >
                         {b.description}
                       </p>
                       <Link
                         to={b.route}
                         onClick={(e) => e.stopPropagation()}
-                        className={`inline-block mt-2 font-mono-academic text-[11px] uppercase tracking-wider underline ${isCurrent ? "text-white" : "text-[#111111]"
-                          }`}
+                        className={`inline-block mt-2 font-mono-academic text-[11px] uppercase tracking-wider underline ${
+                          isCurrent ? "text-white" : "text-[#111111]"
+                        }`}
                       >
                         {b.routeLabel} →
                       </Link>

@@ -95,10 +95,11 @@ export const LessonsPage: React.FC = () => {
                   setTrackFilter(val);
                   setPhaseFilter("all");
                 }}
-                className={`px-2 py-1 text-[11px] font-mono-academic uppercase border cursor-pointer ${trackFilter === val
+                className={`px-2 py-1 text-[11px] font-mono-academic uppercase border cursor-pointer ${
+                  trackFilter === val
                     ? "bg-[#111111] text-white border-[#111111]"
                     : "bg-white text-[#111111] border-[#d4d4d8]"
-                  }`}
+                }`}
               >
                 {lbl}
               </button>
@@ -111,8 +112,8 @@ export const LessonsPage: React.FC = () => {
               type="button"
               onClick={() => setPhaseFilter("all")}
               className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${phaseFilter === "all"
-                ? "bg-[#111111] text-white border-[#111111]"
-                : "bg-white text-[#111111] border-[#d4d4d8]"
+                  ? "bg-[#111111] text-white border-[#111111]"
+                  : "bg-white text-[#111111] border-[#d4d4d8]"
                 }`}
             >
               Tất cả
@@ -123,8 +124,8 @@ export const LessonsPage: React.FC = () => {
                 type="button"
                 onClick={() => setPhaseFilter(p)}
                 className={`px-2 py-1 text-[11px] font-mono-academic border cursor-pointer ${phaseFilter === p
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#111111] border-[#d4d4d8]"
+                    ? "bg-[#111111] text-white border-[#111111]"
+                    : "bg-white text-[#111111] border-[#d4d4d8]"
                   }`}
               >
                 C{p}
@@ -142,17 +143,17 @@ export const LessonsPage: React.FC = () => {
                 key={item.id}
                 to={`/lessons/${item.id}`}
                 className={`block px-3.5 py-2.5 transition-colors ${active
-                  ? "bg-[#111111] text-white"
-                  : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                    ? "bg-[#111111] text-white"
+                    : "bg-white text-[#111111] hover:bg-[#fafafa]"
                   }`}
               >
                 <div className="flex items-start gap-2.5">
                   <span
                     className={`w-5 h-5 shrink-0 border flex items-center justify-center font-mono-academic text-[10px] mt-0.5 ${active
-                      ? "border-white text-white"
-                      : done
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "border-[#a1a1aa] text-[#52525b]"
+                        ? "border-white text-white"
+                        : done
+                          ? "bg-[#111111] text-white border-[#111111]"
+                          : "border-[#a1a1aa] text-[#52525b]"
                       }`}
                   >
                     {done ? <Check className="w-3 h-3" /> : item.number}
@@ -222,8 +223,8 @@ export const LessonsPage: React.FC = () => {
                 type="button"
                 onClick={() => setActiveTab(t.id)}
                 className={`px-3 py-3 text-xs font-mono-academic uppercase tracking-wider flex items-center justify-center gap-2 border-r last:border-r-0 border-b sm:border-b-0 border-[#111111] min-h-[46px] cursor-pointer transition-colors ${active
-                  ? "bg-[#111111] text-white font-semibold"
-                  : "bg-white text-[#111111] hover:bg-[#fafafa]"
+                    ? "bg-[#111111] text-white font-semibold"
+                    : "bg-white text-[#111111] hover:bg-[#fafafa]"
                   }`}
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -441,8 +442,8 @@ export const LessonsPage: React.FC = () => {
             type="button"
             onClick={() => toggleLessonComplete(lesson.id)}
             className={`px-5 py-3 text-xs font-mono-academic uppercase tracking-wider border inline-flex items-center gap-2 min-h-[44px] cursor-pointer ${isCompleted
-              ? "bg-[#111111] text-white border-[#111111]"
-              : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
+                ? "bg-[#111111] text-white border-[#111111]"
+                : "bg-white text-[#111111] border-[#111111] hover:bg-[#111111] hover:text-white"
               }`}
           >
             <Check className="w-4 h-4" />

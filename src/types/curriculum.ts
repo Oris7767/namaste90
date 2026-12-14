@@ -132,13 +132,13 @@ export interface DevanagariConsonant {
   roman: string;
   ipa: string;
   group:
-  | "velar"
-  | "palatal"
-  | "retroflex"
-  | "dental"
-  | "labial"
-  | "semivowel"
-  | "sibilant";
+    | "velar"
+    | "palatal"
+    | "retroflex"
+    | "dental"
+    | "labial"
+    | "semivowel"
+    | "sibilant";
   groupVi: string;
   aspirated: boolean;
   voiced: boolean;
