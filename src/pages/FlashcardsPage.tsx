@@ -5,6 +5,17 @@ import { useProgress } from "../context/ProgressContext";
 import { isCardDue, isCardMastered } from "../lib/sm2";
 import { Flashcard3D } from "../components/Flashcard3D";
 import { playAudioFile } from "../lib/audio";
+import { getTodayKey, readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+const FLASHCARD_SESSION_KEY = "namaste90_flashcard_session_v1";
+
+function loadTodayReviewedCount(): number {
+  const saved = readJsonStorage<{ date: string; count: number } | null>(FLASHCARD_SESSION_KEY, null);
+  if (saved && saved.date === getTodayKey() && typeof saved.count === "number") {
+    return saved.count;
+  }
+  return 0;
+}
 
 type StatusFilter = "due" | "all" | "new" | "mastered";
 type GrammarTagFilter = "all" | "ne" | "ko" | "intransitive" | "pairs";
@@ -18,7 +29,7 @@ export const FlashcardsPage: React.FC = () => {
   const [hideFrontRoman, setHideFrontRoman] = useState(progress.hideRomanization);
   const [cursor, setCursor] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [sessionReviewed, setSessionReviewed] = useState(0);
+  const [sessionReviewed, setSessionReviewed] = useState<number>(() => loadTodayReviewedCount());
   const [viewMode, setViewMode] = useState<"review" | "glossary">("review");
 
   const categories = useMemo(() => {
@@ -48,9 +59,18 @@ export const FlashcardsPage: React.FC = () => {
   const handleRate = (q: 1 | 2 | 3 | 4) => {
     if (!currentCard) return;
     reviewVocab(currentCard.id, q);
-    setSessionReviewed((n) => n + 1);
+    setSessionReviewed((n) => {
+      const next = n + 1;
+      writeJsonStorage(FLASHCARD_SESSION_KEY, { date: getTodayKey(), count: next });
+      return next;
+    });
     setFlipped(false);
-    setCursor((prev) => (prev + 1) % Math.max(1, filteredCards.length));
+    // When filtering by "due" and rating 2/3/4, the rated card leaves filteredCards immediately
+    // so keeping cursor unchanged advances cleanly to the next due card without skipping one.
+    const leavesDueList = statusFilter === "due" && q !== 1;
+    if (!leavesDueList) {
+      setCursor((prev) => (prev + 1) % Math.max(1, filteredCards.length));
+    }
   };
 
   const totalDue = useMemo(
@@ -79,22 +99,20 @@ export const FlashcardsPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setViewMode("review")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "review"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "review"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Ôn thẻ SM-2
           </button>
           <button
             type="button"
             onClick={() => setViewMode("glossary")}
-            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${
-              viewMode === "glossary"
+            className={`px-4 py-2.5 text-xs font-mono-academic uppercase tracking-wider border min-h-[42px] cursor-pointer ${viewMode === "glossary"
                 ? "bg-[#111111] text-white border-[#111111]"
                 : "bg-white text-[#111111] border-[#111111]"
-            }`}
+              }`}
           >
             Bảng từ điển ({VOCAB_CARDS.length})
           </button>

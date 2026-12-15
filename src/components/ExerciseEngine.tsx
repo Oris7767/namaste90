@@ -3,6 +3,34 @@ import { Check, Delete, RotateCcw, Volume2, X } from "lucide-react";
 import type { ExerciseItem, ExerciseType, Lesson } from "../types/curriculum";
 import { playAudioFile } from "../lib/audio";
 import { useProgress } from "../context/ProgressContext";
+import { readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+interface SavedLessonExercises {
+  answers: Record<string, string | number>;
+  submitted: Record<string, boolean>;
+  scrambleState: Record<string, number[]>;
+}
+
+const EXERCISES_STORAGE_KEY = "namaste90_exercises_v1";
+
+function loadLessonExerciseState(lessonId: string): SavedLessonExercises {
+  const all = readJsonStorage<Record<string, SavedLessonExercises>>(EXERCISES_STORAGE_KEY, {});
+  const saved = all[lessonId];
+  if (!saved || typeof saved !== "object") {
+    return { answers: {}, submitted: {}, scrambleState: {} };
+  }
+  return {
+    answers: saved.answers ?? {},
+    submitted: saved.submitted ?? {},
+    scrambleState: saved.scrambleState ?? {},
+  };
+}
+
+function saveLessonExerciseState(lessonId: string, state: SavedLessonExercises): void {
+  const all = readJsonStorage<Record<string, SavedLessonExercises>>(EXERCISES_STORAGE_KEY, {});
+  all[lessonId] = state;
+  writeJsonStorage(EXERCISES_STORAGE_KEY, all);
+}
 
 interface Props {
   lesson: Lesson;
@@ -34,18 +62,34 @@ function normalizeHindi(input: string): string {
 
 export const ExerciseEngine: React.FC<Props> = ({ lesson }) => {
   const { recordExerciseScore } = useProgress();
-  const [answers, setAnswers] = useState<Record<string, string | number>>({});
-  const [submitted, setSubmitted] = useState<Record<string, boolean>>({});
-  const [scrambleState, setScrambleState] = useState<Record<string, number[]>>({});
+  const [loadedLessonId, setLoadedLessonId] = useState<string>(lesson.id);
+  const [answers, setAnswers] = useState<Record<string, string | number>>(
+    () => loadLessonExerciseState(lesson.id).answers
+  );
+  const [submitted, setSubmitted] = useState<Record<string, boolean>>(
+    () => loadLessonExerciseState(lesson.id).submitted
+  );
+  const [scrambleState, setScrambleState] = useState<Record<string, number[]>>(
+    () => loadLessonExerciseState(lesson.id).scrambleState
+  );
   const [activeKeypadId, setActiveKeypadId] = useState<string | null>(null);
 
-  // Reset when lesson changes
+  // Hydrate saved state when lesson changes
   useEffect(() => {
-    setAnswers({});
-    setSubmitted({});
-    setScrambleState({});
+    if (loadedLessonId === lesson.id) return;
+    const saved = loadLessonExerciseState(lesson.id);
+    setAnswers(saved.answers);
+    setSubmitted(saved.submitted);
+    setScrambleState(saved.scrambleState);
     setActiveKeypadId(null);
-  }, [lesson.id]);
+    setLoadedLessonId(lesson.id);
+  }, [lesson.id, loadedLessonId]);
+
+  // Persist only after state is synchronized with the current lesson.id
+  useEffect(() => {
+    if (loadedLessonId !== lesson.id) return;
+    saveLessonExerciseState(lesson.id, { answers, submitted, scrambleState });
+  }, [lesson.id, loadedLessonId, answers, submitted, scrambleState]);
 
   const checkCorrect = (ex: ExerciseItem): boolean => {
     if (ex.type === "mcq" || ex.type === "dictation" || ex.type === "minimal_pair") {
@@ -71,10 +115,10 @@ export const ExerciseEngine: React.FC<Props> = ({ lesson }) => {
   }, [lesson.exercises, submitted, answers, scrambleState]);
 
   useEffect(() => {
-    if (summary.done > 0) {
+    if (loadedLessonId === lesson.id && summary.done > 0) {
       recordExerciseScore(lesson.id, summary.correct, summary.total);
     }
-  }, [summary.done, summary.correct, summary.total, lesson.id, recordExerciseScore]);
+  }, [loadedLessonId, summary.done, summary.correct, summary.total, lesson.id, recordExerciseScore]);
 
   const submitQuestion = (id: string) => {
     setSubmitted((prev) => ({ ...prev, [id]: true }));
@@ -84,6 +128,7 @@ export const ExerciseEngine: React.FC<Props> = ({ lesson }) => {
     setAnswers({});
     setSubmitted({});
     setScrambleState({});
+    saveLessonExerciseState(lesson.id, { answers: {}, submitted: {}, scrambleState: {} });
   };
 
   const appendChar = (exId: string, ch: string) => {
@@ -407,11 +452,10 @@ export const ExerciseEngine: React.FC<Props> = ({ lesson }) => {
                                 [ex.id]: [...(prev[ex.id] ?? []), tIdx],
                               }));
                             }}
-                            className={`px-3.5 py-2 border font-devanagari text-xl min-h-[44px] cursor-pointer transition-colors ${
-                              used
+                            className={`px-3.5 py-2 border font-devanagari text-xl min-h-[44px] cursor-pointer transition-colors ${used
                                 ? "border-[#e4e4e7] text-[#a1a1aa] bg-[#fafafa] cursor-default"
                                 : "border-[#111111] bg-white text-[#111111] hover:bg-[#111111] hover:text-white"
-                            }`}
+                              }`}
                           >
                             {tok}
                           </button>

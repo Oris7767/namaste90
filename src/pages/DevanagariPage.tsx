@@ -6,6 +6,9 @@ import { WritingCanvas } from "../components/WritingCanvas";
 import { getArticulationForChar } from "../lib/hindiPhonetics";
 import { ArticulatoryDiagram } from "../remotion/ArticulatoryDiagram";
 import type { DevanagariConsonant } from "../types/curriculum";
+import { readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+const DEVANAGARI_QUIZ_KEY = "namaste90_devanagari_quiz_v1";
 
 type LabTab = "vowels" | "consonants" | "nukta" | "quiz";
 
@@ -43,11 +46,13 @@ export const DevanagariPage: React.FC = () => {
     example: `${DEVANAGARI.vowels[0].exampleWord} (${DEVANAGARI.vowels[0].exampleRoman}) — ${DEVANAGARI.vowels[0].exampleVi}`,
   });
 
-  // Minimal-pair listening quiz state
+  // Minimal-pair listening quiz state (persisted score)
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizTarget, setQuizTarget] = useState<"a" | "b">("a");
   const [quizPicked, setQuizPicked] = useState<"a" | "b" | null>(null);
-  const [quizScore, setQuizScore] = useState({ right: 0, total: 0 });
+  const [quizScore, setQuizScore] = useState<{ right: number; total: number }>(() =>
+    readJsonStorage(DEVANAGARI_QUIZ_KEY, { right: 0, total: 0 })
+  );
 
   const currentPair = DEVANAGARI.minimalPairs[quizIdx];
 
@@ -68,10 +73,14 @@ export const DevanagariPage: React.FC = () => {
   const handleQuizPick = (side: "a" | "b") => {
     if (quizPicked) return;
     setQuizPicked(side);
-    setQuizScore((prev) => ({
-      right: prev.right + (side === quizTarget ? 1 : 0),
-      total: prev.total + 1,
-    }));
+    setQuizScore((prev) => {
+      const next = {
+        right: prev.right + (side === quizTarget ? 1 : 0),
+        total: prev.total + 1,
+      };
+      writeJsonStorage(DEVANAGARI_QUIZ_KEY, next);
+      return next;
+    });
   };
 
   return (

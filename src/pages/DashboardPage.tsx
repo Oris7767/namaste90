@@ -26,6 +26,7 @@ export const DashboardPage: React.FC = () => {
   const {
     progress,
     srsMap,
+    storageAvailable,
     toggleDay,
     currentDayNumber,
     isPastDay21,
@@ -386,13 +387,31 @@ export const DashboardPage: React.FC = () => {
 
           {/* Local Backup & Restore */}
           <div className="border border-[#d4d4d8] bg-white p-5 space-y-3">
-            <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
-              LƯU TRỮ DỮ LIỆU CÁ NHÂN
-            </p>
-            <p className="text-xs text-[#3f3f46]">
-              Tiến độ 180 ngày và trạng thái thẻ SM-2 tự động lưu bền vững trên trình duyệt. Bạn có thể
-              xuất/nhập tệp JSON để đồng bộ giữa các thiết bị.
-            </p>
+            <div className="flex items-center justify-between gap-2">
+              <p className="font-mono-academic text-[11px] uppercase tracking-widest text-[#52525b]">
+                LƯU TRỮ DỮ LIỆU CÁ NHÂN
+              </p>
+              <span
+                className={`font-mono-academic text-[10px] uppercase px-1.5 py-0.5 border ${storageAvailable
+                    ? "border-[#111111] bg-[#fafafa] text-[#111111]"
+                    : "border-[#111111] bg-[#111111] text-white"
+                  }`}
+              >
+                {storageAvailable ? "Đã bật lưu trình duyệt" : "Trình duyệt chặn lưu"}
+              </span>
+            </div>
+            {!storageAvailable ? (
+              <p className="text-xs text-[#111111] border-l-2 border-[#111111] bg-[#fafafa] pl-2.5 py-1.5 leading-relaxed">
+                Trình duyệt hiện tại (chế độ Ẩn danh hoặc cửa sổ nhúng hạn chế bộ nhớ) đang chặn
+                lưu trữ cục bộ. Hãy mở bằng trình duyệt thông thường hoặc xuất tệp JSON trước khi
+                đóng trang.
+              </p>
+            ) : (
+              <p className="text-xs text-[#3f3f46]">
+                Tiến độ 180 ngày, đồng hồ 60 phút, bài tập và thẻ SM-2 tự động lưu bền vững trên
+                trình duyệt này. Bạn có thể xuất/nhập tệp JSON để đồng bộ giữa các thiết bị.
+              </p>
+            )}
             <div className="flex gap-2">
               <button
                 type="button"

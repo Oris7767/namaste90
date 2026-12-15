@@ -18,6 +18,28 @@ import { CommunicationVideoPlayer } from "../components/CommunicationVideoPlayer
 import { pickKeyArticulation } from "../lib/hindiPhonetics";
 import { ArticulatoryDiagram } from "../remotion/ArticulatoryDiagram";
 import type { ShadowingTimestamp } from "../types/curriculum";
+import { readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+interface SavedCommQuiz {
+  answers: Record<string, number>;
+  submitted: Record<string, boolean>;
+}
+
+const COMM_QUIZ_KEY = "namaste90_comm_quizzes_v1";
+
+function loadCommQuiz(scenarioId: string): SavedCommQuiz {
+  const all = readJsonStorage<Record<string, SavedCommQuiz>>(COMM_QUIZ_KEY, {});
+  const item = all[scenarioId];
+  return item && typeof item === "object"
+    ? { answers: item.answers ?? {}, submitted: item.submitted ?? {} }
+    : { answers: {}, submitted: {} };
+}
+
+function saveCommQuiz(scenarioId: string, state: SavedCommQuiz): void {
+  const all = readJsonStorage<Record<string, SavedCommQuiz>>(COMM_QUIZ_KEY, {});
+  all[scenarioId] = state;
+  writeJsonStorage(COMM_QUIZ_KEY, all);
+}
 
 type CommTab = "video" | "phrases" | "dialogue" | "quiz";
 
@@ -36,9 +58,14 @@ export const CommunicationPage: React.FC = () => {
   const [shadowTime, setShadowTime] = useState(0);
   const [timestamps, setTimestamps] = useState<ShadowingTimestamp[]>([]);
 
-  // Quiz state
-  const [quizAns, setQuizAns] = useState<Record<string, number>>({});
-  const [quizSub, setQuizSub] = useState<Record<string, boolean>>({});
+  // Quiz state (persisted per scenario)
+  const [loadedScenarioId, setLoadedScenarioId] = useState<string>(scenario.id);
+  const [quizAns, setQuizAns] = useState<Record<string, number>>(
+    () => loadCommQuiz(scenario.id).answers
+  );
+  const [quizSub, setQuizSub] = useState<Record<string, boolean>>(
+    () => loadCommQuiz(scenario.id).submitted
+  );
 
   useEffect(() => {
     if (!id) {
@@ -50,8 +77,10 @@ export const CommunicationPage: React.FC = () => {
     setSelectedPhraseId(scenario.phrases[0].id);
     setShadowPlaying(false);
     setShadowTime(0);
-    setQuizAns({});
-    setQuizSub({});
+    const saved = loadCommQuiz(scenario.id);
+    setQuizAns(saved.answers);
+    setQuizSub(saved.submitted);
+    setLoadedScenarioId(scenario.id);
 
     let active = true;
     fetch(scenario.shadowingAudio.timestampsUrl)
@@ -66,6 +95,11 @@ export const CommunicationPage: React.FC = () => {
       active = false;
     };
   }, [scenario]);
+
+  useEffect(() => {
+    if (loadedScenarioId !== scenario.id) return;
+    saveCommQuiz(scenario.id, { answers: quizAns, submitted: quizSub });
+  }, [scenario.id, loadedScenarioId, quizAns, quizSub]);
 
   const activePhrase =
     scenario.phrases.find((p) => p.id === selectedPhraseId) ?? scenario.phrases[0];

@@ -1,9 +1,18 @@
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { SrsState, UserProgressState } from "../types/curriculum";
 import { reviewSrsCard } from "../lib/sm2";
+import { getTodayKey, isLocalStorageAvailable, writeJsonStorage } from "../lib/storage";
 
-const PROGRESS_KEY = "namaste90_progress_v1";
-const SRS_KEY = "namaste90_srs_v1";
+export const PROGRESS_KEY = "namaste90_progress_v1";
+export const SRS_KEY = "namaste90_srs_v1";
 
 const DEFAULT_PROGRESS: UserProgressState = {
   completedDays: [],
@@ -17,6 +26,66 @@ const DEFAULT_PROGRESS: UserProgressState = {
   streakCount: 0,
   totalMinutesStudied: 0,
 };
+
+function sanitizeProgress(raw: unknown): UserProgressState {
+  if (!raw || typeof raw !== "object") return DEFAULT_PROGRESS;
+  const obj = raw as Partial<UserProgressState>;
+  const completedDays = Array.isArray(obj.completedDays)
+    ? Array.from(
+      new Set(
+        obj.completedDays
+          .map(Number)
+          .filter((n) => Number.isInteger(n) && n >= 1 && n <= 180)
+      )
+    ).sort((a, b) => a - b)
+    : [];
+  return {
+    completedDays,
+    completedLessons: Array.isArray(obj.completedLessons)
+      ? obj.completedLessons.filter((v): v is string => typeof v === "string")
+      : [],
+    completedReadings: Array.isArray(obj.completedReadings)
+      ? obj.completedReadings.filter((v): v is string => typeof v === "string")
+      : [],
+    completedDrills: Array.isArray(obj.completedDrills)
+      ? obj.completedDrills.filter((v): v is string => typeof v === "string")
+      : [],
+    checkpointScores:
+      obj.checkpointScores && typeof obj.checkpointScores === "object"
+        ? obj.checkpointScores
+        : {},
+    exerciseScores:
+      obj.exerciseScores && typeof obj.exerciseScores === "object" ? obj.exerciseScores : {},
+    hideRomanization: Boolean(obj.hideRomanization),
+    lastStudyDate: typeof obj.lastStudyDate === "string" ? obj.lastStudyDate : null,
+    streakCount: computeStreak(completedDays),
+    totalMinutesStudied:
+      typeof obj.totalMinutesStudied === "number" && Number.isFinite(obj.totalMinutesStudied)
+        ? obj.totalMinutesStudied
+        : 0,
+  };
+}
+
+function loadInitialProgress(): UserProgressState {
+  try {
+    const saved = window.localStorage.getItem(PROGRESS_KEY);
+    if (!saved) return DEFAULT_PROGRESS;
+    return sanitizeProgress(JSON.parse(saved));
+  } catch {
+    return DEFAULT_PROGRESS;
+  }
+}
+
+function loadInitialSrs(): Record<string, SrsState> {
+  try {
+    const saved = window.localStorage.getItem(SRS_KEY);
+    if (!saved) return {};
+    const parsed = JSON.parse(saved);
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, SrsState>) : {};
+  } catch {
+    return {};
+  }
+}
 
 function computeStreak(days: number[]): number {
   if (days.length === 0) return 0;
@@ -37,12 +106,18 @@ function computeStreak(days: number[]): number {
 interface ProgressContextValue {
   progress: UserProgressState;
   srsMap: Record<string, SrsState>;
+  storageAvailable: boolean;
   toggleDay: (day: number) => void;
   markNextDayComplete: (minutesAdded?: number) => number;
   toggleLessonComplete: (lessonId: string) => void;
   toggleReadingComplete: (readingId: string) => void;
   toggleDrillComplete: (drillId: string) => void;
-  recordCheckpointScore: (checkpointId: string, score: number, total: number, passPercent: number) => void;
+  recordCheckpointScore: (
+    checkpointId: string,
+    score: number,
+    total: number,
+    passPercent: number
+  ) => void;
   recordExerciseScore: (lessonId: string, correct: number, total: number) => void;
   setHideRomanization: (hide: boolean) => void;
   reviewVocab: (vocabId: string, quality: 1 | 2 | 3 | 4) => void;
@@ -56,172 +131,240 @@ interface ProgressContextValue {
 const ProgressContext = createContext<ProgressContextValue | null>(null);
 
 export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [progress, setProgress] = useState<UserProgressState>(() => {
-    try {
-      const saved = localStorage.getItem(PROGRESS_KEY);
-      if (saved) {
-        return { ...DEFAULT_PROGRESS, ...JSON.parse(saved) };
+  const [storageAvailable] = useState<boolean>(() => isLocalStorageAvailable());
+  const [progress, setProgress] = useState<UserProgressState>(() => loadInitialProgress());
+  const [srsMap, setSrsMap] = useState<Record<string, SrsState>>(() => loadInitialSrs());
+
+  const progressRef = useRef(progress);
+  progressRef.current = progress;
+
+  const srsRef = useRef(srsMap);
+  srsRef.current = srsMap;
+
+  // Synchronous state + localStorage update so even an immediate reload never loses data
+  const updateProgress = useCallback(
+    (updater: (prev: UserProgressState) => UserProgressState): UserProgressState => {
+      const next = updater(progressRef.current);
+      progressRef.current = next;
+      writeJsonStorage(PROGRESS_KEY, next);
+      setProgress(next);
+      return next;
+    },
+    []
+  );
+
+  const updateSrs = useCallback(
+    (
+      updater: (prev: Record<string, SrsState>) => Record<string, SrsState>
+    ): Record<string, SrsState> => {
+      const next = updater(srsRef.current);
+      srsRef.current = next;
+      writeJsonStorage(SRS_KEY, next);
+      setSrsMap(next);
+      return next;
+    },
+    []
+  );
+
+  // Keep multiple browser tabs synchronized automatically
+  useEffect(() => {
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === PROGRESS_KEY && e.newValue) {
+        try {
+          const next = sanitizeProgress(JSON.parse(e.newValue));
+          progressRef.current = next;
+          setProgress(next);
+        } catch {
+          // ignore
+        }
+      } else if (e.key === SRS_KEY && e.newValue) {
+        try {
+          const parsed = JSON.parse(e.newValue);
+          if (parsed && typeof parsed === "object") {
+            srsRef.current = parsed as Record<string, SrsState>;
+            setSrsMap(parsed as Record<string, SrsState>);
+          }
+        } catch {
+          // ignore
+        }
       }
-    } catch {
-      // ignore corrupted local storage
-    }
-    return DEFAULT_PROGRESS;
-  });
-
-  const [srsMap, setSrsMap] = useState<Record<string, SrsState>>(() => {
-    try {
-      const saved = localStorage.getItem(SRS_KEY);
-      if (saved) return JSON.parse(saved);
-    } catch {
-      // ignore
-    }
-    return {};
-  });
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
-    } catch {
-      // ignore quota error
-    }
-  }, [progress]);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(SRS_KEY, JSON.stringify(srsMap));
-    } catch {
-      // ignore
-    }
-  }, [srsMap]);
-
-  const toggleDay = useCallback((day: number) => {
-    setProgress((prev) => {
-      const exists = prev.completedDays.includes(day);
-      const nextDays = exists
-        ? prev.completedDays.filter((d) => d !== day)
-        : [...prev.completedDays, day].sort((a, b) => a - b);
-      return {
-        ...prev,
-        completedDays: nextDays,
-        streakCount: computeStreak(nextDays),
-        lastStudyDate: new Date().toISOString().slice(0, 10),
-      };
-    });
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
   }, []);
 
-  const markNextDayComplete = useCallback((minutesAdded = 60) => {
-    let addedDay = 1;
-    setProgress((prev) => {
-      const set = new Set(prev.completedDays);
-      let next = 1;
-      while (next <= 180 && set.has(next)) next++;
-      if (next > 180) next = 180;
-      addedDay = next;
-      set.add(next);
-      const nextDays = Array.from(set).sort((a, b) => a - b);
-      return {
-        ...prev,
-        completedDays: nextDays,
-        streakCount: computeStreak(nextDays),
-        totalMinutesStudied: prev.totalMinutesStudied + minutesAdded,
-        lastStudyDate: new Date().toISOString().slice(0, 10),
-      };
-    });
-    return addedDay;
-  }, []);
+  const toggleDay = useCallback(
+    (day: number) => {
+      updateProgress((prev) => {
+        const exists = prev.completedDays.includes(day);
+        const nextDays = exists
+          ? prev.completedDays.filter((d) => d !== day)
+          : [...prev.completedDays, day].sort((a, b) => a - b);
+        return {
+          ...prev,
+          completedDays: nextDays,
+          streakCount: computeStreak(nextDays),
+          lastStudyDate: getTodayKey(),
+        };
+      });
+    },
+    [updateProgress]
+  );
 
-  const toggleLessonComplete = useCallback((lessonId: string) => {
-    setProgress((prev) => {
-      const exists = prev.completedLessons.includes(lessonId);
-      const nextLessons = exists
-        ? prev.completedLessons.filter((id) => id !== lessonId)
-        : [...prev.completedLessons, lessonId];
-      return { ...prev, completedLessons: nextLessons };
-    });
-  }, []);
+  const markNextDayComplete = useCallback(
+    (minutesAdded = 60) => {
+      const set = new Set(progressRef.current.completedDays);
+      let nextDay = 1;
+      while (nextDay <= 180 && set.has(nextDay)) nextDay++;
+      if (nextDay > 180) nextDay = 180;
 
-  const toggleReadingComplete = useCallback((readingId: string) => {
-    setProgress((prev) => {
-      const list = prev.completedReadings ?? [];
-      const exists = list.includes(readingId);
-      const next = exists ? list.filter((id) => id !== readingId) : [...list, readingId];
-      return { ...prev, completedReadings: next };
-    });
-  }, []);
+      updateProgress((prev) => {
+        const updatedSet = new Set(prev.completedDays);
+        updatedSet.add(nextDay);
+        const nextDays = Array.from(updatedSet).sort((a, b) => a - b);
+        return {
+          ...prev,
+          completedDays: nextDays,
+          streakCount: computeStreak(nextDays),
+          totalMinutesStudied: prev.totalMinutesStudied + minutesAdded,
+          lastStudyDate: getTodayKey(),
+        };
+      });
 
-  const toggleDrillComplete = useCallback((drillId: string) => {
-    setProgress((prev) => {
-      const list = prev.completedDrills ?? [];
-      const exists = list.includes(drillId);
-      const next = exists ? list.filter((id) => id !== drillId) : [...list, drillId];
-      return { ...prev, completedDrills: next };
-    });
-  }, []);
+      return nextDay;
+    },
+    [updateProgress]
+  );
+
+  const toggleLessonComplete = useCallback(
+    (lessonId: string) => {
+      updateProgress((prev) => {
+        const exists = prev.completedLessons.includes(lessonId);
+        const nextLessons = exists
+          ? prev.completedLessons.filter((id) => id !== lessonId)
+          : [...prev.completedLessons, lessonId];
+        return { ...prev, completedLessons: nextLessons, lastStudyDate: getTodayKey() };
+      });
+    },
+    [updateProgress]
+  );
+
+  const toggleReadingComplete = useCallback(
+    (readingId: string) => {
+      updateProgress((prev) => {
+        const list = prev.completedReadings ?? [];
+        const exists = list.includes(readingId);
+        const next = exists ? list.filter((id) => id !== readingId) : [...list, readingId];
+        return { ...prev, completedReadings: next, lastStudyDate: getTodayKey() };
+      });
+    },
+    [updateProgress]
+  );
+
+  const toggleDrillComplete = useCallback(
+    (drillId: string) => {
+      updateProgress((prev) => {
+        const list = prev.completedDrills ?? [];
+        const exists = list.includes(drillId);
+        const next = exists ? list.filter((id) => id !== drillId) : [...list, drillId];
+        return { ...prev, completedDrills: next, lastStudyDate: getTodayKey() };
+      });
+    },
+    [updateProgress]
+  );
 
   const recordCheckpointScore = useCallback(
     (checkpointId: string, score: number, total: number, passPercent: number) => {
       const pct = total > 0 ? Math.round((score / total) * 100) : 0;
       const passed = pct >= passPercent;
-      setProgress((prev) => ({
+      updateProgress((prev) => ({
         ...prev,
+        lastStudyDate: getTodayKey(),
         checkpointScores: {
           ...(prev.checkpointScores ?? {}),
           [checkpointId]: {
             score,
             total,
             passed,
-            date: new Date().toISOString().slice(0, 10),
+            date: getTodayKey(),
           },
         },
       }));
     },
-    []
+    [updateProgress]
   );
 
-  const recordExerciseScore = useCallback((lessonId: string, correct: number, total: number) => {
-    setProgress((prev) => ({
-      ...prev,
-      exerciseScores: {
-        ...prev.exerciseScores,
-        [lessonId]: { correct, total },
-      },
-    }));
-  }, []);
+  const recordExerciseScore = useCallback(
+    (lessonId: string, correct: number, total: number) => {
+      updateProgress((prev) => {
+        const existing = prev.exerciseScores[lessonId];
+        if (existing && existing.correct === correct && existing.total === total) {
+          return prev;
+        }
+        return {
+          ...prev,
+          lastStudyDate: getTodayKey(),
+          exerciseScores: {
+            ...prev.exerciseScores,
+            [lessonId]: { correct, total },
+          },
+        };
+      });
+    },
+    [updateProgress]
+  );
 
-  const setHideRomanization = useCallback((hide: boolean) => {
-    setProgress((prev) => ({ ...prev, hideRomanization: hide }));
-  }, []);
+  const setHideRomanization = useCallback(
+    (hide: boolean) => {
+      updateProgress((prev) => ({ ...prev, hideRomanization: hide }));
+    },
+    [updateProgress]
+  );
 
-  const reviewVocab = useCallback((vocabId: string, quality: 1 | 2 | 3 | 4) => {
-    setSrsMap((prev) => ({
-      ...prev,
-      [vocabId]: reviewSrsCard(prev[vocabId], vocabId, quality),
-    }));
-  }, []);
+  const reviewVocab = useCallback(
+    (vocabId: string, quality: 1 | 2 | 3 | 4) => {
+      updateSrs((prev) => ({
+        ...prev,
+        [vocabId]: reviewSrsCard(prev[vocabId], vocabId, quality),
+      }));
+    },
+    [updateSrs]
+  );
 
   const exportBackupJson = useCallback(() => {
-    return JSON.stringify({ progress, srsMap, exportedAt: new Date().toISOString() }, null, 2);
-  }, [progress, srsMap]);
-
-  const importBackupJson = useCallback((raw: string) => {
-    try {
-      const parsed = JSON.parse(raw);
-      if (parsed.progress && Array.isArray(parsed.progress.completedDays)) {
-        setProgress({ ...DEFAULT_PROGRESS, ...parsed.progress });
-      }
-      if (parsed.srsMap && typeof parsed.srsMap === "object") {
-        setSrsMap(parsed.srsMap);
-      }
-      return true;
-    } catch {
-      return false;
-    }
+    return JSON.stringify(
+      {
+        progress: progressRef.current,
+        srsMap: srsRef.current,
+        exportedAt: new Date().toISOString(),
+      },
+      null,
+      2
+    );
   }, []);
+
+  const importBackupJson = useCallback(
+    (raw: string) => {
+      try {
+        const parsed = JSON.parse(raw);
+        if (parsed.progress && Array.isArray(parsed.progress.completedDays)) {
+          updateProgress(() => sanitizeProgress(parsed.progress));
+        }
+        if (parsed.srsMap && typeof parsed.srsMap === "object") {
+          updateSrs(() => parsed.srsMap as Record<string, SrsState>);
+        }
+        return true;
+      } catch {
+        return false;
+      }
+    },
+    [updateProgress, updateSrs]
+  );
 
   const resetAllProgress = useCallback(() => {
-    setProgress(DEFAULT_PROGRESS);
-    setSrsMap({});
-  }, []);
+    updateProgress(() => DEFAULT_PROGRESS);
+    updateSrs(() => ({}));
+  }, [updateProgress, updateSrs]);
 
   const currentDayNumber = useMemo(() => {
     if (progress.completedDays.length === 0) return 1;
@@ -235,6 +378,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     () => ({
       progress,
       srsMap,
+      storageAvailable,
       toggleDay,
       markNextDayComplete,
       toggleLessonComplete,
@@ -253,6 +397,7 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     [
       progress,
       srsMap,
+      storageAvailable,
       toggleDay,
       markNextDayComplete,
       toggleLessonComplete,
@@ -278,4 +423,3 @@ export function useProgress(): ProgressContextValue {
   if (!ctx) throw new Error("useProgress must be used within ProgressProvider");
   return ctx;
 }
-

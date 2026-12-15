@@ -13,6 +13,28 @@ import {
 import { CHECKPOINTS, FSI_DRILLS, NUMBERS_TIME } from "../lib/data";
 import { playAudioFile, stopGlobalAudio } from "../lib/audio";
 import { useProgress } from "../context/ProgressContext";
+import { readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+interface SavedCheckpointState {
+  answers: Record<string, number>;
+  submitted: boolean;
+}
+
+const CHECKPOINT_ANSWERS_KEY = "namaste90_checkpoint_answers_v1";
+
+function loadCheckpointAnswers(cpId: string): SavedCheckpointState {
+  const all = readJsonStorage<Record<string, SavedCheckpointState>>(CHECKPOINT_ANSWERS_KEY, {});
+  const item = all[cpId];
+  return item && typeof item === "object"
+    ? { answers: item.answers ?? {}, submitted: Boolean(item.submitted) }
+    : { answers: {}, submitted: false };
+}
+
+function saveCheckpointAnswers(cpId: string, state: SavedCheckpointState): void {
+  const all = readJsonStorage<Record<string, SavedCheckpointState>>(CHECKPOINT_ANSWERS_KEY, {});
+  all[cpId] = state;
+  writeJsonStorage(CHECKPOINT_ANSWERS_KEY, all);
+}
 
 type LabTab = "numbers" | "clock" | "fsi" | "checkpoints";
 
@@ -114,11 +136,21 @@ export const PracticeLabPage: React.FC = () => {
   const [fsiTrack, setFsiTrack] = useState<"all" | 1 | 2>("all");
   const [selectedFsiId, setSelectedFsiId] = useState(FSI_DRILLS[0].id);
 
-  // Checkpoint tab state
+  // Checkpoint tab state (persisted per checkpoint)
   const [cpTrack, setCpTrack] = useState<"all" | 1 | 2>("all");
   const [selectedCpId, setSelectedCpId] = useState(CHECKPOINTS[0].id);
-  const [cpAnswers, setCpAnswers] = useState<Record<string, number>>({});
-  const [cpSubmitted, setCpSubmitted] = useState(false);
+  const [loadedCpId, setLoadedCpId] = useState(CHECKPOINTS[0].id);
+  const [cpAnswers, setCpAnswers] = useState<Record<string, number>>(
+    () => loadCheckpointAnswers(CHECKPOINTS[0].id).answers
+  );
+  const [cpSubmitted, setCpSubmitted] = useState<boolean>(
+    () => loadCheckpointAnswers(CHECKPOINTS[0].id).submitted
+  );
+
+  useEffect(() => {
+    if (loadedCpId !== selectedCpId) return;
+    saveCheckpointAnswers(selectedCpId, { answers: cpAnswers, submitted: cpSubmitted });
+  }, [selectedCpId, loadedCpId, cpAnswers, cpSubmitted]);
 
   const visibleFsi = useMemo(
     () =>
@@ -752,8 +784,10 @@ export const PracticeLabPage: React.FC = () => {
                   type="button"
                   onClick={() => {
                     setSelectedCpId(cp.id);
-                    setCpAnswers({});
-                    setCpSubmitted(false);
+                    const saved = loadCheckpointAnswers(cp.id);
+                    setCpAnswers(saved.answers);
+                    setCpSubmitted(saved.submitted);
+                    setLoadedCpId(cp.id);
                   }}
                   className={`w-full text-left p-3.5 border cursor-pointer transition-colors ${active
                     ? "bg-[#111111] text-white border-[#111111]"

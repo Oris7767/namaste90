@@ -14,6 +14,28 @@ import { READINGS, getReadingById } from "../lib/data";
 import { playAudioFile, stopGlobalAudio } from "../lib/audio";
 import { useProgress } from "../context/ProgressContext";
 import { ReadingVideoPlayer } from "../components/ReadingVideoPlayer";
+import { readJsonStorage, writeJsonStorage } from "../lib/storage";
+
+interface SavedReadingQuiz {
+  answers: Record<string, number>;
+  submitted: boolean;
+}
+
+const READING_QUIZ_KEY = "namaste90_reading_quizzes_v1";
+
+function loadReadingQuiz(readingId: string): SavedReadingQuiz {
+  const all = readJsonStorage<Record<string, SavedReadingQuiz>>(READING_QUIZ_KEY, {});
+  const item = all[readingId];
+  return item && typeof item === "object"
+    ? { answers: item.answers ?? {}, submitted: Boolean(item.submitted) }
+    : { answers: {}, submitted: false };
+}
+
+function saveReadingQuiz(readingId: string, state: SavedReadingQuiz): void {
+  const all = readJsonStorage<Record<string, SavedReadingQuiz>>(READING_QUIZ_KEY, {});
+  all[readingId] = state;
+  writeJsonStorage(READING_QUIZ_KEY, all);
+}
 
 export const ReadingsPage: React.FC = () => {
   const { id } = useParams<{ id?: string }>();
@@ -28,8 +50,13 @@ export const ReadingsPage: React.FC = () => {
   const [trackFilter, setTrackFilter] = useState<"all" | 1 | 2>("all");
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [showVietnamese, setShowVietnamese] = useState(true);
-  const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>({});
-  const [quizSubmitted, setQuizSubmitted] = useState(false);
+  const [loadedQuizId, setLoadedQuizId] = useState<string>(activeReading.id);
+  const [quizAnswers, setQuizAnswers] = useState<Record<string, number>>(
+    () => loadReadingQuiz(activeReading.id).answers
+  );
+  const [quizSubmitted, setQuizSubmitted] = useState<boolean>(
+    () => loadReadingQuiz(activeReading.id).submitted
+  );
 
   const visibleReadings = useMemo(
     () =>
@@ -40,11 +67,19 @@ export const ReadingsPage: React.FC = () => {
   );
 
   useEffect(() => {
-    setQuizAnswers({});
-    setQuizSubmitted(false);
+    if (loadedQuizId === activeReading.id) return;
+    const saved = loadReadingQuiz(activeReading.id);
+    setQuizAnswers(saved.answers);
+    setQuizSubmitted(saved.submitted);
+    setLoadedQuizId(activeReading.id);
     stopGlobalAudio();
     setPlayingUrl(null);
-  }, [activeReading.id]);
+  }, [activeReading.id, loadedQuizId]);
+
+  useEffect(() => {
+    if (loadedQuizId !== activeReading.id) return;
+    saveReadingQuiz(activeReading.id, { answers: quizAnswers, submitted: quizSubmitted });
+  }, [activeReading.id, loadedQuizId, quizAnswers, quizSubmitted]);
 
   useEffect(() => {
     return () => {
