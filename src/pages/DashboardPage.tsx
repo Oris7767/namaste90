@@ -392,10 +392,11 @@ export const DashboardPage: React.FC = () => {
                 LƯU TRỮ DỮ LIỆU CÁ NHÂN
               </p>
               <span
-                className={`font-mono-academic text-[10px] uppercase px-1.5 py-0.5 border ${storageAvailable
+                className={`font-mono-academic text-[10px] uppercase px-1.5 py-0.5 border ${
+                  storageAvailable
                     ? "border-[#111111] bg-[#fafafa] text-[#111111]"
                     : "border-[#111111] bg-[#111111] text-white"
-                  }`}
+                }`}
               >
                 {storageAvailable ? "Đã bật lưu trình duyệt" : "Trình duyệt chặn lưu"}
               </span>

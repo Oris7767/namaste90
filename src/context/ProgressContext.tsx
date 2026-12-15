@@ -32,12 +32,12 @@ function sanitizeProgress(raw: unknown): UserProgressState {
   const obj = raw as Partial<UserProgressState>;
   const completedDays = Array.isArray(obj.completedDays)
     ? Array.from(
-      new Set(
-        obj.completedDays
-          .map(Number)
-          .filter((n) => Number.isInteger(n) && n >= 1 && n <= 180)
-      )
-    ).sort((a, b) => a - b)
+        new Set(
+          obj.completedDays
+            .map(Number)
+            .filter((n) => Number.isInteger(n) && n >= 1 && n <= 180)
+        )
+      ).sort((a, b) => a - b)
     : [];
   return {
     completedDays,

@@ -452,10 +452,11 @@ export const ExerciseEngine: React.FC<Props> = ({ lesson }) => {
                                 [ex.id]: [...(prev[ex.id] ?? []), tIdx],
                               }));
                             }}
-                            className={`px-3.5 py-2 border font-devanagari text-xl min-h-[44px] cursor-pointer transition-colors ${used
+                            className={`px-3.5 py-2 border font-devanagari text-xl min-h-[44px] cursor-pointer transition-colors ${
+                              used
                                 ? "border-[#e4e4e7] text-[#a1a1aa] bg-[#fafafa] cursor-default"
                                 : "border-[#111111] bg-white text-[#111111] hover:bg-[#111111] hover:text-white"
-                              }`}
+                            }`}
                           >
                             {tok}
                           </button>

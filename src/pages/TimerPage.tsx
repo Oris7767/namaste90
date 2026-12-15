@@ -320,15 +320,15 @@ export const TimerPage: React.FC = () => {
           {(timer.doneBlocks.length > 0 ||
             timer.blockIdx > 0 ||
             timer.secondsLeft < currentBlock.durationSec) && (
-              <button
-                type="button"
-                onClick={resetWholeSession}
-                className="btn-outline-ink px-3 py-2 text-xs font-mono-academic uppercase tracking-wider inline-flex items-center gap-1.5 min-h-[40px] cursor-pointer"
-              >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>Đặt lại phiên</span>
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={resetWholeSession}
+              className="btn-outline-ink px-3 py-2 text-xs font-mono-academic uppercase tracking-wider inline-flex items-center gap-1.5 min-h-[40px] cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              <span>Đặt lại phiên</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={() => updateTimer((prev) => ({ ...prev, muted: !prev.muted }))}
@@ -428,17 +428,19 @@ export const TimerPage: React.FC = () => {
                 <div
                   key={b.id}
                   onClick={() => selectBlock(b.id)}
-                  className={`p-4 sm:p-5 flex items-start justify-between gap-4 cursor-pointer transition-colors ${isCurrent ? "bg-[#111111] text-white" : "bg-white hover:bg-[#fafafa]"
-                    }`}
+                  className={`p-4 sm:p-5 flex items-start justify-between gap-4 cursor-pointer transition-colors ${
+                    isCurrent ? "bg-[#111111] text-white" : "bg-white hover:bg-[#fafafa]"
+                  }`}
                 >
                   <div className="flex items-start gap-3">
                     <span
-                      className={`w-7 h-7 shrink-0 border flex items-center justify-center font-mono-academic text-xs mt-0.5 ${isCurrent
+                      className={`w-7 h-7 shrink-0 border flex items-center justify-center font-mono-academic text-xs mt-0.5 ${
+                        isCurrent
                           ? "border-white text-white"
                           : isDone
                             ? "bg-[#111111] text-white border-[#111111]"
                             : "border-[#111111] text-[#111111]"
-                        }`}
+                      }`}
                     >
                       {isDone ? <Check className="w-4 h-4" /> : b.numeral}
                     </span>
@@ -454,8 +456,9 @@ export const TimerPage: React.FC = () => {
                       <Link
                         to={b.route}
                         onClick={(e) => e.stopPropagation()}
-                        className={`inline-block mt-2 font-mono-academic text-[11px] uppercase tracking-wider underline ${isCurrent ? "text-white" : "text-[#111111]"
-                          }`}
+                        className={`inline-block mt-2 font-mono-academic text-[11px] uppercase tracking-wider underline ${
+                          isCurrent ? "text-white" : "text-[#111111]"
+                        }`}
                       >
                         {b.routeLabel} →
                       </Link>
