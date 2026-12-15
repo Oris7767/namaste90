@@ -85,8 +85,8 @@ export const DevanagariPage: React.FC = () => {
           Hệ Thống Chữ Devanagari &amp; Bảng Tập Viết Tay
         </h1>
         <p className="text-sm text-[#3f3f46] max-w-3xl">
-          Nhấp vào bất kỳ chữ cái nào để nghe phát âm chuẩn bản xứ và nạp ngay chữ mẫu mờ vào
-          bảng tập viết tay bên phải. Các phụ âm <strong>Bật hơi (ASP.)</strong> và{" "}
+          Nhấp vào bất kỳ chữ cái nào để nghe phát âm chuẩn bản xứ, xem hoạt họa hướng dẫn thứ tự
+          từng nét viết và thực hành tô tay ngay trên bảng bên phải. Các phụ âm <strong>Bật hơi (ASP.)</strong> và{" "}
           <strong>Uốn lưỡi (RETRO.)</strong> được đánh dấu rõ ràng theo ma trận cấu âm cổ điển.
         </p>
       </header>
